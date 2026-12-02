@@ -137,6 +137,14 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Przyciski i pola dziedziczą czcionkę strony (bez tego przeglądarka daje Arial) */
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
 ::selection {
   background-color: var(--color-accent);
   color: var(--color-accent-ink);
@@ -2185,6 +2193,45 @@ p.lead {
   border-color: var(--color-ink);
 }
 
+/* Przyciski „Spis treści” i „Strona główna” w pasku czytnika (ten sam wygląd co Poprzednia/Następna) */
+.reader-nav-left-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.reader-toc-toggle-btn,
+.reader-back-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  background-color: var(--color-paper);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  white-space: nowrap;
+  min-height: 44px;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.reader-toc-toggle-btn:hover,
+.reader-back-link:hover {
+  background-color: var(--color-paper-3);
+  border-color: var(--color-ink);
+}
+
+.reader-back-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
 /* Dolna nawigacja miedzy lekcjami */
 .reader-footer-pager {
   display: grid;
@@ -2565,15 +2612,77 @@ body.reader-active .floating-toc-btn {
 
 .reader-meta-bar {
   display: flex;
+  flex-wrap: wrap;
   gap: var(--space-2);
   align-items: center;
   margin-bottom: var(--space-4);
+}
+
+.reader-meta-bar .badge,
+.reader-meta-bar .module-number,
+.reader-meta-bar button {
+  white-space: nowrap;
 }
 
 .reader-main-headline {
   font-size: clamp(2rem, 4vw, 3rem);
   line-height: 1.15;
   margin-bottom: var(--space-4);
+}
+
+/* Paski pod tytułem lekcji: „Wymaga znajomości” (linki do lekcji) i „Wprowadza pojęcia” (etykiety) */
+.reader-req-bar,
+.reader-intro-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.reader-intro-bar {
+  margin-bottom: var(--space-6);
+}
+
+.reader-req-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.reader-req-badges,
+.reader-intro-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.reader-intro-tag,
+.reader-badge-link {
+  display: inline-block;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.4;
+  padding: var(--space-1) var(--space-3);
+  background-color: var(--color-paper);
+  border: var(--rule-hair) solid var(--color-rule);
+  border-radius: var(--radius-pill);
+  color: var(--color-ink-2);
+}
+
+.reader-badge-link {
+  cursor: pointer;
+  color: var(--color-accent);
+}
+
+.reader-badge-link:hover {
+  border-color: var(--color-accent);
+}
+
+.reader-badge-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 .reader-lead-text {
@@ -3513,7 +3622,6 @@ body.reader-active .floating-toc-btn {
   .subpage-hub-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-}
 
   .hero-section {
     padding: var(--space-6) 0 var(--space-7) 0;
