@@ -21,7 +21,7 @@ Zmiana odbiorcy: kurs jest dla gitarzystów, którzy już grają akordy i piosen
 - sekcje „Warsztat: piosenka z szuflady” w laboratoriach 1.7–11.21,
 - sekcje „Patenty, których już możesz użyć” w laboratoriach 2.10–8.4,
 - recenzja wszystkich lekcji modułów 0–8 przez czterech niezależnych recenzentów i laboratoriów przez trzech,
-- podgląd HTML: `python3 narzedzia/generuj_podglad.py`, potem `open podglad/index.html`.
+- podgląd: strona Gryfologika (treść przenosi `python3 narzedzia/synchronizuj_strone.py`).
 
 **Kontrola jakości:**
 - `python3 narzedzia/audyt_v3.py` daje 0 błędów i 0 uwag. Audyt sprawdza strukturę YAML ↔ pliki, nawigację, `wymaga`, odsyłacze naprzód, duplikaty pojęć, odsyłacze do pojęć przeniesionych, użycie pojęć przed wprowadzeniem, sekcje lekcji i laboratoriów, ramki `[!mapa]` 3.6–10.9, wzmianki o AI, linki i Z6.
@@ -41,7 +41,7 @@ Zmiana odbiorcy: kurs jest dla gitarzystów, którzy już grają akordy i piosen
 ### Załatwione po odbiorze (2026-12-01)
 
 - **Identyfikatory grafik i nagrań** przenumerowane do numerów lekcji v3 (`g-X-Y-NN`). Narzędzie: `narzedzia/renumeruj_grafiki.py`, mapa zmian: `narzedzia/raporty-v3/mapa-id-grafik.tsv`.
-- **Schemat specyfikacji grafik:** `narzedzia/schemat-grafik.md`. Audyt sprawdza go kodem `GRAFIKA`. 13 bloków ujednolicono (pięciolinie kursu C, diagramy akordów, role spoza słownika).
+- **Schemat specyfikacji grafik:** dawniej `narzedzia/schemat-grafik.md` (archiwum), od 2026-12-01 `tools/GRAFIKI.md` strony Gryfologika. 13 bloków ujednolicono (pięciolinie kursu C, diagramy akordów, role spoza słownika).
 - **Z8:** nota, że nazwa patentu (pedał, vamp, ostinato) może być pojęciem z późniejszej lekcji, a przepis jest zrozumiały od lekcji w kolumnie „Dostępny od”.
 - **„Turnaround”:** sprawdzone, 5.4 i 11.11 są spójne (11.11 wprost nawiązuje do 5.4).
 - **„Linia basu”:** zakres 6.4 nie używa już pojęcia z 7.4.
@@ -75,8 +75,8 @@ Zmiana odbiorcy: kurs jest dla gitarzystów, którzy już grają akordy i piosen
 ### Etap „wszystko poza nagraniami” (2026-12-01)
 
 - **Lekcja 0.1 podzielona:** 0.1 „Co już umiesz, czego ci brakuje” (4240 słów) i 0.2 „Twoja piosenka z szuflady” (3219 słów). Kurs ma 100 lekcji. 5.9 zostaje w całości (zgodnie z zaleceniem recenzentów).
-- **Grafiki:** wszystkie 340 specyfikacji mają gotowy plik `kurs/grafiki/<id>.svg`. Większość narysowano ręcznie (z kontrolą wzrokową i muzyczną), resztę z generatora `narzedzia/rysuj_grafiki.py`. Błędy znalezione w opisach poprawiono w grafikach i w specyfikacjach.
-- **Strona:** `strona/` (statyczna, działa bez internetu, instrukcja w `strona/PUBLIKACJA.txt`).
+- **Grafiki:** wszystkie 340 specyfikacji mają gotowy plik `kurs/grafiki/<id>.svg`. Większość narysowano ręcznie (z kontrolą wzrokową i muzyczną), resztę z generatora `narzedzia/rysuj_grafiki.py`. Błędy znalezione w opisach poprawiono w grafikach i w specyfikacjach. **Nieaktualne od 2026-12-02:** te SVG (archiwum/grafiki-v3-wlasne-2026-12-01/) zastąpiono grafikami w stylu strony Gryfologika; każdą z 340 oceniono na zrzutach (jasny, ciemny, telefon), słabe przerysowano, a recenzent sprawdził wszystkie (walidator strony: 0 problemów, 0 kart zastępczych).
+- **Strona:** (nieaktualne) osobna strona `strona/` trafiła do archiwum; kurs v3 jest na stronie Gryfologika i na https://lysy1033.github.io/teoria-muzyki/ (2026-12-02).
 - **Weryfikacja źródeł:** 54 pozycje: 29 potwierdzonych, 19 nieprecyzyjnych, 2 nie do potwierdzenia. 22 poprawki wprowadzono w lekcjach. Karta „bas po schodach do refrenu” ma przykład „Livin' la Vida Loca” (Music Theory Online).
 - **Nagrania audio odłożone** do powrotu właściciela. Bloki ```audio to lista nagrań. Pliki `kurs/audio/<id>.mp3` strona podepnie sama po ponownym wygenerowaniu.
 - **Do decyzji właściciela: rodzaj gramatyczny.** Kurs zwraca się do ucznia formami męskimi: 451 form typu „poznałeś”, żadnej żeńskiej. Jeśli kurs ma być neutralny, trzeba przeredagować te miejsca, np. na czas teraźniejszy („znasz z lekcji…”) albo formy bezosobowe.
@@ -169,7 +169,7 @@ Uzupełnione w audycie strony (2026-11) i przeniesione do v3: 11.11 kadencja zwo
 ## Do zrobienia przy budowie strony
 
 - **Callouty:** `cel`, `analogia`, `pojecie`, `gitara`, `uwaga`, `ciekawostka`, `mapa`, `patent`.
-- **Grafiki:** 340 specyfikacji w blokach `grafika` (plus bloki audio). Schemat pola `dane` i słownik ról: `narzedzia/schemat-grafik.md` (ujednolicone 2026-12-01). Typy `schemat`, `tabela-graficzna`, `infografika`, `ilustracja` i `kolo` rysuje człowiek na podstawie `opis`.
+- **Grafiki:** 340 specyfikacji w blokach `grafika` (plus bloki audio). Schemat pola `dane` i słownik ról: `tools/GRAFIKI.md` strony Gryfologika (wcześniej `narzedzia/schemat-grafik.md`, archiwum). Typy `schemat`, `tabela-graficzna`, `infografika`, `ilustracja` i `kolo` rysuje człowiek na podstawie `opis`.
 - **Audio:** bloki `audio` to lista nagrań do wykonania. Wiele lekcji patentowych ma demonstracje „przed/po”. Melodia „Latarni” w 11.21 (v2: 10.22) wymaga decyzji o rytmie.
 - **Mapa ucznia:** `kurs/mapa-ucznia.html`, regenerowana poleceniem `python3 narzedzia/generuj-mape-ucznia.py`.
 

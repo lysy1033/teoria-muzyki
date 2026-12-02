@@ -19,10 +19,10 @@ teoria-muzyki/
 │   ├── 01-pedagogika-i-terminologia.md
 │   ├── 02-przyklady-utworow.md
 │   └── 03-zrodla-patentow.md       ← źródła przykładów z lekcji patentowych
-├── narzedzia/                    ← skrypty: pliki pochodne, audyt, renumeracja v2→v3, podgląd HTML (opis niżej)
+├── narzedzia/                    ← skrypty: pliki pochodne, audyt, renumeracja v2→v3, synchronizacja ze stroną (opis niżej)
 ├── archiwum/kurs-v1/             ← wersja 1 kursu (przed przebudową v2)
 ├── archiwum/kurs-v2/             ← wersja 2 kursu (przed przebudową v3)
-├── strona/                       ← GENEROWANA strona kursu (statyczna, offline; open strona/index.html; publikacja: strona/PUBLIKACJA.txt)
+├── archiwum/strona-offline-i-generator-grafik-2026-12-01/ ← porzucona osobna strona i stary generator grafik
 └── kurs/
     ├── struktura-kursu.yaml      ← ŹRÓDŁO PRAWDY: moduły, lekcje, rejestr pojęć, zależności
     ├── kurs.json                 ← to samo w JSON (generowane, dla strony web)
@@ -35,11 +35,14 @@ teoria-muzyki/
     ├── patenty-songwriterskie-spec.md ← karta patentu i lista patentów (11.9–11.21)
     ├── RAPORT-REDAKCYJNY.md      ← co sprawdzono, co zweryfikować przed publikacją, propozycje
     ├── lekcje/modul-NN-slug/     ← lekcje ścieżki głównej (0.1 – 11.22, 100 lekcji)
-    ├── grafiki/                  ← gotowe grafiki SVG (<id>.svg), schemat: narzedzia/schemat-grafik.md
     ├── audio/                    ← (do utworzenia) nagrania <id>.mp3 dla bloków ```audio
     ├── poboczne/X-slug/          ← kursy poboczne A–E
     └── dodatki/                  ← ściągi Z1–Z5, słowniczek Z6, mapa tonacji Z7, patenty Z8
 ```
+
+## Strona WWW i grafiki
+
+Strona kursu to **Gryfologika** (osobny projekt na Dysku Google, `Strony www/Teoria dla gitarzystów`), opublikowana na https://lysy1033.github.io/teoria-muzyki/. Ten projekt jest źródłem treści: lekcje zmieniasz tutaj i przenosisz je skryptem `narzedzia/synchronizuj_strone.py`. Grafiki SVG żyją tylko na stronie (`assets/grafiki/<id>.svg`), w jej stylu; zasady i schematy pola `dane` są w `tools/GRAFIKI.md` strony, a kontrolę robi `tools/sprawdz_grafiki.py`. Publikację na GitHubie opisuje sekcja „Publikacja” w `CLAUDE.md` strony.
 
 ## Format plików pod stronę WWW
 
@@ -76,8 +79,8 @@ Uruchamiaj systemowym `python3` (bez flagi `-I`, bo potrzebny jest PyYAML z kata
 | `python3 narzedzia/generuj_pochodne.py` | po każdej zmianie `struktura-kursu.yaml`: `kurs.json` i drzewo w `mapa-kursu.md` (graficzna mapa ucznia wyłączona; szablony w `narzedzia/` zostają) |
 | `python3 narzedzia/renumeruj_v3.py --synchronizuj` | ustawia frontmatter lekcji (`wprowadza`, `wymaga`, `poboczne`, tytuł) według `struktura-kursu.yaml` |
 | `python3 narzedzia/audyt_v3.py [--lekcje 2.1-2.5]` | audyt: struktura, nawigacja, ciąg sensu (odsyłacze i pojęcia), sekcje, laboratoria, ramki `[!mapa]`, linki; kod 1 przy błędach |
-| `python3 narzedzia/generuj_podglad.py` | strona kursu w `strona/` (strona startowa ze spisem treści + każda lekcja jako strona, grafiki SVG, nagrania z `kurs/audio/`, działa bez internetu) |
-| `python3 narzedzia/rysuj_grafiki.py [--raport] [--plik …]` | rysuje grafiki z pól `dane` do `kurs/grafiki/<id>.svg` (gryf, akordy, klawiatura, pięciolinia, koło, tabela); grafiki z `recznie: true` są rysowane ręcznie i nie są nadpisywane; `--raport` pokazuje braki |
+| `python3 narzedzia/synchronizuj_strone.py [--wymus] [--bez-budowania]` | kopiuje `kurs/`, `research/` i `README.md` na stronę Gryfologika (`<strona>/teoria-muzyki/`), buduje ją i sprawdza grafiki; przerywa, jeśli ktoś zmienił treść bezpośrednio na stronie |
+| `python3 narzedzia/scal_strone.py --strona … --wyjscie …` | jednorazowe scalenie poprawek zrobionych na stronie z v3 (użyte 2026-12-01) |
 | `python3 narzedzia/renumeruj_grafiki.py [--wykonaj]` | nadaje identyfikatory grafik zgodne z numerem lekcji (`g-X-Y-NN`) i przepina odwołania |
 | `python3 -m unittest discover -s narzedzia/testy -t .` | testy narzędzi |
 
