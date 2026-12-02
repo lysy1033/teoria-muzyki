@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 480">
+<text x="8" y="32" font-size="13" class="g-t-m">mowa</text>
+<rect x="105" y="10" width="54" height="34" rx="5" class="g-box-2"/>
+<text x="132" y="34" font-size="18" class="g-t g-t-b" text-anchor="middle">GA</text>
+<rect x="256" y="18" width="40" height="26" rx="5" class="g-box"/>
+<text x="276" y="36" font-size="14" class="g-t" text-anchor="middle">si</text>
+<text x="8" y="73" font-size="13" class="g-t-m">takt</text>
+<rect x="96" y="54" width="72" height="28" class="g-box"/>
+<text x="132" y="73" font-size="14" class="g-t g-t-b" text-anchor="middle">1</text>
+<rect x="168" y="54" width="72" height="28" class="g-box"/>
+<text x="204" y="73" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<rect x="240" y="54" width="72" height="28" class="g-box"/>
+<text x="276" y="73" font-size="14" class="g-t g-t-b" text-anchor="middle">3</text>
+<rect x="312" y="54" width="72" height="28" class="g-box"/>
+<text x="348" y="73" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<rect x="96" y="54" width="72" height="28" class="g-none g-line-ink" stroke-width="2"/>
+<rect x="240" y="54" width="72" height="28" class="g-none g-line-ink" stroke-width="2"/>
+<text x="8" y="104" font-size="13" class="g-t-m">akord</text>
+<text x="132" y="104" font-size="14" class="g-t g-t-b" text-anchor="middle">Csus4</text>
+<text x="276" y="104" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="8" y="139" font-size="13" class="g-t-m">melodia</text>
+<g class="r-dodany">
+<circle cx="132" cy="134" r="13" class="g-dot"/>
+<text x="132" y="138.7" font-size="13" class="g-dot-t" text-anchor="middle">F</text>
+</g>
+<g class="r-dodany">
+<text x="151" y="139" font-size="13" class="g-t-r g-t-b">4</text>
+</g>
+<g class="r-tercja">
+<circle cx="276" cy="134" r="13" class="g-dot"/>
+<text x="276" y="138.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-tercja">
+<text x="295" y="139" font-size="13" class="g-t-r g-t-b">3</text>
+</g>
+<path d="M147 140 Q203.5 164 254.8 142.2" class="g-line-ink g-none" stroke-width="1.6"/>
+<polygon points="260,140 255.2,145.1 253,139.9" class="g-fill-ink"/>
+<text x="8" y="180" font-size="13" class="g-t-m">mowa:</text>
+<text x="96" y="180" font-size="13.5" class="g-t g-t-b">akcent → słaba sylaba</text>
+<text x="8" y="202" font-size="13" class="g-t-m">muzyka:</text>
+<text x="96" y="202" font-size="13.5" class="g-t g-t-b">napięcie → rozwiązanie</text>
+<text x="96" y="222" font-size="13" class="g-t-m">4 → 3, półton w dół</text>
+<rect x="4" y="244" width="392" height="196" rx="6" class="g-none g-line-s g-dash"/>
+<text x="14" y="266" font-size="13" class="g-t-m g-t-i">źle: ga-SI, akcent na końcówce</text>
+<text x="8" y="300" font-size="13" class="g-t-m">mowa</text>
+<rect x="112" y="286" width="40" height="26" rx="5" class="g-box"/>
+<text x="132" y="304" font-size="14" class="g-t" text-anchor="middle">ga</text>
+<rect x="249" y="278" width="54" height="34" rx="5" class="g-box-2"/>
+<text x="276" y="302" font-size="18" class="g-t g-t-b" text-anchor="middle">SI</text>
+<text x="8" y="341" font-size="13" class="g-t-m">takt</text>
+<rect x="96" y="322" width="72" height="28" class="g-box"/>
+<text x="132" y="341" font-size="14" class="g-t g-t-b" text-anchor="middle">1</text>
+<rect x="168" y="322" width="72" height="28" class="g-box"/>
+<text x="204" y="341" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<rect x="240" y="322" width="72" height="28" class="g-box"/>
+<text x="276" y="341" font-size="14" class="g-t g-t-b" text-anchor="middle">3</text>
+<rect x="312" y="322" width="72" height="28" class="g-box"/>
+<text x="348" y="341" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<rect x="96" y="322" width="72" height="28" class="g-none g-line-ink" stroke-width="2"/>
+<rect x="240" y="322" width="72" height="28" class="g-none g-line-ink" stroke-width="2"/>
+<text x="8" y="372" font-size="13" class="g-t-m">akord</text>
+<text x="132" y="372" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="276" y="372" font-size="14" class="g-t g-t-b" text-anchor="middle">Csus4</text>
+<text x="8" y="407" font-size="13" class="g-t-m">melodia</text>
+<g class="r-tercja">
+<circle cx="132" cy="402" r="13" class="g-dot"/>
+<text x="132" y="406.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-tercja">
+<text x="151" y="407" font-size="13" class="g-t-r g-t-b">3</text>
+</g>
+<g class="r-dodany">
+<circle cx="276" cy="402" r="13" class="g-dot"/>
+<text x="276" y="406.7" font-size="13" class="g-dot-t" text-anchor="middle">F</text>
+</g>
+<g class="r-dodany">
+<text x="295" y="407" font-size="13" class="g-t-r g-t-b">4</text>
+</g>
+<g class="r-dodany">
+<circle cx="15" cy="461.4" r="6.5" class="g-dot"/>
+</g>
+<text x="28" y="466" font-size="13" class="g-t">F: 4 w Csus4, napięcie</text>
+<g class="r-tercja">
+<circle cx="193.9" cy="461.4" r="6.5" class="g-dot"/>
+</g>
+<text x="206.9" y="466" font-size="13" class="g-t">E: tercja C, rozwiązanie</text>
+</svg>

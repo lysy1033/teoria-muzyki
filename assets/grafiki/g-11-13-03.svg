@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 374">
+<text x="4" y="22" font-size="14" class="g-t g-t-b">melodia: jedno G przez cztery takty</text>
+<rect x="4" y="34" width="352" height="10" rx="5" class="g-fill-ink"/>
+<circle cx="48" cy="39" r="12" class="g-box-2"/>
+<text x="48" y="44" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<circle cx="136" cy="39" r="12" class="g-box-2"/>
+<text x="136" y="44" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<circle cx="224" cy="39" r="12" class="g-box-2"/>
+<text x="224" y="44" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<circle cx="312" cy="39" r="12" class="g-box-2"/>
+<text x="312" y="44" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="7" y="60" width="82" height="50" rx="7" class="g-box"/>
+<text x="48" y="83" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="48" y="101" font-size="13" class="g-t-m" text-anchor="middle">I</text>
+<rect x="95" y="60" width="82" height="50" rx="7" class="g-box"/>
+<text x="136" y="83" font-size="16" class="g-t g-t-b" text-anchor="middle">Em</text>
+<text x="136" y="101" font-size="13" class="g-t-m" text-anchor="middle">iii</text>
+<rect x="183" y="60" width="82" height="50" rx="7" class="g-box"/>
+<text x="224" y="83" font-size="16" class="g-t g-t-b" text-anchor="middle">Am7</text>
+<text x="224" y="101" font-size="13" class="g-t-m" text-anchor="middle">vi7</text>
+<rect x="271" y="60" width="82" height="50" rx="7" class="g-box"/>
+<text x="312" y="83" font-size="14" class="g-t g-t-b" text-anchor="middle">Fm(add9)</text>
+<text x="312" y="101" font-size="13" class="g-t-m" text-anchor="middle">iv z c-moll</text>
+<text x="4" y="126" font-size="13" class="g-t-m">składniki akordu</text>
+<text x="48" y="148" font-size="15" class="g-t" text-anchor="middle"><tspan>C </tspan><tspan>E </tspan><tspan class="r-kwinta g-t-r g-t-b">G</tspan></text>
+<text x="136" y="148" font-size="15" class="g-t" text-anchor="middle"><tspan>E </tspan><tspan class="r-tercja g-t-r g-t-b">G </tspan><tspan>B</tspan></text>
+<text x="224" y="148" font-size="15" class="g-t" text-anchor="middle"><tspan>A </tspan><tspan>C </tspan><tspan>E </tspan><tspan class="r-septyma g-t-r g-t-b">G</tspan></text>
+<text x="312" y="148" font-size="15" class="g-t" text-anchor="middle"><tspan>F </tspan><tspan>Ab </tspan><tspan>C </tspan><tspan class="r-dodany g-t-r g-t-b">G</tspan></text>
+<text x="4" y="176" font-size="13" class="g-t-m">tryb nad akordem</text>
+<text x="48" y="198" font-size="14" class="g-t" text-anchor="middle">C joński</text>
+<text x="136" y="198" font-size="14" class="g-t" text-anchor="middle">E frygijski</text>
+<text x="224" y="198" font-size="14" class="g-t" text-anchor="middle">A eolski</text>
+<text x="312" y="198" font-size="14" class="g-t" text-anchor="middle">F dorycki</text>
+<text x="312" y="215" font-size="12" class="g-t-m" text-anchor="middle">(z c-moll)</text>
+<text x="4" y="244" font-size="13" class="g-t-m">rola G</text>
+<g class="r-kwinta"><circle cx="48" cy="272" r="19" class="g-dot"/><text x="48" y="277.8" font-size="16" class="g-dot-t" text-anchor="middle">5</text></g>
+<g class="r-kwinta"><text x="48" y="310" font-size="14" class="g-t-r g-t-b" text-anchor="middle">kwinta</text></g>
+<g class="r-tercja"><circle cx="136" cy="272" r="19" class="g-dot"/><text x="136" y="277.8" font-size="16" class="g-dot-t" text-anchor="middle">b3</text></g>
+<g class="r-tercja"><text x="136" y="310" font-size="14" class="g-t-r g-t-b" text-anchor="middle">tercja</text></g>
+<g class="r-septyma"><circle cx="224" cy="272" r="19" class="g-dot"/><text x="224" y="277.8" font-size="16" class="g-dot-t" text-anchor="middle">b7</text></g>
+<g class="r-septyma"><text x="224" y="310" font-size="14" class="g-t-r g-t-b" text-anchor="middle">septyma</text></g>
+<g class="r-dodany"><circle cx="312" cy="272" r="19" class="g-dot"/><text x="312" y="277.8" font-size="16" class="g-dot-t" text-anchor="middle">9</text></g>
+<g class="r-dodany"><text x="312" y="310" font-size="14" class="g-t-r g-t-b" text-anchor="middle">nona</text></g>
+<text x="4" y="340.5" font-size="13" class="g-t-m">kolor G: jaśniej</text>
+<line x1="113.6" y1="336" x2="285.4" y2="336" class="g-line-s" stroke-width="2"/><polygon points="291.4,336 284.1,339.3 284.1,332.7" class="g-fill-muted"/>
+<text x="356" y="340.5" font-size="13" class="g-t-m" text-anchor="end">ciemniej</text>
+<text x="180" y="364" font-size="13" class="g-t g-t-i" text-anchor="middle">ten sam dźwięk, inny kolor</text>
+</svg>

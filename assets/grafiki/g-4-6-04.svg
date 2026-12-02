@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 322">
+<text x="392" y="16" font-size="13" class="g-t-m" text-anchor="end">długi : krótki</text>
+<text x="14" y="36" font-size="15" class="g-t g-t-b">równe ósemki</text>
+<line x1="22" y1="72" x2="282" y2="72" class="g-line-ink" stroke-width="2"/>
+<line x1="22" y1="63" x2="22" y2="81" class="g-line-ink" stroke-width="2"/>
+<line x1="152" y1="66" x2="152" y2="78" class="g-line-s" stroke-width="1.4"/>
+<line x1="282" y1="63" x2="282" y2="81" class="g-line-ink" stroke-width="2"/>
+<g class="k-6"><circle cx="22" cy="72" r="8" class="g-fill-r"/></g>
+<circle cx="152" cy="72" r="8" class="g-fill-ink"/>
+<text x="139" y="60" font-size="14" class="g-t g-t-sb" text-anchor="end">„i”: 0,50 s</text>
+<text x="392" y="78" font-size="17" class="g-t g-t-b" text-anchor="end">1 : 1</text>
+<text x="14" y="112" font-size="15" class="g-t g-t-b">swing (triolowo)</text>
+<line x1="22" y1="148" x2="282" y2="148" class="g-line-ink" stroke-width="2"/>
+<line x1="22" y1="139" x2="22" y2="157" class="g-line-ink" stroke-width="2"/>
+<line x1="108.7" y1="142" x2="108.7" y2="154" class="g-line-s" stroke-width="1.4"/>
+<line x1="195.3" y1="142" x2="195.3" y2="154" class="g-line-s" stroke-width="1.4"/>
+<line x1="282" y1="139" x2="282" y2="157" class="g-line-ink" stroke-width="2"/>
+<g class="k-6"><circle cx="22" cy="148" r="8" class="g-fill-r"/></g>
+<circle cx="195.3" cy="148" r="8" class="g-fill-ink"/>
+<text x="182.3" y="136" font-size="14" class="g-t g-t-sb" text-anchor="end">„la”: 0,67 s</text>
+<text x="392" y="154" font-size="17" class="g-t g-t-b" text-anchor="end">2 : 1</text>
+<text x="14" y="188" font-size="15" class="g-t g-t-b">ósemka z kropką + szesnastka</text>
+<line x1="22" y1="224" x2="282" y2="224" class="g-line-ink" stroke-width="2"/>
+<line x1="22" y1="215" x2="22" y2="233" class="g-line-ink" stroke-width="2"/>
+<line x1="87" y1="218" x2="87" y2="230" class="g-line-s" stroke-width="1.4"/>
+<line x1="152" y1="218" x2="152" y2="230" class="g-line-s" stroke-width="1.4"/>
+<line x1="217" y1="218" x2="217" y2="230" class="g-line-s" stroke-width="1.4"/>
+<line x1="282" y1="215" x2="282" y2="233" class="g-line-ink" stroke-width="2"/>
+<g class="k-6"><circle cx="22" cy="224" r="8" class="g-fill-r"/></g>
+<circle cx="217" cy="224" r="8" class="g-fill-ink"/>
+<text x="230" y="212" font-size="14" class="g-t g-t-sb">„a”: 0,75 s</text>
+<text x="392" y="230" font-size="17" class="g-t g-t-b" text-anchor="end">3 : 1</text>
+<text x="22" y="258" font-size="13" class="g-t-m" text-anchor="middle">0</text>
+<text x="282" y="258" font-size="13" class="g-t-m" text-anchor="middle">1 s</text>
+<line x1="195.3" y1="54" x2="195.3" y2="88" class="g-line-s g-dash" stroke-width="1.4"/>
+<line x1="195.3" y1="130" x2="195.3" y2="164" class="g-line-s g-dash" stroke-width="1.4"/>
+<line x1="195.3" y1="206" x2="195.3" y2="240" class="g-line-s g-dash" stroke-width="1.4"/>
+<g class="k-6"><circle cx="22" cy="283" r="7" class="g-fill-r"/></g>
+<text x="36" y="288" font-size="14" class="g-t">pierwszy dźwięk, razem z metronomem</text>
+<line x1="22" y1="299" x2="22" y2="315" class="g-line-s g-dash" stroke-width="1.4"/>
+<text x="36" y="312" font-size="14" class="g-t">miejsce swingu: 2/3 uderzenia</text>
+</svg>

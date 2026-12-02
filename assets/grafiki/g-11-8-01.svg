@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 356">
+<g class="k-1"><path d="M 110.6 43.8 A 160 160 0 0 1 249.4 43.8 L 202.6 141.1 A 52 52 0 0 0 157.4 141.1 Z" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-1"><text x="180" y="76" font-size="16" class="g-t-r g-t-b" text-anchor="middle">Harmonia</text></g>
+<text x="180" y="96" font-size="15" class="g-t g-t-sb" text-anchor="middle">1-8</text>
+<g class="k-2"><path d="M 249.4 43.8 A 160 160 0 0 1 336 152.4 L 230.7 176.4 A 52 52 0 0 0 202.6 141.1 Z" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-2"><text x="266" y="117.4" font-size="16" class="g-t-r g-t-b" text-anchor="middle">Melodia</text></g>
+<text x="266" y="137.4" font-size="15" class="g-t g-t-sb" text-anchor="middle">9-16</text>
+<g class="k-3"><path d="M 336 152.4 A 160 160 0 0 1 305.1 287.8 L 220.7 220.4 A 52 52 0 0 0 230.7 176.4 Z" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-3"><text x="287.2" y="210.5" font-size="16" class="g-t-r g-t-b" text-anchor="middle">Rytm</text></g>
+<text x="287.2" y="230.5" font-size="15" class="g-t g-t-sb" text-anchor="middle">17-23</text>
+<g class="k-4"><path d="M 305.1 287.8 A 160 160 0 0 1 180 348 L 180 240 A 52 52 0 0 0 220.7 220.4 Z" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-4"><text x="227.7" y="285.1" font-size="16" class="g-t-r g-t-b" text-anchor="middle">Forma</text></g>
+<text x="227.7" y="305.1" font-size="15" class="g-t g-t-sb" text-anchor="middle">24-30</text>
+<g class="k-5"><path d="M 180 348 A 160 160 0 0 1 54.9 287.8 L 139.3 220.4 A 52 52 0 0 0 180 240 Z" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-5"><text x="132.3" y="285.1" font-size="16" class="g-t-r g-t-b" text-anchor="middle">Tekst</text></g>
+<text x="132.3" y="305.1" font-size="15" class="g-t g-t-sb" text-anchor="middle">31-37</text>
+<g class="k-6"><path d="M 54.9 287.8 A 160 160 0 0 1 24 152.4 L 129.3 176.4 A 52 52 0 0 0 139.3 220.4 Z" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-6"><text x="72.8" y="210.5" font-size="16" class="g-t-r g-t-b" text-anchor="middle">Gitara</text></g>
+<text x="72.8" y="230.5" font-size="15" class="g-t g-t-sb" text-anchor="middle">38-44</text>
+<g class="k-7"><path d="M 24 152.4 A 160 160 0 0 1 110.6 43.8 L 157.4 141.1 A 52 52 0 0 0 129.3 176.4 Z" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-7"><text x="94" y="117.4" font-size="16" class="g-t-r g-t-b" text-anchor="middle">Proces</text></g>
+<text x="94" y="137.4" font-size="15" class="g-t g-t-sb" text-anchor="middle">45-50</text>
+<circle cx="180" cy="188" r="48" class="g-box-2"/>
+<text x="180" y="180" font-size="14" class="g-t g-t-b" text-anchor="middle">wylosuj</text>
+<text x="180" y="197" font-size="14" class="g-t g-t-b" text-anchor="middle">1 lub 2</text>
+<text x="180" y="214" font-size="13" class="g-t-m" text-anchor="middle">10 minut</text>
+<polygon points="169,6 191,6 180,30" class="g-fill-ink"/>
+</svg>

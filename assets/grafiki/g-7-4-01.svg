@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 352">
+<text x="100" y="22" font-size="17" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="162" y="22" font-size="17" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="224" y="22" font-size="17" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="286" y="22" font-size="17" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="340" y="22" font-size="17" class="g-t g-t-b" text-anchor="middle">C</text>
+<line x1="70" y1="34" x2="352" y2="34" class="g-line" stroke-width="1.2"/>
+<text x="8" y="72" font-size="12" class="g-t-m">struna</text>
+<text x="8" y="89" font-size="15" class="g-t g-t-b">B (2.)</text>
+<line x1="116" y1="76" x2="146" y2="76" class="g-line-s" stroke-width="5" stroke-linecap="round"/>
+<line x1="178" y1="76" x2="208" y2="76" class="g-line-s" stroke-width="5" stroke-linecap="round"/>
+<line x1="239" y1="76" x2="271" y2="76" class="g-line-ink" stroke-width="2"/>
+<polygon points="272,76 265.6,78.9 265.6,73.1" class="g-fill-ink"/>
+<text x="255" y="67" font-size="13" class="g-t g-t-b" text-anchor="middle">−½</text>
+<line x1="301" y1="76" x2="325" y2="76" class="g-line-ink" stroke-width="2"/>
+<polygon points="326,76 319.6,78.9 319.6,73.1" class="g-fill-ink"/>
+<text x="313" y="67" font-size="13" class="g-t g-t-b" text-anchor="middle">+½</text>
+<g class="r-tonika"><circle cx="100" cy="76" r="14" class="g-dot"/><text x="100" y="81" font-size="14" class="g-dot-t" text-anchor="middle">C</text></g>
+<text x="100" y="105" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<g class="r-tercja"><circle cx="162" cy="76" r="14" class="g-dot"/><text x="162" y="81" font-size="14" class="g-dot-t" text-anchor="middle">C</text></g>
+<text x="162" y="105" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<g class="r-kwinta"><circle cx="224" cy="76" r="14" class="g-dot"/><text x="224" y="81" font-size="14" class="g-dot-t" text-anchor="middle">C</text></g>
+<text x="224" y="105" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<g class="r-tercja"><circle cx="286" cy="76" r="14" class="g-dot"/><text x="286" y="81" font-size="14" class="g-dot-t" text-anchor="middle">B</text></g>
+<text x="286" y="105" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<g class="r-tonika"><circle cx="340" cy="76" r="14" class="g-dot"/><text x="340" y="81" font-size="14" class="g-dot-t" text-anchor="middle">C</text></g>
+<text x="340" y="105" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="8" y="150" font-size="12" class="g-t-m">struna</text>
+<text x="8" y="167" font-size="15" class="g-t g-t-b">G (3.)</text>
+<line x1="115" y1="154" x2="147" y2="154" class="g-line-ink" stroke-width="2"/>
+<polygon points="148,154 141.6,156.9 141.6,151.1" class="g-fill-ink"/>
+<text x="131" y="145" font-size="13" class="g-t g-t-b" text-anchor="middle">+1</text>
+<line x1="178" y1="154" x2="208" y2="154" class="g-line-s" stroke-width="5" stroke-linecap="round"/>
+<line x1="239" y1="154" x2="271" y2="154" class="g-line-ink" stroke-width="2"/>
+<polygon points="272,154 265.6,156.9 265.6,151.1" class="g-fill-ink"/>
+<text x="255" y="145" font-size="13" class="g-t g-t-b" text-anchor="middle">−1</text>
+<line x1="302" y1="154" x2="324" y2="154" class="g-line-s" stroke-width="5" stroke-linecap="round"/>
+<g class="r-kwinta"><circle cx="100" cy="154" r="14" class="g-dot"/><text x="100" y="159" font-size="14" class="g-dot-t" text-anchor="middle">G</text></g>
+<text x="100" y="183" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<g class="r-tonika"><circle cx="162" cy="154" r="14" class="g-dot"/><text x="162" y="159" font-size="14" class="g-dot-t" text-anchor="middle">A</text></g>
+<text x="162" y="183" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<g class="r-tercja"><circle cx="224" cy="154" r="14" class="g-dot"/><text x="224" y="159" font-size="14" class="g-dot-t" text-anchor="middle">A</text></g>
+<text x="224" y="183" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<g class="r-tonika"><circle cx="286" cy="154" r="14" class="g-dot"/><text x="286" y="159" font-size="14" class="g-dot-t" text-anchor="middle">G</text></g>
+<text x="286" y="183" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<g class="r-kwinta"><circle cx="340" cy="154" r="14" class="g-dot"/><text x="340" y="159" font-size="14" class="g-dot-t" text-anchor="middle">G</text></g>
+<text x="340" y="183" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<text x="8" y="228" font-size="12" class="g-t-m">struna</text>
+<text x="8" y="245" font-size="15" class="g-t g-t-b">D (4.)</text>
+<line x1="116" y1="232" x2="146" y2="232" class="g-line-s" stroke-width="5" stroke-linecap="round"/>
+<line x1="177" y1="232" x2="209" y2="232" class="g-line-ink" stroke-width="2"/>
+<polygon points="210,232 203.6,234.9 203.6,229.1" class="g-fill-ink"/>
+<text x="193" y="223" font-size="13" class="g-t g-t-b" text-anchor="middle">+½</text>
+<line x1="239" y1="232" x2="271" y2="232" class="g-line-ink" stroke-width="2"/>
+<polygon points="272,232 265.6,234.9 265.6,229.1" class="g-fill-ink"/>
+<text x="255" y="223" font-size="13" class="g-t g-t-b" text-anchor="middle">−1½</text>
+<line x1="301" y1="232" x2="325" y2="232" class="g-line-ink" stroke-width="2"/>
+<polygon points="326,232 319.6,234.9 319.6,229.1" class="g-fill-ink"/>
+<text x="313" y="223" font-size="13" class="g-t g-t-b" text-anchor="middle">+1</text>
+<g class="r-tercja"><circle cx="100" cy="232" r="14" class="g-dot"/><text x="100" y="237" font-size="14" class="g-dot-t" text-anchor="middle">E</text></g>
+<text x="100" y="261" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<g class="r-kwinta"><circle cx="162" cy="232" r="14" class="g-dot"/><text x="162" y="237" font-size="14" class="g-dot-t" text-anchor="middle">E</text></g>
+<text x="162" y="261" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<g class="r-tonika"><circle cx="224" cy="232" r="14" class="g-dot"/><text x="224" y="237" font-size="14" class="g-dot-t" text-anchor="middle">F</text></g>
+<text x="224" y="261" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<g class="r-kwinta"><circle cx="286" cy="232" r="14" class="g-dot"/><text x="286" y="237" font-size="14" class="g-dot-t" text-anchor="middle">D</text></g>
+<text x="286" y="261" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<g class="r-tercja"><circle cx="340" cy="232" r="14" class="g-dot"/><text x="340" y="237" font-size="14" class="g-dot-t" text-anchor="middle">E</text></g>
+<text x="340" y="261" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<g class="r-tonika"><circle cx="78" cy="293.5" r="6" class="g-dot"/></g>
+<text x="90" y="298" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja"><circle cx="153.6" cy="293.5" r="6" class="g-dot"/></g>
+<text x="165.6" y="298" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta"><circle cx="232.5" cy="293.5" r="6" class="g-dot"/></g>
+<text x="244.5" y="298" font-size="13" class="g-t">kwinta</text>
+<line x1="54" y1="315.5" x2="76" y2="315.5" class="g-line-s" stroke-width="5" stroke-linecap="round"/>
+<text x="82" y="320" font-size="13" class="g-t">dźwięk stoi</text>
+<g class="g-line-ink"><line x1="172.8" y1="315.5" x2="194.8" y2="315.5" class="g-line-ink" stroke-width="2.2"/></g>
+<text x="200.8" y="320" font-size="13" class="g-t">dźwięk się rusza</text>
+<text x="180" y="342" font-size="12.5" class="g-t-m" text-anchor="middle">½ = półton, 1 = cały ton; pod kropką: próg</text>
+</svg>

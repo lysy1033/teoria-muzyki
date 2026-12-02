@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 486">
+<text x="4" y="22" font-size="15" class="g-t g-t-b">1. Bliska tonacja: F-dur</text>
+<g class="k-6"><rect x="8" y="44" width="54" height="32" rx="7" class="g-box-soft"/></g>
+<g class="k-6"><text x="35" y="64.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">refren</text></g>
+<g class="k-6"><rect x="298" y="44" width="54" height="32" rx="7" class="g-box-soft"/></g>
+<g class="k-6"><text x="325" y="64.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">refren</text></g>
+<g class="k-3"><rect x="118" y="36" width="124" height="48" rx="7" class="g-box-soft"/></g>
+<g class="k-3"><text x="180" y="56" font-size="14" class="g-t-r g-t-b" text-anchor="middle">F-dur</text></g>
+<text x="180" y="74" font-size="13" class="g-t" text-anchor="middle">F Bb C7 F Dm</text>
+<g class="r-wyrozniony"><circle cx="90" cy="60" r="20" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="90" y="65" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C7</text></g>
+<text x="90" y="102" font-size="13" class="g-t-m" text-anchor="middle">I7 w C,</text>
+<text x="90" y="118" font-size="13" class="g-t-m" text-anchor="middle">V7 w F</text>
+<g class="r-wyrozniony"><circle cx="270" cy="60" r="20" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="270" y="65" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G7</text></g>
+<text x="270" y="102" font-size="13" class="g-t-m" text-anchor="middle">II7 w F,</text>
+<text x="270" y="118" font-size="13" class="g-t-m" text-anchor="middle">V7 w C</text>
+<line x1="63" y1="60" x2="64.8" y2="60" class="g-line-ink" stroke-width="1.6"/><polygon points="69,60 63.5,62.4 63.5,57.6" class="g-fill-ink"/>
+<line x1="111" y1="60" x2="112.8" y2="60" class="g-line-ink" stroke-width="1.6"/><polygon points="117,60 111.5,62.4 111.5,57.6" class="g-fill-ink"/>
+<line x1="243" y1="60" x2="244.8" y2="60" class="g-line-ink" stroke-width="1.6"/><polygon points="249,60 243.5,62.4 243.5,57.6" class="g-fill-ink"/>
+<line x1="291" y1="60" x2="292.8" y2="60" class="g-line-ink" stroke-width="1.6"/><polygon points="297,60 291.5,62.4 291.5,57.6" class="g-fill-ink"/>
+<text x="4" y="160" font-size="15" class="g-t g-t-b">2. Jednoimienna: c-moll</text>
+<g class="k-6"><rect x="8" y="182" width="54" height="32" rx="7" class="g-box-soft"/></g>
+<g class="k-6"><text x="35" y="202.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">refren</text></g>
+<g class="k-6"><rect x="298" y="182" width="54" height="32" rx="7" class="g-box-soft"/></g>
+<g class="k-6"><text x="325" y="202.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">refren</text></g>
+<g class="k-3"><rect x="118" y="174" width="124" height="48" rx="7" class="g-box-soft"/></g>
+<g class="k-3"><text x="180" y="194" font-size="14" class="g-t-r g-t-b" text-anchor="middle">c-moll</text></g>
+<text x="180" y="212" font-size="13" class="g-t" text-anchor="middle">Cm Ab Bb</text>
+<text x="90" y="240" font-size="13" class="g-t-m" text-anchor="middle">ta sama</text>
+<text x="90" y="256" font-size="13" class="g-t-m" text-anchor="middle">tonika</text>
+<g class="r-wyrozniony"><circle cx="270" cy="198" r="20" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="270" y="203" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text></g>
+<text x="270" y="240" font-size="13" class="g-t-m" text-anchor="middle">V w c-moll</text>
+<text x="270" y="256" font-size="13" class="g-t-m" text-anchor="middle">i w C-dur</text>
+<line x1="63" y1="198" x2="112.8" y2="198" class="g-line-ink" stroke-width="1.6"/><polygon points="117,198 111.5,200.4 111.5,195.6" class="g-fill-ink"/>
+<line x1="243" y1="198" x2="244.8" y2="198" class="g-line-ink" stroke-width="1.6"/><polygon points="249,198 243.5,200.4 243.5,195.6" class="g-fill-ink"/>
+<line x1="291" y1="198" x2="292.8" y2="198" class="g-line-ink" stroke-width="1.6"/><polygon points="297,198 291.5,200.4 291.5,195.6" class="g-fill-ink"/>
+<text x="4" y="298" font-size="15" class="g-t g-t-b">3. Daleka tonacja: A-dur</text>
+<g class="k-6"><rect x="8" y="320" width="54" height="32" rx="7" class="g-box-soft"/></g>
+<g class="k-6"><text x="35" y="340.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">refren</text></g>
+<g class="k-6"><rect x="298" y="320" width="54" height="32" rx="7" class="g-box-soft"/></g>
+<g class="k-6"><text x="325" y="340.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">refren</text></g>
+<g class="k-3"><rect x="118" y="312" width="124" height="48" rx="7" class="g-box-soft"/></g>
+<g class="k-3"><text x="180" y="332" font-size="14" class="g-t-r g-t-b" text-anchor="middle">A-dur</text></g>
+<text x="180" y="350" font-size="13" class="g-t" text-anchor="middle">A D E A</text>
+<g class="r-wyrozniony"><circle cx="90" cy="336" r="20" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="90" y="341" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text></g>
+<text x="90" y="378" font-size="13" class="g-t-m" text-anchor="middle">V w C,</text>
+<text x="90" y="394" font-size="13" class="g-t-m" text-anchor="middle">bVII w A</text>
+<g class="r-wyrozniony"><circle cx="270" cy="336" r="20" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="270" y="341" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text></g>
+<text x="270" y="378" font-size="13" class="g-t-m" text-anchor="middle">bVII w A,</text>
+<text x="270" y="394" font-size="13" class="g-t-m" text-anchor="middle">V w C</text>
+<line x1="63" y1="336" x2="64.8" y2="336" class="g-line-ink" stroke-width="1.6"/><polygon points="69,336 63.5,338.4 63.5,333.6" class="g-fill-ink"/>
+<line x1="111" y1="336" x2="112.8" y2="336" class="g-line-ink" stroke-width="1.6"/><polygon points="117,336 111.5,338.4 111.5,333.6" class="g-fill-ink"/>
+<line x1="243" y1="336" x2="244.8" y2="336" class="g-line-ink" stroke-width="1.6"/><polygon points="249,336 243.5,338.4 243.5,333.6" class="g-fill-ink"/>
+<line x1="291" y1="336" x2="292.8" y2="336" class="g-line-ink" stroke-width="1.6"/><polygon points="297,336 291.5,338.4 291.5,333.6" class="g-fill-ink"/>
+<text x="180" y="422" font-size="14" class="g-t g-t-i" text-anchor="middle">w drodze 3 te same drzwi w obie strony</text>
+<g class="k-6"><rect x="4" y="440.4" width="14" height="14" rx="3" class="g-box-soft"/></g>
+<text x="24" y="452" font-size="14" class="g-t">refren (C-dur)</text>
+<g class="k-3"><rect x="145.8" y="440.4" width="14" height="14" rx="3" class="g-box-soft"/></g>
+<text x="165.8" y="452" font-size="14" class="g-t">bridge</text>
+<g class="r-wyrozniony"><circle cx="11" cy="471.4" r="7" class="g-fill-r"/></g>
+<text x="24" y="476" font-size="14" class="g-t">akord-drzwi: jeden akord, dwie role</text>
+</svg>

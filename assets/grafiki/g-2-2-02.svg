@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 640">
+<text x="44" y="18" font-size="15" class="g-t g-t-b">C (C-dur)</text>
+<rect x="44" y="30" width="44" height="112" rx="3" class="g-key-w"/>
+<g class="r-tonika"><rect x="49" y="104" width="34" height="32" rx="4" class="g-box-r"/><text x="66" y="125.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<rect x="88" y="30" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="132" y="30" width="44" height="112" rx="3" class="g-key-w"/>
+<g class="r-tercja"><rect x="137" y="104" width="34" height="32" rx="4" class="g-box-r"/><text x="154" y="125.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">3</text></g>
+<rect x="176" y="30" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="220" y="30" width="44" height="112" rx="3" class="g-key-w"/>
+<g class="r-kwinta"><rect x="225" y="104" width="34" height="32" rx="4" class="g-box-r"/><text x="242" y="125.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">5</text></g>
+<rect x="264" y="30" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="308" y="30" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="352" y="30" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="75" y="30" width="26" height="70" rx="2.5" class="g-key-b"/>
+<rect x="119" y="30" width="26" height="70" rx="2.5" class="g-key-b"/>
+<rect x="207" y="30" width="26" height="70" rx="2.5" class="g-key-b"/>
+<rect x="251" y="30" width="26" height="70" rx="2.5" class="g-key-b"/>
+<rect x="295" y="30" width="26" height="70" rx="2.5" class="g-key-b"/>
+<text x="66" y="160" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="110" y="160" font-size="13" class="g-t-m" text-anchor="middle">D</text>
+<text x="154" y="160" font-size="13" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="198" y="160" font-size="13" class="g-t-m" text-anchor="middle">F</text>
+<text x="242" y="160" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="286" y="160" font-size="13" class="g-t-m" text-anchor="middle">A</text>
+<text x="330" y="160" font-size="13" class="g-t-m" text-anchor="middle">B</text>
+<text x="374" y="160" font-size="13" class="g-t-m" text-anchor="middle">C</text>
+<g class="r-tercja"><path d="M68 172 V180 H151 V172" class="g-line-r" stroke-width="2"/><text x="109.5" y="197" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3W</text></g>
+<text x="109.5" y="212" font-size="12.5" class="g-t-m" text-anchor="middle">4 półtony</text>
+<g class="r-wyrozniony"><path d="M157 172 V180 H240 V172" class="g-line-r" stroke-width="2"/><text x="198.5" y="197" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<text x="198.5" y="212" font-size="12.5" class="g-t-m" text-anchor="middle">3 półtony</text>
+<g class="r-kwinta"><path d="M68 222 V230 H240 V222" class="g-line-r" stroke-width="2"/><text x="154" y="247" font-size="14" class="g-t-r g-t-b" text-anchor="middle">5cz</text></g>
+<text x="154" y="262" font-size="12.5" class="g-t-m" text-anchor="middle">7 półtonów</text>
+<g class="r-tercja"><line x1="152" y1="278" x2="137.2" y2="325.1" class="g-line-r" stroke-width="2.2"/><polygon points="135,332 134,323.1 141,325.3" class="g-fill-ri"/></g>
+<g class="r-tercja"><text x="172" y="296" font-size="13.5" class="g-t-r g-t-b">zmienia się tylko tercja:</text></g>
+<g class="r-tercja"><text x="172" y="313" font-size="13.5" class="g-t-r">E schodzi o półton w dół, na Eb</text></g>
+<text x="44" y="350" font-size="15" class="g-t g-t-b">Cm (c-moll)</text>
+<rect x="44" y="362" width="44" height="112" rx="3" class="g-key-w"/>
+<g class="r-tonika"><rect x="49" y="436" width="34" height="32" rx="4" class="g-box-r"/><text x="66" y="457.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<rect x="88" y="362" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="132" y="362" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="176" y="362" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="220" y="362" width="44" height="112" rx="3" class="g-key-w"/>
+<g class="r-kwinta"><rect x="225" y="436" width="34" height="32" rx="4" class="g-box-r"/><text x="242" y="457.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">5</text></g>
+<rect x="264" y="362" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="308" y="362" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="352" y="362" width="44" height="112" rx="3" class="g-key-w"/>
+<rect x="75" y="362" width="26" height="70" rx="2.5" class="g-key-b"/>
+<g class="r-tercja"><rect x="119" y="362" width="26" height="70" rx="2.5" class="g-box-r"/><text x="132" y="422" font-size="13" class="g-t-on g-t-b" text-anchor="middle">b3</text></g>
+<rect x="207" y="362" width="26" height="70" rx="2.5" class="g-key-b"/>
+<rect x="251" y="362" width="26" height="70" rx="2.5" class="g-key-b"/>
+<rect x="295" y="362" width="26" height="70" rx="2.5" class="g-key-b"/>
+<text x="66" y="492" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="110" y="492" font-size="13" class="g-t-m" text-anchor="middle">D</text>
+<text x="154" y="492" font-size="13" class="g-t-m" text-anchor="middle">E</text>
+<text x="198" y="492" font-size="13" class="g-t-m" text-anchor="middle">F</text>
+<text x="242" y="492" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="286" y="492" font-size="13" class="g-t-m" text-anchor="middle">A</text>
+<text x="330" y="492" font-size="13" class="g-t-m" text-anchor="middle">B</text>
+<text x="374" y="492" font-size="13" class="g-t-m" text-anchor="middle">C</text>
+<g class="r-tercja"><text x="132" y="492" font-size="13" class="g-t-r g-t-b" text-anchor="middle">Eb</text></g>
+<g class="r-tercja"><path d="M68 504 V512 H129 V504" class="g-line-r" stroke-width="2"/><text x="98.5" y="529" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<text x="98.5" y="544" font-size="12.5" class="g-t-m" text-anchor="middle">3 półtony</text>
+<g class="r-wyrozniony"><path d="M135 504 V512 H240 V504" class="g-line-r" stroke-width="2"/><text x="187.5" y="529" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3W</text></g>
+<text x="187.5" y="544" font-size="12.5" class="g-t-m" text-anchor="middle">4 półtony</text>
+<g class="r-kwinta"><path d="M68 554 V562 H240 V554" class="g-line-r" stroke-width="2"/><text x="154" y="579" font-size="14" class="g-t-r g-t-b" text-anchor="middle">5cz</text></g>
+<text x="154" y="594" font-size="12.5" class="g-t-m" text-anchor="middle">7 półtonów</text>
+<g class="r-tonika"><rect x="59.7" y="619" width="12" height="12" rx="2.5" class="g-box-r"/></g>
+<text x="77.7" y="630" font-size="13" class="g-t">1 = pryma</text>
+<g class="r-tercja"><rect x="158.2" y="619" width="12" height="12" rx="2.5" class="g-box-r"/></g>
+<text x="176.2" y="630" font-size="13" class="g-t">3 / b3 = tercja</text>
+<g class="r-kwinta"><rect x="295.3" y="619" width="12" height="12" rx="2.5" class="g-box-r"/></g>
+<text x="313.3" y="630" font-size="13" class="g-t">5 = kwinta</text>
+</svg>

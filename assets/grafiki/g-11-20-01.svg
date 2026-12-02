@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 272">
+<text x="107.6" y="18" font-size="13.5" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="150.9" y="18" font-size="13.5" class="g-t-m" text-anchor="middle">i</text>
+<text x="194.1" y="18" font-size="13.5" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="237.4" y="18" font-size="13.5" class="g-t-m" text-anchor="middle">i</text>
+<text x="280.6" y="18" font-size="13.5" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="323.9" y="18" font-size="13.5" class="g-t-m" text-anchor="middle">i</text>
+<text x="367.1" y="18" font-size="13.5" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="410.4" y="18" font-size="13.5" class="g-t-m" text-anchor="middle">i</text>
+<g class="k-1"><text x="8" y="52" font-size="14" class="g-t-r g-t-b">palce</text></g>
+<text x="8" y="69" font-size="12.5" class="g-t-m">(i, m, a)</text>
+<rect x="86" y="28" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="129.2" y="28" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="172.5" y="28" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="215.8" y="28" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="259" y="28" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="302.2" y="28" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="345.5" y="28" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="388.8" y="28" width="43.2" height="54" rx="0" class="g-box"/>
+<g class="k-1"><circle cx="107.6" cy="47" r="10" class="g-fill-r"/></g>
+<g class="k-1"><text x="107.6" y="73" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">e (a)</text></g>
+<g class="k-1"><circle cx="150.9" cy="47" r="10" class="g-fill-r"/></g>
+<g class="k-1"><text x="150.9" y="73" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">B (m)</text></g>
+<g class="k-1"><circle cx="237.4" cy="47" r="10" class="g-fill-r"/></g>
+<g class="k-1"><text x="237.4" y="73" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">G (i)</text></g>
+<g class="k-1"><circle cx="323.9" cy="47" r="10" class="g-fill-r"/></g>
+<g class="k-1"><text x="323.9" y="73" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">B (m)</text></g>
+<g class="k-1"><circle cx="410.4" cy="47" r="10" class="g-fill-r"/></g>
+<g class="k-1"><text x="410.4" y="73" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">G (i)</text></g>
+<g class="k-6"><text x="8" y="140" font-size="14" class="g-t-r g-t-b">kciuk</text></g>
+<text x="8" y="157" font-size="12.5" class="g-t-m">(p)</text>
+<rect x="86" y="116" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="129.2" y="116" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="172.5" y="116" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="215.8" y="116" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="259" y="116" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="302.2" y="116" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="345.5" y="116" width="43.2" height="54" rx="0" class="g-box"/>
+<rect x="388.8" y="116" width="43.2" height="54" rx="0" class="g-box"/>
+<g class="k-6"><circle cx="107.6" cy="143" r="12" class="g-dot"/><text x="107.6" y="147.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="k-6"><circle cx="194.1" cy="143" r="12" class="g-dot"/><text x="194.1" y="147.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="k-6"><circle cx="280.6" cy="143" r="12" class="g-dot"/><text x="280.6" y="147.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="k-6"><circle cx="367.1" cy="143" r="12" class="g-dot"/><text x="367.1" y="147.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text></g>
+<line x1="86" y1="26" x2="86" y2="84" class="g-line-ink" stroke-width="2"/>
+<line x1="86" y1="114" x2="86" y2="172" class="g-line-ink" stroke-width="2"/>
+<line x1="172.5" y1="26" x2="172.5" y2="84" class="g-line-ink" stroke-width="1.4"/>
+<line x1="172.5" y1="114" x2="172.5" y2="172" class="g-line-ink" stroke-width="1.4"/>
+<line x1="259" y1="26" x2="259" y2="84" class="g-line-ink" stroke-width="2"/>
+<line x1="259" y1="114" x2="259" y2="172" class="g-line-ink" stroke-width="2"/>
+<line x1="345.5" y1="26" x2="345.5" y2="84" class="g-line-ink" stroke-width="1.4"/>
+<line x1="345.5" y1="114" x2="345.5" y2="172" class="g-line-ink" stroke-width="1.4"/>
+<line x1="432" y1="26" x2="432" y2="84" class="g-line-ink" stroke-width="2"/>
+<line x1="432" y1="114" x2="432" y2="172" class="g-line-ink" stroke-width="2"/>
+<g class="k-5"><line x1="107.6" y1="85" x2="107.6" y2="123.6" class="g-line-r" stroke-width="2.4"/><polygon points="107.6,130 104.4,122.7 110.9,122.7" class="g-fill-ri"/></g>
+<g class="k-5"><text x="123.6" y="103" font-size="13" class="g-t-r g-t-b">← szczypnięcie: kciuk i palec razem</text></g>
+<g class="k-6"><text x="8" y="192" font-size="12.5" class="g-t-r g-t-b">akord G:</text></g>
+<g class="k-6"><text x="91" y="192" font-size="12.5" class="g-t-r g-t-b">G (E, 3. próg)</text></g>
+<g class="k-6"><text x="177.5" y="192" font-size="12.5" class="g-t-r g-t-b">D (pusta D)</text></g>
+<g class="k-6"><text x="264" y="192" font-size="12.5" class="g-t-r g-t-b">G</text></g>
+<g class="k-6"><text x="350.5" y="192" font-size="12.5" class="g-t-r g-t-b">D</text></g>
+<text x="8" y="212" font-size="12.5" class="g-t-m g-t-sb">akord C:</text>
+<text x="91" y="212" font-size="12.5" class="g-t-m">C (A, 3. próg)</text>
+<text x="177.5" y="212" font-size="12.5" class="g-t-m">E (D, 2. próg)</text>
+<text x="264" y="212" font-size="12.5" class="g-t-m">C</text>
+<text x="350.5" y="212" font-size="12.5" class="g-t-m">E</text>
+<g class="k-6"><circle cx="14" cy="239" r="6" class="g-fill-r"/></g>
+<text x="24" y="244" font-size="13" class="g-t">kciuk: bas na każdą ćwierćnutę</text>
+<g class="k-1"><circle cx="14" cy="259" r="6" class="g-fill-r"/></g>
+<text x="24" y="264" font-size="13" class="g-t">palce: górne struny, między uderzeniami kciuka</text>
+</svg>

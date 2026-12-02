@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 485">
+<text x="12" y="18" font-size="15" class="g-t g-t-b">zwrotka: ABAB</text>
+<text x="12" y="37" font-size="13" class="g-t-m">rym co drugą linijkę, końcówki żeńskie</text>
+<rect x="12" y="52" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="36" y="52" width="22" height="22" rx="3" class="g-box"/>
+<rect x="60" y="52" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="84" y="52" width="22" height="22" rx="3" class="g-box"/>
+<rect x="108" y="52" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="132" y="52" width="22" height="22" rx="3" class="g-box"/>
+<rect x="156" y="52" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="180" y="52" width="22" height="22" rx="3" class="g-box"/>
+<path d="M156 77 v4 h46 v-4" class="g-line-ink g-none" stroke-width="1.4"/>
+<text x="214" y="68" font-size="14" class="g-t g-t-b">mleko</text>
+<g class="k-5">
+<circle cx="300" cy="63" r="11" class="g-dot"/>
+<text x="300" y="67.8" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<rect x="12" y="89" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="36" y="89" width="22" height="22" rx="3" class="g-box"/>
+<rect x="60" y="89" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="84" y="89" width="22" height="22" rx="3" class="g-box"/>
+<rect x="108" y="89" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="132" y="89" width="22" height="22" rx="3" class="g-box"/>
+<rect x="156" y="89" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="180" y="89" width="22" height="22" rx="3" class="g-box"/>
+<path d="M156 114 v4 h46 v-4" class="g-line-ink g-none" stroke-width="1.4"/>
+<text x="214" y="105" font-size="14" class="g-t g-t-b">łasi</text>
+<g class="k-4">
+<circle cx="300" cy="100" r="11" class="g-dot"/>
+<text x="300" y="104.8" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<rect x="12" y="126" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="36" y="126" width="22" height="22" rx="3" class="g-box"/>
+<rect x="60" y="126" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="84" y="126" width="22" height="22" rx="3" class="g-box"/>
+<rect x="108" y="126" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="132" y="126" width="22" height="22" rx="3" class="g-box"/>
+<rect x="156" y="126" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="180" y="126" width="22" height="22" rx="3" class="g-box"/>
+<path d="M156 151 v4 h46 v-4" class="g-line-ink g-none" stroke-width="1.4"/>
+<text x="214" y="142" font-size="14" class="g-t g-t-b">daleka</text>
+<g class="k-5">
+<circle cx="300" cy="137" r="11" class="g-dot"/>
+<text x="300" y="141.8" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<rect x="12" y="163" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="36" y="163" width="22" height="22" rx="3" class="g-box"/>
+<rect x="60" y="163" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="84" y="163" width="22" height="22" rx="3" class="g-box"/>
+<rect x="108" y="163" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="132" y="163" width="22" height="22" rx="3" class="g-box"/>
+<rect x="156" y="163" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="180" y="163" width="22" height="22" rx="3" class="g-box"/>
+<path d="M156 188 v4 h46 v-4" class="g-line-ink g-none" stroke-width="1.4"/>
+<text x="214" y="179" font-size="14" class="g-t g-t-b">gasi</text>
+<g class="k-4">
+<circle cx="300" cy="174" r="11" class="g-dot"/>
+<text x="300" y="178.8" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<g class="k-5">
+<path d="M312 63.0 C338 63.0 338 137.0 312 137.0" class="g-line-r g-none" stroke-width="2"/>
+</g>
+<g class="k-4">
+<path d="M312 100.0 C362 100.0 362 174.0 312 174.0" class="g-line-r g-none" stroke-width="2"/>
+</g>
+<line x1="12" y1="208" x2="388" y2="208" class="g-line" stroke-width="1"/>
+<text x="12" y="234" font-size="15" class="g-t g-t-b">refren: AABB</text>
+<text x="12" y="253" font-size="13" class="g-t-m">rym co linijkę, końcówki męskie</text>
+<rect x="12" y="268" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="36" y="268" width="22" height="22" rx="3" class="g-box"/>
+<rect x="60" y="268" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="84" y="268" width="22" height="22" rx="3" class="g-box"/>
+<rect x="108" y="268" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="132" y="268" width="22" height="22" rx="3" class="g-box"/>
+<rect x="156" y="268" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="154" y="266" width="26" height="26" rx="4" class="g-none g-line-ink" stroke-width="2.2"/>
+<text x="190" y="284" font-size="14" class="g-t g-t-b">już</text>
+<g class="k-5">
+<circle cx="300" cy="279" r="11" class="g-dot"/>
+<text x="300" y="283.8" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<rect x="12" y="305" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="36" y="305" width="22" height="22" rx="3" class="g-box"/>
+<rect x="60" y="305" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="84" y="305" width="22" height="22" rx="3" class="g-box"/>
+<rect x="108" y="305" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="132" y="305" width="22" height="22" rx="3" class="g-box"/>
+<rect x="156" y="305" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="154" y="303" width="26" height="26" rx="4" class="g-none g-line-ink" stroke-width="2.2"/>
+<text x="190" y="321" font-size="14" class="g-t g-t-b">róg</text>
+<g class="k-5">
+<circle cx="300" cy="316" r="11" class="g-dot"/>
+<text x="300" y="320.8" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<rect x="12" y="342" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="36" y="342" width="22" height="22" rx="3" class="g-box"/>
+<rect x="60" y="342" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="84" y="342" width="22" height="22" rx="3" class="g-box"/>
+<rect x="108" y="342" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="132" y="342" width="22" height="22" rx="3" class="g-box"/>
+<rect x="156" y="342" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="154" y="340" width="26" height="26" rx="4" class="g-none g-line-ink" stroke-width="2.2"/>
+<text x="190" y="358" font-size="14" class="g-t g-t-b">moc</text>
+<g class="k-4">
+<circle cx="300" cy="353" r="11" class="g-dot"/>
+<text x="300" y="357.8" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<rect x="12" y="379" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="36" y="379" width="22" height="22" rx="3" class="g-box"/>
+<rect x="60" y="379" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="84" y="379" width="22" height="22" rx="3" class="g-box"/>
+<rect x="108" y="379" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="132" y="379" width="22" height="22" rx="3" class="g-box"/>
+<rect x="156" y="379" width="22" height="22" rx="3" class="g-fill-muted"/>
+<rect x="154" y="377" width="26" height="26" rx="4" class="g-none g-line-ink" stroke-width="2.2"/>
+<text x="190" y="395" font-size="14" class="g-t g-t-b">noc</text>
+<g class="k-4">
+<circle cx="300" cy="390" r="11" class="g-dot"/>
+<text x="300" y="394.8" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<g class="k-5">
+<path d="M312 279.0 C336 279.0 336 316.0 312 316.0" class="g-line-r g-none" stroke-width="2"/>
+</g>
+<g class="k-4">
+<path d="M312 353.0 C336 353.0 336 390.0 312 390.0" class="g-line-r g-none" stroke-width="2"/>
+</g>
+<rect x="13" y="413" width="13" height="13" rx="2" class="g-fill-muted"/>
+<text x="32" y="423" font-size="13" class="g-t">sylaba akcentowana</text>
+<rect x="183" y="413" width="13" height="13" rx="2" class="g-box"/>
+<text x="202" y="423" font-size="13" class="g-t">nieakcentowana</text>
+<path d="M13 440 v4 h14 v-4" class="g-line-ink g-none" stroke-width="1.4"/>
+<text x="32" y="447" font-size="13" class="g-t">końcówka żeńska: mocna + słaba</text>
+<rect x="13" y="461" width="13" height="13" rx="2" class="g-none g-line-ink" stroke-width="2.2"/>
+<text x="32" y="471" font-size="13" class="g-t">końcówka męska: mocna na końcu</text>
+</svg>

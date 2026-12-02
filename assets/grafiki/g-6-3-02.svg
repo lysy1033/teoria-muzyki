@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 472">
+<text x="350" y="16" font-size="12.5" class="g-t-m g-t-b" text-anchor="end">przykład: Ebm9/Gb</text>
+<rect x="2" y="26" width="356" height="46" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="22" cy="49" r="11" class="g-fill-r"/>
+<text x="22" y="54" font-size="13" class="g-t-on g-t-b" text-anchor="middle">1</text>
+</g>
+<text x="42" y="46" font-size="14" class="g-t g-t-b">Litera = pryma</text>
+<text x="42" y="63" font-size="12.5" class="g-t-m">z # lub b przy literze</text>
+<g class="r-tonika"><text x="228" y="46" font-size="15" class="g-t-mono"><tspan class="g-t-r g-t-b">Eb</tspan><tspan class="g-t-m">m</tspan><tspan class="g-t-m">9</tspan><tspan class="g-t-m">/Gb</tspan></text></g>
+<text x="228" y="63" font-size="13"><tspan class="g-t">pryma </tspan><tspan class="r-tonika"><tspan class="g-t-r g-t-b">Eb</tspan></tspan></text>
+<polygon points="22,78 19.1,71.6 24.9,71.6" class="g-fill-muted"/>
+<rect x="2" y="80" width="356" height="46" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="22" cy="103" r="11" class="g-fill-r"/>
+<text x="22" y="108" font-size="13" class="g-t-on g-t-b" text-anchor="middle">2</text>
+</g>
+<text x="42" y="100" font-size="14" class="g-t g-t-b">Rodzaj trójdźwięku</text>
+<text x="42" y="117" font-size="12.5" class="g-t-m">m = mol; dim, aug, sus, 5</text>
+<g class="r-tercja"><text x="228" y="100" font-size="15" class="g-t-mono"><tspan class="g-t-m">Eb</tspan><tspan class="g-t-r g-t-b">m</tspan><tspan class="g-t-m">9</tspan><tspan class="g-t-m">/Gb</tspan></text></g>
+<text x="228" y="117" font-size="13"><tspan class="g-t">mol: Eb </tspan><tspan class="r-tercja"><tspan class="g-t-r g-t-b">Gb</tspan></tspan><tspan class="g-t"> </tspan><tspan class="r-kwinta"><tspan class="g-t-r g-t-b">Bb</tspan></tspan></text>
+<polygon points="22,132 19.1,125.6 24.9,125.6" class="g-fill-muted"/>
+<rect x="2" y="134" width="356" height="46" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="22" cy="157" r="11" class="g-fill-r"/>
+<text x="22" y="162" font-size="13" class="g-t-on g-t-b" text-anchor="middle">3</text>
+</g>
+<text x="42" y="154" font-size="14" class="g-t g-t-b">Septyma</text>
+<text x="42" y="171" font-size="12.5" class="g-t-m">7, 9, 11, 13 = ♭7; maj = 7</text>
+<g class="r-septyma"><text x="228" y="154" font-size="15" class="g-t-mono"><tspan class="g-t-m">Eb</tspan><tspan class="g-t-m">m</tspan><tspan class="g-t-r g-t-b">9</tspan><tspan class="g-t-m">/Gb</tspan></text></g>
+<text x="228" y="171" font-size="13"><tspan class="g-t">9 zawiera ♭7: </tspan><tspan class="r-septyma"><tspan class="g-t-r g-t-b">Db</tspan></tspan></text>
+<polygon points="22,186 19.1,179.6 24.9,179.6" class="g-fill-muted"/>
+<rect x="2" y="188" width="356" height="46" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="22" cy="211" r="11" class="g-fill-r"/>
+<text x="22" y="216" font-size="13" class="g-t-on g-t-b" text-anchor="middle">4</text>
+</g>
+<text x="42" y="208" font-size="14" class="g-t g-t-b">Rozszerzenia</text>
+<text x="42" y="225" font-size="12.5" class="g-t-m">9, 11, 13 = kolejne piętra</text>
+<g class="r-dodany"><text x="228" y="208" font-size="15" class="g-t-mono"><tspan class="g-t-m">Eb</tspan><tspan class="g-t-m">m</tspan><tspan class="g-t-r g-t-b">9</tspan><tspan class="g-t-m">/Gb</tspan></text></g>
+<text x="228" y="225" font-size="13"><tspan class="g-t">nona: </tspan><tspan class="r-dodany"><tspan class="g-t-r g-t-b">F</tspan></tspan></text>
+<polygon points="22,240 19.1,233.6 24.9,233.6" class="g-fill-muted"/>
+<rect x="2" y="242" width="356" height="46" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="22" cy="265" r="11" class="g-fill-r"/>
+<text x="22" y="270" font-size="13" class="g-t-on g-t-b" text-anchor="middle">5</text>
+</g>
+<text x="42" y="262" font-size="14" class="g-t g-t-b">Dodatki</text>
+<text x="42" y="279" font-size="12.5" class="g-t-m">add9 = sama nona; 6 = seksta</text>
+<g class="r-inne"><text x="228" y="262" font-size="15" class="g-t-mono"><tspan class="g-t-m">Eb</tspan><tspan class="g-t-m">m</tspan><tspan class="g-t-m">9</tspan><tspan class="g-t-m">/Gb</tspan></text></g>
+<text x="228" y="279" font-size="13"><tspan class="g-t">brak</tspan></text>
+<polygon points="22,294 19.1,287.6 24.9,287.6" class="g-fill-muted"/>
+<rect x="2" y="296" width="356" height="46" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="22" cy="319" r="11" class="g-fill-r"/>
+<text x="22" y="324" font-size="13" class="g-t-on g-t-b" text-anchor="middle">6</text>
+</g>
+<text x="42" y="316" font-size="14" class="g-t g-t-b">Alteracje</text>
+<text x="42" y="333" font-size="12.5" class="g-t-m">♭5 ♯5 ♭9 ♯9 ♯11 ♭13</text>
+<g class="r-inne"><text x="228" y="316" font-size="15" class="g-t-mono"><tspan class="g-t-m">Eb</tspan><tspan class="g-t-m">m</tspan><tspan class="g-t-m">9</tspan><tspan class="g-t-m">/Gb</tspan></text></g>
+<text x="228" y="333" font-size="13"><tspan class="g-t">brak</tspan></text>
+<polygon points="22,348 19.1,341.6 24.9,341.6" class="g-fill-muted"/>
+<rect x="2" y="350" width="356" height="46" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="22" cy="373" r="11" class="g-fill-r"/>
+<text x="22" y="378" font-size="13" class="g-t-on g-t-b" text-anchor="middle">7</text>
+</g>
+<text x="42" y="370" font-size="14" class="g-t g-t-b">Ukośnik</text>
+<text x="42" y="387" font-size="12.5" class="g-t-m">/X = X w basie</text>
+<g class="r-wyrozniony"><text x="228" y="370" font-size="15" class="g-t-mono"><tspan class="g-t-m">Eb</tspan><tspan class="g-t-m">m</tspan><tspan class="g-t-m">9</tspan><tspan class="g-t-r g-t-b">/Gb</tspan></text></g>
+<text x="228" y="387" font-size="13"><tspan class="r-wyrozniony"><tspan class="g-t-r g-t-b">Gb</tspan></tspan><tspan class="g-t"> w basie</tspan></text>
+<rect x="2" y="408" width="356" height="58" rx="7" class="g-box-2"/>
+<text x="14" y="432" font-size="15"><tspan class="g-t g-t-b">Wynik: </tspan><tspan class="r-tonika"><tspan class="g-t-r g-t-b">Eb</tspan></tspan><tspan class="g-t g-t-b"> </tspan><tspan class="r-tercja"><tspan class="g-t-r g-t-b">Gb</tspan></tspan><tspan class="g-t g-t-b"> </tspan><tspan class="r-kwinta"><tspan class="g-t-r g-t-b">Bb</tspan></tspan><tspan class="g-t g-t-b"> </tspan><tspan class="r-septyma"><tspan class="g-t-r g-t-b">Db</tspan></tspan><tspan class="g-t g-t-b"> </tspan><tspan class="r-dodany"><tspan class="g-t-r g-t-b">F</tspan></tspan><tspan class="g-t g-t-b">, bas Gb</tspan></text>
+<text x="14" y="453" font-size="13" class="g-t-m">na gitarze najpierw pomiń kwintę Bb</text>
+</svg>

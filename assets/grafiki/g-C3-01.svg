@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 650">
+<text x="10" y="20" font-size="15" class="g-t g-t-b">budowa nuty</text>
+<ellipse cx="132" cy="140" rx="14.5" ry="9.7" transform="rotate(-22 132 140)" class="g-head"/>
+<line x1="145.2" y1="137.4" x2="145.2" y2="63" class="g-stem" stroke-width="1.4"/>
+<path d="M145.2 63 c5.5 19.8 29.7 26.4 20.9 57.2 c5.5 -23.1 -12.1 -34.1 -20.9 -38.5 Z" class="g-beam"/>
+<line x1="62" y1="144" x2="119" y2="142" class="g-line-s" stroke-width="1.2"/><circle cx="119" cy="142" r="2.4" class="g-fill-muted"/>
+<text x="10" y="149" font-size="14" class="g-t g-t-b">główka</text>
+<line x1="200" y1="96" x2="146.2" y2="96" class="g-line-s" stroke-width="1.2"/><circle cx="146.2" cy="96" r="2.4" class="g-fill-muted"/>
+<text x="204" y="101" font-size="14" class="g-t g-t-b">laseczka</text>
+<line x1="200" y1="58" x2="161.2" y2="60" class="g-line-s" stroke-width="1.2"/><circle cx="161.2" cy="60" r="2.4" class="g-fill-muted"/>
+<text x="204" y="63" font-size="14" class="g-t g-t-b">chorągiewka</text>
+<ellipse cx="318" cy="136" rx="10.6" ry="7" transform="rotate(-22 318 136)" class="g-head"/><line x1="327.6" y1="134.1" x2="327.6" y2="80" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="360" cy="136" rx="10.6" ry="7" transform="rotate(-22 360 136)" class="g-head"/><line x1="369.6" y1="134.1" x2="369.6" y2="80" class="g-stem" stroke-width="1.4"/>
+<polygon points="326.9,80 370.3,80 370.3,87.2 326.9,87.2" class="g-beam"/>
+<text x="349" y="52" font-size="14" class="g-t g-t-b" text-anchor="middle">belka</text>
+<line x1="349" y1="58" x2="349" y2="81" class="g-line-s" stroke-width="1.2"/><circle cx="349" cy="81" r="2.4" class="g-fill-muted"/>
+<text x="10" y="186" font-size="15" class="g-t g-t-b">kierunek laseczek</text>
+<line x1="10" y1="274" x2="236" y2="274" class="g-staff"/>
+<line x1="10" y1="262" x2="236" y2="262" class="g-staff"/>
+<g class="k-3"><line x1="10" y1="250" x2="236" y2="250" class="g-staff g-staff-hl"/></g>
+<line x1="10" y1="238" x2="236" y2="238" class="g-staff"/>
+<line x1="10" y1="226" x2="236" y2="226" class="g-staff"/>
+<text x="14" y="274" font-size="48" class="g-t g-t-music">𝄞</text>
+<text x="64" y="249" font-size="27.6" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="64" y="273" font-size="27.6" class="g-t g-t-b" text-anchor="middle">4</text>
+<ellipse cx="102" cy="274" rx="7.9" ry="5.3" transform="rotate(-22 102 274)" class="g-head"/>
+<line x1="109.2" y1="272.6" x2="109.2" y2="232" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="136" cy="256" rx="7.9" ry="5.3" transform="rotate(-22 136 256)" class="g-head"/>
+<line x1="143.2" y1="254.6" x2="143.2" y2="214" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="170" cy="250" rx="7.9" ry="5.3" transform="rotate(-22 170 250)" class="g-head"/>
+<line x1="162.8" y1="251.4" x2="162.8" y2="292" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="206" cy="232" rx="7.9" ry="5.3" transform="rotate(-22 206 232)" class="g-head"/>
+<line x1="198.8" y1="233.4" x2="198.8" y2="274" class="g-stem" stroke-width="1.4"/>
+<line x1="232" y1="226" x2="232" y2="274" class="g-line-ink" stroke-width="1.3"/>
+<g class="k-3"><text x="252" y="216" font-size="15" class="g-t-r g-t-b">3. linia</text></g>
+<text x="252" y="238" font-size="14" class="g-t g-t-b">poniżej:</text>
+<text x="252" y="256" font-size="14" class="g-t-m">w górę, z prawej</text>
+<text x="252" y="278" font-size="14" class="g-t g-t-b">na niej i wyżej:</text>
+<text x="252" y="296" font-size="14" class="g-t-m">w dół, z lewej</text>
+<text x="10" y="350" font-size="15" class="g-t g-t-b">belki grupują ósemki po uderzeniach</text>
+<line x1="10" y1="432" x2="392" y2="432" class="g-staff"/>
+<line x1="10" y1="420" x2="392" y2="420" class="g-staff"/>
+<line x1="10" y1="408" x2="392" y2="408" class="g-staff"/>
+<line x1="10" y1="396" x2="392" y2="396" class="g-staff"/>
+<line x1="10" y1="384" x2="392" y2="384" class="g-staff"/>
+<text x="14" y="432" font-size="48" class="g-t g-t-music">𝄞</text>
+<ellipse cx="84" cy="402" rx="7.9" ry="5.3" transform="rotate(-22 84 402)" class="g-head"/><line x1="76.8" y1="403.4" x2="76.8" y2="444" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="120" cy="396" rx="7.9" ry="5.3" transform="rotate(-22 120 396)" class="g-head"/><line x1="112.8" y1="397.4" x2="112.8" y2="442" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="156" cy="390" rx="7.9" ry="5.3" transform="rotate(-22 156 390)" class="g-head"/><line x1="148.8" y1="391.4" x2="148.8" y2="440" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="192" cy="384" rx="7.9" ry="5.3" transform="rotate(-22 192 384)" class="g-head"/><line x1="184.8" y1="385.4" x2="184.8" y2="438" class="g-stem" stroke-width="1.4"/>
+<polygon points="76.1,438.6 185.5,432.6 185.5,438 76.1,444" class="g-beam"/>
+<ellipse cx="252" cy="390" rx="7.9" ry="5.3" transform="rotate(-22 252 390)" class="g-head"/><line x1="244.8" y1="391.4" x2="244.8" y2="444" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="288" cy="396" rx="7.9" ry="5.3" transform="rotate(-22 288 396)" class="g-head"/><line x1="280.8" y1="397.4" x2="280.8" y2="446" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="324" cy="402" rx="7.9" ry="5.3" transform="rotate(-22 324 402)" class="g-head"/><line x1="316.8" y1="403.4" x2="316.8" y2="448" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="360" cy="408" rx="7.9" ry="5.3" transform="rotate(-22 360 408)" class="g-head"/><line x1="352.8" y1="409.4" x2="352.8" y2="450" class="g-stem" stroke-width="1.4"/>
+<polygon points="244.1,438.6 353.5,444.6 353.5,450 244.1,444" class="g-beam"/>
+<line x1="381" y1="384" x2="381" y2="432" class="g-line-ink" stroke-width="1.3"/>
+<rect x="384.5" y="384" width="3.5" height="48" class="g-fill-ink"/>
+<line x1="222" y1="366" x2="222" y2="496" class="g-line-s g-dash" stroke-width="1.3"/>
+<text x="228" y="372" font-size="13" class="g-t-m">połowa taktu</text>
+<text x="84" y="494" font-size="15" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="120" y="494" font-size="14" class="g-t-m" text-anchor="middle">i</text>
+<text x="156" y="494" font-size="15" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="192" y="494" font-size="14" class="g-t-m" text-anchor="middle">i</text>
+<text x="252" y="494" font-size="15" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="288" y="494" font-size="14" class="g-t-m" text-anchor="middle">i</text>
+<text x="324" y="494" font-size="15" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="360" y="494" font-size="14" class="g-t-m" text-anchor="middle">i</text>
+<g class="k-6"><text x="10" y="534" font-size="15" class="g-t-r g-t-b">źle:</text></g>
+<text x="48" y="534" font-size="14" class="g-t">jedna belka przez środek taktu</text>
+<line x1="70" y1="596" x2="330" y2="596" class="g-staff"/>
+<line x1="70" y1="587" x2="330" y2="587" class="g-staff"/>
+<line x1="70" y1="578" x2="330" y2="578" class="g-staff"/>
+<line x1="70" y1="569" x2="330" y2="569" class="g-staff"/>
+<line x1="70" y1="560" x2="330" y2="560" class="g-staff"/>
+<ellipse cx="96" cy="573.5" rx="5.9" ry="4" transform="rotate(-22 96 573.5)" class="g-head"/><line x1="90.6" y1="574.6" x2="90.6" y2="609.5" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="126" cy="569" rx="5.9" ry="4" transform="rotate(-22 126 569)" class="g-head"/><line x1="120.6" y1="570.1" x2="120.6" y2="609.5" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="156" cy="564.5" rx="5.9" ry="4" transform="rotate(-22 156 564.5)" class="g-head"/><line x1="150.6" y1="565.6" x2="150.6" y2="609.5" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="186" cy="560" rx="5.9" ry="4" transform="rotate(-22 186 560)" class="g-head"/><line x1="180.6" y1="561.1" x2="180.6" y2="609.5" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="216" cy="564.5" rx="5.9" ry="4" transform="rotate(-22 216 564.5)" class="g-head"/><line x1="210.6" y1="565.6" x2="210.6" y2="609.5" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="246" cy="569" rx="5.9" ry="4" transform="rotate(-22 246 569)" class="g-head"/><line x1="240.6" y1="570.1" x2="240.6" y2="609.5" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="276" cy="573.5" rx="5.9" ry="4" transform="rotate(-22 276 573.5)" class="g-head"/><line x1="270.6" y1="574.6" x2="270.6" y2="609.5" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="306" cy="578" rx="5.9" ry="4" transform="rotate(-22 306 578)" class="g-head"/><line x1="300.6" y1="579.1" x2="300.6" y2="609.5" class="g-stem" stroke-width="1.4"/>
+<polygon points="89.9,605.5 301.3,605.5 301.3,609.5 89.9,609.5" class="g-beam"/>
+<g class="k-6"><line x1="64" y1="548" x2="336" y2="640" class="g-line-r" stroke-width="2.4"/><line x1="64" y1="640" x2="336" y2="548" class="g-line-r" stroke-width="2.4"/></g>
+</svg>

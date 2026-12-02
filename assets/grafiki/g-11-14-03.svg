@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 454">
+<text x="180" y="16" font-size="14" class="g-t g-t-b" text-anchor="middle">puls: 100 BPM w każdym rzędzie</text>
+<text x="8" y="50" font-size="15" class="g-t g-t-b">normalnie</text>
+<circle cx="18.8" cy="66" r="4" class="g-fill-muted"/>
+<circle cx="104.8" cy="66" r="4" class="g-fill-muted"/>
+<circle cx="190.8" cy="66" r="4" class="g-fill-muted"/>
+<circle cx="276.8" cy="66" r="4" class="g-fill-muted"/>
+<rect x="8" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="8" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="29.5" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="29.5" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="51" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="51" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="72.5" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="72.5" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="94" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="94" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="115.5" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="115.5" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="137" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="137" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="158.5" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="158.5" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="180" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="180" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="201.5" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="201.5" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="223" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="223" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="244.5" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="244.5" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="266" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="266" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="287.5" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="287.5" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="309" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="309" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="330.5" y="74" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="330.5" y="100" width="21.5" height="30" rx="0" class="g-box"/>
+<line x1="8" y1="72" x2="8" y2="132" class="g-line-ink" stroke-width="2"/>
+<line x1="94" y1="72" x2="94" y2="132" class="g-line-ink" stroke-width="1.4"/>
+<line x1="180" y1="72" x2="180" y2="132" class="g-line-ink" stroke-width="1.4"/>
+<line x1="266" y1="72" x2="266" y2="132" class="g-line-ink" stroke-width="1.4"/>
+<line x1="352" y1="72" x2="352" y2="132" class="g-line-ink" stroke-width="2"/>
+<g class="k-6"><rect x="97" y="77" width="15.5" height="20" rx="3" class="g-box-r"/></g>
+<g class="k-6"><rect x="269" y="77" width="15.5" height="20" rx="3" class="g-box-r"/></g>
+<line x1="18.8" y1="105" x2="18.8" y2="121.1" class="g-line-ink" stroke-width="1.8"/><polygon points="18.8,126 15.9,119.6 21.6,119.6" class="g-fill-ink"/>
+<line x1="61.8" y1="125" x2="61.8" y2="108.9" class="g-line-ink" stroke-width="1.8"/><polygon points="61.8,104 64.6,110.4 58.9,110.4" class="g-fill-ink"/>
+<line x1="104.8" y1="105" x2="104.8" y2="121.1" class="g-line-ink" stroke-width="1.8"/><polygon points="104.8,126 101.9,119.6 107.6,119.6" class="g-fill-ink"/>
+<line x1="147.8" y1="125" x2="147.8" y2="108.9" class="g-line-ink" stroke-width="1.8"/><polygon points="147.8,104 150.6,110.4 144.9,110.4" class="g-fill-ink"/>
+<line x1="190.8" y1="105" x2="190.8" y2="121.1" class="g-line-ink" stroke-width="1.8"/><polygon points="190.8,126 187.9,119.6 193.6,119.6" class="g-fill-ink"/>
+<line x1="233.8" y1="125" x2="233.8" y2="108.9" class="g-line-ink" stroke-width="1.8"/><polygon points="233.8,104 236.6,110.4 230.9,110.4" class="g-fill-ink"/>
+<line x1="276.8" y1="105" x2="276.8" y2="121.1" class="g-line-ink" stroke-width="1.8"/><polygon points="276.8,126 273.9,119.6 279.6,119.6" class="g-fill-ink"/>
+<line x1="319.8" y1="125" x2="319.8" y2="108.9" class="g-line-ink" stroke-width="1.8"/><polygon points="319.8,104 322.6,110.4 316.9,110.4" class="g-fill-ink"/>
+<text x="18.8" y="146" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="40.2" y="146" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="61.8" y="146" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="83.2" y="146" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="104.8" y="146" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="126.2" y="146" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="147.8" y="146" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="169.2" y="146" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="190.8" y="146" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="212.2" y="146" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="233.8" y="146" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="255.2" y="146" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="276.8" y="146" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="298.2" y="146" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="319.8" y="146" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="341.2" y="146" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="8" y="172" font-size="15" class="g-t g-t-b">half-time</text>
+<text x="356" y="172" font-size="13" class="g-t-m g-t-i" text-anchor="end">brzmi jak 50 BPM</text>
+<circle cx="18.8" cy="188" r="4" class="g-fill-muted"/>
+<circle cx="104.8" cy="188" r="4" class="g-fill-muted"/>
+<circle cx="190.8" cy="188" r="4" class="g-fill-muted"/>
+<circle cx="276.8" cy="188" r="4" class="g-fill-muted"/>
+<rect x="8" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="8" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="29.5" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="29.5" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="51" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="51" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="72.5" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="72.5" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="94" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="94" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="115.5" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="115.5" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="137" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="137" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="158.5" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="158.5" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="180" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="180" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="201.5" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="201.5" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="223" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="223" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="244.5" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="244.5" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="266" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="266" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="287.5" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="287.5" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="309" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="309" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="330.5" y="196" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="330.5" y="222" width="21.5" height="30" rx="0" class="g-box"/>
+<line x1="8" y1="194" x2="8" y2="254" class="g-line-ink" stroke-width="2"/>
+<line x1="94" y1="194" x2="94" y2="254" class="g-line-ink" stroke-width="1.4"/>
+<line x1="180" y1="194" x2="180" y2="254" class="g-line-ink" stroke-width="1.4"/>
+<line x1="266" y1="194" x2="266" y2="254" class="g-line-ink" stroke-width="1.4"/>
+<line x1="352" y1="194" x2="352" y2="254" class="g-line-ink" stroke-width="2"/>
+<g class="k-6"><rect x="183" y="199" width="15.5" height="20" rx="3" class="g-box-r"/></g>
+<line x1="18.8" y1="227" x2="18.8" y2="243.1" class="g-line-ink" stroke-width="3"/><polygon points="18.8,248 15.9,241.6 21.6,241.6" class="g-fill-ink"/>
+<line x1="104.8" y1="227" x2="104.8" y2="243.1" class="g-line-ink" stroke-width="1.8"/><polygon points="104.8,248 101.9,241.6 107.6,241.6" class="g-fill-ink"/>
+<line x1="190.8" y1="227" x2="190.8" y2="243.1" class="g-line-ink" stroke-width="3"/><polygon points="190.8,248 187.9,241.6 193.6,241.6" class="g-fill-ink"/>
+<line x1="276.8" y1="227" x2="276.8" y2="243.1" class="g-line-ink" stroke-width="1.8"/><polygon points="276.8,248 273.9,241.6 279.6,241.6" class="g-fill-ink"/>
+<text x="18.8" y="268" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="40.2" y="268" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="61.8" y="268" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="83.2" y="268" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="104.8" y="268" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="126.2" y="268" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="147.8" y="268" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="169.2" y="268" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="190.8" y="268" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="212.2" y="268" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="233.8" y="268" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="255.2" y="268" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="276.8" y="268" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="298.2" y="268" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="319.8" y="268" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="341.2" y="268" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="8" y="294" font-size="15" class="g-t g-t-b">double-time</text>
+<text x="356" y="294" font-size="13" class="g-t-m g-t-i" text-anchor="end">brzmi jak 200 BPM</text>
+<circle cx="18.8" cy="310" r="4" class="g-fill-muted"/>
+<circle cx="104.8" cy="310" r="4" class="g-fill-muted"/>
+<circle cx="190.8" cy="310" r="4" class="g-fill-muted"/>
+<circle cx="276.8" cy="310" r="4" class="g-fill-muted"/>
+<rect x="8" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="8" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="29.5" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="29.5" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="51" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="51" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="72.5" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="72.5" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="94" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="94" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="115.5" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="115.5" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="137" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="137" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="158.5" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="158.5" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="180" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="180" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="201.5" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="201.5" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="223" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="223" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="244.5" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="244.5" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="266" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="266" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="287.5" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="287.5" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="309" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="309" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<rect x="330.5" y="318" width="21.5" height="26" rx="0" class="g-box"/>
+<rect x="330.5" y="344" width="21.5" height="30" rx="0" class="g-box"/>
+<line x1="8" y1="316" x2="8" y2="376" class="g-line-ink" stroke-width="2"/>
+<line x1="94" y1="316" x2="94" y2="376" class="g-line-ink" stroke-width="1.4"/>
+<line x1="180" y1="316" x2="180" y2="376" class="g-line-ink" stroke-width="1.4"/>
+<line x1="266" y1="316" x2="266" y2="376" class="g-line-ink" stroke-width="1.4"/>
+<line x1="352" y1="316" x2="352" y2="376" class="g-line-ink" stroke-width="2"/>
+<g class="k-6"><rect x="54" y="321" width="15.5" height="20" rx="3" class="g-box-r"/></g>
+<g class="k-6"><rect x="140" y="321" width="15.5" height="20" rx="3" class="g-box-r"/></g>
+<g class="k-6"><rect x="226" y="321" width="15.5" height="20" rx="3" class="g-box-r"/></g>
+<g class="k-6"><rect x="312" y="321" width="15.5" height="20" rx="3" class="g-box-r"/></g>
+<line x1="18.8" y1="349" x2="18.8" y2="365.1" class="g-line-ink" stroke-width="1.8"/><polygon points="18.8,370 15.9,363.6 21.6,363.6" class="g-fill-ink"/>
+<line x1="40.2" y1="369" x2="40.2" y2="352.9" class="g-line-ink" stroke-width="1.8"/><polygon points="40.2,348 43.1,354.4 37.4,354.4" class="g-fill-ink"/>
+<line x1="61.8" y1="349" x2="61.8" y2="365.1" class="g-line-ink" stroke-width="1.8"/><polygon points="61.8,370 58.9,363.6 64.6,363.6" class="g-fill-ink"/>
+<line x1="83.2" y1="369" x2="83.2" y2="352.9" class="g-line-ink" stroke-width="1.8"/><polygon points="83.2,348 86.1,354.4 80.4,354.4" class="g-fill-ink"/>
+<line x1="104.8" y1="349" x2="104.8" y2="365.1" class="g-line-ink" stroke-width="1.8"/><polygon points="104.8,370 101.9,363.6 107.6,363.6" class="g-fill-ink"/>
+<line x1="126.2" y1="369" x2="126.2" y2="352.9" class="g-line-ink" stroke-width="1.8"/><polygon points="126.2,348 129.1,354.4 123.4,354.4" class="g-fill-ink"/>
+<line x1="147.8" y1="349" x2="147.8" y2="365.1" class="g-line-ink" stroke-width="1.8"/><polygon points="147.8,370 144.9,363.6 150.6,363.6" class="g-fill-ink"/>
+<line x1="169.2" y1="369" x2="169.2" y2="352.9" class="g-line-ink" stroke-width="1.8"/><polygon points="169.2,348 172.1,354.4 166.4,354.4" class="g-fill-ink"/>
+<line x1="190.8" y1="349" x2="190.8" y2="365.1" class="g-line-ink" stroke-width="1.8"/><polygon points="190.8,370 187.9,363.6 193.6,363.6" class="g-fill-ink"/>
+<line x1="212.2" y1="369" x2="212.2" y2="352.9" class="g-line-ink" stroke-width="1.8"/><polygon points="212.2,348 215.1,354.4 209.4,354.4" class="g-fill-ink"/>
+<line x1="233.8" y1="349" x2="233.8" y2="365.1" class="g-line-ink" stroke-width="1.8"/><polygon points="233.8,370 230.9,363.6 236.6,363.6" class="g-fill-ink"/>
+<line x1="255.2" y1="369" x2="255.2" y2="352.9" class="g-line-ink" stroke-width="1.8"/><polygon points="255.2,348 258.1,354.4 252.4,354.4" class="g-fill-ink"/>
+<line x1="276.8" y1="349" x2="276.8" y2="365.1" class="g-line-ink" stroke-width="1.8"/><polygon points="276.8,370 273.9,363.6 279.6,363.6" class="g-fill-ink"/>
+<line x1="298.2" y1="369" x2="298.2" y2="352.9" class="g-line-ink" stroke-width="1.8"/><polygon points="298.2,348 301.1,354.4 295.4,354.4" class="g-fill-ink"/>
+<line x1="319.8" y1="349" x2="319.8" y2="365.1" class="g-line-ink" stroke-width="1.8"/><polygon points="319.8,370 316.9,363.6 322.6,363.6" class="g-fill-ink"/>
+<line x1="341.2" y1="369" x2="341.2" y2="352.9" class="g-line-ink" stroke-width="1.8"/><polygon points="341.2,348 344.1,354.4 338.4,354.4" class="g-fill-ink"/>
+<text x="18.8" y="390" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="40.2" y="390" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="61.8" y="390" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="83.2" y="390" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="104.8" y="390" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="126.2" y="390" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="147.8" y="390" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="169.2" y="390" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="190.8" y="390" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="212.2" y="390" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="233.8" y="390" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="255.2" y="390" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<text x="276.8" y="390" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="298.2" y="390" font-size="13" class="g-t-m" text-anchor="middle">e</text>
+<text x="319.8" y="390" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="341.2" y="390" font-size="13" class="g-t-m" text-anchor="middle">a</text>
+<g class="k-6"><rect x="4" y="408.4" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="420" font-size="14" class="g-t">werbel (akcent)</text>
+<line x1="178" y1="407" x2="178" y2="416.8" class="g-line-ink" stroke-width="1.8"/><polygon points="178,421 175.6,415.5 180.4,415.5" class="g-fill-ink"/>
+<text x="188" y="420" font-size="14" class="g-t">uderzenie gitary</text>
+<circle cx="11" cy="439" r="4" class="g-fill-muted"/>
+<text x="24" y="444" font-size="14" class="g-t">puls (to samo tempo)</text>
+</svg>

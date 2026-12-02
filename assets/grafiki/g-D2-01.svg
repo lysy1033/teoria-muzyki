@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440">
+<polygon points="6,8 354,8 344,100 16,100" class="g-box"/>
+<g class="r-wyrozniony"><circle cx="40" cy="32" r="11" class="g-fill-r"/><text x="40" y="36.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<text x="58" y="37" font-size="16" class="g-t g-t-b">W którą stronę?</text>
+<line x1="96" y1="86" x2="96" y2="60.8" class="g-line-ink" stroke-width="2"/><polygon points="96,56 99.3,63.3 92.7,63.3" class="g-fill-ink"/>
+<text x="108" y="77" font-size="14" class="g-t">wznoszący</text>
+<line x1="228" y1="56" x2="228" y2="81.2" class="g-line-ink" stroke-width="2"/><polygon points="228,86 224.7,78.7 231.3,78.7" class="g-fill-ink"/>
+<text x="240" y="77" font-size="14" class="g-t">opadający</text>
+<polygon points="16,108 344,108 330,276 30,276" class="g-box"/>
+<g class="r-wyrozniony"><circle cx="48" cy="132" r="11" class="g-fill-r"/><text x="48" y="136.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">2</text></g>
+<text x="66" y="137" font-size="16" class="g-t g-t-b">Jak daleko?</text>
+<rect x="34" y="154" width="92" height="108" rx="6" class="g-box-2"/>
+<text x="80" y="176" font-size="14" class="g-t g-t-b" text-anchor="middle">krok</text>
+<text x="80" y="198" font-size="13" class="g-t" text-anchor="middle">2m, 2W</text>
+<text x="80" y="252" font-size="12" class="g-t-m" text-anchor="middle">1-2 półtony</text>
+<rect x="134" y="154" width="92" height="108" rx="6" class="g-box-2"/>
+<text x="180" y="176" font-size="14" class="g-t g-t-b" text-anchor="middle">średni skok</text>
+<text x="180" y="198" font-size="13" class="g-t" text-anchor="middle">3m, 3W, 4cz,</text>
+<text x="180" y="215" font-size="13" class="g-t" text-anchor="middle">tryton, 5cz</text>
+<text x="180" y="252" font-size="12" class="g-t-m" text-anchor="middle">3-7 półtonów</text>
+<rect x="234" y="154" width="92" height="108" rx="6" class="g-box-2"/>
+<text x="280" y="176" font-size="14" class="g-t g-t-b" text-anchor="middle">duży skok</text>
+<text x="280" y="198" font-size="13" class="g-t" text-anchor="middle">6m, 6W, 7m,</text>
+<text x="280" y="215" font-size="13" class="g-t" text-anchor="middle">7W, 8cz</text>
+<text x="280" y="252" font-size="12" class="g-t-m" text-anchor="middle">8-12 półtonów</text>
+<polygon points="30,284 330,284 290,362 70,362" class="g-box"/>
+<g class="r-wyrozniony"><circle cx="76" cy="308" r="11" class="g-fill-r"/><text x="76" y="312.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">3</text></g>
+<text x="94" y="313" font-size="16" class="g-t g-t-b">Jaka piosenka?</text>
+<text x="180" y="344" font-size="14" class="g-t-m" text-anchor="middle">twoja lista skojarzeń</text>
+<line x1="180" y1="364" x2="180" y2="387.2" class="g-line-ink" stroke-width="2"/><polygon points="180,392 176.7,384.7 183.3,384.7" class="g-fill-ink"/>
+<g class="r-wyrozniony"><rect x="96" y="396" width="168" height="36" rx="18" class="g-box-r"/><text x="180" y="419" font-size="15" class="g-t-on g-t-b" text-anchor="middle">nazwa interwału</text></g>
+</svg>

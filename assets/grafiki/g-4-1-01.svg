@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 241">
+<text x="23.75" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-6"><circle cx="23.75" cy="66" r="8" class="g-dot"/></g>
+<g class="k-6"><text x="23.75" y="96" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="47.25" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="47.25" y="96" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<circle cx="70.75" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="70.75" y="96" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<circle cx="94.25" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="94.25" y="96" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="59" y="120" font-size="12.5" class="g-t-m" text-anchor="middle">takt 1</text>
+<text x="117.75" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-6"><circle cx="117.75" cy="66" r="8" class="g-dot"/></g>
+<g class="k-6"><text x="117.75" y="96" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="141.25" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="141.25" y="96" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<circle cx="164.75" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="164.75" y="96" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<circle cx="188.25" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="188.25" y="96" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="153" y="120" font-size="12.5" class="g-t-m" text-anchor="middle">takt 2</text>
+<text x="211.75" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">Em</text>
+<g class="k-6"><circle cx="211.75" cy="66" r="8" class="g-dot"/></g>
+<g class="k-6"><text x="211.75" y="96" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="235.25" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="235.25" y="96" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<circle cx="258.75" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="258.75" y="96" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<circle cx="282.25" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="282.25" y="96" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="247" y="120" font-size="12.5" class="g-t-m" text-anchor="middle">takt 3</text>
+<text x="305.75" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="k-6"><circle cx="305.75" cy="66" r="8" class="g-dot"/></g>
+<g class="k-6"><text x="305.75" y="96" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="329.25" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="329.25" y="96" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<circle cx="352.75" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="352.75" y="96" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<circle cx="376.25" cy="66" r="4.5" class="g-fill-muted"/>
+<text x="376.25" y="96" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="341" y="120" font-size="12.5" class="g-t-m" text-anchor="middle">takt 4</text>
+<line x1="12" y1="46" x2="12" y2="86" class="g-line-ink" stroke-width="2.2"/>
+<line x1="106" y1="46" x2="106" y2="86" class="g-line-ink" stroke-width="2.2"/>
+<line x1="200" y1="46" x2="200" y2="86" class="g-line-ink" stroke-width="2.2"/>
+<line x1="294" y1="46" x2="294" y2="86" class="g-line-ink" stroke-width="2.2"/>
+<line x1="388" y1="46" x2="388" y2="86" class="g-line-ink" stroke-width="2.2"/>
+<g class="k-6"><circle cx="18" cy="151.5" r="8" class="g-dot"/></g>
+<text x="32" y="156" font-size="13.5" class="g-t">akcent: „raz”, tu zmienia się akord</text>
+<circle cx="18" cy="173.5" r="4.5" class="g-fill-muted"/>
+<text x="32" y="178" font-size="13.5" class="g-t">pozostałe uderzenia pulsu</text>
+<line x1="18" y1="187" x2="18" y2="203" class="g-line-ink" stroke-width="2.2"/>
+<text x="32" y="200" font-size="13.5" class="g-t">kreska taktowa</text>
+<text x="12" y="226" font-size="13.5" class="g-t-m">Tempo (BPM): jak gęsto stoją uderzenia.</text>
+</svg>

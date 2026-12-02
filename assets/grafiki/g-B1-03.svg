@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 284">
+<text x="96" y="26" font-size="22" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="34.5" y="64" width="123" height="7" rx="1.5" class="g-nut"/>
+<line x1="36" y1="106" x2="156" y2="106" class="g-fret" stroke-width="1.8"/>
+<line x1="36" y1="142" x2="156" y2="142" class="g-fret" stroke-width="1.8"/>
+<line x1="36" y1="178" x2="156" y2="178" class="g-fret" stroke-width="1.8"/>
+<line x1="36" y1="70" x2="36" y2="178" class="g-string" stroke-width="2.3"/>
+<line x1="60" y1="70" x2="60" y2="178" class="g-string" stroke-width="2"/>
+<line x1="84" y1="70" x2="84" y2="178" class="g-string" stroke-width="1.8"/>
+<line x1="108" y1="70" x2="108" y2="178" class="g-string" stroke-width="1.5"/>
+<line x1="132" y1="70" x2="132" y2="178" class="g-string" stroke-width="1.3"/>
+<line x1="156" y1="70" x2="156" y2="178" class="g-string" stroke-width="1"/>
+<g class="k-1"><rect x="25" y="77" width="142" height="22" rx="11" class="g-box-r"/><text x="36" y="93" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<g class="r-wyrozniony"><circle cx="108" cy="124" r="11" class="g-dot"/><text x="108" y="129" font-size="14" class="g-dot-t" text-anchor="middle">2</text></g>
+<g class="r-wyrozniony"><circle cx="60" cy="160" r="11" class="g-dot"/><text x="60" y="165" font-size="14" class="g-dot-t" text-anchor="middle">3</text></g>
+<g class="r-wyrozniony"><circle cx="84" cy="160" r="11" class="g-dot"/><text x="84" y="165" font-size="14" class="g-dot-t" text-anchor="middle">4</text></g>
+<text x="36" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">6</text>
+<text x="60" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">5</text>
+<text x="84" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">4</text>
+<text x="108" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">3</text>
+<text x="132" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">2</text>
+<text x="156" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">1</text>
+<text x="276" y="26" font-size="22" class="g-t g-t-b" text-anchor="middle">Dm</text>
+<line x1="216" y1="70" x2="336" y2="70" class="g-fret" stroke-width="1.8"/>
+<line x1="216" y1="106" x2="336" y2="106" class="g-fret" stroke-width="1.8"/>
+<line x1="216" y1="142" x2="336" y2="142" class="g-fret" stroke-width="1.8"/>
+<line x1="216" y1="178" x2="336" y2="178" class="g-fret" stroke-width="1.8"/>
+<line x1="216" y1="70" x2="216" y2="178" class="g-string" stroke-width="2.3"/>
+<line x1="240" y1="70" x2="240" y2="178" class="g-string" stroke-width="2"/>
+<line x1="264" y1="70" x2="264" y2="178" class="g-string" stroke-width="1.8"/>
+<line x1="288" y1="70" x2="288" y2="178" class="g-string" stroke-width="1.5"/>
+<line x1="312" y1="70" x2="312" y2="178" class="g-string" stroke-width="1.3"/>
+<line x1="336" y1="70" x2="336" y2="178" class="g-string" stroke-width="1"/>
+<g class="k-3"><line x1="216" y1="70" x2="336" y2="70" class="g-line-r" stroke-width="2.6"/></g>
+<line x1="211" y1="48" x2="221" y2="58" class="g-line-ink" stroke-width="2"/>
+<line x1="211" y1="58" x2="221" y2="48" class="g-line-ink" stroke-width="2"/>
+<g class="k-1"><rect x="229" y="77" width="118" height="22" rx="11" class="g-box-r"/><text x="240" y="93" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<g class="r-wyrozniony"><circle cx="312" cy="124" r="11" class="g-dot"/><text x="312" y="129" font-size="14" class="g-dot-t" text-anchor="middle">2</text></g>
+<g class="r-wyrozniony"><circle cx="264" cy="160" r="11" class="g-dot"/><text x="264" y="165" font-size="14" class="g-dot-t" text-anchor="middle">3</text></g>
+<g class="r-wyrozniony"><circle cx="288" cy="160" r="11" class="g-dot"/><text x="288" y="165" font-size="14" class="g-dot-t" text-anchor="middle">4</text></g>
+<text x="216" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">6</text>
+<text x="240" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">5</text>
+<text x="264" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">4</text>
+<text x="288" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">3</text>
+<text x="312" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">2</text>
+<text x="336" y="200" font-size="13" class="g-t-m g-t-b" text-anchor="middle">1</text>
+<g class="k-3"><rect x="352" y="76" width="40" height="24" rx="6" class="g-box-soft"/><text x="372" y="93" font-size="15" class="g-t-r g-t-b" text-anchor="middle">5fr</text></g>
+<g class="k-1"><text x="36" y="236" font-size="15" class="g-t-r g-t-b">kreska barré:</text></g>
+<text x="36" y="255" font-size="14" class="g-t-m">palec 1 przyciska</text>
+<text x="36" y="273" font-size="14" class="g-t-m">kilka strun naraz</text>
+<g class="k-3"><text x="216" y="236" font-size="15" class="g-t-r g-t-b">5fr:</text></g>
+<text x="216" y="255" font-size="14" class="g-t-m">pierwsze pole to 5. próg,</text>
+<text x="216" y="273" font-size="14" class="g-t-m">brak grubej linii siodełka</text>
+</svg>

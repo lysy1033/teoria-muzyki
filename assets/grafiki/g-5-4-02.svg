@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 306">
+<text x="104" y="22" font-size="18" class="g-t g-t-b" text-anchor="middle">Dm7</text>
+<text x="104" y="40" font-size="14" class="g-t-m" text-anchor="middle">ii</text>
+<g class="k-2"><rect x="92" y="48" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-2"><text x="104" y="64" font-size="14" class="g-t-on g-t-b" text-anchor="middle">S</text></g>
+<text x="220" y="22" font-size="18" class="g-t g-t-b" text-anchor="middle">G7</text>
+<text x="220" y="40" font-size="14" class="g-t-m" text-anchor="middle">V</text>
+<g class="k-3"><rect x="208" y="48" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-3"><text x="220" y="64" font-size="14" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<text x="336" y="22" font-size="18" class="g-t g-t-b" text-anchor="middle">Cmaj7</text>
+<text x="336" y="40" font-size="14" class="g-t-m" text-anchor="middle">I</text>
+<g class="k-7"><rect x="324" y="48" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-7"><text x="336" y="64" font-size="14" class="g-t-on g-t-b" text-anchor="middle">T</text></g>
+<text x="16" y="129" font-size="15" class="g-t g-t-b g-t-mono">e</text>
+<line x1="34" y1="124" x2="84" y2="124" class="g-line" stroke-width="1"/>
+<line x1="124" y1="124" x2="200" y2="124" class="g-line-s g-dash" stroke-width="1.6"/>
+<text x="162" y="112" font-size="14" class="g-t-m" text-anchor="middle">zostaje</text>
+<line x1="240" y1="124" x2="307.2" y2="124" class="g-line-ink" stroke-width="2.8"/><polygon points="316,124 306,128.5 306,119.5" class="g-fill-ink"/>
+<text x="278" y="112" font-size="14" class="g-t g-t-b" text-anchor="middle">półton</text>
+<g class="r-tercja"><circle cx="104" cy="124" r="17" class="g-dot"/></g>
+<g class="r-tercja"><text x="104" y="130" font-size="16" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="r-tercja"><text x="104" y="160" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3</text></g>
+<g class="r-septyma"><circle cx="220" cy="124" r="17" class="g-dot"/></g>
+<g class="r-septyma"><text x="220" y="130" font-size="16" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="r-septyma"><text x="220" y="160" font-size="14" class="g-t-r g-t-b" text-anchor="middle">7</text></g>
+<g class="r-tercja"><circle cx="336" cy="124" r="17" class="g-dot"/></g>
+<g class="r-tercja"><text x="336" y="130" font-size="16" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-tercja"><text x="336" y="160" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3</text></g>
+<text x="16" y="207" font-size="15" class="g-t g-t-b g-t-mono">B</text>
+<line x1="34" y1="202" x2="84" y2="202" class="g-line" stroke-width="1"/>
+<line x1="124" y1="202" x2="191.2" y2="202" class="g-line-ink" stroke-width="2.8"/><polygon points="200,202 190,206.5 190,197.5" class="g-fill-ink"/>
+<text x="162" y="190" font-size="14" class="g-t g-t-b" text-anchor="middle">półton</text>
+<line x1="240" y1="202" x2="316" y2="202" class="g-line-s g-dash" stroke-width="1.6"/>
+<text x="278" y="190" font-size="14" class="g-t-m" text-anchor="middle">zostaje</text>
+<g class="r-septyma"><circle cx="104" cy="202" r="17" class="g-dot"/></g>
+<g class="r-septyma"><text x="104" y="208" font-size="16" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-septyma"><text x="104" y="238" font-size="14" class="g-t-r g-t-b" text-anchor="middle">7</text></g>
+<g class="r-tercja"><circle cx="220" cy="202" r="17" class="g-dot"/></g>
+<g class="r-tercja"><text x="220" y="208" font-size="16" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-tercja"><text x="220" y="238" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3</text></g>
+<g class="r-septyma"><circle cx="336" cy="202" r="17" class="g-dot"/></g>
+<g class="r-septyma"><text x="336" y="208" font-size="16" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-septyma"><text x="336" y="238" font-size="14" class="g-t-r g-t-b" text-anchor="middle">7</text></g>
+<g class="r-tercja"><circle cx="23" cy="265" r="7" class="g-dot"/></g>
+<text x="36" y="270" font-size="14" class="g-t">tercja akordu (3)</text>
+<g class="r-septyma"><circle cx="183" cy="265" r="7" class="g-dot"/></g>
+<text x="196" y="270" font-size="14" class="g-t">septyma akordu (7)</text>
+<text x="16" y="296" font-size="14" class="g-t-m">w każdym przejściu rusza się tylko jeden dźwięk</text>
+</svg>

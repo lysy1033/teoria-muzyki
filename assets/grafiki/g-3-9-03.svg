@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430">
+<g class="k-4"><path d="M75.5 71.5 A176 176 0 0 1 154.4 26 L171 87.8 A112 112 0 0 0 120.8 116.8 Z" class="g-box-soft" stroke-width="1.3"/></g>
+<text x="125" y="68.1" font-size="21" class="g-t g-t-b" text-anchor="middle">F</text>
+<g class="k-4"><text x="125" y="86.1" font-size="12.5" class="g-t-r g-t-sb" text-anchor="middle">1 bemol</text></g>
+<path d="M154.4 26 A176 176 0 0 1 245.6 26 L229 87.8 A112 112 0 0 0 171 87.8 Z" class="g-box" stroke-width="2.4"/>
+<text x="200" y="48" font-size="21" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="200" y="66" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">0 znaków</text>
+<g class="k-1"><path d="M245.6 26 A176 176 0 0 1 324.5 71.5 L279.2 116.8 A112 112 0 0 0 229 87.8 Z" class="g-box-soft" stroke-width="1.3"/></g>
+<text x="275" y="68.1" font-size="21" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-1"><text x="275" y="86.1" font-size="12.5" class="g-t-r g-t-sb" text-anchor="middle">1 krzyżyk</text></g>
+<g class="k-4"><text x="8" y="24" font-size="13.5" class="g-t-r g-t-b">w lewo po kole</text></g>
+<g class="k-1"><text x="392" y="24" font-size="13.5" class="g-t-r g-t-b" text-anchor="end">w prawo po kole</text></g>
+<text x="8" y="145" font-size="15" class="g-t g-t-b">F-dur</text>
+<g class="r-inne"><circle cx="96" cy="140" r="15" class="g-dot"/><text x="96" y="145.2" font-size="14.5" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-inne"><circle cx="140" cy="140" r="15" class="g-dot"/><text x="140" y="145.2" font-size="14.5" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="184" cy="140" r="15" class="g-dot"/><text x="184" y="145.2" font-size="14.5" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-inne"><circle cx="228" cy="140" r="15" class="g-dot"/><text x="228" y="145.2" font-size="14.5" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="r-inne"><circle cx="272" cy="140" r="15" class="g-dot"/><text x="272" y="145.2" font-size="14.5" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-inne"><circle cx="316" cy="140" r="15" class="g-dot"/><text x="316" y="145.2" font-size="14.5" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="k-6"><circle cx="360" cy="140" r="15" class="g-dot"/><text x="358.3" y="145.2" font-size="14.5" class="g-dot-t" text-anchor="middle">B<tspan class="g-t-music" font-size="13.8" dx="0.5" dy="-4.3">♭</tspan></text></g>
+<text x="8" y="229" font-size="15" class="g-t g-t-b">C-dur</text>
+<g class="r-inne"><circle cx="96" cy="224" r="15" class="g-dot"/><text x="96" y="229.2" font-size="14.5" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-inne"><circle cx="140" cy="224" r="15" class="g-dot"/><text x="140" y="229.2" font-size="14.5" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="184" cy="224" r="15" class="g-dot"/><text x="184" y="229.2" font-size="14.5" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="k-6"><circle cx="228" cy="224" r="15" class="g-dot"/><text x="228" y="229.2" font-size="14.5" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="r-inne"><circle cx="272" cy="224" r="15" class="g-dot"/><text x="272" y="229.2" font-size="14.5" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-inne"><circle cx="316" cy="224" r="15" class="g-dot"/><text x="316" y="229.2" font-size="14.5" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="k-6"><circle cx="360" cy="224" r="15" class="g-dot"/><text x="360" y="229.2" font-size="14.5" class="g-dot-t" text-anchor="middle">B</text></g>
+<text x="8" y="313" font-size="15" class="g-t g-t-b">G-dur</text>
+<g class="r-inne"><circle cx="96" cy="308" r="15" class="g-dot"/><text x="96" y="313.2" font-size="14.5" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-inne"><circle cx="140" cy="308" r="15" class="g-dot"/><text x="140" y="313.2" font-size="14.5" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="184" cy="308" r="15" class="g-dot"/><text x="184" y="313.2" font-size="14.5" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="k-6"><circle cx="228" cy="308" r="15" class="g-dot"/><text x="226.3" y="313.2" font-size="14.5" class="g-dot-t" text-anchor="middle">F<tspan class="g-t-music" font-size="13.8" dx="0.5" dy="-4.3">♯</tspan></text></g>
+<g class="r-inne"><circle cx="272" cy="308" r="15" class="g-dot"/><text x="272" y="313.2" font-size="14.5" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-inne"><circle cx="316" cy="308" r="15" class="g-dot"/><text x="316" y="313.2" font-size="14.5" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="r-inne"><circle cx="360" cy="308" r="15" class="g-dot"/><text x="360" y="313.2" font-size="14.5" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="k-6"><text x="247" y="215" font-size="13" class="g-t-r g-t-b">4.</text></g>
+<g class="k-6"><text x="379" y="215" font-size="13" class="g-t-r g-t-b">7.</text></g>
+<g class="k-6"><line x1="360" y1="206" x2="360" y2="164.6" class="g-line-r" stroke-width="2"/><polygon points="360,159 363.3,166.3 356.7,166.3" class="g-fill-ri"/></g>
+<text x="348" y="177" font-size="13" class="g-t g-t-b" text-anchor="end">krok w lewo:</text>
+<text x="348" y="195" font-size="13" class="g-t" text-anchor="end">7. stopień o półton w dół</text>
+<g class="k-6"><line x1="228" y1="242" x2="228" y2="283.4" class="g-line-r" stroke-width="2"/><polygon points="228,289 224.7,281.7 231.3,281.7" class="g-fill-ri"/></g>
+<text x="216" y="261" font-size="13" class="g-t g-t-b" text-anchor="end">krok w prawo:</text>
+<text x="216" y="279" font-size="13" class="g-t" text-anchor="end">4. stopień o półton w górę</text>
+<g class="k-6"><text x="8" y="352" font-size="14" class="g-t-r g-t-b">F i B (4. i 7. stopień): adres C-dur,</text></g>
+<text x="8" y="372" font-size="13.5" class="g-t">a zarazem jedyny tryton tonacji (6 półtonów)</text>
+<text x="8" y="396" font-size="13.5" class="g-t-m">C D E G A są we wszystkich trzech tonacjach,</text>
+<text x="8" y="415" font-size="13.5" class="g-t-m">więc ich nie odróżniają</text>
+</svg>

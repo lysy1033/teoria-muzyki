@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 278">
+<rect x="12" y="112" width="84" height="28" rx="0" class="g-box-2"/>
+<text x="54" y="106" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">takt 0</text>
+<text x="22.5" y="131" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="43.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<line x1="33" y1="118" x2="33" y2="134" class="g-line" stroke-width="1"/>
+<text x="64.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<line x1="54" y1="118" x2="54" y2="134" class="g-line" stroke-width="1"/>
+<text x="85.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<line x1="75" y1="118" x2="75" y2="134" class="g-line" stroke-width="1"/>
+<g class="k-1"><rect x="96" y="112" width="84" height="28" rx="0" class="g-box-soft-n"/></g>
+<text x="138" y="106" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">takt 1</text>
+<text x="106.5" y="131" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="127.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<line x1="117" y1="118" x2="117" y2="134" class="g-line" stroke-width="1"/>
+<text x="148.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<line x1="138" y1="118" x2="138" y2="134" class="g-line" stroke-width="1"/>
+<text x="169.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<line x1="159" y1="118" x2="159" y2="134" class="g-line" stroke-width="1"/>
+<g class="k-1"><rect x="180" y="112" width="84" height="28" rx="0" class="g-box-soft-n"/></g>
+<text x="222" y="106" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">takt 2</text>
+<text x="190.5" y="131" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="211.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<line x1="201" y1="118" x2="201" y2="134" class="g-line" stroke-width="1"/>
+<text x="232.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<line x1="222" y1="118" x2="222" y2="134" class="g-line" stroke-width="1"/>
+<text x="253.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<line x1="243" y1="118" x2="243" y2="134" class="g-line" stroke-width="1"/>
+<g class="k-4"><rect x="264" y="112" width="84" height="28" rx="0" class="g-box-soft-n"/></g>
+<text x="306" y="106" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">takt 3</text>
+<text x="274.5" y="131" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="295.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<line x1="285" y1="118" x2="285" y2="134" class="g-line" stroke-width="1"/>
+<text x="316.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<line x1="306" y1="118" x2="306" y2="134" class="g-line" stroke-width="1"/>
+<text x="337.5" y="131" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<line x1="327" y1="118" x2="327" y2="134" class="g-line" stroke-width="1"/>
+<line x1="12" y1="110" x2="12" y2="142" class="g-line-ink" stroke-width="1.6"/>
+<line x1="96" y1="110" x2="96" y2="142" class="g-line-ink" stroke-width="1.6"/>
+<line x1="180" y1="110" x2="180" y2="142" class="g-line-ink" stroke-width="1.6"/>
+<line x1="264" y1="110" x2="264" y2="142" class="g-line-ink" stroke-width="1.6"/>
+<line x1="348" y1="110" x2="348" y2="142" class="g-line-ink" stroke-width="1.6"/>
+<line x1="12" y1="112" x2="348" y2="112" class="g-line-s" stroke-width="1"/>
+<line x1="12" y1="140" x2="348" y2="140" class="g-line-s" stroke-width="1"/>
+<line x1="106.5" y1="78" x2="106.5" y2="110" class="g-line-ink g-dash" stroke-width="1.4"/>
+<g class="r-wyrozniony"><circle cx="106.5" cy="66" r="12" class="g-fill-r"/><text x="106.5" y="71" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<text x="106.5" y="22" font-size="13" class="g-t-m" text-anchor="middle">naciśnij:</text>
+<text x="106.5" y="40" font-size="13.5" class="g-t g-t-b" text-anchor="middle">start nagrywania</text>
+<line x1="274.5" y1="78" x2="274.5" y2="110" class="g-line-ink g-dash" stroke-width="1.4"/>
+<g class="r-wyrozniony"><circle cx="274.5" cy="66" r="12" class="g-fill-r"/><text x="274.5" y="71" font-size="14" class="g-t-on g-t-b" text-anchor="middle">2</text></g>
+<text x="274.5" y="22" font-size="13" class="g-t-m" text-anchor="middle">naciśnij:</text>
+<text x="274.5" y="40" font-size="13.5" class="g-t g-t-b" text-anchor="middle">stop = pętla gra</text>
+<text x="253.5" y="160" font-size="18" class="g-t g-t-b" text-anchor="middle">×</text>
+<text x="244.5" y="158" font-size="12.5" class="g-t g-t-sb" text-anchor="end">za wcześnie</text>
+<text x="295.5" y="160" font-size="18" class="g-t g-t-b" text-anchor="middle">×</text>
+<text x="304.5" y="158" font-size="12.5" class="g-t g-t-sb">za późno</text>
+<text x="54" y="192" font-size="13" class="g-t-m" text-anchor="middle">liczysz</text>
+<text x="54" y="208" font-size="13" class="g-t-m" text-anchor="middle">na głos</text>
+<g class="k-1"><path d="M100 178 v6 H260 v-6" class="g-line-r g-none" stroke-width="1.6"/></g>
+<g class="k-1"><text x="180" y="202" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">nagrywasz 2 takty</text></g>
+<g class="k-4"><text x="306" y="192" font-size="13" class="g-t-r g-t-b" text-anchor="middle">pętla gra</text></g>
+<g class="k-4"><text x="306" y="208" font-size="13" class="g-t-r g-t-b" text-anchor="middle">sama</text></g>
+<g class="k-4"><path d="M258 226 Q180 270 112.9 231.7" class="g-line-r g-none" stroke-width="1.8"/><polygon points="102,226 111,226.6 107.6,233.1" class="g-fill-ri"/></g>
+<g class="k-4"><text x="180" y="266" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">pętla wraca na „raz” taktu 1</text></g>
+</svg>

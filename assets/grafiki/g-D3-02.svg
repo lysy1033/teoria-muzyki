@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 656">
+<rect x="10" y="14" width="136.2" height="26" rx="13" class="g-box-2"/>
+<text x="22" y="32" font-size="14" class="g-t g-t-b">Słyszysz akord</text>
+<path d="M20 40 L20 61 L32 61" class="g-line-s g-none" stroke-width="1.4"/>
+<g class="r-tercja"><rect x="32" y="48" width="159.7" height="26" rx="5" class="g-box-line-r" stroke-width="1.8"/><rect x="32" y="48" width="5" height="26" rx="2" class="g-box-r"/><text x="46" y="66" font-size="14" class="g-t g-t-b">Jasny czy ciemny?</text></g>
+<path d="M42 74 L42 95 L54 95" class="g-line-s g-none" stroke-width="1.4"/>
+<g class="r-tercja"><rect x="54" y="82" width="108" height="26" rx="13" class="g-box-soft" stroke-width="1.5"/><text x="66" y="100" font-size="14" class="g-t-r g-t-b">jasny (3W)</text></g>
+<path d="M64 108 L64 129 L76 129" class="g-line-s g-none" stroke-width="1.4"/>
+<g class="r-kwinta"><rect x="76" y="116" width="197.6" height="26" rx="5" class="g-box-line-r" stroke-width="1.8"/><rect x="76" y="116" width="5" height="26" rx="2" class="g-box-r"/><text x="90" y="134" font-size="14" class="g-t g-t-b">Coś zgrzyta w kwincie?</text></g>
+<path d="M86 142 L86 163 L98 163" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="102" y="168" font-size="13" class="g-t-m g-t-b">tak</text>
+<line x1="128" y1="163" x2="136" y2="163" class="g-line-s" stroke-width="1.2"/>
+<rect x="136" y="150" width="96.2" height="26" rx="6" class="g-box"/>
+<text x="146" y="168" font-size="15" class="g-t g-t-b">aug</text>
+<text x="182.2" y="168" font-size="13" class="g-t-m">1 3 #5</text>
+<path d="M86 142 L86 197 L98 197" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="102" y="202" font-size="13" class="g-t-m g-t-b">nie</text>
+<line x1="128" y1="197" x2="136" y2="197" class="g-line-s" stroke-width="1.2"/>
+<g class="r-septyma"><rect x="136" y="184" width="134.5" height="26" rx="5" class="g-box-line-r" stroke-width="1.8"/><rect x="136" y="184" width="5" height="26" rx="2" class="g-box-r"/><text x="150" y="202" font-size="14" class="g-t g-t-b">Jest septyma?</text></g>
+<path d="M108 210 L108 231 L120 231" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="124" y="236" font-size="13" class="g-t-m g-t-b">nie</text>
+<line x1="150" y1="231" x2="158" y2="231" class="g-line-s" stroke-width="1.2"/>
+<rect x="158" y="218" width="89.1" height="26" rx="6" class="g-box"/>
+<text x="168" y="236" font-size="15" class="g-t g-t-b">dur</text>
+<text x="204.2" y="236" font-size="13" class="g-t-m">1 3 5</text>
+<path d="M108 210 L108 265 L120 265" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="124" y="270" font-size="13" class="g-t-m g-t-b">tak</text>
+<line x1="150" y1="265" x2="158" y2="265" class="g-line-s" stroke-width="1.2"/>
+<rect x="158" y="252" width="168.2" height="26" rx="6" class="g-box"/>
+<text x="168" y="270" font-size="15" class="g-t g-t-b">maj7</text>
+<text x="219.5" y="270" font-size="13" class="g-t-m">1 3 5 7, miękko</text>
+<line x1="154" y1="265" x2="154" y2="299" class="g-line-s" stroke-width="1.2"/>
+<line x1="154" y1="299" x2="158" y2="299" class="g-line-s" stroke-width="1.2"/>
+<rect x="158" y="286" width="147.6" height="26" rx="6" class="g-box"/>
+<text x="168" y="304" font-size="15" class="g-t g-t-b">7</text>
+<text x="188.5" y="304" font-size="13" class="g-t-m">1 3 5 b7, napięty</text>
+<path d="M42 74 L42 333 L54 333" class="g-line-s g-none" stroke-width="1.4"/>
+<g class="r-tercja"><rect x="54" y="320" width="116.9" height="26" rx="13" class="g-box-soft" stroke-width="1.5"/><text x="66" y="338" font-size="14" class="g-t-r g-t-b">ciemny (3m)</text></g>
+<path d="M64 346 L64 367 L76 367" class="g-line-s g-none" stroke-width="1.4"/>
+<g class="r-kwinta"><rect x="76" y="354" width="197.6" height="26" rx="5" class="g-box-line-r" stroke-width="1.8"/><rect x="76" y="354" width="5" height="26" rx="2" class="g-box-r"/><text x="90" y="372" font-size="14" class="g-t g-t-b">Coś zgrzyta w kwincie?</text></g>
+<path d="M86 380 L86 401 L98 401" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="102" y="406" font-size="13" class="g-t-m g-t-b">tak</text>
+<line x1="128" y1="401" x2="136" y2="401" class="g-line-s" stroke-width="1.2"/>
+<g class="r-septyma"><rect x="136" y="388" width="134.5" height="26" rx="5" class="g-box-line-r" stroke-width="1.8"/><rect x="136" y="388" width="5" height="26" rx="2" class="g-box-r"/><text x="150" y="406" font-size="14" class="g-t g-t-b">Jest septyma?</text></g>
+<path d="M108 414 L108 435 L120 435" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="124" y="440" font-size="13" class="g-t-m g-t-b">nie</text>
+<line x1="150" y1="435" x2="158" y2="435" class="g-line-s" stroke-width="1.2"/>
+<rect x="158" y="422" width="104.2" height="26" rx="6" class="g-box"/>
+<text x="168" y="440" font-size="15" class="g-t g-t-b">dim</text>
+<text x="205" y="440" font-size="13" class="g-t-m">1 b3 b5</text>
+<path d="M108 414 L108 469 L120 469" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="124" y="474" font-size="13" class="g-t-m g-t-b">tak</text>
+<line x1="150" y1="469" x2="158" y2="469" class="g-line-s" stroke-width="1.2"/>
+<rect x="158" y="456" width="191.4" height="26" rx="6" class="g-box"/>
+<text x="168" y="474" font-size="15" class="g-t g-t-b">m7b5</text>
+<text x="221.2" y="474" font-size="13" class="g-t-m">1 b3 b5 b7, cieplej</text>
+<line x1="154" y1="469" x2="154" y2="503" class="g-line-s" stroke-width="1.2"/>
+<line x1="154" y1="503" x2="158" y2="503" class="g-line-s" stroke-width="1.2"/>
+<rect x="158" y="490" width="185" height="26" rx="6" class="g-box"/>
+<text x="168" y="508" font-size="15" class="g-t g-t-b">dim7</text>
+<text x="215.5" y="508" font-size="13" class="g-t-m">1 b3 b5 bb7, groza</text>
+<path d="M86 380 L86 537 L98 537" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="102" y="542" font-size="13" class="g-t-m g-t-b">nie</text>
+<line x1="128" y1="537" x2="136" y2="537" class="g-line-s" stroke-width="1.2"/>
+<g class="r-septyma"><rect x="136" y="524" width="134.5" height="26" rx="5" class="g-box-line-r" stroke-width="1.8"/><rect x="136" y="524" width="5" height="26" rx="2" class="g-box-r"/><text x="150" y="542" font-size="14" class="g-t g-t-b">Jest septyma?</text></g>
+<path d="M108 550 L108 571 L120 571" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="124" y="576" font-size="13" class="g-t-m g-t-b">nie</text>
+<line x1="150" y1="571" x2="158" y2="571" class="g-line-s" stroke-width="1.2"/>
+<rect x="158" y="558" width="97" height="26" rx="6" class="g-box"/>
+<text x="168" y="576" font-size="15" class="g-t g-t-b">mol</text>
+<text x="205" y="576" font-size="13" class="g-t-m">1 b3 5</text>
+<path d="M108 550 L108 605 L120 605" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="124" y="610" font-size="13" class="g-t-m g-t-b">tak</text>
+<line x1="150" y1="605" x2="158" y2="605" class="g-line-s" stroke-width="1.2"/>
+<rect x="158" y="592" width="161.7" height="26" rx="6" class="g-box"/>
+<text x="168" y="610" font-size="15" class="g-t g-t-b">m7</text>
+<text x="202" y="610" font-size="13" class="g-t-m">1 b3 5 b7, miękki</text>
+<text x="10" y="644" font-size="13" class="g-t-m">pytanie o:</text>
+<g class="r-tercja"><rect x="84" y="632" width="5" height="15" rx="2" class="g-box-r"/></g>
+<text x="95" y="644" font-size="14" class="g-t">tercję</text>
+<g class="r-kwinta"><rect x="154.2" y="632" width="5" height="15" rx="2" class="g-box-r"/></g>
+<text x="165.2" y="644" font-size="14" class="g-t">kwintę</text>
+<g class="r-septyma"><rect x="225.1" y="632" width="5" height="15" rx="2" class="g-box-r"/></g>
+<text x="236.1" y="644" font-size="14" class="g-t">septymę</text>
+</svg>

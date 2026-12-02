@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 570">
+<text x="8" y="18" font-size="13" class="g-t-m">struna</text>
+<text x="58" y="18" font-size="14" class="g-t-m g-t-b" text-anchor="middle">6</text>
+<text x="110" y="18" font-size="14" class="g-t-m g-t-b" text-anchor="middle">5</text>
+<text x="162" y="18" font-size="14" class="g-t-m g-t-b" text-anchor="middle">4</text>
+<text x="214" y="18" font-size="14" class="g-t-m g-t-b" text-anchor="middle">3</text>
+<text x="266" y="18" font-size="14" class="g-t-m g-t-b" text-anchor="middle">2</text>
+<text x="318" y="18" font-size="14" class="g-t-m g-t-b" text-anchor="middle">1</text>
+<text x="8" y="56" font-size="16" class="g-t g-t-b">standardowy</text>
+<circle cx="58" cy="86" r="17" class="g-box-2"/>
+<text x="58" y="91.4" font-size="15" class="g-t g-t-b" text-anchor="middle">E</text>
+<circle cx="110" cy="86" r="17" class="g-box-2"/>
+<text x="110" y="91.4" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<circle cx="162" cy="86" r="17" class="g-box-2"/>
+<text x="162" y="91.4" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<circle cx="214" cy="86" r="17" class="g-box-2"/>
+<text x="214" y="91.4" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<circle cx="266" cy="86" r="17" class="g-box-2"/>
+<text x="266" y="91.4" font-size="15" class="g-t g-t-b" text-anchor="middle">B</text>
+<circle cx="318" cy="86" r="17" class="g-box-2"/>
+<text x="318" y="91.4" font-size="15" class="g-t g-t-b" text-anchor="middle">e</text>
+<line x1="8" y1="124" x2="352" y2="124" class="g-line" stroke-width="1"/>
+<text x="8" y="148" font-size="16" class="g-t g-t-b">drop D</text>
+<g class="r-wyrozniony"><circle cx="58" cy="178" r="17" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="58" y="183.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-tonika"><circle cx="58" cy="178" r="21" class="g-dot-ring" stroke-width="2.4"/></g>
+<circle cx="110" cy="178" r="17" class="g-box-2"/>
+<text x="110" y="183.4" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<circle cx="162" cy="178" r="17" class="g-box-2"/>
+<text x="162" y="183.4" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="r-tonika"><circle cx="162" cy="178" r="21" class="g-dot-ring" stroke-width="2.4"/></g>
+<circle cx="214" cy="178" r="17" class="g-box-2"/>
+<text x="214" y="183.4" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<circle cx="266" cy="178" r="17" class="g-box-2"/>
+<text x="266" y="183.4" font-size="15" class="g-t g-t-b" text-anchor="middle">B</text>
+<circle cx="318" cy="178" r="17" class="g-box-2"/>
+<text x="318" y="183.4" font-size="15" class="g-t g-t-b" text-anchor="middle">e</text>
+<text x="58" y="218" font-size="13" class="g-t g-t-sb" text-anchor="middle">↓ 1 ton</text>
+<text x="8" y="240" font-size="14" class="g-t-m">struny 6, 5, 4 = power chord D5</text>
+<line x1="8" y1="254" x2="352" y2="254" class="g-line" stroke-width="1"/>
+<text x="8" y="278" font-size="16" class="g-t g-t-b">DADGAD</text>
+<g class="r-wyrozniony"><circle cx="58" cy="308" r="17" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="58" y="313.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-tonika"><circle cx="58" cy="308" r="21" class="g-dot-ring" stroke-width="2.4"/></g>
+<circle cx="110" cy="308" r="17" class="g-box-2"/>
+<text x="110" y="313.4" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<circle cx="162" cy="308" r="17" class="g-box-2"/>
+<text x="162" y="313.4" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="r-tonika"><circle cx="162" cy="308" r="21" class="g-dot-ring" stroke-width="2.4"/></g>
+<circle cx="214" cy="308" r="17" class="g-box-2"/>
+<text x="214" y="313.4" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="r-wyrozniony"><circle cx="266" cy="308" r="17" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="266" y="313.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-wyrozniony"><circle cx="318" cy="308" r="17" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="318" y="313.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-tonika"><circle cx="318" cy="308" r="21" class="g-dot-ring" stroke-width="2.4"/></g>
+<text x="58" y="348" font-size="13" class="g-t g-t-sb" text-anchor="middle">↓ 1 ton</text>
+<text x="266" y="348" font-size="13" class="g-t g-t-sb" text-anchor="middle">↓ 1 ton</text>
+<text x="318" y="348" font-size="13" class="g-t g-t-sb" text-anchor="middle">↓ 1 ton</text>
+<text x="8" y="370" font-size="14" class="g-t-m">puste struny = Dsus4 (D G A)</text>
+<line x1="8" y1="384" x2="352" y2="384" class="g-line" stroke-width="1"/>
+<text x="8" y="408" font-size="16" class="g-t g-t-b">open G</text>
+<g class="r-wyrozniony"><circle cx="58" cy="438" r="17" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="58" y="443.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-wyrozniony"><circle cx="110" cy="438" r="17" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="110" y="443.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text></g>
+<g class="r-tonika"><circle cx="110" cy="438" r="21" class="g-dot-ring" stroke-width="2.4"/></g>
+<circle cx="162" cy="438" r="17" class="g-box-2"/>
+<text x="162" y="443.4" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<circle cx="214" cy="438" r="17" class="g-box-2"/>
+<text x="214" y="443.4" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="r-tonika"><circle cx="214" cy="438" r="21" class="g-dot-ring" stroke-width="2.4"/></g>
+<circle cx="266" cy="438" r="17" class="g-box-2"/>
+<text x="266" y="443.4" font-size="15" class="g-t g-t-b" text-anchor="middle">B</text>
+<g class="r-wyrozniony"><circle cx="318" cy="438" r="17" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="318" y="443.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<text x="58" y="478" font-size="13" class="g-t g-t-sb" text-anchor="middle">↓ 1 ton</text>
+<text x="110" y="478" font-size="13" class="g-t g-t-sb" text-anchor="middle">↓ 1 ton</text>
+<text x="318" y="478" font-size="13" class="g-t g-t-sb" text-anchor="middle">↓ 1 ton</text>
+<text x="8" y="500" font-size="14" class="g-t-m">puste struny = akord G (G B D)</text>
+<g class="r-wyrozniony"><circle cx="15" cy="531.4" r="7" class="g-fill-r"/></g>
+<text x="28" y="536" font-size="14" class="g-t">struna obniżona o cały ton</text>
+<g class="r-tonika"><circle cx="15" cy="555.4" r="6.5" class="g-dot-ring"/></g>
+<text x="28" y="560" font-size="14" class="g-t">tonika stroju (D albo G)</text>
+</svg>

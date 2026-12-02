@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 504">
+<text x="12" y="22" font-size="15" class="g-t g-t-b">Wtedy</text>
+<text x="68.5" y="22" font-size="13" class="g-t-m">lekcja 0.2</text>
+<rect x="12" y="32" width="416" height="150" rx="8" class="g-box"/>
+<line x1="13" y1="68" x2="427" y2="68" class="g-line" stroke-width="0.8"/>
+<line x1="13" y1="90" x2="427" y2="90" class="g-line" stroke-width="0.8"/>
+<line x1="13" y1="112" x2="427" y2="112" class="g-line" stroke-width="0.8"/>
+<line x1="13" y1="134" x2="427" y2="134" class="g-line" stroke-width="0.8"/>
+<line x1="13" y1="156" x2="427" y2="156" class="g-line" stroke-width="0.8"/>
+<text x="26" y="62" font-size="14" class="g-t"><tspan class="g-t-sb">Data: </tspan><tspan class="g-t-i">14 marca</tspan></text>
+<text x="26" y="84" font-size="14" class="g-t"><tspan class="g-t-sb">Zalążek: </tspan><tspan class="g-t-i">akordy</tspan></text>
+<text x="26" y="106" font-size="14" class="g-t"><tspan class="g-t-sb">Akordy: </tspan><tspan class="g-t-i">C - D w kółko, bas zostaje na C</tspan></text>
+<text x="26" y="128" font-size="14" class="g-t"><tspan class="g-t-sb">Skojarzenia: </tspan><tspan class="g-t-i">jakoś filmowo, unosi się</tspan></text>
+<text x="26" y="150" font-size="14" class="g-t"><tspan class="g-t-sb">Tonacja: </tspan><tspan class="g-t-m g-t-b">?</tspan></text>
+<line x1="28" y1="165" x2="28" y2="169" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="32.5" y1="162.5" x2="32.5" y2="171.5" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="37" y1="160" x2="37" y2="174" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="41.5" y1="163" x2="41.5" y2="171" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="46" y1="161" x2="46" y2="173" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="50.5" y1="164.5" x2="50.5" y2="169.5" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="55" y1="165.5" x2="55" y2="168.5" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<text x="64" y="172" font-size="13" class="g-t-m g-t-mono">nagranie: 2026-03-14 akordy C-D filmowo</text>
+<text x="12" y="216" font-size="15" class="g-t g-t-b">Dziś</text>
+<text x="52.8" y="216" font-size="13" class="g-t-m">po module 10</text>
+<rect x="12" y="226" width="416" height="242" rx="8" class="g-box"/>
+<text x="26" y="252" font-size="13" class="g-t-m g-t-i">Data: 14 marca</text>
+<text x="26" y="270" font-size="13" class="g-t-m g-t-i">Zalążek: akordy</text>
+<text x="26" y="288" font-size="13" class="g-t-m g-t-i">Akordy: C - D w kółko, bas zostaje na C</text>
+<text x="26" y="306" font-size="13" class="g-t-m g-t-i">Skojarzenia: jakoś filmowo, unosi się</text>
+<line x1="26" y1="322" x2="414" y2="322" class="g-line" stroke-width="1"/>
+<g class="k-1"><text x="26" y="346" font-size="14" class="g-t-r"><tspan class="g-t-b">Tryb: </tspan>C lidyjski (gama macierzysta G-dur)</text></g>
+<g class="k-1"><text x="26" y="370" font-size="14" class="g-t-r"><tspan class="g-t-b">Cyfry: </tspan>I - II</text></g>
+<g class="k-1"><text x="26" y="394" font-size="14" class="g-t-r"><tspan class="g-t-b">Akord charakterystyczny: </tspan>D (II)</text></g>
+<g class="k-1"><text x="26" y="418" font-size="14" class="g-t-r g-t-b">Dźwięk charakterystyczny: </text></g>
+<g class="r-charakterystyczny"><circle cx="226.2" cy="413" r="12" class="g-dot"/><text x="226.2" y="417.5" font-size="12.5" class="g-dot-t" text-anchor="middle">F♯</text></g>
+<g class="k-1"><text x="243.1798880000001" y="418" font-size="14" class="g-t-r">(♯4)</text></g>
+<g class="k-1"><text x="26" y="448" font-size="14" class="g-t-r g-t-b">Etykiety:</text></g>
+<g class="k-1"><rect x="103.7" y="433" width="65.4" height="21" rx="10.5" class="g-box-soft"/></g>
+<text x="136.4" y="448" font-size="13" class="g-t" text-anchor="middle">lidyjski</text>
+<g class="k-1"><rect x="177.1" y="433" width="97.9" height="21" rx="10.5" class="g-box-soft"/></g>
+<text x="226.1" y="448" font-size="13" class="g-t" text-anchor="middle">marzycielski</text>
+<g class="k-1"><rect x="283.1" y="433" width="54.4" height="21" rx="10.5" class="g-box-soft"/></g>
+<text x="310.3" y="448" font-size="13" class="g-t" text-anchor="middle">wolno</text>
+<text x="12" y="494" font-size="13" class="g-t-m g-t-i">szarym: pierwszy zapis</text>
+<g class="k-1"><text x="186.85000000000005" y="494" font-size="13" class="g-t-r g-t-sb">kolorem: dopiski po module 10</text></g>
+</svg>

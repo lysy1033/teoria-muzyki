@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 328">
+<text x="114" y="22" font-size="18" class="g-t g-t-b" text-anchor="middle">B7</text>
+<text x="114" y="40" font-size="13" class="g-t-m g-t-sb" text-anchor="middle">V7/vi: prowadzi do Em</text>
+<rect x="50.5" y="72" width="127" height="5" rx="1.5" class="g-nut"/>
+<line x1="51.5" y1="106" x2="176.5" y2="106" class="g-fret" stroke-width="1.4"/>
+<line x1="51.5" y1="136" x2="176.5" y2="136" class="g-fret" stroke-width="1.4"/>
+<line x1="51.5" y1="166" x2="176.5" y2="166" class="g-fret" stroke-width="1.4"/>
+<line x1="51.5" y1="196" x2="176.5" y2="196" class="g-fret" stroke-width="1.4"/>
+<line x1="51.5" y1="76" x2="51.5" y2="196" class="g-string" stroke-width="2"/>
+<line x1="76.5" y1="76" x2="76.5" y2="196" class="g-string" stroke-width="1.8"/>
+<line x1="101.5" y1="76" x2="101.5" y2="196" class="g-string" stroke-width="1.6"/>
+<line x1="126.5" y1="76" x2="126.5" y2="196" class="g-string" stroke-width="1.3"/>
+<line x1="151.5" y1="76" x2="151.5" y2="196" class="g-string" stroke-width="1.1"/>
+<line x1="176.5" y1="76" x2="176.5" y2="196" class="g-string" stroke-width="0.9"/>
+<text x="51.5" y="66" font-size="15" class="g-t-m g-t-b" text-anchor="middle">×</text>
+<g class="r-tonika"><circle cx="76.5" cy="121" r="12" class="g-dot"/><text x="76.5" y="125.5" font-size="12.5" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-tercja"><circle cx="101.5" cy="91" r="12" class="g-dot"/><text x="101.5" y="95.5" font-size="12.5" class="g-dot-t" text-anchor="middle">D#</text></g>
+<g class="r-charakterystyczny"><circle cx="101.5" cy="91" r="15.5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-septyma"><circle cx="126.5" cy="121" r="12" class="g-dot"/><text x="126.5" y="125.5" font-size="12.5" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="r-tonika"><circle cx="151.5" cy="60" r="11.5" class="g-box-line-r" stroke-width="2"/><text x="151.5" y="64.4" font-size="12" class="g-t-r g-t-b" text-anchor="middle">B</text></g>
+<g class="r-kwinta"><circle cx="176.5" cy="121" r="12" class="g-dot"/><text x="176.5" y="125.5" font-size="12.5" class="g-dot-t" text-anchor="middle">F#</text></g>
+<text x="51.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">×</text>
+<text x="76.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="101.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="126.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="151.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<text x="176.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<g class="r-charakterystyczny"><text x="114" y="239" font-size="14" class="g-t-r g-t-b" text-anchor="middle">D# → E (pryma Em)</text></g>
+<text x="326" y="22" font-size="18" class="g-t g-t-b" text-anchor="middle">Cm</text>
+<text x="326" y="40" font-size="13" class="g-t-m g-t-sb" text-anchor="middle">iv: pożyczony z g-moll</text>
+<line x1="263.5" y1="76" x2="388.5" y2="76" class="g-fret" stroke-width="1.4"/>
+<line x1="263.5" y1="106" x2="388.5" y2="106" class="g-fret" stroke-width="1.4"/>
+<line x1="263.5" y1="136" x2="388.5" y2="136" class="g-fret" stroke-width="1.4"/>
+<line x1="263.5" y1="166" x2="388.5" y2="166" class="g-fret" stroke-width="1.4"/>
+<line x1="263.5" y1="196" x2="388.5" y2="196" class="g-fret" stroke-width="1.4"/>
+<line x1="263.5" y1="76" x2="263.5" y2="196" class="g-string" stroke-width="2"/>
+<line x1="288.5" y1="76" x2="288.5" y2="196" class="g-string" stroke-width="1.8"/>
+<line x1="313.5" y1="76" x2="313.5" y2="196" class="g-string" stroke-width="1.6"/>
+<line x1="338.5" y1="76" x2="338.5" y2="196" class="g-string" stroke-width="1.3"/>
+<line x1="363.5" y1="76" x2="363.5" y2="196" class="g-string" stroke-width="1.1"/>
+<line x1="388.5" y1="76" x2="388.5" y2="196" class="g-string" stroke-width="0.9"/>
+<text x="248.5" y="95.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="end">3</text>
+<rect x="274.5" y="77" width="128" height="28" rx="14" class="g-fill-line"/>
+<text x="263.5" y="66" font-size="15" class="g-t-m g-t-b" text-anchor="middle">×</text>
+<g class="r-tonika"><circle cx="288.5" cy="91" r="12" class="g-dot"/><text x="288.5" y="95.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-kwinta"><circle cx="313.5" cy="151" r="12" class="g-dot"/><text x="313.5" y="155.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-tonika"><circle cx="338.5" cy="151" r="12" class="g-dot"/><text x="338.5" y="155.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-tercja"><circle cx="363.5" cy="121" r="12" class="g-dot"/><text x="363.5" y="125.5" font-size="12.5" class="g-dot-t" text-anchor="middle">Eb</text></g>
+<g class="r-charakterystyczny"><circle cx="363.5" cy="121" r="15.5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-kwinta"><circle cx="388.5" cy="91" r="12" class="g-dot"/><text x="388.5" y="95.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text></g>
+<text x="263.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">×</text>
+<text x="288.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="313.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="338.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<text x="363.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="388.5" y="213" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<g class="r-charakterystyczny"><text x="326" y="239" font-size="14" class="g-t-r g-t-b" text-anchor="middle">Eb → D (kwinta G)</text></g>
+<text x="220" y="261" font-size="12.5" class="g-t-m" text-anchor="middle">liczby pod diagramem: palce lewej ręki</text>
+<g class="r-tonika"><circle cx="14" cy="282.7" r="6" class="g-fill-r"/></g>
+<text x="24" y="287" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja"><circle cx="87.7" cy="282.7" r="6" class="g-fill-r"/></g>
+<text x="97.7" y="287" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta"><circle cx="164.6" cy="282.7" r="6" class="g-fill-r"/></g>
+<text x="174.6" y="287" font-size="13" class="g-t">kwinta</text>
+<g class="r-septyma"><circle cx="242.1" cy="282.7" r="6" class="g-fill-r"/></g>
+<text x="252.1" y="287" font-size="13" class="g-t">septyma</text>
+<g class="r-charakterystyczny"><circle cx="14" cy="304.7" r="5.5" class="g-line-r" stroke-width="2"/></g>
+<text x="24" y="309" font-size="13" class="g-t">obwódka: dźwięk spoza G-dur</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 341">
+<text x="103" y="22" font-size="19" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="103" y="41" font-size="13" class="g-t-m" text-anchor="middle">IV w G-dur</text>
+<line x1="48" y1="86" x2="158" y2="86" class="g-fret" stroke-width="1.6"/>
+<line x1="48" y1="122" x2="158" y2="122" class="g-fret" stroke-width="1.6"/>
+<line x1="48" y1="158" x2="158" y2="158" class="g-fret" stroke-width="1.6"/>
+<line x1="48" y1="194" x2="158" y2="194" class="g-fret" stroke-width="1.6"/>
+<line x1="158" y1="86" x2="158" y2="194" class="g-string" stroke-width="1"/>
+<line x1="136" y1="86" x2="136" y2="194" class="g-string" stroke-width="1.2"/>
+<line x1="114" y1="86" x2="114" y2="194" class="g-string" stroke-width="1.5"/>
+<line x1="92" y1="86" x2="92" y2="194" class="g-string" stroke-width="1.8"/>
+<line x1="70" y1="86" x2="70" y2="194" class="g-string" stroke-width="2"/>
+<line x1="48" y1="86" x2="48" y2="194" class="g-string" stroke-width="2.2"/>
+<text x="38" y="108.5" font-size="13" class="g-t-m g-t-b" text-anchor="end">3</text>
+<text x="48" y="77" font-size="15" class="g-t-m g-t-b" text-anchor="middle">×</text>
+<rect x="59" y="95" width="110" height="18" rx="9" class="g-fill-line"/>
+<g class="r-tonika"><circle cx="70" cy="104" r="11" class="g-dot"/><text x="70" y="108.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-kwinta"><circle cx="92" cy="176" r="11" class="g-dot"/><text x="92" y="180.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-tonika"><circle cx="114" cy="176" r="11" class="g-dot"/><text x="114" y="180.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-tercja"><circle cx="136" cy="176" r="11" class="g-dot"/><text x="136" y="180.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-kwinta"><circle cx="158" cy="104" r="11" class="g-dot"/><text x="158" y="108.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<text x="48" y="216" font-size="14" class="g-t-m" text-anchor="middle">×</text>
+<text x="70" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="92" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="114" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="136" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="158" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="269" y="22" font-size="19" class="g-t g-t-b" text-anchor="middle">Cm</text>
+<text x="269" y="41" font-size="13" class="g-t-m" text-anchor="middle">iv z g-moll</text>
+<line x1="214" y1="86" x2="324" y2="86" class="g-fret" stroke-width="1.6"/>
+<line x1="214" y1="122" x2="324" y2="122" class="g-fret" stroke-width="1.6"/>
+<line x1="214" y1="158" x2="324" y2="158" class="g-fret" stroke-width="1.6"/>
+<line x1="214" y1="194" x2="324" y2="194" class="g-fret" stroke-width="1.6"/>
+<line x1="324" y1="86" x2="324" y2="194" class="g-string" stroke-width="1"/>
+<line x1="302" y1="86" x2="302" y2="194" class="g-string" stroke-width="1.2"/>
+<line x1="280" y1="86" x2="280" y2="194" class="g-string" stroke-width="1.5"/>
+<line x1="258" y1="86" x2="258" y2="194" class="g-string" stroke-width="1.8"/>
+<line x1="236" y1="86" x2="236" y2="194" class="g-string" stroke-width="2"/>
+<line x1="214" y1="86" x2="214" y2="194" class="g-string" stroke-width="2.2"/>
+<text x="204" y="108.5" font-size="13" class="g-t-m g-t-b" text-anchor="end">3</text>
+<text x="214" y="77" font-size="15" class="g-t-m g-t-b" text-anchor="middle">×</text>
+<rect x="225" y="95" width="110" height="18" rx="9" class="g-fill-line"/>
+<g class="r-tonika"><circle cx="236" cy="104" r="11" class="g-dot"/><text x="236" y="108.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-kwinta"><circle cx="258" cy="176" r="11" class="g-dot"/><text x="258" y="180.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-tonika"><circle cx="280" cy="176" r="11" class="g-dot"/><text x="280" y="180.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-tercja"><circle cx="302" cy="140" r="11" class="g-dot"/><text x="302" y="144.3" font-size="12" class="g-dot-t" text-anchor="middle">E♭</text></g>
+<g class="r-charakterystyczny"><circle cx="302" cy="140" r="15" class="g-dot-ring" stroke-width="2.6"/></g>
+<g class="r-kwinta"><circle cx="324" cy="104" r="11" class="g-dot"/><text x="324" y="108.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<text x="214" y="216" font-size="14" class="g-t-m" text-anchor="middle">×</text>
+<text x="236" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="258" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="280" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="r-charakterystyczny"><text x="302" y="216" font-size="14" class="g-t-r g-t-b" text-anchor="middle">E♭</text></g>
+<text x="324" y="216" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="r-charakterystyczny"><path d="M136 226 C 136 260 302 260 302 232" class="g-line-r" stroke-width="2.2"/><polygon points="302,228 305.7,236.2 298.3,236.2" class="g-fill-ri"/></g>
+<g class="r-charakterystyczny"><text x="180" y="274" font-size="14" class="g-t-r g-t-b" text-anchor="middle">struna B: pół tonu w dół</text></g>
+<g class="r-tonika"><circle cx="78" cy="303.5" r="6" class="g-dot"/></g>
+<text x="90" y="308" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja"><circle cx="153.6" cy="303.5" r="6" class="g-dot"/></g>
+<text x="165.6" y="308" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta"><circle cx="232.5" cy="303.5" r="6" class="g-dot"/></g>
+<text x="244.5" y="308" font-size="13" class="g-t">kwinta</text>
+<g class="r-charakterystyczny"><circle cx="114.9" cy="326.5" r="5.5" class="g-dot-ring"/></g>
+<text x="126.9" y="331" font-size="13" class="g-t">dźwięk spoza G-dur</text>
+</svg>

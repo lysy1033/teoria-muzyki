@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 406">
+<text x="4" y="16" font-size="13" class="g-t-m">część</text>
+<text x="108" y="16" font-size="13" class="g-t-m">napięcie</text>
+<line x1="160" y1="12" x2="173.8" y2="12" class="g-line-s" stroke-width="1.4"/><polygon points="178,12 172.5,14.4 172.5,9.6" class="g-fill-muted"/>
+<text x="188" y="16" font-size="13" class="g-t-m">patenty (numery z lekcji)</text>
+<g class="k-1"><rect x="4" y="28" width="96" height="62" rx="6" class="g-box-r"/></g>
+<g class="k-1"><text x="52" y="56" font-size="14" class="g-t-on g-t-b" text-anchor="middle">Zwrotka</text></g>
+<g class="k-1"><text x="52" y="74" font-size="13" class="g-t-on" text-anchor="middle">8 taktów</text></g>
+<circle cx="198" cy="43" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="48" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="214" y="48" font-size="14" class="g-t">odroczenie toniki</text>
+<circle cx="198" cy="69" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="74" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="214" y="74" font-size="14" class="g-t">krucha tonika</text>
+<g class="k-7"><rect x="4" y="94" width="96" height="114" rx="6" class="g-box-r"/></g>
+<g class="k-7"><text x="52" y="148" font-size="14" class="g-t-on g-t-b" text-anchor="middle">Przedrefren</text></g>
+<g class="k-7"><text x="52" y="166" font-size="13" class="g-t-on" text-anchor="middle">4 takty</text></g>
+<circle cx="198" cy="109" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="114" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="214" y="114" font-size="14" class="g-t">przedrefren na V</text>
+<circle cx="198" cy="135" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="140" font-size="13" class="g-t g-t-b" text-anchor="middle">5</text>
+<text x="214" y="140" font-size="14" class="g-t">długa dominanta</text>
+<circle cx="198" cy="161" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="166" font-size="13" class="g-t g-t-b" text-anchor="middle">6</text>
+<text x="214" y="166" font-size="14" class="g-t">podwójna dominanta</text>
+<circle cx="198" cy="187" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="192" font-size="13" class="g-t g-t-b" text-anchor="middle">7</text>
+<text x="214" y="192" font-size="14" class="g-t">zatrzymanie na Vsus4</text>
+<g class="k-6"><rect x="4" y="212" width="96" height="62" rx="6" class="g-box-r"/></g>
+<g class="k-6"><text x="52" y="240" font-size="14" class="g-t-on g-t-b" text-anchor="middle">Refren</text></g>
+<g class="k-6"><text x="52" y="258" font-size="13" class="g-t-on" text-anchor="middle">8 taktów</text></g>
+<g class="k-6"><text x="188" y="232" font-size="14" class="g-t-r g-t-b">tonika = nagroda</text></g>
+<circle cx="198" cy="253" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="258" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="214" y="258" font-size="14" class="g-t">refren od vi lub IV</text>
+<g class="k-8"><rect x="4" y="278" width="96" height="88" rx="6" class="g-box-r"/></g>
+<g class="k-8"><text x="52" y="310" font-size="14" class="g-t-on g-t-b" text-anchor="middle">Koniec</text></g>
+<g class="k-8"><text x="52" y="326" font-size="14" class="g-t-on g-t-b" text-anchor="middle">refrenu</text></g>
+<g class="k-8"><text x="52" y="343" font-size="13" class="g-t-on" text-anchor="middle">2 takty</text></g>
+<g class="k-8"><text x="188" y="298" font-size="14" class="g-t-r g-t-b">zwrot zamiast kropki</text></g>
+<circle cx="198" cy="319" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="324" font-size="13" class="g-t g-t-b" text-anchor="middle">8</text>
+<text x="214" y="324" font-size="14" class="g-t">fałszywe zakończenie</text>
+<circle cx="198" cy="345" r="10" class="g-line-s" stroke-width="1.6"/>
+<text x="198" y="350" font-size="13" class="g-t g-t-b" text-anchor="middle">9</text>
+<text x="214" y="350" font-size="14" class="g-t">turnaround</text>
+<line x1="108" y1="26" x2="108" y2="368" class="g-line" stroke-width="1"/>
+<path d="M 134 28 C 148 45.8, 122 65.6, 136 92 C 144 133.3, 162 174.6, 176 208 L 118 228 C 118 249.6, 124 272, 128 278 Q 148 317.4, 126 366" class="g-line-ink" stroke-width="2.6" fill="none"/>
+<polygon points="176,199 178.4,204.8 184.6,205.2 179.8,209.2 181.3,215.3 176,212 170.7,215.3 172.2,209.2 167.4,205.2 173.6,204.8" class="g-fill-ink"/>
+<polygon points="10,383 12.4,388.5 18,389 13.6,392.6 15,398 10,395 5,398 6.4,392.6 2,389 7.6,388.5" class="g-fill-ink"/>
+<text x="24" y="396" font-size="14" class="g-t">szczyt napięcia tuż przed refrenem</text>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 670">
+<text x="66.7" y="26" font-size="16" class="g-t g-t-b" text-anchor="middle">Cmaj7</text>
+<rect x="23.7" y="98" width="86" height="168" rx="8" class="g-none g-line-s g-dash" stroke-width="1.4"/>
+<text x="66.7" y="286" font-size="14" class="g-t-m g-t-b" text-anchor="middle">C</text>
+<g class="r-tonika"><rect x="28.7" y="226" width="76" height="36" rx="6" class="g-box-r"/><text x="66.7" y="242" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C</text><text x="66.7" y="256" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<text x="66.7" y="217.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-tercja"><rect x="28.7" y="164" width="76" height="36" rx="6" class="g-box-r"/><text x="66.7" y="180" font-size="15" class="g-t-on g-t-b" text-anchor="middle">E</text><text x="66.7" y="194" font-size="12" class="g-t-on" text-anchor="middle">3</text></g>
+<text x="66.7" y="155.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-kwinta"><rect x="28.7" y="102" width="76" height="36" rx="6" class="g-box-r"/><text x="66.7" y="118" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text><text x="66.7" y="132" font-size="12" class="g-t-on" text-anchor="middle">5</text></g>
+<text x="66.7" y="93.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-septyma"><rect x="28.7" y="40" width="76" height="36" rx="6" class="g-box-r"/><text x="66.7" y="56" font-size="15" class="g-t-on g-t-b" text-anchor="middle">B</text><text x="66.7" y="70" font-size="12" class="g-t-on" text-anchor="middle">7</text></g>
+<text x="200" y="26" font-size="16" class="g-t g-t-b" text-anchor="middle">C7</text>
+<rect x="157" y="98" width="86" height="168" rx="8" class="g-none g-line-s g-dash" stroke-width="1.4"/>
+<text x="200" y="286" font-size="14" class="g-t-m g-t-b" text-anchor="middle">C</text>
+<g class="r-tonika"><rect x="162" y="226" width="76" height="36" rx="6" class="g-box-r"/><text x="200" y="242" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C</text><text x="200" y="256" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<text x="200" y="217.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-tercja"><rect x="162" y="164" width="76" height="36" rx="6" class="g-box-r"/><text x="200" y="180" font-size="15" class="g-t-on g-t-b" text-anchor="middle">E</text><text x="200" y="194" font-size="12" class="g-t-on" text-anchor="middle">3</text></g>
+<text x="200" y="155.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-kwinta"><rect x="162" y="102" width="76" height="36" rx="6" class="g-box-r"/><text x="200" y="118" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text><text x="200" y="132" font-size="12" class="g-t-on" text-anchor="middle">5</text></g>
+<text x="200" y="93.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-septyma"><rect x="162" y="40" width="76" height="36" rx="6" class="g-box-r"/><text x="200" y="56" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Bb</text><text x="200" y="70" font-size="12" class="g-t-on" text-anchor="middle">b7</text></g>
+<text x="333.3" y="26" font-size="16" class="g-t g-t-b" text-anchor="middle">Cm7</text>
+<rect x="290.3" y="98" width="86" height="168" rx="8" class="g-none g-line-s g-dash" stroke-width="1.4"/>
+<text x="333.3" y="286" font-size="14" class="g-t-m g-t-b" text-anchor="middle">Cm</text>
+<g class="r-tonika"><rect x="295.3" y="226" width="76" height="36" rx="6" class="g-box-r"/><text x="333.3" y="242" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C</text><text x="333.3" y="256" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<text x="333.3" y="217.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-tercja"><rect x="295.3" y="164" width="76" height="36" rx="6" class="g-box-r"/><text x="333.3" y="180" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Eb</text><text x="333.3" y="194" font-size="12" class="g-t-on" text-anchor="middle">b3</text></g>
+<text x="333.3" y="155.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-kwinta"><rect x="295.3" y="102" width="76" height="36" rx="6" class="g-box-r"/><text x="333.3" y="118" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text><text x="333.3" y="132" font-size="12" class="g-t-on" text-anchor="middle">5</text></g>
+<text x="333.3" y="93.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-septyma"><rect x="295.3" y="40" width="76" height="36" rx="6" class="g-box-r"/><text x="333.3" y="56" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Bb</text><text x="333.3" y="70" font-size="12" class="g-t-on" text-anchor="middle">b7</text></g>
+<text x="66.7" y="342" font-size="16" class="g-t g-t-b" text-anchor="middle">Cm(maj7)</text>
+<rect x="23.7" y="414" width="86" height="168" rx="8" class="g-none g-line-s g-dash" stroke-width="1.4"/>
+<text x="66.7" y="602" font-size="14" class="g-t-m g-t-b" text-anchor="middle">Cm</text>
+<g class="r-tonika"><rect x="28.7" y="542" width="76" height="36" rx="6" class="g-box-r"/><text x="66.7" y="558" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C</text><text x="66.7" y="572" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<text x="66.7" y="533.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-tercja"><rect x="28.7" y="480" width="76" height="36" rx="6" class="g-box-r"/><text x="66.7" y="496" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Eb</text><text x="66.7" y="510" font-size="12" class="g-t-on" text-anchor="middle">b3</text></g>
+<text x="66.7" y="471.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-kwinta"><rect x="28.7" y="418" width="76" height="36" rx="6" class="g-box-r"/><text x="66.7" y="434" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text><text x="66.7" y="448" font-size="12" class="g-t-on" text-anchor="middle">5</text></g>
+<text x="66.7" y="409.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-septyma"><rect x="28.7" y="356" width="76" height="36" rx="6" class="g-box-r"/><text x="66.7" y="372" font-size="15" class="g-t-on g-t-b" text-anchor="middle">B</text><text x="66.7" y="386" font-size="12" class="g-t-on" text-anchor="middle">7</text></g>
+<text x="200" y="342" font-size="16" class="g-t g-t-b" text-anchor="middle">Cm7b5</text>
+<rect x="157" y="414" width="86" height="168" rx="8" class="g-none g-line-s g-dash" stroke-width="1.4"/>
+<text x="200" y="602" font-size="14" class="g-t-m g-t-b" text-anchor="middle">Cdim</text>
+<g class="r-tonika"><rect x="162" y="542" width="76" height="36" rx="6" class="g-box-r"/><text x="200" y="558" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C</text><text x="200" y="572" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<text x="200" y="533.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-tercja"><rect x="162" y="480" width="76" height="36" rx="6" class="g-box-r"/><text x="200" y="496" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Eb</text><text x="200" y="510" font-size="12" class="g-t-on" text-anchor="middle">b3</text></g>
+<text x="200" y="471.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-kwinta"><rect x="162" y="418" width="76" height="36" rx="6" class="g-box-r"/><text x="200" y="434" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Gb</text><text x="200" y="448" font-size="12" class="g-t-on" text-anchor="middle">b5</text></g>
+<text x="200" y="409.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-septyma"><rect x="162" y="356" width="76" height="36" rx="6" class="g-box-r"/><text x="200" y="372" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Bb</text><text x="200" y="386" font-size="12" class="g-t-on" text-anchor="middle">b7</text></g>
+<text x="333.3" y="342" font-size="16" class="g-t g-t-b" text-anchor="middle">Cdim7</text>
+<rect x="290.3" y="414" width="86" height="168" rx="8" class="g-none g-line-s g-dash" stroke-width="1.4"/>
+<text x="333.3" y="602" font-size="14" class="g-t-m g-t-b" text-anchor="middle">Cdim</text>
+<g class="r-tonika"><rect x="295.3" y="542" width="76" height="36" rx="6" class="g-box-r"/><text x="333.3" y="558" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C</text><text x="333.3" y="572" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<text x="333.3" y="533.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-tercja"><rect x="295.3" y="480" width="76" height="36" rx="6" class="g-box-r"/><text x="333.3" y="496" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Eb</text><text x="333.3" y="510" font-size="12" class="g-t-on" text-anchor="middle">b3</text></g>
+<text x="333.3" y="471.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-kwinta"><rect x="295.3" y="418" width="76" height="36" rx="6" class="g-box-r"/><text x="333.3" y="434" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Gb</text><text x="333.3" y="448" font-size="12" class="g-t-on" text-anchor="middle">b5</text></g>
+<text x="333.3" y="409.5" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-septyma"><rect x="295.3" y="356" width="76" height="36" rx="6" class="g-box-r"/><text x="333.3" y="372" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Bbb</text><text x="333.3" y="386" font-size="12" class="g-t-on" text-anchor="middle">bb7 = A</text></g>
+<g class="r-tonika"><rect x="45" y="625.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="64" y="636" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja"><rect x="121.6" y="625.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="140.6" y="636" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta"><rect x="201.5" y="625.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="220.5" y="636" font-size="13" class="g-t">kwinta</text>
+<g class="r-septyma"><rect x="282.1" y="625.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="301.1" y="636" font-size="13" class="g-t">septyma</text>
+<text x="200" y="660" font-size="13" class="g-t-m" text-anchor="middle">ramka: trójdźwięk na dole (nazwa pod spodem)</text>
+</svg>

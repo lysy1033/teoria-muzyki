@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 911">
+<rect x="8" y="8" width="344" height="53" rx="8" class="g-box"/>
+<circle cx="26" cy="26" r="11" class="g-fill-ink"/>
+<text x="26" y="30.6" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">1</text>
+<text x="46" y="31" font-size="15" class="g-t g-t-b">Zbierz dźwięki</text>
+<text x="46" y="50" font-size="13" class="g-t">Z jakich dźwięków są wszystkie akordy?</text>
+<line x1="26" y1="61" x2="26" y2="69" class="g-line-s" stroke-width="1.6"/>
+<polygon points="26,74 23.1,67.6 28.9,67.6" class="g-fill-muted"/>
+<rect x="8" y="75" width="344" height="70" rx="8" class="g-box"/>
+<circle cx="26" cy="93" r="11" class="g-fill-ink"/>
+<text x="26" y="97.6" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">2</text>
+<text x="46" y="98" font-size="15" class="g-t g-t-b">Odcisk palca</text>
+<text x="46" y="117" font-size="13" class="g-t">Para durowych akordów o cały ton? Akord</text>
+<text x="46" y="134" font-size="13" class="g-t">zmniejszony? Jedyny akord 7?</text>
+<line x1="26" y1="145" x2="26" y2="153" class="g-line-s" stroke-width="1.6"/>
+<polygon points="26,158 23.1,151.6 28.9,151.6" class="g-fill-muted"/>
+<rect x="8" y="159" width="344" height="70" rx="8" class="g-box"/>
+<circle cx="26" cy="177" r="11" class="g-fill-ink"/>
+<text x="26" y="181.6" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">3</text>
+<text x="46" y="182" font-size="15" class="g-t g-t-b">Dopasuj tonację</text>
+<text x="46" y="201" font-size="13" class="g-t">Gdzie mieści się najwięcej akordów? Resztę</text>
+<text x="46" y="218" font-size="13" class="g-t">odłóż.</text>
+<line x1="26" y1="229" x2="26" y2="237" class="g-line-s" stroke-width="1.6"/>
+<polygon points="26,242 23.1,235.6 28.9,235.6" class="g-fill-muted"/>
+<g class="k-6"><rect x="8" y="243" width="344" height="70" rx="8" class="g-box-soft" stroke-width="1.8"/></g>
+<g class="k-6"><circle cx="26" cy="261" r="11" class="g-fill-r"/><text x="26" y="265.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">4</text><text x="46" y="266" font-size="15" class="g-t-r g-t-b">Centrum</text></g>
+<text x="46" y="285" font-size="13" class="g-t">Gdzie muzyka odpoczywa? Dur czy moll</text>
+<text x="46" y="302" font-size="13" class="g-t">równoległy?</text>
+<line x1="26" y1="313" x2="26" y2="321" class="g-line-s" stroke-width="1.6"/>
+<polygon points="26,326 23.1,319.6 28.9,319.6" class="g-fill-muted"/>
+<g class="k-3"><rect x="8" y="327" width="344" height="53" rx="8" class="g-box-soft" stroke-width="1.8"/></g>
+<g class="k-3"><circle cx="26" cy="345" r="11" class="g-fill-r"/><text x="26" y="349.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">5</text><text x="46" y="350" font-size="15" class="g-t-r g-t-b">Podejrzani</text></g>
+<text x="46" y="369" font-size="13" class="g-t">Kim jest każdy odłożony akord?</text>
+<rect x="44" y="390" width="308" height="52" rx="7" class="g-box"/>
+<text x="54" y="410" font-size="13" class="g-t">Durowe V lub V7 w molu?</text>
+<g class="k-3"><text x="54" y="427" font-size="13.5" class="g-t-r g-t-b">→ dominanta w molu (7.1)</text></g>
+<rect x="44" y="450" width="308" height="52" rx="7" class="g-box"/>
+<text x="54" y="470" font-size="13" class="g-t">Durowy lub 7, idzie do akordu kwartę wyżej?</text>
+<g class="k-3"><text x="54" y="487" font-size="13.5" class="g-t-r g-t-b">→ dominanta wtrącona (7.2)</text></g>
+<rect x="44" y="510" width="308" height="69" rx="7" class="g-box"/>
+<text x="54" y="530" font-size="13" class="g-t">Obniżony 3., 6. lub 7. stopień z tonacji</text>
+<text x="54" y="547" font-size="13" class="g-t">jednoimiennej?</text>
+<g class="k-3"><text x="54" y="564" font-size="13.5" class="g-t-r g-t-b">→ akord zapożyczony (7.5)</text></g>
+<rect x="44" y="587" width="308" height="86" rx="7" class="g-box"/>
+<text x="54" y="607" font-size="13" class="g-t">Nowy dźwięk zostaje na stałe, nowa</text>
+<text x="54" y="624" font-size="13" class="g-t">kadencja?</text>
+<g class="k-3"><text x="54" y="641" font-size="13.5" class="g-t-r g-t-b">→ modulacja (7.3): podziel utwór, wróć</text></g>
+<g class="k-3"><text x="54" y="658" font-size="13.5" class="g-t-r g-t-b">do kroku 1</text></g>
+<rect x="44" y="681" width="308" height="69" rx="7" class="g-box"/>
+<text x="54" y="701" font-size="13" class="g-t">Obcy dźwięk idzie półtonami w jednym</text>
+<text x="54" y="718" font-size="13" class="g-t">akordzie?</text>
+<g class="k-3"><text x="54" y="735" font-size="13.5" class="g-t-r g-t-b">→ line cliché (7.4)</text></g>
+<rect x="44" y="758" width="308" height="52" rx="7" class="g-box-2"/>
+<text x="54" y="778" font-size="13" class="g-t-m">Nic nie pasuje?</text>
+<text x="54" y="795" font-size="13.5" class="g-t g-t-b">→ zapisz „?” i wróć później</text>
+<g class="k-3"><line x1="26" y1="380" x2="26" y2="776" class="g-line-r" stroke-width="1.8"/></g>
+<g class="k-3"><line x1="26" y1="408" x2="40" y2="408" class="g-line-r" stroke-width="1.8"/><polygon points="43,408 37.5,410.4 37.5,405.6" class="g-fill-ri"/></g>
+<g class="k-3"><line x1="26" y1="468" x2="40" y2="468" class="g-line-r" stroke-width="1.8"/><polygon points="43,468 37.5,470.4 37.5,465.6" class="g-fill-ri"/></g>
+<g class="k-3"><line x1="26" y1="528" x2="40" y2="528" class="g-line-r" stroke-width="1.8"/><polygon points="43,528 37.5,530.4 37.5,525.6" class="g-fill-ri"/></g>
+<g class="k-3"><line x1="26" y1="605" x2="40" y2="605" class="g-line-r" stroke-width="1.8"/><polygon points="43,605 37.5,607.4 37.5,602.6" class="g-fill-ri"/></g>
+<g class="k-3"><line x1="26" y1="699" x2="40" y2="699" class="g-line-r" stroke-width="1.8"/><polygon points="43,699 37.5,701.4 37.5,696.6" class="g-fill-ri"/></g>
+<g class="k-3"><line x1="26" y1="776" x2="40" y2="776" class="g-line-r" stroke-width="1.8"/><polygon points="43,776 37.5,778.4 37.5,773.6" class="g-fill-ri"/></g>
+<line x1="26" y1="776" x2="26" y2="810" class="g-line-s" stroke-width="1.6"/>
+<line x1="26" y1="810" x2="26" y2="818" class="g-line-s" stroke-width="1.6"/>
+<polygon points="26,823 23.1,816.6 28.9,816.6" class="g-fill-muted"/>
+<rect x="8" y="824" width="344" height="53" rx="8" class="g-box"/>
+<circle cx="26" cy="842" r="11" class="g-fill-ink"/>
+<text x="26" y="846.6" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">6</text>
+<text x="46" y="847" font-size="15" class="g-t g-t-b">Ucho</text>
+<text x="46" y="866" font-size="13" class="g-t">Zanuć tonikę na końcu fragmentu. Pasuje?</text>
+<g class="k-6"><rect x="35.7" y="890.5" width="12" height="12" rx="3" class="g-box-soft"/></g>
+<text x="53.7" y="901" font-size="13" class="g-t">krok, który ustala dom</text>
+<g class="k-3"><rect x="216.6" y="890.5" width="12" height="12" rx="3" class="g-box-soft"/></g>
+<text x="234.6" y="901" font-size="13" class="g-t">przesłuchanie</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 414">
+<rect x="5" y="4" width="46" height="44" rx="6" class="g-box"/>
+<text x="28" y="24" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="28" y="41" font-size="12.5" class="g-t-m" text-anchor="middle">I</text>
+<rect x="54" y="4" width="46" height="44" rx="6" class="g-box"/>
+<text x="77" y="24" font-size="14" class="g-t g-t-b" text-anchor="middle">Dm</text>
+<text x="77" y="41" font-size="12.5" class="g-t-m" text-anchor="middle">ii</text>
+<rect x="103" y="4" width="46" height="44" rx="6" class="g-box"/>
+<text x="126" y="24" font-size="14" class="g-t g-t-b" text-anchor="middle">Em</text>
+<text x="126" y="41" font-size="12.5" class="g-t-m" text-anchor="middle">iii</text>
+<rect x="152" y="4" width="46" height="44" rx="6" class="g-box"/>
+<text x="175" y="24" font-size="14" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="175" y="41" font-size="12.5" class="g-t-m" text-anchor="middle">IV</text>
+<rect x="201" y="4" width="46" height="44" rx="6" class="g-box"/>
+<text x="224" y="24" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="224" y="41" font-size="12.5" class="g-t-m" text-anchor="middle">V</text>
+<rect x="250" y="4" width="46" height="44" rx="6" class="g-box"/>
+<text x="273" y="24" font-size="14" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="273" y="41" font-size="12.5" class="g-t-m" text-anchor="middle">vi</text>
+<rect x="299" y="4" width="46" height="44" rx="6" class="g-box g-dash"/>
+<text x="322" y="24" font-size="13" class="g-t-m g-t-b" text-anchor="middle">Bdim</text>
+<text x="322" y="41" font-size="12.5" class="g-t-m" text-anchor="middle">vii°</text>
+<text x="4" y="68" font-size="12.5" class="g-t-m">C ma już swoją dominantę (G7)</text>
+<text x="356" y="68" font-size="12.5" class="g-t-m" text-anchor="end">Bdim: brak kwinty czystej</text>
+<rect x="2" y="82" width="356" height="56" rx="7" class="g-box"/>
+<text x="14" y="106" font-size="16" class="g-t g-t-b">A7</text>
+<text x="14" y="125" font-size="12.5" class="g-t-m">V7/ii</text>
+<line x1="58" y1="101" x2="79.2" y2="101" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="84,101 76.7,104.3 76.7,97.7" class="g-fill-ink"/>
+<g class="r-tonika"><text x="90" y="106" font-size="16" class="g-t-r g-t-b">Dm</text></g>
+<text x="138" y="105" font-size="14"><tspan class="g-t">A </tspan><tspan class="k-3"><tspan class="g-t-r g-t-b">C#</tspan></tspan><tspan class="g-t"> E G</tspan></text>
+<text x="348" y="105" font-size="12.5" class="g-t-m" text-anchor="end">tryton C#-G</text>
+<text x="138" y="125" font-size="13"><tspan class="k-3"><tspan class="g-t-r g-t-b">C#</tspan></tspan><tspan class="g-t"> → D, półton w górę</tspan></text>
+<rect x="2" y="144" width="356" height="56" rx="7" class="g-box"/>
+<text x="14" y="168" font-size="16" class="g-t g-t-b">B7</text>
+<text x="14" y="187" font-size="12.5" class="g-t-m">V7/iii</text>
+<line x1="58" y1="163" x2="79.2" y2="163" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="84,163 76.7,166.3 76.7,159.7" class="g-fill-ink"/>
+<g class="r-tonika"><text x="90" y="168" font-size="16" class="g-t-r g-t-b">Em</text></g>
+<text x="138" y="167" font-size="14"><tspan class="g-t">B </tspan><tspan class="k-3"><tspan class="g-t-r g-t-b">D#</tspan></tspan><tspan class="g-t"> </tspan><tspan class="k-3"><tspan class="g-t-r g-t-b">F#</tspan></tspan><tspan class="g-t"> A</tspan></text>
+<text x="348" y="167" font-size="12.5" class="g-t-m" text-anchor="end">tryton D#-A</text>
+<text x="138" y="187" font-size="13"><tspan class="k-3"><tspan class="g-t-r g-t-b">D#</tspan></tspan><tspan class="g-t"> → E, </tspan><tspan class="k-3"><tspan class="g-t-r g-t-b">F#</tspan></tspan><tspan class="g-t"> → G, półtonem w górę</tspan></text>
+<rect x="2" y="206" width="356" height="56" rx="7" class="g-box"/>
+<text x="14" y="230" font-size="16" class="g-t g-t-b">C7</text>
+<text x="14" y="249" font-size="12.5" class="g-t-m">V7/IV</text>
+<line x1="58" y1="225" x2="79.2" y2="225" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="84,225 76.7,228.3 76.7,221.7" class="g-fill-ink"/>
+<g class="r-tonika"><text x="90" y="230" font-size="16" class="g-t-r g-t-b">F</text></g>
+<text x="138" y="229" font-size="14"><tspan class="g-t">C E G </tspan><tspan class="k-3"><tspan class="g-t-r g-t-b">B♭</tspan></tspan></text>
+<text x="348" y="229" font-size="12.5" class="g-t-m" text-anchor="end">tryton E-B♭</text>
+<text x="138" y="249" font-size="13"><tspan class="k-3"><tspan class="g-t-r g-t-b">B♭</tspan></tspan><tspan class="g-t"> → A, półton w dół</tspan></text>
+<rect x="2" y="268" width="356" height="56" rx="7" class="g-box"/>
+<text x="14" y="292" font-size="16" class="g-t g-t-b">D7</text>
+<text x="14" y="311" font-size="12.5" class="g-t-m">V7/V</text>
+<line x1="58" y1="287" x2="79.2" y2="287" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="84,287 76.7,290.3 76.7,283.7" class="g-fill-ink"/>
+<g class="r-tonika"><text x="90" y="292" font-size="16" class="g-t-r g-t-b">G</text></g>
+<text x="138" y="291" font-size="14"><tspan class="g-t">D </tspan><tspan class="k-3"><tspan class="g-t-r g-t-b">F#</tspan></tspan><tspan class="g-t"> A C</tspan></text>
+<text x="348" y="291" font-size="12.5" class="g-t-m" text-anchor="end">tryton F#-C</text>
+<text x="138" y="311" font-size="13"><tspan class="k-3"><tspan class="g-t-r g-t-b">F#</tspan></tspan><tspan class="g-t"> → G, półton w górę</tspan></text>
+<rect x="2" y="330" width="356" height="56" rx="7" class="g-box"/>
+<text x="14" y="354" font-size="16" class="g-t g-t-b">E7</text>
+<text x="14" y="373" font-size="12.5" class="g-t-m">V7/vi</text>
+<line x1="58" y1="349" x2="79.2" y2="349" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="84,349 76.7,352.3 76.7,345.7" class="g-fill-ink"/>
+<g class="r-tonika"><text x="90" y="354" font-size="16" class="g-t-r g-t-b">Am</text></g>
+<text x="138" y="353" font-size="14"><tspan class="g-t">E </tspan><tspan class="k-3"><tspan class="g-t-r g-t-b">G#</tspan></tspan><tspan class="g-t"> B D</tspan></text>
+<text x="348" y="353" font-size="12.5" class="g-t-m" text-anchor="end">tryton G#-D</text>
+<text x="138" y="373" font-size="13"><tspan class="k-3"><tspan class="g-t-r g-t-b">G#</tspan></tspan><tspan class="g-t"> → A, półton w górę</tspan></text>
+<g class="k-3">
+<circle cx="11" cy="401.5" r="7" class="g-fill-r"/>
+</g>
+<text x="23" y="406" font-size="13" class="g-t">dźwięk spoza C-dur</text>
+<g class="r-tonika"><text x="170" y="406" font-size="14" class="g-t-r g-t-b">Dm</text></g>
+<text x="198.4" y="406" font-size="13" class="g-t">= chwilowy dom</text>
+</svg>

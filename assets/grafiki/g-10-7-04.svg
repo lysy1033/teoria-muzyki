@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 718">
+<rect x="14" y="8" width="412" height="72" rx="8" class="g-box" stroke-width="1.2"/>
+<circle cx="32" cy="26" r="11" class="g-fill-ink"/>
+<text x="32" y="30.5" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">1</text>
+<text x="50" y="31" font-size="14.5" class="g-t g-t-b">Detektyw</text>
+<text x="28" y="54" font-size="13" class="g-t" xml:space="preserve">A <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> <tspan class="k-2 g-t-r g-t-b">C</tspan> D E F G = rodzina F-dur</text>
+<text x="28" y="73" font-size="13" class="g-t" xml:space="preserve">dom A → A frygijski; wizytówka <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> (♭II)</text>
+<g>
+<line x1="220" y1="82" x2="220" y2="92.4" class="g-line-s" stroke-width="1.8"/>
+<polygon points="220,98 217.1,91.6 222.9,91.6" class="g-fill-muted"/>
+</g>
+<rect x="14" y="100" width="412" height="91" rx="8" class="g-box" stroke-width="1.2"/>
+<circle cx="32" cy="118" r="11" class="g-fill-ink"/>
+<text x="32" y="122.5" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">2</text>
+<text x="50" y="123" font-size="14.5" class="g-t g-t-b">Egzotyka</text>
+<text x="28" y="146" font-size="13" class="g-t" xml:space="preserve">Am → A (A7)</text>
+<text x="28" y="165" font-size="13" class="g-t" xml:space="preserve">skala A <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> <tspan class="r-tercja g-t-r g-t-b">C♯</tspan> D E F G = A frygijska dominanta</text>
+<text x="28" y="184" font-size="13" class="g-t" xml:space="preserve">sekunda zwiększona <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan>-<tspan class="r-tercja g-t-r g-t-b">C♯</tspan></text>
+<g>
+<line x1="220" y1="193" x2="220" y2="203.4" class="g-line-s" stroke-width="1.8"/>
+<polygon points="220,209 217.1,202.6 222.9,202.6" class="g-fill-muted"/>
+</g>
+<rect x="14" y="211" width="412" height="53" rx="8" class="g-box" stroke-width="1.2"/>
+<circle cx="32" cy="229" r="11" class="g-fill-ink"/>
+<text x="32" y="233.5" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">3</text>
+<text x="50" y="234" font-size="14.5" class="g-t g-t-b">Problem: akord C</text>
+<text x="28" y="257" font-size="13" class="g-t" xml:space="preserve"><tspan class="k-2 g-t-r g-t-b">C</tspan> nie należy do A frygijskiej dominanty.</text>
+<g>
+<line x1="120" y1="266" x2="120" y2="278.4" class="g-line-s" stroke-width="1.8"/>
+<polygon points="120,284 117.1,277.6 122.9,277.6" class="g-fill-muted"/>
+</g>
+<g>
+<line x1="320" y1="266" x2="320" y2="278.4" class="g-line-s" stroke-width="1.8"/>
+<polygon points="320,284 317.1,277.6 322.9,277.6" class="g-fill-muted"/>
+</g>
+<rect x="14" y="286" width="202" height="128" rx="8" class="g-box" stroke-width="1.6"/>
+<text x="26" y="308" font-size="14" class="g-t g-t-b">(a) wersja czysta</text>
+<text x="26" y="330" font-size="12.5" class="g-t g-t-b" xml:space="preserve">A - <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan>/A - A - Gm7/A - A</text>
+<text x="26" y="349" font-size="12.5" class="g-t" xml:space="preserve">wszystko z jednej skali,</text>
+<text x="26" y="368" font-size="12.5" class="g-t" xml:space="preserve">pedał A</text>
+<rect x="224" y="286" width="202" height="128" rx="8" class="g-box" stroke-width="1.6"/>
+<text x="236" y="308" font-size="14" class="g-t g-t-b">(b) wersja flamenco</text>
+<text x="236" y="330" font-size="12.5" class="g-t g-t-b" xml:space="preserve">A - <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> - A - <tspan class="k-2 g-t-r g-t-b">C</tspan> - <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> - A</text>
+<text x="236" y="349" font-size="12.5" class="g-t" xml:space="preserve"><tspan class="k-2 g-t-r g-t-b">C</tspan> z A frygijskiego</text>
+<text x="236" y="368" font-size="12.5" class="g-t" xml:space="preserve">(mieszanie trybów, 10.5)</text>
+<text x="236" y="387" font-size="12.5" class="g-t" xml:space="preserve">nad A → <tspan class="r-tercja g-t-r g-t-b">C♯</tspan>; nad <tspan class="k-2 g-t-r g-t-b">C</tspan>, F, <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> → <tspan class="k-2 g-t-r g-t-b">C</tspan></text>
+<g>
+<line x1="115" y1="416" x2="194.6" y2="436.6" class="g-line-s" stroke-width="1.8"/>
+<polygon points="200,438 193.1,439.2 194.5,433.6" class="g-fill-muted"/>
+</g>
+<g>
+<line x1="325" y1="416" x2="245.4" y2="436.6" class="g-line-s" stroke-width="1.8"/>
+<polygon points="240,438 245.5,433.6 246.9,439.2" class="g-fill-muted"/>
+</g>
+<rect x="14" y="440" width="412" height="76" rx="8" class="g-box" stroke-width="1.2"/>
+<circle cx="32" cy="458" r="11" class="g-fill-ink"/>
+<text x="32" y="462.5" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">4</text>
+<text x="50" y="463" font-size="14.5" class="g-t g-t-b">Kolory</text>
+<rect x="26" y="476" width="72" height="28" rx="14" class="g-box-2"/>
+<text x="37" y="495" font-size="13" class="g-t g-t-b" xml:space="preserve">A7(♭9)</text>
+<rect x="106" y="476" width="96.1" height="28" rx="14" class="g-box-2"/>
+<text x="117" y="495" font-size="13" class="g-t g-t-b" xml:space="preserve">C♯dim7 → A</text>
+<rect x="210.2" y="476" width="93.9" height="28" rx="14" class="g-box-2"/>
+<text x="221.2" y="495" font-size="13" class="g-t g-t-b" xml:space="preserve">Dm(maj7)</text>
+<rect x="312.1" y="476" width="74.6" height="28" rx="14" class="g-box-2"/>
+<text x="323.1" y="495" font-size="13" class="g-t g-t-b" xml:space="preserve">B♭maj7</text>
+<g>
+<line x1="220" y1="518" x2="220" y2="528.4" class="g-line-s" stroke-width="1.8"/>
+<polygon points="220,534 217.1,527.6 222.9,527.6" class="g-fill-muted"/>
+</g>
+<rect x="14" y="536" width="270" height="148" rx="8" class="g-box" stroke-width="1.2"/>
+<circle cx="32" cy="554" r="11" class="g-fill-ink"/>
+<text x="32" y="558.5" font-size="13" class="g-t-bg g-t-b" text-anchor="middle">5</text>
+<text x="50" y="559" font-size="14.5" class="g-t g-t-b">Brzmienie</text>
+<text x="28" y="582" font-size="13" class="g-t" xml:space="preserve">burdon na A</text>
+<text x="28" y="601" font-size="13" class="g-t" xml:space="preserve">głosy o próg w dół do A</text>
+<text x="28" y="620" font-size="13" class="g-t" xml:space="preserve">cele: A <tspan class="r-tercja g-t-r g-t-b">C♯</tspan> E G</text>
+<text x="28" y="639" font-size="13" class="g-t" xml:space="preserve"><tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> spada na A</text>
+<text x="28" y="658" font-size="13" class="g-t" xml:space="preserve">D i F tylko w przejściu</text>
+<text x="28" y="677" font-size="13" class="g-t" xml:space="preserve">nie kończ na Dm; 12/8</text>
+<rect x="294" y="556" width="132" height="96" rx="8" class="g-box-2" stroke-width="1.6"/>
+<polygon points="312,567.8 321,582.8 303,582.8" class="g-fill-ink"/>
+<text x="312" y="581.4" font-size="12" class="g-t-bg g-t-b" text-anchor="middle">!</text>
+<text x="328" y="581" font-size="13" class="g-t g-t-b">uwaga</text>
+<text x="306" y="604" font-size="13" class="g-t g-t-b">A7 → Dm i stop</text>
+<text x="306" y="622" font-size="13" class="g-t g-t-b">= dom ucieka</text>
+<text x="306" y="640" font-size="13" class="g-t g-t-b">na D</text>
+<line x1="284" y1="600" x2="294" y2="600" class="g-line-s" stroke-width="1.6"/>
+<g class="r-tercja"><text x="18" y="706" font-size="13.5" class="g-t-r g-t-b">C♯</text></g>
+<text x="43.3" y="706" font-size="13" class="g-t">tercja domu</text>
+<g class="k-2"><text x="140.6" y="706" font-size="13.5" class="g-t-r g-t-b">C</text></g>
+<text x="158.1" y="706" font-size="13" class="g-t">z A frygijskiego</text>
+<g class="r-charakterystyczny"><text x="278.9" y="706" font-size="13.5" class="g-t-r g-t-b">B♭</text></g>
+<text x="304.2" y="706" font-size="13" class="g-t">♭2, charakterystyczny</text>
+</svg>

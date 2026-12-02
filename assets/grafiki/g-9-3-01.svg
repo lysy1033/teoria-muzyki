@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 482">
+<g class="r-tonika"><text x="118" y="26" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<g class="r-tercja"><text x="154" y="26" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3</text></g>
+<g class="r-kwinta"><text x="190" y="26" font-size="14" class="g-t-r g-t-b" text-anchor="middle">5</text></g>
+<g class="r-septyma"><text x="226" y="26" font-size="14" class="g-t-r g-t-b" text-anchor="middle">7</text></g>
+<text x="262" y="26" font-size="14" class="g-t-m g-t-b" text-anchor="middle">9</text>
+<text x="298" y="26" font-size="14" class="g-t-m g-t-b" text-anchor="middle">11</text>
+<text x="334" y="26" font-size="14" class="g-t-m g-t-b" text-anchor="middle">13</text>
+<text x="8" y="52" font-size="13" class="g-t-m g-t-b">I</text>
+<text x="38" y="52" font-size="14" class="g-t g-t-b">Cmaj7</text>
+<text x="8" y="69" font-size="12.5" class="g-t-m">C joński</text>
+<g class="r-tonika"><rect x="101.5" y="36" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="118" y="60.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="r-tercja"><rect x="137.5" y="36" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="154" y="60.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">E</text></g>
+<g class="r-kwinta"><rect x="173.5" y="36" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="190" y="60.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<g class="r-septyma"><rect x="209.5" y="36" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="226" y="60.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">B</text></g>
+<g class="k-4"><rect x="245.5" y="36" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="260" y="60.5" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<rect x="281.5" y="36" width="33" height="38" rx="5" class="g-box-2"/>
+<g class="k-6"><text x="309" y="49" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">✗</text></g>
+<text x="296" y="60.5" font-size="15" class="g-t-m g-t-b" text-anchor="middle">F</text>
+<g class="k-4"><rect x="317.5" y="36" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="332" y="60.5" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<text x="8" y="94" font-size="13" class="g-t-m g-t-b">ii</text>
+<text x="38" y="94" font-size="14" class="g-t g-t-b">Dm7</text>
+<text x="8" y="111" font-size="12.5" class="g-t-m">D dorycki</text>
+<g class="r-tonika"><rect x="101.5" y="78" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="118" y="102.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<g class="r-tercja"><rect x="137.5" y="78" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="154" y="102.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">F</text></g>
+<g class="r-kwinta"><rect x="173.5" y="78" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="190" y="102.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">A</text></g>
+<g class="r-septyma"><rect x="209.5" y="78" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="226" y="102.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-4"><rect x="245.5" y="78" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="260" y="102.5" font-size="15" class="g-t g-t-b" text-anchor="middle">E</text>
+<g class="k-4"><rect x="281.5" y="78" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="296" y="102.5" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-3"><rect x="317.5" y="78" width="33" height="38" rx="5" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-3"><text x="345" y="91" font-size="13" class="g-t-r g-t-b" text-anchor="middle">!</text></g>
+<text x="332" y="102.5" font-size="15" class="g-t g-t-b" text-anchor="middle">B</text>
+<text x="8" y="136" font-size="13" class="g-t-m g-t-b">iii</text>
+<text x="38" y="136" font-size="14" class="g-t g-t-b">Em7</text>
+<text x="8" y="153" font-size="12.5" class="g-t-m">E frygijski</text>
+<g class="r-tonika"><rect x="101.5" y="120" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="118" y="144.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tercja"><rect x="137.5" y="120" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="154" y="144.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<g class="r-kwinta"><rect x="173.5" y="120" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="190" y="144.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">B</text></g>
+<g class="r-septyma"><rect x="209.5" y="120" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="226" y="144.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<rect x="245.5" y="120" width="33" height="38" rx="5" class="g-box-2"/>
+<g class="k-6"><text x="273" y="133" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">✗</text></g>
+<text x="260" y="138" font-size="15" class="g-t-m g-t-b" text-anchor="middle">F</text>
+<text x="262" y="153" font-size="12" class="g-t-m g-t-b" text-anchor="middle">♭9</text>
+<g class="k-4"><rect x="281.5" y="120" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="296" y="144.5" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<rect x="317.5" y="120" width="33" height="38" rx="5" class="g-box-2"/>
+<g class="k-6"><text x="345" y="133" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">✗</text></g>
+<text x="332" y="138" font-size="15" class="g-t-m g-t-b" text-anchor="middle">C</text>
+<text x="334" y="153" font-size="12" class="g-t-m g-t-b" text-anchor="middle">♭13</text>
+<text x="8" y="178" font-size="13" class="g-t-m g-t-b">IV</text>
+<text x="38" y="178" font-size="14" class="g-t g-t-b">Fmaj7</text>
+<text x="8" y="195" font-size="12.5" class="g-t-m">F lidyjski</text>
+<g class="r-tonika"><rect x="101.5" y="162" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="118" y="186.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">F</text></g>
+<g class="r-tercja"><rect x="137.5" y="162" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="154" y="186.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">A</text></g>
+<g class="r-kwinta"><rect x="173.5" y="162" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="190" y="186.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="r-septyma"><rect x="209.5" y="162" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="226" y="186.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">E</text></g>
+<g class="k-4"><rect x="245.5" y="162" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="260" y="186.5" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-4"><rect x="281.5" y="162" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="296" y="180" font-size="15" class="g-t g-t-b" text-anchor="middle">B</text>
+<text x="298" y="195" font-size="12" class="g-t-m g-t-b" text-anchor="middle">♯11</text>
+<g class="k-4"><rect x="317.5" y="162" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="332" y="186.5" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="8" y="220" font-size="13" class="g-t-m g-t-b">V</text>
+<text x="38" y="220" font-size="14" class="g-t g-t-b">G7</text>
+<text x="8" y="237" font-size="12.5" class="g-t-m">G miksolidyjski</text>
+<g class="r-tonika"><rect x="101.5" y="204" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="118" y="228.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<g class="r-tercja"><rect x="137.5" y="204" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="154" y="228.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">B</text></g>
+<g class="r-kwinta"><rect x="173.5" y="204" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="190" y="228.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<g class="r-septyma"><rect x="209.5" y="204" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="226" y="228.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">F</text></g>
+<g class="k-4"><rect x="245.5" y="204" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="260" y="228.5" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<rect x="281.5" y="204" width="33" height="38" rx="5" class="g-box-2"/>
+<g class="k-6"><text x="309" y="217" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">✗</text></g>
+<text x="288" y="217" font-size="13" class="g-t g-t-b" text-anchor="middle">*</text>
+<text x="296" y="228.5" font-size="15" class="g-t-m g-t-b" text-anchor="middle">C</text>
+<g class="k-4"><rect x="317.5" y="204" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="332" y="228.5" font-size="15" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="8" y="262" font-size="13" class="g-t-m g-t-b">vi</text>
+<text x="38" y="262" font-size="14" class="g-t g-t-b">Am7</text>
+<text x="8" y="279" font-size="12.5" class="g-t-m">A eolski</text>
+<g class="r-tonika"><rect x="101.5" y="246" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="118" y="270.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">A</text></g>
+<g class="r-tercja"><rect x="137.5" y="246" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="154" y="270.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="r-kwinta"><rect x="173.5" y="246" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="190" y="270.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">E</text></g>
+<g class="r-septyma"><rect x="209.5" y="246" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="226" y="270.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<g class="k-4"><rect x="245.5" y="246" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="260" y="270.5" font-size="15" class="g-t g-t-b" text-anchor="middle">B</text>
+<g class="k-4"><rect x="281.5" y="246" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="296" y="270.5" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<rect x="317.5" y="246" width="33" height="38" rx="5" class="g-box-2"/>
+<g class="k-6"><text x="345" y="259" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">✗</text></g>
+<text x="332" y="264" font-size="15" class="g-t-m g-t-b" text-anchor="middle">F</text>
+<text x="334" y="279" font-size="12" class="g-t-m g-t-b" text-anchor="middle">♭13</text>
+<text x="8" y="304" font-size="13" class="g-t-m g-t-b">viiø</text>
+<text x="38" y="304" font-size="14" class="g-t g-t-b">Bm7b5</text>
+<text x="8" y="321" font-size="12.5" class="g-t-m">B lokrycki</text>
+<g class="r-tonika"><rect x="101.5" y="288" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="118" y="312.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">B</text></g>
+<g class="r-tercja"><rect x="137.5" y="288" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="154" y="312.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<g class="r-kwinta"><rect x="173.5" y="288" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="190" y="312.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">F</text></g>
+<g class="r-septyma"><rect x="209.5" y="288" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/><text x="226" y="312.5" font-size="15" class="g-t-r g-t-b" text-anchor="middle">A</text></g>
+<rect x="245.5" y="288" width="33" height="38" rx="5" class="g-box-2"/>
+<g class="k-6"><text x="273" y="301" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">✗</text></g>
+<text x="260" y="306" font-size="15" class="g-t-m g-t-b" text-anchor="middle">C</text>
+<text x="262" y="321" font-size="12" class="g-t-m g-t-b" text-anchor="middle">♭9</text>
+<g class="k-4"><rect x="281.5" y="288" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="296" y="312.5" font-size="15" class="g-t g-t-b" text-anchor="middle">E</text>
+<g class="k-4"><rect x="317.5" y="288" width="33" height="38" rx="5" class="g-box-soft" stroke-width="0.8"/></g>
+<text x="332" y="306" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="334" y="321" font-size="12" class="g-t-m g-t-b" text-anchor="middle">♭13</text>
+<line x1="244" y1="8" x2="244" y2="330" class="g-line-ink" stroke-width="2"/>
+<text x="180" y="356" font-size="14" class="g-t g-t-b" text-anchor="middle">Wszystkie ✗ to F albo C.</text>
+<g class="k-4"><rect x="75" y="375.5" width="12" height="12" rx="3" class="g-box-soft"/></g>
+<text x="93" y="386" font-size="13" class="g-t">napięcie</text>
+<g class="r-neutral"><rect x="161.7" y="375.5" width="12" height="12" rx="3" class="g-box-soft"/></g>
+<text x="179.7" y="386" font-size="13" class="g-t">✗ dźwięk unikany</text>
+<g class="k-3"><rect x="98.8" y="397.5" width="12" height="12" rx="3" class="g-box-soft"/></g>
+<text x="116.8" y="408" font-size="13" class="g-t">! przypadek szczególny</text>
+<text x="8" y="434" font-size="12.5" class="g-t-m">✗ leży półton nad dźwiękiem akordu.</text>
+<text x="8" y="453" font-size="12.5" class="g-t-m">! B nad Dm7: tryton z F, brzmi dominantowo.</text>
+<text x="8" y="472" font-size="12.5" class="g-t-m">* C nad G7: w akordzie sus4 brzmi dobrze.</text>
+</svg>

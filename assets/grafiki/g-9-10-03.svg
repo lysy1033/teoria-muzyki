@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440">
+<text x="21.2" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<text x="47.7" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="74.2" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="100.6" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="127.1" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<text x="153.5" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">5</text>
+<text x="180" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">6</text>
+<text x="206.5" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">7</text>
+<text x="232.9" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">8</text>
+<text x="259.4" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">9</text>
+<text x="285.8" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">10</text>
+<text x="312.3" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">11</text>
+<text x="338.8" y="14" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">12</text>
+<text x="352" y="30" font-size="12" class="g-t-m" text-anchor="end">półtony od prymy</text>
+<text x="8" y="52" font-size="14" class="g-t g-t-b">Dm7 (ii) → D dorycki</text>
+<g class="r-tonika"><rect x="9.5" y="60" width="23.5" height="32" rx="5" class="g-box-r"/><text x="21.2" y="81" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<rect x="36" y="60" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-dodany"><rect x="63.4" y="61" width="21.5" height="30" rx="5" class="g-box-line-r" stroke-width="2"/><text x="74.2" y="81" font-size="14" class="g-t-r g-t-b" text-anchor="middle">2</text></g>
+<g class="r-tercja"><rect x="88.9" y="60" width="23.5" height="32" rx="5" class="g-box-r"/><text x="100.6" y="81" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭3</text></g>
+<rect x="115.3" y="60" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-dodany"><rect x="142.8" y="61" width="21.5" height="30" rx="5" class="g-box-line-r" stroke-width="2"/><text x="153.5" y="81" font-size="14" class="g-t-r g-t-b" text-anchor="middle">4</text></g>
+<rect x="168.3" y="60" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-kwinta"><rect x="194.7" y="60" width="23.5" height="32" rx="5" class="g-box-r"/><text x="206.5" y="81" font-size="14" class="g-t-on g-t-b" text-anchor="middle">5</text></g>
+<rect x="221.2" y="60" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-charakterystyczny"><rect x="247.7" y="60" width="23.5" height="32" rx="5" class="g-box-r"/><text x="259.4" y="81" font-size="14" class="g-t-on g-t-b" text-anchor="middle">6</text></g>
+<g class="r-septyma"><rect x="274.1" y="60" width="23.5" height="32" rx="5" class="g-box-r"/><text x="285.8" y="81" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭7</text></g>
+<rect x="300.6" y="60" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-tonika"><rect x="327" y="60" width="23.5" height="32" rx="5" class="g-box-r"/><text x="338.8" y="81" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<rect x="33.5" y="56" width="54.9" height="54" rx="7" class="g-none g-line-ink g-dash" stroke-width="1.5"/>
+<rect x="218.7" y="56" width="54.9" height="54" rx="7" class="g-none g-line-ink g-dash" stroke-width="1.5"/>
+<text x="8" y="140" font-size="14" class="g-t g-t-b">Am7 (vi) → A eolski</text>
+<g class="r-tonika"><rect x="9.5" y="148" width="23.5" height="32" rx="5" class="g-box-r"/><text x="21.2" y="169" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<rect x="36" y="148" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-dodany"><rect x="63.4" y="149" width="21.5" height="30" rx="5" class="g-box-line-r" stroke-width="2"/><text x="74.2" y="169" font-size="14" class="g-t-r g-t-b" text-anchor="middle">2</text></g>
+<g class="r-tercja"><rect x="88.9" y="148" width="23.5" height="32" rx="5" class="g-box-r"/><text x="100.6" y="169" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭3</text></g>
+<rect x="115.3" y="148" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-dodany"><rect x="142.8" y="149" width="21.5" height="30" rx="5" class="g-box-line-r" stroke-width="2"/><text x="153.5" y="169" font-size="14" class="g-t-r g-t-b" text-anchor="middle">4</text></g>
+<rect x="168.3" y="148" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-kwinta"><rect x="194.7" y="148" width="23.5" height="32" rx="5" class="g-box-r"/><text x="206.5" y="169" font-size="14" class="g-t-on g-t-b" text-anchor="middle">5</text></g>
+<g class="r-nieakordowy"><rect x="221.2" y="148" width="23.5" height="46" rx="5" class="g-box-r"/><text x="232.9" y="169" font-size="13" class="g-t-on g-t-b" text-anchor="middle">♭6</text></g>
+<g class="k-6"><circle cx="232.9" cy="184" r="6" class="g-paper"/><circle cx="232.9" cy="184" r="6" class="g-none g-line-r" stroke-width="1.6"/><path d="M230.2,181.3 L235.6,186.7 M235.6,181.3 L230.2,186.7" class="g-line-r" stroke-width="2" fill="none"/></g>
+<rect x="247.7" y="148" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-septyma"><rect x="274.1" y="148" width="23.5" height="32" rx="5" class="g-box-r"/><text x="285.8" y="169" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭7</text></g>
+<rect x="300.6" y="148" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-tonika"><rect x="327" y="148" width="23.5" height="32" rx="5" class="g-box-r"/><text x="338.8" y="169" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<rect x="33.5" y="144" width="54.9" height="54" rx="7" class="g-none g-line-ink g-dash" stroke-width="1.5"/>
+<rect x="218.7" y="144" width="54.9" height="54" rx="7" class="g-none g-line-ink g-dash" stroke-width="1.5"/>
+<text x="8" y="228" font-size="14" class="g-t g-t-b">Em7 (iii) → E frygijski</text>
+<g class="r-tonika"><rect x="9.5" y="236" width="23.5" height="32" rx="5" class="g-box-r"/><text x="21.2" y="257" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<g class="r-charakterystyczny"><rect x="36" y="236" width="23.5" height="46" rx="5" class="g-box-r"/><text x="47.7" y="257" font-size="13" class="g-t-on g-t-b" text-anchor="middle">♭2</text></g>
+<g class="k-6"><circle cx="47.7" cy="272" r="6" class="g-paper"/><circle cx="47.7" cy="272" r="6" class="g-none g-line-r" stroke-width="1.6"/><path d="M45,269.3 L50.4,274.7 M50.4,269.3 L45,274.7" class="g-line-r" stroke-width="2" fill="none"/></g>
+<rect x="62.4" y="236" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-tercja"><rect x="88.9" y="236" width="23.5" height="32" rx="5" class="g-box-r"/><text x="100.6" y="257" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭3</text></g>
+<rect x="115.3" y="236" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-dodany"><rect x="142.8" y="237" width="21.5" height="30" rx="5" class="g-box-line-r" stroke-width="2"/><text x="153.5" y="257" font-size="14" class="g-t-r g-t-b" text-anchor="middle">4</text></g>
+<rect x="168.3" y="236" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-kwinta"><rect x="194.7" y="236" width="23.5" height="32" rx="5" class="g-box-r"/><text x="206.5" y="257" font-size="14" class="g-t-on g-t-b" text-anchor="middle">5</text></g>
+<g class="r-nieakordowy"><rect x="221.2" y="236" width="23.5" height="46" rx="5" class="g-box-r"/><text x="232.9" y="257" font-size="13" class="g-t-on g-t-b" text-anchor="middle">♭6</text></g>
+<g class="k-6"><circle cx="232.9" cy="272" r="6" class="g-paper"/><circle cx="232.9" cy="272" r="6" class="g-none g-line-r" stroke-width="1.6"/><path d="M230.2,269.3 L235.6,274.7 M235.6,269.3 L230.2,274.7" class="g-line-r" stroke-width="2" fill="none"/></g>
+<rect x="247.7" y="236" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-septyma"><rect x="274.1" y="236" width="23.5" height="32" rx="5" class="g-box-r"/><text x="285.8" y="257" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭7</text></g>
+<rect x="300.6" y="236" width="23.5" height="32" rx="5" class="g-box"/>
+<g class="r-tonika"><rect x="327" y="236" width="23.5" height="32" rx="5" class="g-box-r"/><text x="338.8" y="257" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<rect x="33.5" y="232" width="54.9" height="54" rx="7" class="g-none g-line-ink g-dash" stroke-width="1.5"/>
+<rect x="218.7" y="232" width="54.9" height="54" rx="7" class="g-none g-line-ink g-dash" stroke-width="1.5"/>
+<text x="60.9" y="298" font-size="13" class="g-t g-t-b" text-anchor="middle">nad prymą</text>
+<text x="60.9" y="315" font-size="12" class="g-t-m" text-anchor="middle">1 lub 2 półtony</text>
+<text x="246.2" y="298" font-size="13" class="g-t g-t-b" text-anchor="middle">nad kwintą</text>
+<text x="246.2" y="315" font-size="12" class="g-t-m" text-anchor="middle">1 lub 2 półtony</text>
+<g class="r-tonika"><circle cx="15" cy="339.5" r="5.5" class="g-fill-r"/></g>
+<g class="r-tercja"><circle cx="26" cy="339.5" r="5.5" class="g-fill-r"/></g>
+<g class="r-kwinta"><circle cx="37" cy="339.5" r="5.5" class="g-fill-r"/></g>
+<g class="r-septyma"><circle cx="48" cy="339.5" r="5.5" class="g-fill-r"/></g>
+<text x="64" y="344" font-size="13" class="g-t">dźwięki akordu m7</text>
+<g class="r-dodany"><rect x="226" y="332.5" width="14" height="14" rx="3" class="g-box-line-r" stroke-width="2"/></g>
+<text x="248" y="344" font-size="13" class="g-t">napięcia</text>
+<g class="r-charakterystyczny"><rect x="8" y="356.5" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="30" y="368" font-size="13" class="g-t">dźwięk charakterystyczny</text>
+<text x="30" y="385" font-size="12" class="g-t-m">(6 dorycki, ♭2 frygijski)</text>
+<g class="k-6"><circle cx="233" cy="363.5" r="7" class="g-paper"/><circle cx="233" cy="363.5" r="7" class="g-none g-line-r" stroke-width="1.6"/><path d="M229.8,360.4 L236.2,366.6 M236.2,360.4 L229.8,366.6" class="g-line-r" stroke-width="2" fill="none"/></g>
+<text x="248" y="368" font-size="13" class="g-t">dźwięk unikany</text>
+<text x="180" y="414" font-size="13" class="g-t-m g-t-i" text-anchor="middle">Ten sam chwyt, trzy różne otoczenia.</text>
+<text x="180" y="432" font-size="13" class="g-t-m g-t-i" text-anchor="middle">O trybie decyduje stopień akordu w tonacji.</text>
+</svg>

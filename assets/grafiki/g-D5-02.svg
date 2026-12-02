@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 440">
+<rect x="8" y="8" width="344" height="82" rx="8" class="g-box"/>
+<text x="20" y="32" font-size="13" class="g-t-m">Utwór:</text>
+<text x="71" y="32" font-size="13" class="g-t g-t-b">przykład a-D5-01</text>
+<text x="200" y="32" font-size="13" class="g-t-m">Fragment:</text>
+<text x="272.4" y="32" font-size="13" class="g-t g-t-b">0:00-0:21</text>
+<text x="20" y="55" font-size="13" class="g-t-m">Tonacja:</text>
+<text x="81.4" y="55" font-size="13" class="g-t g-t-b">D-dur</text>
+<text x="200" y="55" font-size="13" class="g-t-m">Metrum:</text>
+<text x="260.6" y="55" font-size="13" class="g-t g-t-b">4/4</text>
+<text x="20" y="78" font-size="13" class="g-t-m">Tempo:</text>
+<text x="71" y="78" font-size="13" class="g-t g-t-b">ok. 90 BPM</text>
+<text x="200" y="78" font-size="13" class="g-t-m">Data:</text>
+<text x="239.9" y="78" font-size="13" class="g-t g-t-b">______</text>
+<text x="52" y="146" font-size="12.5" class="g-t-m" text-anchor="end">akord</text>
+<g class="k-1"><text x="52" y="168" font-size="12.5" class="g-t-r g-t-sb" text-anchor="end">cyfra</text></g>
+<text x="52" y="188" font-size="12.5" class="g-t-m" text-anchor="end">bas</text>
+<line x1="60" y1="128" x2="60" y2="196" class="g-line-ink" stroke-width="1.6"/>
+<line x1="132" y1="128" x2="132" y2="196" class="g-line-ink" stroke-width="1.2"/>
+<line x1="204" y1="128" x2="204" y2="196" class="g-line-ink" stroke-width="1.2"/>
+<line x1="276" y1="128" x2="276" y2="196" class="g-line-ink" stroke-width="1.2"/>
+<line x1="348" y1="128" x2="348" y2="196" class="g-line-ink" stroke-width="1.6"/>
+<line x1="60" y1="196" x2="348" y2="196" class="g-line" stroke-width="1"/>
+<text x="65" y="122" font-size="12" class="g-t-m g-t-mono">1</text>
+<text x="96" y="148" font-size="16" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-1"><text x="96" y="169" font-size="14" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<text x="96" y="189" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">D</text>
+<text x="137" y="122" font-size="12" class="g-t-m g-t-mono">2</text>
+<text x="168" y="148" font-size="16" class="g-t g-t-b" text-anchor="middle">Bm</text>
+<g class="k-1"><text x="168" y="169" font-size="14" class="g-t-r g-t-b" text-anchor="middle">vi</text></g>
+<text x="168" y="189" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">B</text>
+<text x="209" y="122" font-size="12" class="g-t-m g-t-mono">3</text>
+<text x="240" y="148" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-1"><text x="240" y="169" font-size="14" class="g-t-r g-t-b" text-anchor="middle">IV</text></g>
+<text x="240" y="189" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<text x="281" y="122" font-size="12" class="g-t-m g-t-mono">4</text>
+<text x="312" y="148" font-size="16" class="g-t g-t-b" text-anchor="middle">A</text>
+<g class="k-1"><text x="312" y="169" font-size="14" class="g-t-r g-t-b" text-anchor="middle">V</text></g>
+<text x="312" y="189" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">A</text>
+<text x="52" y="242" font-size="12.5" class="g-t-m" text-anchor="end">akord</text>
+<g class="k-1"><text x="52" y="264" font-size="12.5" class="g-t-r g-t-sb" text-anchor="end">cyfra</text></g>
+<text x="52" y="284" font-size="12.5" class="g-t-m" text-anchor="end">bas</text>
+<line x1="60" y1="224" x2="60" y2="292" class="g-line-ink" stroke-width="1.6"/>
+<line x1="132" y1="224" x2="132" y2="292" class="g-line-ink" stroke-width="1.2"/>
+<line x1="204" y1="224" x2="204" y2="292" class="g-line-ink" stroke-width="1.2"/>
+<line x1="276" y1="224" x2="276" y2="292" class="g-line-ink" stroke-width="1.2"/>
+<line x1="348" y1="224" x2="348" y2="292" class="g-line-ink" stroke-width="1.6"/>
+<line x1="60" y1="292" x2="348" y2="292" class="g-line" stroke-width="1"/>
+<text x="65" y="218" font-size="12" class="g-t-m g-t-mono">5</text>
+<text x="96" y="244" font-size="16" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-1"><text x="96" y="265" font-size="14" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<text x="96" y="285" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">D</text>
+<text x="137" y="218" font-size="12" class="g-t-m g-t-mono">6</text>
+<text x="168" y="244" font-size="16" class="g-t g-t-b" text-anchor="middle">Bm</text>
+<g class="k-1"><text x="168" y="265" font-size="14" class="g-t-r g-t-b" text-anchor="middle">vi</text></g>
+<text x="168" y="285" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">B</text>
+<text x="209" y="218" font-size="12" class="g-t-m g-t-mono">7</text>
+<text x="225.6" y="244" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-1"><text x="225.6" y="265" font-size="14" class="g-t-r g-t-b" text-anchor="middle">IV</text></g>
+<text x="225.6" y="285" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<text x="254.4" y="244" font-size="16" class="g-t g-t-b" text-anchor="middle">A</text>
+<g class="k-1"><text x="254.4" y="265" font-size="14" class="g-t-r g-t-b" text-anchor="middle">V</text></g>
+<text x="254.4" y="285" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">A</text>
+<text x="281" y="218" font-size="12" class="g-t-m g-t-mono">8</text>
+<text x="312" y="244" font-size="16" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-1"><text x="312" y="265" font-size="14" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<text x="312" y="285" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">D</text>
+<text x="12" y="324" font-size="13" class="g-t g-t-b">Melodia (tabulatura):</text>
+<line x1="24" y1="338" x2="348" y2="338" class="g-line-s" stroke-width="0.9"/>
+<line x1="24" y1="346" x2="348" y2="346" class="g-line-s" stroke-width="0.9"/>
+<line x1="24" y1="354" x2="348" y2="354" class="g-line-s" stroke-width="0.9"/>
+<line x1="24" y1="362" x2="348" y2="362" class="g-line-s" stroke-width="0.9"/>
+<line x1="24" y1="370" x2="348" y2="370" class="g-line-s" stroke-width="0.9"/>
+<line x1="24" y1="378" x2="348" y2="378" class="g-line-s" stroke-width="0.9"/>
+<text x="12" y="410" font-size="13" class="g-t g-t-b">Wątpliwości:</text>
+<g class="k-3"><text x="12" y="430" font-size="13.5" class="g-t-r g-t-sb">takt 7: A czy A7? sprawdzić w pełnym tempie</text></g>
+</svg>

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 500">
+<path d="M135.5 55.9 A172 172 0 0 1 224.5 55.9 L208.5 115.7 A110 110 0 0 0 151.5 115.7 Z" class="g-box" stroke-width="1.2"/>
+<path d="M151.5 115.7 A110 110 0 0 1 208.5 115.7 L198.1 154.4 A70 70 0 0 0 161.9 154.4 Z" class="g-box" stroke-width="1.2"/>
+<path d="M161.9 154.4 A70 70 0 0 1 198.1 154.4 L188.8 189.2 A34 34 0 0 0 171.2 189.2 Z" class="g-box" stroke-width="1.2"/>
+<g class="k-1"><path d="M224.5 55.9 A172 172 0 0 1 301.6 100.4 L257.8 144.2 A110 110 0 0 0 208.5 115.7 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M208.5 115.7 A110 110 0 0 1 257.8 144.2 L229.5 172.5 A70 70 0 0 0 198.1 154.4 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M198.1 154.4 A70 70 0 0 1 229.5 172.5 L204 198 A34 34 0 0 0 188.8 189.2 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M301.6 100.4 A172 172 0 0 1 346.1 177.5 L286.3 193.5 A110 110 0 0 0 257.8 144.2 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M257.8 144.2 A110 110 0 0 1 286.3 193.5 L247.6 203.9 A70 70 0 0 0 229.5 172.5 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M229.5 172.5 A70 70 0 0 1 247.6 203.9 L212.8 213.2 A34 34 0 0 0 204 198 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M346.1 177.5 A172 172 0 0 1 346.1 266.5 L286.3 250.5 A110 110 0 0 0 286.3 193.5 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M286.3 193.5 A110 110 0 0 1 286.3 250.5 L247.6 240.1 A70 70 0 0 0 247.6 203.9 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M247.6 203.9 A70 70 0 0 1 247.6 240.1 L212.8 230.8 A34 34 0 0 0 212.8 213.2 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M346.1 266.5 A172 172 0 0 1 301.6 343.6 L257.8 299.8 A110 110 0 0 0 286.3 250.5 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M286.3 250.5 A110 110 0 0 1 257.8 299.8 L229.5 271.5 A70 70 0 0 0 247.6 240.1 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M247.6 240.1 A70 70 0 0 1 229.5 271.5 L204 246 A34 34 0 0 0 212.8 230.8 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M301.6 343.6 A172 172 0 0 1 224.5 388.1 L208.5 328.3 A110 110 0 0 0 257.8 299.8 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M257.8 299.8 A110 110 0 0 1 208.5 328.3 L198.1 289.6 A70 70 0 0 0 229.5 271.5 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-1"><path d="M229.5 271.5 A70 70 0 0 1 198.1 289.6 L188.8 254.8 A34 34 0 0 0 204 246 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<path d="M224.5 388.1 A172 172 0 0 1 135.5 388.1 L151.5 328.3 A110 110 0 0 0 208.5 328.3 Z" class="g-box-2" stroke-width="1.2"/>
+<path d="M208.5 328.3 A110 110 0 0 1 151.5 328.3 L161.9 289.6 A70 70 0 0 0 198.1 289.6 Z" class="g-box-2" stroke-width="1.2"/>
+<path d="M198.1 289.6 A70 70 0 0 1 161.9 289.6 L171.2 254.8 A34 34 0 0 0 188.8 254.8 Z" class="g-box-2" stroke-width="1.2"/>
+<g class="k-2"><path d="M135.5 388.1 A172 172 0 0 1 58.4 343.6 L102.2 299.8 A110 110 0 0 0 151.5 328.3 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M151.5 328.3 A110 110 0 0 1 102.2 299.8 L130.5 271.5 A70 70 0 0 0 161.9 289.6 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M161.9 289.6 A70 70 0 0 1 130.5 271.5 L156 246 A34 34 0 0 0 171.2 254.8 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M58.4 343.6 A172 172 0 0 1 13.9 266.5 L73.7 250.5 A110 110 0 0 0 102.2 299.8 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M102.2 299.8 A110 110 0 0 1 73.7 250.5 L112.4 240.1 A70 70 0 0 0 130.5 271.5 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M130.5 271.5 A70 70 0 0 1 112.4 240.1 L147.2 230.8 A34 34 0 0 0 156 246 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M13.9 266.5 A172 172 0 0 1 13.9 177.5 L73.7 193.5 A110 110 0 0 0 73.7 250.5 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M73.7 250.5 A110 110 0 0 1 73.7 193.5 L112.4 203.9 A70 70 0 0 0 112.4 240.1 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M112.4 240.1 A70 70 0 0 1 112.4 203.9 L147.2 213.2 A34 34 0 0 0 147.2 230.8 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M13.9 177.5 A172 172 0 0 1 58.4 100.4 L102.2 144.2 A110 110 0 0 0 73.7 193.5 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M73.7 193.5 A110 110 0 0 1 102.2 144.2 L130.5 172.5 A70 70 0 0 0 112.4 203.9 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M112.4 203.9 A70 70 0 0 1 130.5 172.5 L156 198 A34 34 0 0 0 147.2 213.2 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M58.4 100.4 A172 172 0 0 1 135.5 55.9 L151.5 115.7 A110 110 0 0 0 102.2 144.2 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M102.2 144.2 A110 110 0 0 1 151.5 115.7 L161.9 154.4 A70 70 0 0 0 130.5 172.5 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<g class="k-2"><path d="M130.5 172.5 A70 70 0 0 1 161.9 154.4 L171.2 189.2 A34 34 0 0 0 156 198 Z" class="g-box-soft" stroke-width="1.1"/></g>
+<text x="180" y="77.7" font-size="18" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="180" y="93.9" font-size="12.5" class="g-t-m" text-anchor="middle">C-dur</text>
+<text x="180" y="136.4" font-size="15.5" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="180" y="173.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">0</text>
+<text x="251" y="96.7" font-size="18" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="251" y="112.9" font-size="12.5" class="g-t-m" text-anchor="middle">G-dur</text>
+<text x="225" y="148.5" font-size="15.5" class="g-t g-t-b" text-anchor="middle">Em</text>
+<text x="206" y="180.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">1#</text>
+<text x="303" y="148.7" font-size="18" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="303" y="164.9" font-size="12.5" class="g-t-m" text-anchor="middle">D-dur</text>
+<text x="257.9" y="181.4" font-size="15.5" class="g-t g-t-b" text-anchor="middle">Bm</text>
+<text x="225" y="199.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">2#</text>
+<text x="322" y="219.7" font-size="18" class="g-t g-t-b" text-anchor="middle">A</text>
+<text x="322" y="235.9" font-size="12.5" class="g-t-m" text-anchor="middle">A-dur</text>
+<text x="270" y="226.4" font-size="15.5" class="g-t g-t-b" text-anchor="middle">F#m</text>
+<text x="232" y="225.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">3#</text>
+<text x="303" y="290.7" font-size="18" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="303" y="306.9" font-size="12.5" class="g-t-m" text-anchor="middle">E-dur</text>
+<text x="257.9" y="271.4" font-size="15.5" class="g-t g-t-b" text-anchor="middle">C#m</text>
+<text x="225" y="251.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">4#</text>
+<text x="251" y="335.4" font-size="15" class="g-t g-t-b" text-anchor="middle">B / Cb</text>
+<text x="251" y="350.1" font-size="12.5" class="g-t-m" text-anchor="middle">H-dur</text>
+<text x="251" y="364.1" font-size="12.5" class="g-t-m" text-anchor="middle">(Ces-dur)</text>
+<text x="225" y="296.6" font-size="13" class="g-t g-t-sb" text-anchor="middle">G#m</text>
+<text x="225" y="310.6" font-size="13" class="g-t g-t-sb" text-anchor="middle">Abm</text>
+<text x="206" y="264" font-size="12" class="g-t g-t-sb" text-anchor="middle">5#</text>
+<text x="206" y="276.5" font-size="12" class="g-t g-t-sb" text-anchor="middle">7b</text>
+<text x="180" y="354.4" font-size="15" class="g-t g-t-b" text-anchor="middle">F# / Gb</text>
+<text x="180" y="369.1" font-size="12.5" class="g-t-m" text-anchor="middle">Fis-dur</text>
+<text x="180" y="383.1" font-size="12.5" class="g-t-m" text-anchor="middle">(Ges-dur)</text>
+<text x="180" y="308.6" font-size="13" class="g-t g-t-sb" text-anchor="middle">D#m</text>
+<text x="180" y="322.6" font-size="13" class="g-t g-t-sb" text-anchor="middle">Ebm</text>
+<text x="180" y="271" font-size="12" class="g-t g-t-sb" text-anchor="middle">6#</text>
+<text x="180" y="283.5" font-size="12" class="g-t g-t-sb" text-anchor="middle">6b</text>
+<text x="109" y="335.4" font-size="15" class="g-t g-t-b" text-anchor="middle">Db / C#</text>
+<text x="109" y="350.1" font-size="12.5" class="g-t-m" text-anchor="middle">Des-dur</text>
+<text x="109" y="364.1" font-size="12.5" class="g-t-m" text-anchor="middle">(Cis-dur)</text>
+<text x="135" y="296.6" font-size="13" class="g-t g-t-sb" text-anchor="middle">Bbm</text>
+<text x="135" y="310.6" font-size="13" class="g-t g-t-sb" text-anchor="middle">A#m</text>
+<text x="154" y="264" font-size="12" class="g-t g-t-sb" text-anchor="middle">7#</text>
+<text x="154" y="276.5" font-size="12" class="g-t g-t-sb" text-anchor="middle">5b</text>
+<text x="57" y="290.7" font-size="18" class="g-t g-t-b" text-anchor="middle">Ab</text>
+<text x="57" y="306.9" font-size="12.5" class="g-t-m" text-anchor="middle">As-dur</text>
+<text x="102.1" y="271.4" font-size="15.5" class="g-t g-t-b" text-anchor="middle">Fm</text>
+<text x="135" y="251.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">4b</text>
+<text x="38" y="219.7" font-size="18" class="g-t g-t-b" text-anchor="middle">Eb</text>
+<text x="38" y="235.9" font-size="12.5" class="g-t-m" text-anchor="middle">Es-dur</text>
+<text x="90" y="226.4" font-size="15.5" class="g-t g-t-b" text-anchor="middle">Cm</text>
+<text x="128" y="225.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">3b</text>
+<text x="57" y="148.7" font-size="18" class="g-t g-t-b" text-anchor="middle">Bb</text>
+<text x="57" y="164.9" font-size="12.5" class="g-t-m" text-anchor="middle">B-dur</text>
+<text x="102.1" y="181.4" font-size="15.5" class="g-t g-t-b" text-anchor="middle">Gm</text>
+<text x="135" y="199.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">2b</text>
+<text x="109" y="96.7" font-size="18" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="109" y="112.9" font-size="12.5" class="g-t-m" text-anchor="middle">F-dur</text>
+<text x="135" y="148.5" font-size="15.5" class="g-t g-t-b" text-anchor="middle">Dm</text>
+<text x="154" y="180.9" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">1b</text>
+<g class="r-wyrozniony"><path d="M135.5 55.9 A172 172 0 0 1 224.5 55.9 L188.8 189.2 A34 34 0 0 0 171.2 189.2 Z" class="g-none g-line-r" stroke-width="2.4"/></g>
+<path d="M225 41.5 A186 186 0 0 1 304.5 83.8" class="g-line-ink g-none" stroke-width="1.8"/>
+<polygon points="313.8,92.8 305.3,89.7 310.4,84.4" class="g-fill-ink"/>
+<path d="M135 41.5 A186 186 0 0 0 55.5 83.8" class="g-line-ink g-none" stroke-width="1.8"/>
+<polygon points="46.2,92.8 49.6,84.4 54.7,89.7" class="g-fill-ink"/>
+<text x="352" y="20" font-size="13" class="g-t g-t-sb" text-anchor="end">kwinta w górę:</text>
+<text x="352" y="37" font-size="14" class="g-t g-t-b" text-anchor="end">+1 #</text>
+<text x="8" y="20" font-size="13" class="g-t g-t-sb">kwarta w górę:</text>
+<text x="8" y="37" font-size="14" class="g-t g-t-b">+1 b</text>
+<text x="8" y="424" font-size="13" class="g-t">pierścienie od zewnątrz: tonacja durowa (nazwa</text>
+<text x="8" y="442" font-size="13" class="g-t">polska pod spodem), molowa równoległa, znaki</text>
+<g class="k-1"><rect x="8" y="456" width="16" height="14" rx="3" class="g-box-soft"/></g>
+<text x="30" y="468" font-size="13" class="g-t">krzyżyki</text>
+<g class="k-2"><rect x="108" y="456" width="16" height="14" rx="3" class="g-box-soft"/></g>
+<text x="130" y="468" font-size="13" class="g-t">bemole</text>
+<rect x="196" y="456" width="16" height="14" rx="3" class="g-box-2"/>
+<text x="218" y="468" font-size="13" class="g-t">6# = 6b</text>
+<g class="r-wyrozniony"><rect x="8" y="478" width="16" height="14" rx="3" class="g-box-line-r" stroke-width="2"/></g>
+<text x="30" y="490" font-size="13" class="g-t">C-dur / a-moll: bez znaków</text>
+</svg>

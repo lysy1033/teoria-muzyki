@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 334">
+<text x="4" y="97" font-size="13" class="g-t g-t-b g-t-mono">e</text>
+<text x="4" y="129" font-size="13" class="g-t g-t-b g-t-mono">B</text>
+<text x="4" y="161" font-size="13" class="g-t g-t-b g-t-mono">G</text>
+<text x="4" y="219" font-size="13" class="g-t g-t-b g-t-mono">E</text>
+<text x="4" y="235" font-size="12" class="g-t-m">bas</text>
+<line x1="4" y1="182" x2="356" y2="182" class="g-line" stroke-width="1"/>
+<text x="79" y="32" font-size="13.5" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="79" y="56" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">5xx555</text>
+<g class="r-tonika">
+<rect x="56" y="80" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="79" y="96.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A 1</text>
+</g>
+<rect x="52" y="76" width="54" height="32" rx="16" class="g-none g-line-ink g-dash" stroke-width="1.4"/>
+<g class="r-kwinta">
+<rect x="56" y="112" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="79" y="128.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E 5</text>
+</g>
+<g class="r-tercja">
+<rect x="56" y="144" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="79" y="160.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C ♭3</text>
+</g>
+<g class="r-tonika">
+<rect x="56" y="202" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="79" y="218.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A 1</text>
+</g>
+<rect x="52" y="198" width="54" height="32" rx="16" class="g-none g-line-ink g-dash" stroke-width="1.4"/>
+<line x1="105" y1="214" x2="115" y2="214" class="g-line-ink" stroke-width="1.6"/>
+<text x="110" y="196" font-size="12" class="g-t-m" text-anchor="middle">półton</text>
+<text x="141" y="16" font-size="13" class="g-t g-t-b" text-anchor="middle">Am(maj7)</text>
+<text x="141" y="32" font-size="13" class="g-t g-t-b" text-anchor="middle">/G#</text>
+<text x="141" y="56" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">4xx555</text>
+<g class="r-tonika">
+<rect x="118" y="80" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="141" y="96.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A 1</text>
+</g>
+<rect x="114" y="76" width="54" height="32" rx="16" class="g-none g-line-ink g-dash" stroke-width="1.4"/>
+<g class="r-kwinta">
+<rect x="118" y="112" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="141" y="128.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E 5</text>
+</g>
+<g class="r-tercja">
+<rect x="118" y="144" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="141" y="160.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C ♭3</text>
+</g>
+<g class="r-septyma">
+<rect x="118" y="202" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="141" y="218.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">G# 7</text>
+</g>
+<line x1="167" y1="214" x2="177" y2="214" class="g-line-ink" stroke-width="1.6"/>
+<text x="172" y="196" font-size="12" class="g-t-m" text-anchor="middle">półton</text>
+<text x="141" y="250" font-size="12" class="g-t-m" text-anchor="middle">spoza</text>
+<text x="141" y="265" font-size="12" class="g-t-m" text-anchor="middle">a-moll</text>
+<text x="203" y="32" font-size="13.5" class="g-t g-t-b" text-anchor="middle">Am7/G</text>
+<text x="203" y="56" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">3xx555</text>
+<g class="r-tonika">
+<rect x="180" y="80" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="203" y="96.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A 1</text>
+</g>
+<rect x="176" y="76" width="54" height="32" rx="16" class="g-none g-line-ink g-dash" stroke-width="1.4"/>
+<g class="r-kwinta">
+<rect x="180" y="112" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="203" y="128.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E 5</text>
+</g>
+<g class="r-tercja">
+<rect x="180" y="144" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="203" y="160.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C ♭3</text>
+</g>
+<g class="r-septyma">
+<rect x="180" y="202" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="203" y="218.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">G ♭7</text>
+</g>
+<line x1="229" y1="214" x2="239" y2="214" class="g-line-ink" stroke-width="1.6"/>
+<text x="234" y="196" font-size="12" class="g-t-m" text-anchor="middle">półton</text>
+<text x="265" y="32" font-size="13.5" class="g-t g-t-b" text-anchor="middle">D/F#</text>
+<text x="265" y="56" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2xx232</text>
+<g class="r-tercja">
+<rect x="242" y="80" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="265" y="96.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">F# 3</text>
+</g>
+<g class="r-tonika">
+<rect x="242" y="112" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="265" y="128.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D 1</text>
+</g>
+<g class="r-kwinta">
+<rect x="242" y="144" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="265" y="160.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A 5</text>
+</g>
+<rect x="238" y="140" width="54" height="32" rx="16" class="g-none g-line-ink g-dash" stroke-width="1.4"/>
+<g class="r-tercja">
+<rect x="242" y="202" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="265" y="218.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">F# 3</text>
+</g>
+<line x1="291" y1="214" x2="301" y2="214" class="g-line-ink" stroke-width="1.6"/>
+<text x="296" y="196" font-size="12" class="g-t-m" text-anchor="middle">półton</text>
+<text x="265" y="250" font-size="12" class="g-t-m" text-anchor="middle">spoza</text>
+<text x="265" y="265" font-size="12" class="g-t-m" text-anchor="middle">a-moll</text>
+<text x="327" y="32" font-size="13.5" class="g-t g-t-b" text-anchor="middle">Fmaj7</text>
+<text x="327" y="56" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">1xx210</text>
+<g class="r-septyma">
+<rect x="304" y="80" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="327" y="96.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E 7</text>
+</g>
+<g class="r-kwinta">
+<rect x="304" y="112" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="327" y="128.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C 5</text>
+</g>
+<g class="r-tercja">
+<rect x="304" y="144" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="327" y="160.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A 3</text>
+</g>
+<rect x="300" y="140" width="54" height="32" rx="16" class="g-none g-line-ink g-dash" stroke-width="1.4"/>
+<g class="r-tonika">
+<rect x="304" y="202" width="46" height="24" rx="12" class="g-box-r"/>
+<text x="327" y="218.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">F 1</text>
+</g>
+<g class="r-tonika">
+<circle cx="11" cy="293.5" r="7" class="g-fill-r"/>
+</g>
+<text x="23" y="298" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja">
+<circle cx="85.7" cy="293.5" r="7" class="g-fill-r"/>
+</g>
+<text x="97.7" y="298" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta">
+<circle cx="163.6" cy="293.5" r="7" class="g-fill-r"/>
+</g>
+<text x="175.6" y="298" font-size="13" class="g-t">kwinta</text>
+<g class="r-septyma">
+<circle cx="242.1" cy="293.5" r="7" class="g-fill-r"/>
+</g>
+<text x="254.1" y="298" font-size="13" class="g-t">septyma</text>
+<rect x="4" y="309" width="34" height="20" rx="10" class="g-none g-line-ink g-dash" stroke-width="1.4"/>
+<text x="46" y="324" font-size="13" class="g-t">A: wspólny dźwięk wszystkich akordów</text>
+</svg>

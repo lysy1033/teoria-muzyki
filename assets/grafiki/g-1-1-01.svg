@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 332">
+<text x="40" y="18" font-size="13" class="g-t-m" text-anchor="middle">siodełko</text>
+<text x="150.4" y="18" font-size="13" class="g-t-m" text-anchor="middle">7. próg</text>
+<text x="206" y="18" font-size="13" class="g-t-m" text-anchor="middle">12. próg</text>
+<text x="372" y="18" font-size="13" class="g-t-m" text-anchor="middle">mostek</text>
+<rect x="40" y="32" width="206" height="16" rx="2" class="g-wood"/>
+<line x1="58.6" y1="32" x2="58.6" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="76.2" y1="32" x2="76.2" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="92.8" y1="32" x2="92.8" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="108.5" y1="32" x2="108.5" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="123.3" y1="32" x2="123.3" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="137.2" y1="32" x2="137.2" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="150.4" y1="32" x2="150.4" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="162.9" y1="32" x2="162.9" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="174.6" y1="32" x2="174.6" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="185.7" y1="32" x2="185.7" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="196.1" y1="32" x2="196.1" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="206" y1="32" x2="206" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="215.3" y1="32" x2="215.3" y2="48" class="g-fret" stroke-width="1.2"/>
+<line x1="224.1" y1="32" x2="224.1" y2="48" class="g-fret" stroke-width="1.2"/>
+<rect x="36" y="30" width="5" height="20" rx="1" class="g-nut"/>
+<rect x="369" y="30" width="6" height="20" rx="1" class="g-nut"/>
+<line x1="40" y1="40" x2="372" y2="40" class="g-string" stroke-width="1.6"/>
+<line x1="150.4" y1="24" x2="150.4" y2="30" class="g-line-s" stroke-width="1"/>
+<line x1="206" y1="24" x2="206" y2="30" class="g-line-s" stroke-width="1"/>
+<text x="14" y="92" font-size="14" class="g-t g-t-b">struna pusta</text>
+<text x="116.2" y="92" font-size="13" class="g-t-m">cała długość</text>
+<g class="k-1"><text x="386" y="92" font-size="15" class="g-t-r g-t-b" text-anchor="end">110 Hz</text></g>
+<rect x="36" y="113" width="5" height="18" rx="1" class="g-nut"/>
+<g class="k-1">
+<path d="M40 122 Q206 82 372 122" class="g-line-r" stroke-width="2.4"/>
+<path d="M40 122 Q206 162 372 122" class="g-line-r g-dash" stroke-width="1.6"/>
+</g>
+<polygon points="372,116 366,129 378,129" class="g-fill-ink"/>
+<text x="14" y="176" font-size="14" class="g-t g-t-b">7. próg</text>
+<text x="73.3" y="176" font-size="13" class="g-t-m">krótsza: szybciej, wyżej</text>
+<line x1="40" y1="206" x2="150.4" y2="206" class="g-line-s" stroke-width="2"/>
+<rect x="36" y="197" width="5" height="18" rx="1" class="g-nut"/>
+<rect x="148.4" y="197" width="4" height="18" rx="1" class="g-fill-ink"/>
+<g class="k-1">
+<path d="M150.4 206 Q261.2 176 372 206" class="g-line-r" stroke-width="2.4"/>
+<path d="M150.4 206 Q261.2 236 372 206" class="g-line-r g-dash" stroke-width="1.6"/>
+</g>
+<polygon points="372,200 366,213 378,213" class="g-fill-ink"/>
+<text x="14" y="260" font-size="14" class="g-t g-t-b">12. próg</text>
+<text x="77.8" y="260" font-size="13" class="g-t-m">połowa: 2 razy szybciej</text>
+<g class="k-1"><text x="386" y="260" font-size="15" class="g-t-r g-t-b" text-anchor="end">220 Hz</text></g>
+<line x1="40" y1="290" x2="206" y2="290" class="g-line-s" stroke-width="2"/>
+<rect x="36" y="281" width="5" height="18" rx="1" class="g-nut"/>
+<rect x="204" y="281" width="4" height="18" rx="1" class="g-fill-ink"/>
+<g class="k-1">
+<path d="M206 290 Q289 265 372 290" class="g-line-r" stroke-width="2.4"/>
+<path d="M206 290 Q289 315 372 290" class="g-line-r g-dash" stroke-width="1.6"/>
+</g>
+<polygon points="372,284 366,297 378,297" class="g-fill-ink"/>
+<g class="k-1">
+<line x1="14" y1="318" x2="40" y2="318" class="g-line-r" stroke-width="2.4"/>
+</g>
+<text x="46" y="323" font-size="13" class="g-t">drga</text>
+<line x1="100" y1="318" x2="126" y2="318" class="g-line-s" stroke-width="2"/>
+<text x="132" y="323" font-size="13" class="g-t">nie drga (odcięta przez próg)</text>
+</svg>

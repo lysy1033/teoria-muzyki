@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 532">
+<text x="262" y="20" font-size="14" class="g-t-m g-t-b" text-anchor="middle">po kolei</text>
+<text x="352" y="20" font-size="14" class="g-t-m g-t-b" text-anchor="middle">razem</text>
+<line x1="160" y1="102" x2="392" y2="102" class="g-staff"/>
+<line x1="160" y1="91" x2="392" y2="91" class="g-staff"/>
+<line x1="160" y1="80" x2="392" y2="80" class="g-staff"/>
+<line x1="160" y1="69" x2="392" y2="69" class="g-staff"/>
+<line x1="160" y1="58" x2="392" y2="58" class="g-staff"/>
+<text x="163" y="102" font-size="44" class="g-t g-t-music">𝄞</text>
+<text x="10" y="70" font-size="16" class="g-t g-t-b">sekunda</text>
+<text x="10" y="90" font-size="13" class="g-t-m">linia → pole</text>
+<g class="k-5"><path d="M231.2 102 A8.8 5.5 0 1 0 248.8 102 A8.8 5.5 0 1 0 231.2 102 Z M237.7 98.8 A4 3 55 1 0 242.3 105.2 A4 3 55 1 0 237.7 98.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-4"><path d="M275.2 96.5 A8.8 5.5 0 1 0 292.8 96.5 A8.8 5.5 0 1 0 275.2 96.5 Z M281.7 93.3 A4 3 55 1 0 286.3 99.7 A4 3 55 1 0 281.7 93.3 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="314" y1="58" x2="314" y2="102" class="g-line-ink" stroke-width="1.3"/>
+<g class="k-5"><path d="M339.3 104.7 A7.3 4.8 -22 1 0 352.7 99.3 A7.3 4.8 -22 1 0 339.3 104.7 Z M341.2 104.8 A5.5 2.2 -30 1 0 350.8 99.2 A5.5 2.2 -30 1 0 341.2 104.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-4"><path d="M352.5 99.2 A7.3 4.8 -22 1 0 365.9 93.8 A7.3 4.8 -22 1 0 352.5 99.2 Z M354.4 99.2 A5.5 2.2 -30 1 0 364 93.8 A5.5 2.2 -30 1 0 354.4 99.2 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="352.6" y1="101" x2="352.6" y2="52" class="g-stem" stroke-width="1.4"/>
+<line x1="392" y1="58" x2="392" y2="102" class="g-line-ink" stroke-width="1.3"/>
+<line x1="160" y1="196" x2="392" y2="196" class="g-staff"/>
+<line x1="160" y1="185" x2="392" y2="185" class="g-staff"/>
+<line x1="160" y1="174" x2="392" y2="174" class="g-staff"/>
+<line x1="160" y1="163" x2="392" y2="163" class="g-staff"/>
+<line x1="160" y1="152" x2="392" y2="152" class="g-staff"/>
+<text x="163" y="196" font-size="44" class="g-t g-t-music">𝄞</text>
+<text x="10" y="164" font-size="16" class="g-t g-t-b">tercja</text>
+<text x="10" y="184" font-size="13" class="g-t-m">linia → linia</text>
+<g class="k-5"><path d="M231.2 196 A8.8 5.5 0 1 0 248.8 196 A8.8 5.5 0 1 0 231.2 196 Z M237.7 192.8 A4 3 55 1 0 242.3 199.2 A4 3 55 1 0 237.7 192.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-5"><path d="M275.2 185 A8.8 5.5 0 1 0 292.8 185 A8.8 5.5 0 1 0 275.2 185 Z M281.7 181.8 A4 3 55 1 0 286.3 188.2 A4 3 55 1 0 281.7 181.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="314" y1="152" x2="314" y2="196" class="g-line-ink" stroke-width="1.3"/>
+<g class="k-5"><path d="M339.3 198.7 A7.3 4.8 -22 1 0 352.7 193.3 A7.3 4.8 -22 1 0 339.3 198.7 Z M341.2 198.8 A5.5 2.2 -30 1 0 350.8 193.2 A5.5 2.2 -30 1 0 341.2 198.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-5"><path d="M339.3 187.7 A7.3 4.8 -22 1 0 352.7 182.3 A7.3 4.8 -22 1 0 339.3 187.7 Z M341.2 187.8 A5.5 2.2 -30 1 0 350.8 182.2 A5.5 2.2 -30 1 0 341.2 187.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="352.6" y1="195" x2="352.6" y2="146.5" class="g-stem" stroke-width="1.4"/>
+<line x1="392" y1="152" x2="392" y2="196" class="g-line-ink" stroke-width="1.3"/>
+<line x1="160" y1="290" x2="392" y2="290" class="g-staff"/>
+<line x1="160" y1="279" x2="392" y2="279" class="g-staff"/>
+<line x1="160" y1="268" x2="392" y2="268" class="g-staff"/>
+<line x1="160" y1="257" x2="392" y2="257" class="g-staff"/>
+<line x1="160" y1="246" x2="392" y2="246" class="g-staff"/>
+<text x="163" y="290" font-size="44" class="g-t g-t-music">𝄞</text>
+<text x="10" y="258" font-size="16" class="g-t g-t-b">kwarta</text>
+<text x="10" y="278" font-size="13" class="g-t-m">linia → pole,</text>
+<text x="10" y="295" font-size="13" class="g-t-m">jedno pole pominięte</text>
+<g class="k-5"><path d="M231.2 290 A8.8 5.5 0 1 0 248.8 290 A8.8 5.5 0 1 0 231.2 290 Z M237.7 286.8 A4 3 55 1 0 242.3 293.2 A4 3 55 1 0 237.7 286.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-4"><path d="M275.2 273.5 A8.8 5.5 0 1 0 292.8 273.5 A8.8 5.5 0 1 0 275.2 273.5 Z M281.7 270.3 A4 3 55 1 0 286.3 276.7 A4 3 55 1 0 281.7 270.3 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="314" y1="246" x2="314" y2="290" class="g-line-ink" stroke-width="1.3"/>
+<g class="k-5"><path d="M339.3 292.7 A7.3 4.8 -22 1 0 352.7 287.3 A7.3 4.8 -22 1 0 339.3 292.7 Z M341.2 292.8 A5.5 2.2 -30 1 0 350.8 287.2 A5.5 2.2 -30 1 0 341.2 292.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-4"><path d="M339.3 276.2 A7.3 4.8 -22 1 0 352.7 270.8 A7.3 4.8 -22 1 0 339.3 276.2 Z M341.2 276.2 A5.5 2.2 -30 1 0 350.8 270.8 A5.5 2.2 -30 1 0 341.2 276.2 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="352.6" y1="289" x2="352.6" y2="235" class="g-stem" stroke-width="1.4"/>
+<line x1="392" y1="246" x2="392" y2="290" class="g-line-ink" stroke-width="1.3"/>
+<line x1="160" y1="384" x2="392" y2="384" class="g-staff"/>
+<line x1="160" y1="373" x2="392" y2="373" class="g-staff"/>
+<line x1="160" y1="362" x2="392" y2="362" class="g-staff"/>
+<line x1="160" y1="351" x2="392" y2="351" class="g-staff"/>
+<line x1="160" y1="340" x2="392" y2="340" class="g-staff"/>
+<text x="163" y="384" font-size="44" class="g-t g-t-music">𝄞</text>
+<text x="10" y="352" font-size="16" class="g-t g-t-b">kwinta</text>
+<text x="10" y="372" font-size="13" class="g-t-m">linia → linia,</text>
+<text x="10" y="389" font-size="13" class="g-t-m">jedna linia pominięta</text>
+<g class="k-5"><path d="M231.2 384 A8.8 5.5 0 1 0 248.8 384 A8.8 5.5 0 1 0 231.2 384 Z M237.7 380.8 A4 3 55 1 0 242.3 387.2 A4 3 55 1 0 237.7 380.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-5"><path d="M275.2 362 A8.8 5.5 0 1 0 292.8 362 A8.8 5.5 0 1 0 275.2 362 Z M281.7 358.8 A4 3 55 1 0 286.3 365.2 A4 3 55 1 0 281.7 358.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="314" y1="340" x2="314" y2="384" class="g-line-ink" stroke-width="1.3"/>
+<g class="k-5"><path d="M339.3 386.7 A7.3 4.8 -22 1 0 352.7 381.3 A7.3 4.8 -22 1 0 339.3 386.7 Z M341.2 386.8 A5.5 2.2 -30 1 0 350.8 381.2 A5.5 2.2 -30 1 0 341.2 386.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-5"><path d="M339.3 364.7 A7.3 4.8 -22 1 0 352.7 359.3 A7.3 4.8 -22 1 0 339.3 364.7 Z M341.2 364.8 A5.5 2.2 -30 1 0 350.8 359.2 A5.5 2.2 -30 1 0 341.2 364.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="352.6" y1="383" x2="352.6" y2="323.5" class="g-stem" stroke-width="1.4"/>
+<line x1="392" y1="340" x2="392" y2="384" class="g-line-ink" stroke-width="1.3"/>
+<line x1="160" y1="478" x2="392" y2="478" class="g-staff"/>
+<line x1="160" y1="467" x2="392" y2="467" class="g-staff"/>
+<line x1="160" y1="456" x2="392" y2="456" class="g-staff"/>
+<line x1="160" y1="445" x2="392" y2="445" class="g-staff"/>
+<line x1="160" y1="434" x2="392" y2="434" class="g-staff"/>
+<text x="163" y="478" font-size="44" class="g-t g-t-music">𝄞</text>
+<text x="10" y="446" font-size="16" class="g-t g-t-b">oktawa</text>
+<text x="10" y="466" font-size="13" class="g-t-m">linia → pole,</text>
+<text x="10" y="483" font-size="13" class="g-t-m">daleko</text>
+<g class="k-5"><path d="M231.2 478 A8.8 5.5 0 1 0 248.8 478 A8.8 5.5 0 1 0 231.2 478 Z M237.7 474.8 A4 3 55 1 0 242.3 481.2 A4 3 55 1 0 237.7 474.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-4"><path d="M275.2 439.5 A8.8 5.5 0 1 0 292.8 439.5 A8.8 5.5 0 1 0 275.2 439.5 Z M281.7 436.3 A4 3 55 1 0 286.3 442.7 A4 3 55 1 0 281.7 436.3 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="314" y1="434" x2="314" y2="478" class="g-line-ink" stroke-width="1.3"/>
+<g class="k-5"><path d="M339.3 480.7 A7.3 4.8 -22 1 0 352.7 475.3 A7.3 4.8 -22 1 0 339.3 480.7 Z M341.2 480.8 A5.5 2.2 -30 1 0 350.8 475.2 A5.5 2.2 -30 1 0 341.2 480.8 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-4"><path d="M339.3 442.2 A7.3 4.8 -22 1 0 352.7 436.8 A7.3 4.8 -22 1 0 339.3 442.2 Z M341.2 442.2 A5.5 2.2 -30 1 0 350.8 436.8 A5.5 2.2 -30 1 0 341.2 442.2 Z" class="g-head" fill-rule="evenodd"/></g>
+<line x1="352.6" y1="477" x2="352.6" y2="401" class="g-stem" stroke-width="1.4"/>
+<line x1="392" y1="434" x2="392" y2="478" class="g-line-ink" stroke-width="1.3"/>
+<g class="k-5"><circle cx="18" cy="515" r="7" class="g-fill-ri"/></g>
+<text x="32" y="520" font-size="14" class="g-t">nuta na linii</text>
+<g class="k-4"><circle cx="160" cy="515" r="7" class="g-fill-ri"/></g>
+<text x="174" y="520" font-size="14" class="g-t">nuta w polu</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 436">
+<path d="M262.6,13 L269.6,26 L255.6,26 Z" class="g-paper"/><path d="M262.6,13 L269.6,26 L255.6,26 Z" class="g-line-ink" stroke-width="1.6" fill="none" stroke-linejoin="round"/><line x1="262.6" y1="17.9" x2="262.6" y2="21.8" class="g-line-ink" stroke-width="1.6"/><circle cx="262.6" cy="23.9" r="0.9" class="g-fill-ink"/>
+<path d="M335.7,13 L342.7,26 L328.7,26 Z" class="g-paper"/><path d="M335.7,13 L342.7,26 L328.7,26 Z" class="g-line-ink" stroke-width="1.6" fill="none" stroke-linejoin="round"/><line x1="335.7" y1="17.9" x2="335.7" y2="21.8" class="g-line-ink" stroke-width="1.6"/><circle cx="335.7" cy="23.9" r="0.9" class="g-fill-ink"/>
+<rect x="100" y="36" width="32.6" height="28" rx="6" class="g-box-2"/>
+<text x="116.3" y="55" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="136.6" y="36" width="32.6" height="28" rx="6" class="g-box-2"/>
+<text x="152.9" y="55" font-size="14" class="g-t g-t-b" text-anchor="middle">Dm</text>
+<rect x="173.1" y="36" width="32.6" height="28" rx="6" class="g-box-2"/>
+<text x="189.4" y="55" font-size="14" class="g-t g-t-b" text-anchor="middle">Em</text>
+<rect x="209.7" y="36" width="32.6" height="28" rx="6" class="g-box-2"/>
+<text x="226" y="55" font-size="14" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="246.3" y="36" width="32.6" height="28" rx="6" class="g-box-2"/>
+<text x="262.6" y="55" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="282.9" y="36" width="32.6" height="28" rx="6" class="g-box-2"/>
+<text x="299.1" y="55" font-size="14" class="g-t g-t-b" text-anchor="middle">Am</text>
+<rect x="319.4" y="36" width="32.6" height="28" rx="6" class="g-box-2"/>
+<text x="335.7" y="55" font-size="13" class="g-t g-t-b" text-anchor="middle">Bdim</text>
+<rect x="319.4" y="72" width="32.6" height="266" rx="6" class="g-box"/>
+<text x="8" y="90" font-size="15" class="g-t g-t-b">C</text>
+<text x="8" y="105" font-size="12" class="g-t-m">joński</text>
+<g class="r-tonika"><rect x="100.5" y="76" width="31.6" height="30" rx="6" class="g-box-r"/><text x="116.3" y="96" font-size="14" class="g-t-on g-t-b" text-anchor="middle">I</text></g>
+<text x="152.9" y="96" font-size="14" class="g-t" text-anchor="middle">ii</text>
+<text x="189.4" y="96" font-size="14" class="g-t" text-anchor="middle">iii</text>
+<text x="226" y="96" font-size="14" class="g-t" text-anchor="middle">IV</text>
+<text x="262.6" y="96" font-size="14" class="g-t" text-anchor="middle">V</text>
+<text x="299.1" y="96" font-size="14" class="g-t" text-anchor="middle">vi</text>
+<text x="335.7" y="96" font-size="13" class="g-t" text-anchor="middle">vii°</text>
+<line x1="8" y1="111" x2="354" y2="111" class="g-line" stroke-width="0.8"/>
+<text x="8" y="128" font-size="15" class="g-t g-t-b">D</text>
+<text x="8" y="143" font-size="12" class="g-t-m">dorycki</text>
+<text x="116.3" y="134" font-size="13" class="g-t" text-anchor="middle">♭VII</text>
+<g class="r-tonika"><rect x="137.1" y="114" width="31.6" height="30" rx="6" class="g-box-r"/><text x="152.9" y="134" font-size="14" class="g-t-on g-t-b" text-anchor="middle">i</text></g>
+<text x="189.4" y="134" font-size="14" class="g-t" text-anchor="middle">ii</text>
+<text x="226" y="134" font-size="13" class="g-t" text-anchor="middle">♭III</text>
+<g class="r-charakterystyczny"><rect x="246.8" y="114" width="31.6" height="30" rx="6" class="g-box-r"/><text x="262.6" y="134" font-size="14" class="g-t-on g-t-b" text-anchor="middle">IV</text></g>
+<text x="299.1" y="134" font-size="14" class="g-t" text-anchor="middle">v</text>
+<text x="335.7" y="134" font-size="14" class="g-t" text-anchor="middle">vi°</text>
+<line x1="8" y1="149" x2="354" y2="149" class="g-line" stroke-width="0.8"/>
+<text x="8" y="166" font-size="15" class="g-t g-t-b">E</text>
+<text x="8" y="181" font-size="12" class="g-t-m">frygijski</text>
+<text x="116.3" y="172" font-size="14" class="g-t" text-anchor="middle">♭VI</text>
+<text x="152.9" y="172" font-size="13" class="g-t" text-anchor="middle">♭vii</text>
+<g class="r-tonika"><rect x="173.6" y="152" width="31.6" height="30" rx="6" class="g-box-r"/><text x="189.4" y="172" font-size="14" class="g-t-on g-t-b" text-anchor="middle">i</text></g>
+<g class="r-charakterystyczny"><rect x="210.2" y="152" width="31.6" height="30" rx="6" class="g-box-r"/><text x="226" y="172" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭II</text></g>
+<text x="262.6" y="172" font-size="13" class="g-t" text-anchor="middle">♭III</text>
+<text x="299.1" y="172" font-size="14" class="g-t" text-anchor="middle">iv</text>
+<text x="335.7" y="172" font-size="14" class="g-t" text-anchor="middle">v°</text>
+<line x1="8" y1="187" x2="354" y2="187" class="g-line" stroke-width="0.8"/>
+<text x="8" y="204" font-size="15" class="g-t g-t-b">F</text>
+<text x="8" y="219" font-size="12" class="g-t-m">lidyjski</text>
+<text x="116.3" y="210" font-size="14" class="g-t" text-anchor="middle">V</text>
+<text x="152.9" y="210" font-size="14" class="g-t" text-anchor="middle">vi</text>
+<text x="189.4" y="210" font-size="14" class="g-t" text-anchor="middle">vii</text>
+<g class="r-tonika"><rect x="210.2" y="190" width="31.6" height="30" rx="6" class="g-box-r"/><text x="226" y="210" font-size="14" class="g-t-on g-t-b" text-anchor="middle">I</text></g>
+<g class="r-charakterystyczny"><rect x="246.8" y="190" width="31.6" height="30" rx="6" class="g-box-r"/><text x="262.6" y="210" font-size="14" class="g-t-on g-t-b" text-anchor="middle">II</text></g>
+<text x="299.1" y="210" font-size="14" class="g-t" text-anchor="middle">iii</text>
+<text x="335.7" y="210" font-size="13" class="g-t" text-anchor="middle">♯iv°</text>
+<line x1="8" y1="225" x2="354" y2="225" class="g-line" stroke-width="0.8"/>
+<text x="8" y="242" font-size="15" class="g-t g-t-b">G</text>
+<text x="8" y="257" font-size="12" class="g-t-m">miksolidyjski</text>
+<text x="116.3" y="248" font-size="14" class="g-t" text-anchor="middle">IV</text>
+<g class="r-charakterystyczny"><rect x="137.1" y="228" width="31.6" height="30" rx="6" class="g-box-r"/><text x="152.9" y="248" font-size="14" class="g-t-on g-t-b" text-anchor="middle">v</text></g>
+<text x="189.4" y="248" font-size="14" class="g-t" text-anchor="middle">vi</text>
+<g class="r-charakterystyczny"><rect x="210.2" y="228" width="31.6" height="30" rx="6" class="g-box-r"/><text x="226" y="248" font-size="13" class="g-t-on g-t-b" text-anchor="middle">♭VII</text></g>
+<g class="r-tonika"><rect x="246.8" y="228" width="31.6" height="30" rx="6" class="g-box-r"/><text x="262.6" y="248" font-size="14" class="g-t-on g-t-b" text-anchor="middle">I</text></g>
+<text x="299.1" y="248" font-size="14" class="g-t" text-anchor="middle">ii</text>
+<text x="335.7" y="248" font-size="13" class="g-t" text-anchor="middle">iii°</text>
+<line x1="8" y1="263" x2="354" y2="263" class="g-line" stroke-width="0.8"/>
+<text x="8" y="280" font-size="15" class="g-t g-t-b">A</text>
+<text x="8" y="295" font-size="12" class="g-t-m">eolski</text>
+<text x="116.3" y="286" font-size="13" class="g-t" text-anchor="middle">♭III</text>
+<text x="152.9" y="286" font-size="14" class="g-t" text-anchor="middle">iv</text>
+<text x="189.4" y="286" font-size="14" class="g-t" text-anchor="middle">v</text>
+<g class="r-charakterystyczny"><rect x="210.2" y="266" width="31.6" height="30" rx="6" class="g-box-r"/><text x="226" y="286" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭VI</text></g>
+<text x="262.6" y="286" font-size="13" class="g-t" text-anchor="middle">♭VII</text>
+<g class="r-tonika"><rect x="283.4" y="266" width="31.6" height="30" rx="6" class="g-box-r"/><text x="299.1" y="286" font-size="14" class="g-t-on g-t-b" text-anchor="middle">i</text></g>
+<text x="335.7" y="286" font-size="14" class="g-t" text-anchor="middle">ii°</text>
+<line x1="8" y1="301" x2="354" y2="301" class="g-line" stroke-width="0.8"/>
+<text x="8" y="318" font-size="15" class="g-t g-t-b">B</text>
+<text x="8" y="333" font-size="12" class="g-t-m">lokrycki</text>
+<text x="116.3" y="324" font-size="14" class="g-t" text-anchor="middle">♭II</text>
+<text x="152.9" y="324" font-size="13" class="g-t" text-anchor="middle">♭iii</text>
+<text x="189.4" y="324" font-size="14" class="g-t" text-anchor="middle">iv</text>
+<g class="r-charakterystyczny"><rect x="210.2" y="304" width="31.6" height="30" rx="6" class="g-box-r"/><text x="226" y="324" font-size="14" class="g-t-on g-t-b" text-anchor="middle">♭V</text></g>
+<text x="262.6" y="324" font-size="14" class="g-t" text-anchor="middle">♭VI</text>
+<text x="299.1" y="324" font-size="13" class="g-t" text-anchor="middle">♭vii</text>
+<g class="r-tonika"><rect x="319.9" y="304" width="31.6" height="30" rx="6" class="g-box-r"/><text x="335.7" y="324" font-size="14" class="g-t-on g-t-b" text-anchor="middle">i°</text></g>
+<g class="r-tonika"><rect x="30.8" y="346.6" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="48.8" y="358" font-size="13" class="g-t">tonika (dom)</text>
+<g class="r-charakterystyczny"><rect x="150" y="346.6" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="168" y="358" font-size="13" class="g-t">akord charakterystyczny</text>
+<path d="M18,368 L25,381 L11,381 Z" class="g-paper"/><path d="M18,368 L25,381 L11,381 Z" class="g-line-ink" stroke-width="1.6" fill="none" stroke-linejoin="round"/><line x1="18" y1="372.9" x2="18" y2="376.8" class="g-line-ink" stroke-width="1.6"/><circle cx="18" cy="378.9" r="0.9" class="g-fill-ink"/>
+<text x="32" y="380" font-size="13" class="g-t">G (jako G7) i Bdim zawierają tryton B-F</text>
+<text x="180" y="410" font-size="13" class="g-t-m g-t-i" text-anchor="middle">Akordy stoją w miejscu.</text>
+<text x="180" y="428" font-size="13" class="g-t-m g-t-i" text-anchor="middle">Przesuwa się dom, a z nim numeracja.</text>
+</svg>

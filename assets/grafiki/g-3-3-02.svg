@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 263">
+<g class="k-1"><text x="20" y="26" font-size="16" class="g-t-r g-t-b">krzyżyki</text></g>
+<g class="k-1"><line x1="104" y1="20" x2="353.7" y2="20" class="g-line-r" stroke-width="2"/><polygon points="360,20 351.8,23.7 351.8,16.3" class="g-fill-ri"/></g>
+<g class="k-1"><circle cx="40" cy="60" r="20" class="g-dot"/><text x="38.1" y="65.8" font-size="16" class="g-dot-t" text-anchor="middle">F<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♯</tspan></text></g>
+<g class="k-1"><text x="40" y="101" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">fis</text></g>
+<g class="k-1"><circle cx="90" cy="60" r="20" class="g-dot"/><text x="88.1" y="65.8" font-size="16" class="g-dot-t" text-anchor="middle">C<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♯</tspan></text></g>
+<g class="k-1"><text x="90" y="101" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">cis</text></g>
+<g class="k-1"><circle cx="140" cy="60" r="20" class="g-dot"/><text x="138.1" y="65.8" font-size="16" class="g-dot-t" text-anchor="middle">G<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♯</tspan></text></g>
+<g class="k-1"><text x="140" y="101" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">gis</text></g>
+<g class="k-1"><circle cx="190" cy="60" r="20" class="g-dot"/><text x="188.1" y="65.8" font-size="16" class="g-dot-t" text-anchor="middle">D<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♯</tspan></text></g>
+<g class="k-1"><text x="190" y="101" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">dis</text></g>
+<g class="k-1"><circle cx="240" cy="60" r="20" class="g-dot"/><text x="238.1" y="65.8" font-size="16" class="g-dot-t" text-anchor="middle">A<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♯</tspan></text></g>
+<g class="k-1"><text x="240" y="101" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">ais</text></g>
+<g class="k-1"><circle cx="290" cy="60" r="20" class="g-dot"/><text x="288.1" y="65.8" font-size="16" class="g-dot-t" text-anchor="middle">E<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♯</tspan></text></g>
+<g class="k-1"><text x="290" y="101" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">eis</text></g>
+<g class="k-1"><circle cx="340" cy="60" r="20" class="g-dot"/><text x="338.1" y="65.8" font-size="16" class="g-dot-t" text-anchor="middle">B<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♯</tspan></text></g>
+<g class="k-1"><text x="340" y="101" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">his</text></g>
+<text x="190" y="136" font-size="14" class="g-t-m g-t-i" text-anchor="middle">ta sama kolejność czytana od końca</text>
+<g class="k-4"><circle cx="40" cy="172" r="20" class="g-dot"/><text x="38.1" y="177.8" font-size="16" class="g-dot-t" text-anchor="middle">F<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♭</tspan></text></g>
+<g class="k-4"><text x="40" y="213" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">fes</text></g>
+<g class="k-4"><circle cx="90" cy="172" r="20" class="g-dot"/><text x="88.1" y="177.8" font-size="16" class="g-dot-t" text-anchor="middle">C<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♭</tspan></text></g>
+<g class="k-4"><text x="90" y="213" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">ces</text></g>
+<g class="k-4"><circle cx="140" cy="172" r="20" class="g-dot"/><text x="138.1" y="177.8" font-size="16" class="g-dot-t" text-anchor="middle">G<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♭</tspan></text></g>
+<g class="k-4"><text x="140" y="213" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">ges</text></g>
+<g class="k-4"><circle cx="190" cy="172" r="20" class="g-dot"/><text x="188.1" y="177.8" font-size="16" class="g-dot-t" text-anchor="middle">D<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♭</tspan></text></g>
+<g class="k-4"><text x="190" y="213" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">des</text></g>
+<g class="k-4"><circle cx="240" cy="172" r="20" class="g-dot"/><text x="238.1" y="177.8" font-size="16" class="g-dot-t" text-anchor="middle">A<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♭</tspan></text></g>
+<g class="k-4"><text x="240" y="213" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">as</text></g>
+<g class="k-4"><circle cx="290" cy="172" r="20" class="g-dot"/><text x="288.1" y="177.8" font-size="16" class="g-dot-t" text-anchor="middle">E<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♭</tspan></text></g>
+<g class="k-4"><text x="290" y="213" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">es</text></g>
+<g class="k-4"><circle cx="340" cy="172" r="20" class="g-dot"/><text x="338.1" y="177.8" font-size="16" class="g-dot-t" text-anchor="middle">B<tspan class="g-t-music" font-size="15.2" dx="0.5" dy="-4.8">♭</tspan></text></g>
+<g class="k-4"><text x="340" y="213" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">b</text></g>
+<g class="k-4"><text x="360" y="248" font-size="16" class="g-t-r g-t-b" text-anchor="end">bemole</text></g>
+<g class="k-4"><line x1="292" y1="242" x2="26.3" y2="242" class="g-line-r" stroke-width="2"/><polygon points="20,242 28.2,238.3 28.2,245.7" class="g-fill-ri"/></g>
+</svg>

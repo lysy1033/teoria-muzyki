@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 412">
+<text x="218" y="22" font-size="13" class="g-t-m g-t-sb" text-anchor="middle">C13</text>
+<text x="102" y="22" font-size="13" class="g-t-m g-t-sb" text-anchor="middle">piętra co tercję</text>
+<g class="r-dodany"><rect x="8" y="34" width="188" height="36" rx="6" class="g-box-r"/><text x="20" y="57" font-size="15" class="g-t-on g-t-b">13 (b13)</text><text x="186" y="57" font-size="12.5" class="g-t-on" text-anchor="end">tercdecyma</text></g>
+<g class="r-dodany"><text x="218" y="57" font-size="15" class="g-t-r g-t-b" text-anchor="middle">A</text></g>
+<g class="r-dodany"><rect x="8" y="74" width="188" height="36" rx="6" class="g-box-r"/><text x="20" y="97" font-size="15" class="g-t-on g-t-b">11 (#11)</text><text x="186" y="97" font-size="12.5" class="g-t-on" text-anchor="end">undecyma</text></g>
+<g class="r-dodany"><text x="218" y="97" font-size="15" class="g-t-r g-t-b" text-anchor="middle">F</text></g>
+<g class="r-dodany"><rect x="8" y="114" width="188" height="36" rx="6" class="g-box-r"/><text x="20" y="137" font-size="15" class="g-t-on g-t-b">9 (b9, #9)</text><text x="186" y="137" font-size="12.5" class="g-t-on" text-anchor="end">nona</text></g>
+<g class="r-dodany"><text x="218" y="137" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<g class="r-septyma"><rect x="8" y="154" width="188" height="36" rx="6" class="g-box-r"/><text x="20" y="177" font-size="15" class="g-t-on g-t-b">7, b7 lub bb7</text><text x="186" y="177" font-size="12.5" class="g-t-on" text-anchor="end">septyma</text></g>
+<g class="r-septyma"><text x="218" y="177" font-size="15" class="g-t-r g-t-b" text-anchor="middle">Bb</text></g>
+<g class="r-kwinta"><rect x="8" y="194" width="188" height="36" rx="6" class="g-box-r"/><text x="20" y="217" font-size="15" class="g-t-on g-t-b">5, b5 lub #5</text><text x="186" y="217" font-size="12.5" class="g-t-on" text-anchor="end">kwinta</text></g>
+<g class="r-kwinta"><text x="218" y="217" font-size="15" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<g class="r-tercja"><rect x="8" y="234" width="188" height="36" rx="6" class="g-box-r"/><text x="20" y="257" font-size="15" class="g-t-on g-t-b">3 lub b3</text><text x="186" y="257" font-size="12.5" class="g-t-on" text-anchor="end">tercja</text></g>
+<g class="r-tercja"><text x="218" y="257" font-size="15" class="g-t-r g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tonika"><rect x="8" y="274" width="188" height="36" rx="6" class="g-box-r"/><text x="20" y="297" font-size="15" class="g-t-on g-t-b">1</text><text x="186" y="297" font-size="12.5" class="g-t-on" text-anchor="end">pryma</text></g>
+<g class="r-tonika"><text x="218" y="297" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<path d="M238 37 h6 V147 h-6" class="g-line-s g-none" stroke-width="1.6"/>
+<text x="252" y="80" font-size="13.5" class="g-t g-t-b">rozszerzenia</text>
+<text x="252" y="97" font-size="12.5" class="g-t-m">C9: + D</text>
+<text x="252" y="114" font-size="12.5" class="g-t-m">C13: + A</text>
+<path d="M238 157 h6 V187 h-6" class="g-line-s g-none" stroke-width="1.6"/>
+<text x="252" y="168.5" font-size="12.5" class="g-t-m">+ septyma =</text>
+<text x="252" y="185.5" font-size="13.5" class="g-t g-t-b">czterodźwięk</text>
+<path d="M238 197 h6 V307 h-6" class="g-line-s g-none" stroke-width="1.6"/>
+<text x="252" y="248.5" font-size="13.5" class="g-t g-t-b">trójdźwięk</text>
+<text x="252" y="265.5" font-size="12.5" class="g-t-m">C = C E G</text>
+<text x="8" y="336" font-size="12.5" class="g-t-m">C7 = C E G Bb; w C13 undecymę (F) zwykle się pomija</text>
+<g class="r-wyrozniony"><rect x="8" y="352" width="344" height="52" rx="8" class="g-box-line-r" stroke-width="1.6"/></g>
+<text x="180" y="374" font-size="14" class="g-t g-t-b" text-anchor="middle">Pomijaj najpierw kwintę. Tercja i septyma</text>
+<text x="180" y="393" font-size="14" class="g-t g-t-b" text-anchor="middle">zostają (wyjątek: durowy akord 11).</text>
+</svg>

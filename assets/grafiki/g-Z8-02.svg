@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 918">
+<g class="k-3"><rect x="8" y="10" width="22" height="14" rx="7" class="g-box-soft"/></g>
+<text x="36" y="22" font-size="14" class="g-t g-t-b">dominanty wtrącone (7.2)</text>
+<g class="k-3"><rect x="8" y="36" width="40.6" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="28.3" y="54" font-size="14" class="g-t g-t-b" text-anchor="middle">C7</text>
+<g class="k-3"><line x1="51.6" y1="49" x2="60.8" y2="49" class="g-line-r" stroke-width="1.6"/><polygon points="65.6,49 60.1,51.4 60.1,46.6" class="g-fill-ri"/></g>
+<rect x="68.6" y="36" width="30.8" height="26" rx="5" class="g-box-2"/>
+<text x="84" y="54" font-size="14" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="109.9" y="54" font-size="12.5" class="g-t">I - I7 - IV, 11.9</text>
+<g class="k-3"><rect x="8" y="70" width="40.6" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="28.3" y="88" font-size="14" class="g-t g-t-b" text-anchor="middle">D7</text>
+<g class="k-3"><line x1="51.6" y1="83" x2="60.8" y2="83" class="g-line-r" stroke-width="1.6"/><polygon points="65.6,83 60.1,85.4 60.1,80.6" class="g-fill-ri"/></g>
+<rect x="68.6" y="70" width="30.8" height="26" rx="5" class="g-box-2"/>
+<text x="84" y="88" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="109.9" y="88" font-size="12.5" class="g-t">podwójna dominanta, 11.11</text>
+<g class="k-3"><rect x="8" y="104" width="30.8" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="23.4" y="122" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<g class="k-3"><line x1="41.8" y1="117" x2="51" y2="117" class="g-line-r" stroke-width="1.6"/><polygon points="55.8,117 50.3,119.4 50.3,114.6" class="g-fill-ri"/></g>
+<rect x="58.8" y="104" width="30.8" height="26" rx="5" class="g-box-2"/>
+<text x="74.2" y="122" font-size="14" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="100.1" y="122" font-size="12.5" class="g-t">III durowe (V/vi), które skręca, 11.9</text>
+<g class="k-3"><rect x="8" y="138" width="40.6" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="28.3" y="156" font-size="14" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-3"><line x1="51.6" y1="151" x2="60.8" y2="151" class="g-line-r" stroke-width="1.6"/><polygon points="65.6,151 60.1,153.4 60.1,148.6" class="g-fill-ri"/></g>
+<rect x="68.6" y="138" width="43.4" height="26" rx="5" class="g-box-2"/>
+<text x="90.3" y="156" font-size="14" class="g-t g-t-b" text-anchor="middle">Dm</text>
+<text x="122.5" y="149" font-size="12.5" class="g-t">dominanta wtrącona jako kolor, 11.19;</text>
+<text x="122.5" y="165" font-size="12.5" class="g-t">łańcuch ii-V, 11.19</text>
+<g class="k-3"><rect x="8" y="180" width="40.6" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="28.3" y="198" font-size="14" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-3"><line x1="51.6" y1="193" x2="60.8" y2="193" class="g-line-r" stroke-width="1.6"/><polygon points="65.6,193 60.1,195.4 60.1,190.6" class="g-fill-ri"/></g>
+<rect x="68.6" y="180" width="63.4" height="26" rx="5" class="g-none g-line-s g-dash" stroke-width="1.4"/>
+<text x="100.3" y="198" font-size="14" class="g-t g-t-b" text-anchor="middle">D-dur</text>
+<text x="142.5" y="191" font-size="12.5" class="g-t">kładka, 11.12 (wyjście poza</text>
+<text x="142.5" y="207" font-size="12.5" class="g-t">C-dur)</text>
+<line x1="8" y1="230" x2="352" y2="230" class="g-line" stroke-width="1"/>
+<text x="8" y="252" font-size="13" class="g-t-m g-t-sb">akordy C-dur</text>
+<g class="r-tonika"><rect x="8" y="260" width="44" height="44" rx="6" class="g-box-line-r" stroke-width="2"/></g>
+<text x="30" y="280" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="30" y="297" font-size="12.5" class="g-t-m" text-anchor="middle">I</text>
+<rect x="56" y="260" width="44" height="44" rx="6" class="g-box-2"/>
+<text x="78" y="280" font-size="15" class="g-t g-t-b" text-anchor="middle">Dm</text>
+<text x="78" y="297" font-size="12.5" class="g-t-m" text-anchor="middle">ii</text>
+<rect x="104" y="260" width="44" height="44" rx="6" class="g-box-2"/>
+<text x="126" y="280" font-size="15" class="g-t g-t-b" text-anchor="middle">Em</text>
+<text x="126" y="297" font-size="12.5" class="g-t-m" text-anchor="middle">iii</text>
+<rect x="152" y="260" width="44" height="44" rx="6" class="g-box-2"/>
+<text x="174" y="280" font-size="15" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="174" y="297" font-size="12.5" class="g-t-m" text-anchor="middle">IV</text>
+<rect x="200" y="260" width="44" height="44" rx="6" class="g-box-2"/>
+<text x="222" y="280" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="222" y="297" font-size="12.5" class="g-t-m" text-anchor="middle">V</text>
+<rect x="248" y="260" width="44" height="44" rx="6" class="g-box-2"/>
+<text x="270" y="280" font-size="15" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="270" y="297" font-size="12.5" class="g-t-m" text-anchor="middle">vi</text>
+<rect x="296" y="260" width="54" height="44" rx="6" class="g-box-2"/>
+<text x="323" y="280" font-size="15" class="g-t g-t-b" text-anchor="middle">Bdim</text>
+<text x="323" y="297" font-size="12.5" class="g-t-m" text-anchor="middle">vii°</text>
+<line x1="8" y1="320" x2="352" y2="320" class="g-line" stroke-width="1"/>
+<g class="k-1"><rect x="8" y="334" width="22" height="14" rx="7" class="g-box-soft"/></g>
+<text x="36" y="346" font-size="14" class="g-t g-t-b">pożyczki z c-moll (7.5) i z C lidyjskiego</text>
+<g class="k-1"><rect x="8" y="360" width="43.4" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="29.7" y="378" font-size="14" class="g-t g-t-b" text-anchor="middle">Fm</text>
+<g class="k-1"><line x1="54.4" y1="373" x2="63.6" y2="373" class="g-line-r" stroke-width="1.6"/><polygon points="68.4,373 62.9,375.4 62.9,370.6" class="g-fill-ri"/></g>
+<g class="r-tonika"><rect x="71.4" y="360" width="30.8" height="26" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="86.8" y="378" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="112.7" y="378" font-size="12.5" class="g-t">molowe iv, 11.9; nostalgiczne iv6, 11.20</text>
+<g class="k-1"><rect x="8" y="394" width="39" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="27.5" y="412" font-size="14" class="g-t g-t-b" text-anchor="middle">Bb</text>
+<g class="k-1"><line x1="50" y1="407" x2="59.2" y2="407" class="g-line-r" stroke-width="1.6"/><polygon points="64,407 58.5,409.4 58.5,404.6" class="g-fill-ri"/></g>
+<g class="r-tonika"><rect x="67" y="394" width="30.8" height="26" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="82.4" y="412" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="108.3" y="405" font-size="12.5" class="g-t">bVII przed I, 11.9; miksolidyjski refren,</text>
+<text x="108.3" y="421" font-size="12.5" class="g-t">11.17; powrót z bridge&#x27;u, 11.12</text>
+<g class="k-1"><rect x="8" y="436" width="39" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="27.5" y="454" font-size="14" class="g-t g-t-b" text-anchor="middle">Ab</text>
+<g class="k-1"><line x1="50" y1="449" x2="59.2" y2="449" class="g-line-r" stroke-width="1.6"/><polygon points="64,449 58.5,451.4 58.5,446.6" class="g-fill-ri"/></g>
+<g class="k-1"><rect x="67" y="436" width="39" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="86.4" y="454" font-size="14" class="g-t g-t-b" text-anchor="middle">Bb</text>
+<g class="k-1"><line x1="108.9" y1="449" x2="118.1" y2="449" class="g-line-r" stroke-width="1.6"/><polygon points="122.9,449 117.4,451.4 117.4,446.6" class="g-fill-ri"/></g>
+<g class="r-tonika"><rect x="125.9" y="436" width="30.8" height="26" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="141.3" y="454" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="167.2" y="454" font-size="12.5" class="g-t">bVI - bVII - I, 11.9</text>
+<g class="k-1"><rect x="8" y="470" width="39" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="27.5" y="488" font-size="14" class="g-t g-t-b" text-anchor="middle">Eb</text>
+<text x="57.5" y="488" font-size="12.5" class="g-t">rockowe bIII, 11.17</text>
+<g class="k-1"><rect x="8" y="504" width="53.2" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="34.6" y="522" font-size="14" class="g-t g-t-b" text-anchor="middle">Fm7</text>
+<g class="k-1"><line x1="64.2" y1="517" x2="73.4" y2="517" class="g-line-r" stroke-width="1.6"/><polygon points="78.2,517 72.7,519.4 72.7,514.6" class="g-fill-ri"/></g>
+<g class="k-1"><rect x="81.2" y="504" width="48.8" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="105.6" y="522" font-size="14" class="g-t g-t-b" text-anchor="middle">Bb7</text>
+<g class="k-1"><line x1="133" y1="517" x2="142.2" y2="517" class="g-line-r" stroke-width="1.6"/><polygon points="147,517 141.5,519.4 141.5,514.6" class="g-fill-ri"/></g>
+<g class="r-tonika"><rect x="150" y="504" width="30.8" height="26" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="165.4" y="522" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="191.2" y="522" font-size="12.5" class="g-t">backdoor ii-V, 11.19</text>
+<g class="k-1"><rect x="8" y="538" width="43.4" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="29.7" y="556" font-size="14" class="g-t g-t-b" text-anchor="middle">Cm</text>
+<text x="61.9" y="549" font-size="12.5" class="g-t">bridge w tonacji jednoimiennej, zmiana trybu,</text>
+<text x="61.9" y="565" font-size="12.5" class="g-t">11.12</text>
+<g class="k-1"><rect x="8" y="580" width="30.8" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="23.4" y="598" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="49.3" y="591" font-size="12.5" class="g-t">II z C lidyjskiego, bez G: lidyjskie uniesienie, 11.9;</text>
+<text x="49.3" y="607" font-size="12.5" class="g-t">lidyjska kulminacja D/C, 11.20</text>
+<g class="k-4"><rect x="8" y="636" width="22" height="14" rx="7" class="g-box-soft"/></g>
+<text x="36" y="648" font-size="14" class="g-t g-t-b">akordy chromatyczne (półton, mediant)</text>
+<g class="k-4"><rect x="8" y="662" width="48.8" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="32.4" y="680" font-size="14" class="g-t g-t-b" text-anchor="middle">Db7</text>
+<g class="k-4"><line x1="59.8" y1="675" x2="69" y2="675" class="g-line-r" stroke-width="1.6"/><polygon points="73.8,675 68.3,677.4 68.3,672.6" class="g-fill-ri"/></g>
+<g class="r-tonika"><rect x="76.8" y="662" width="30.8" height="26" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="92.1" y="680" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="118" y="680" font-size="12.5" class="g-t">podstawienie trytonowe, 11.19</text>
+<g class="k-4"><rect x="8" y="696" width="48.8" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="32.4" y="714" font-size="14" class="g-t g-t-b" text-anchor="middle">Db9</text>
+<g class="k-4"><line x1="59.8" y1="709" x2="69" y2="709" class="g-line-r" stroke-width="1.6"/><polygon points="73.8,709 68.3,711.4 68.3,706.6" class="g-fill-ri"/></g>
+<g class="k-4"><rect x="76.8" y="696" width="40.6" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="97" y="714" font-size="14" class="g-t g-t-b" text-anchor="middle">C9</text>
+<text x="127.8" y="714" font-size="12.5" class="g-t">wjazd z półtonu, 11.19</text>
+<g class="k-4"><rect x="8" y="730" width="30.8" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="23.4" y="748" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<g class="k-4"><line x1="46.6" y1="743" x2="51" y2="743" class="g-line-r" stroke-width="1.6"/><polygon points="55.8,743 50.3,745.4 50.3,740.6" class="g-fill-ri"/><polygon points="41.8,743 47.3,740.6 47.3,745.4" class="g-fill-ri"/></g>
+<g class="r-tonika"><rect x="58.8" y="730" width="30.8" height="26" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="74.2" y="748" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="100.1" y="741" font-size="12.5" class="g-t">mediant chromatyczny, 11.12 i 11.20;</text>
+<text x="100.1" y="757" font-size="12.5" class="g-t">wspólny dźwięk E</text>
+<g class="k-4"><rect x="8" y="772" width="39" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="27.5" y="790" font-size="14" class="g-t g-t-b" text-anchor="middle">Ab</text>
+<g class="k-4"><line x1="54.8" y1="785" x2="59.2" y2="785" class="g-line-r" stroke-width="1.6"/><polygon points="64,785 58.5,787.4 58.5,782.6" class="g-fill-ri"/><polygon points="50,785 55.5,782.6 55.5,787.4" class="g-fill-ri"/></g>
+<g class="r-tonika"><rect x="67" y="772" width="30.8" height="26" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="82.4" y="790" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="108.3" y="783" font-size="12.5" class="g-t">mediant chromatyczny, 11.12 i 11.20;</text>
+<text x="108.3" y="799" font-size="12.5" class="g-t">wspólny dźwięk C</text>
+<g class="r-tonika"><rect x="8" y="814" width="30.8" height="26" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="23.4" y="832" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><line x1="41.8" y1="827" x2="51" y2="827" class="g-line-r" stroke-width="1.6"/><polygon points="55.8,827 50.3,829.4 50.3,824.6" class="g-fill-ri"/></g>
+<g class="k-4"><rect x="58.8" y="814" width="55.3" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="86.4" y="832" font-size="14" class="g-t g-t-b" text-anchor="middle">Caug</text>
+<g class="r-wyrozniony"><line x1="117.1" y1="827" x2="126.3" y2="827" class="g-line-r" stroke-width="1.6"/><polygon points="131.1,827 125.6,829.4 125.6,824.6" class="g-fill-ri"/></g>
+<g class="k-4"><rect x="134.1" y="814" width="40.6" height="26" rx="13" class="g-box-soft" stroke-width="1.4"/></g>
+<text x="154.4" y="832" font-size="14" class="g-t g-t-b" text-anchor="middle">C6</text>
+<text x="185.2" y="832" font-size="12.5" class="g-t">line cliché, 11.10</text>
+<line x1="8" y1="862" x2="352" y2="862" class="g-line" stroke-width="1"/>
+<g class="r-tonika"><rect x="8" y="874" width="22" height="14" rx="3" class="g-box-line-r" stroke-width="2"/></g>
+<text x="36" y="886" font-size="13" class="g-t">tonika C</text>
+<rect x="120" y="874" width="22" height="14" rx="3" class="g-box-2"/>
+<text x="148" y="886" font-size="13" class="g-t">inne akordy C-dur</text>
+<rect x="8" y="896" width="22" height="14" rx="3" class="g-none g-line-s g-dash" stroke-width="1.4"/>
+<text x="36" y="908" font-size="13" class="g-t">cel poza C-dur</text>
+</svg>

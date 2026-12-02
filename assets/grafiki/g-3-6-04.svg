@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550">
+<text x="12" y="16" font-size="13" class="g-t-m">próg względem toniki T na danej strunie</text>
+<text x="35.5" y="40" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">T-4</text>
+<text x="82.5" y="40" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">T-3</text>
+<text x="129.5" y="40" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">T-2</text>
+<text x="176.5" y="40" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">T-1</text>
+<g class="r-tonika"><text x="223.5" y="40" font-size="15" class="g-t-r g-t-b" text-anchor="middle">T</text></g>
+<text x="270.5" y="40" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">T+1</text>
+<text x="317.5" y="40" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">T+2</text>
+<text x="364.5" y="40" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">T+3</text>
+<text x="12" y="70" font-size="14" class="g-t g-t-b">Struna E (6.)</text>
+<line x1="12" y1="78" x2="12" y2="174" class="g-line" stroke-width="1"/>
+<line x1="59" y1="78" x2="59" y2="174" class="g-line" stroke-width="1"/>
+<line x1="106" y1="78" x2="106" y2="174" class="g-line" stroke-width="1"/>
+<line x1="153" y1="78" x2="153" y2="174" class="g-line" stroke-width="1"/>
+<line x1="200" y1="78" x2="200" y2="174" class="g-line" stroke-width="1"/>
+<line x1="247" y1="78" x2="247" y2="174" class="g-line" stroke-width="1"/>
+<line x1="294" y1="78" x2="294" y2="174" class="g-line" stroke-width="1"/>
+<line x1="341" y1="78" x2="341" y2="174" class="g-line" stroke-width="1"/>
+<line x1="388" y1="78" x2="388" y2="174" class="g-line" stroke-width="1"/>
+<g class="k-1"><rect x="14" y="84" width="231" height="26" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-1"><text x="129.5" y="102" font-size="13" class="g-t-r g-t-b" text-anchor="middle">pozycja 5: T-4 do T</text></g>
+<g class="k-6"><rect x="155" y="116" width="184" height="26" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-6"><text x="247" y="134" font-size="13" class="g-t-r g-t-b" text-anchor="middle">pozycja 1: T-1 do T+2</text></g>
+<line x1="12" y1="162" x2="388" y2="162" class="g-string" stroke-width="2.4"/>
+<g class="r-tonika"><circle cx="223.5" cy="162" r="12" class="g-dot"/><text x="223.5" y="166.7" font-size="13" class="g-dot-t" text-anchor="middle">T</text></g>
+<line x1="223.5" y1="176" x2="223.5" y2="227.4" class="g-line-ink" stroke-width="1.8"/><polygon points="223.5,233 220.2,225.7 226.8,225.7" class="g-fill-ink"/>
+<text x="235.5" y="198" font-size="13" class="g-t">oktawa: dwie struny</text>
+<text x="235.5" y="216" font-size="13" class="g-t">dalej, dwa progi wyżej</text>
+<text x="12" y="226" font-size="14" class="g-t g-t-b">Struna D (4.)</text>
+<line x1="12" y1="234" x2="12" y2="296" class="g-line" stroke-width="1"/>
+<line x1="59" y1="234" x2="59" y2="296" class="g-line" stroke-width="1"/>
+<line x1="106" y1="234" x2="106" y2="296" class="g-line" stroke-width="1"/>
+<line x1="153" y1="234" x2="153" y2="296" class="g-line" stroke-width="1"/>
+<line x1="200" y1="234" x2="200" y2="296" class="g-line" stroke-width="1"/>
+<line x1="247" y1="234" x2="247" y2="296" class="g-line" stroke-width="1"/>
+<line x1="294" y1="234" x2="294" y2="296" class="g-line" stroke-width="1"/>
+<line x1="341" y1="234" x2="341" y2="296" class="g-line" stroke-width="1"/>
+<line x1="388" y1="234" x2="388" y2="296" class="g-line" stroke-width="1"/>
+<line x1="12" y1="248" x2="388" y2="248" class="g-string" stroke-width="2.4"/>
+<g class="r-tonika"><circle cx="223.5" cy="248" r="12" class="g-dot"/><text x="223.5" y="252.7" font-size="13" class="g-dot-t" text-anchor="middle">T</text></g>
+<g class="k-2"><rect x="155" y="266" width="231" height="26" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-2"><text x="270.5" y="284" font-size="13" class="g-t-r g-t-b" text-anchor="middle">pozycja 2: T-1 do T+3</text></g>
+<text x="12" y="332" font-size="14" class="g-t g-t-b">Struna A (5.)</text>
+<line x1="12" y1="340" x2="12" y2="436" class="g-line" stroke-width="1"/>
+<line x1="59" y1="340" x2="59" y2="436" class="g-line" stroke-width="1"/>
+<line x1="106" y1="340" x2="106" y2="436" class="g-line" stroke-width="1"/>
+<line x1="153" y1="340" x2="153" y2="436" class="g-line" stroke-width="1"/>
+<line x1="200" y1="340" x2="200" y2="436" class="g-line" stroke-width="1"/>
+<line x1="247" y1="340" x2="247" y2="436" class="g-line" stroke-width="1"/>
+<line x1="294" y1="340" x2="294" y2="436" class="g-line" stroke-width="1"/>
+<line x1="341" y1="340" x2="341" y2="436" class="g-line" stroke-width="1"/>
+<line x1="388" y1="340" x2="388" y2="436" class="g-line" stroke-width="1"/>
+<g class="k-3"><rect x="61" y="346" width="184" height="26" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-3"><text x="153" y="364" font-size="13" class="g-t-r g-t-b" text-anchor="middle">pozycja 3: T-3 do T</text></g>
+<g class="k-7"><rect x="155" y="378" width="231" height="26" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<g class="k-7"><text x="270.5" y="396" font-size="13" class="g-t-r g-t-b" text-anchor="middle">pozycja 4: T-1 do T+3</text></g>
+<line x1="12" y1="424" x2="388" y2="424" class="g-string" stroke-width="2.4"/>
+<g class="r-tonika"><circle cx="223.5" cy="424" r="12" class="g-dot"/><text x="223.5" y="428.7" font-size="13" class="g-dot-t" text-anchor="middle">T</text></g>
+<text x="12" y="468" font-size="14" class="g-t g-t-b">Przykład C-dur</text>
+<text x="12" y="492" font-size="13" class="g-t">T na strunie E = 8. próg:</text>
+<g class="k-1"><text x="184" y="492" font-size="13" class="g-t-r g-t-b">poz. 5</text></g>
+<text x="229.1" y="492" font-size="13" class="g-t">4-8</text>
+<g class="k-6"><text x="267.4" y="492" font-size="13" class="g-t-r g-t-b">poz. 1</text></g>
+<text x="307.5" y="492" font-size="13" class="g-t">7-10</text>
+<text x="12" y="514" font-size="13" class="g-t">T na strunie D = 10. próg:</text>
+<g class="k-2"><text x="184" y="514" font-size="13" class="g-t-r g-t-b">poz. 2</text></g>
+<text x="229.1" y="514" font-size="13" class="g-t">9-13</text>
+<text x="12" y="536" font-size="13" class="g-t">T na strunie A = 3. próg:</text>
+<g class="k-3"><text x="184" y="536" font-size="13" class="g-t-r g-t-b">poz. 3</text></g>
+<text x="229.1" y="536" font-size="13" class="g-t">0-3</text>
+<g class="k-7"><text x="267.4" y="536" font-size="13" class="g-t-r g-t-b">poz. 4</text></g>
+<text x="312.5" y="536" font-size="13" class="g-t">2-6</text>
+</svg>

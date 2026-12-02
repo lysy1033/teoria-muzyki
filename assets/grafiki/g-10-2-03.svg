@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 600">
+<text x="8" y="20" font-size="15" class="g-t g-t-b">D miksolidyjski</text>
+<text x="352" y="20" font-size="13" class="g-t-m g-t-i" text-anchor="end">rockowe, pewne siebie</text>
+<g class="r-charakterystyczny"><rect x="8" y="30" width="70" height="44" rx="8" class="g-box-r"/><text x="43" y="51" font-size="17" class="g-t-on g-t-b" text-anchor="middle">C</text><text x="43" y="67" font-size="12" class="g-t-on" text-anchor="middle">♭VII</text></g>
+<g class="r-tonika"><rect x="282" y="30" width="70" height="44" rx="8" class="g-box-r"/><text x="317" y="51" font-size="17" class="g-t-on g-t-b" text-anchor="middle">D</text><text x="317" y="67" font-size="12" class="g-t-on" text-anchor="middle">I</text></g>
+<line x1="84" y1="64" x2="271.1" y2="64" class="g-line-ink" stroke-width="1.6"/><polygon points="276,64 269.6,66.9 269.6,61.1" class="g-fill-ink"/>
+<text x="180" y="42" font-size="13" class="g-t" text-anchor="middle">C → D: cały ton w górę,</text>
+<text x="180" y="58" font-size="13" class="g-t" text-anchor="middle">wszystkie głosy razem</text>
+<text x="8" y="112" font-size="15" class="g-t g-t-b">E dorycki</text>
+<text x="352" y="112" font-size="13" class="g-t-m g-t-i" text-anchor="end">ciepłe, miękkie</text>
+<g class="r-charakterystyczny"><rect x="8" y="122" width="70" height="44" rx="8" class="g-box-r"/><text x="43" y="143" font-size="17" class="g-t-on g-t-b" text-anchor="middle">A</text><text x="43" y="159" font-size="12" class="g-t-on" text-anchor="middle">IV</text></g>
+<g class="r-tonika"><rect x="282" y="122" width="70" height="44" rx="8" class="g-box-r"/><text x="317" y="143" font-size="17" class="g-t-on g-t-b" text-anchor="middle">Em</text><text x="317" y="159" font-size="12" class="g-t-on" text-anchor="middle">i</text></g>
+<line x1="84" y1="156" x2="271.1" y2="156" class="g-line-ink" stroke-width="1.6"/><polygon points="276,156 269.6,158.9 269.6,153.1" class="g-fill-ink"/>
+<text x="180" y="134" font-size="13" class="g-t" text-anchor="middle">C♯ → B: 6 → 5,</text>
+<text x="180" y="150" font-size="13" class="g-t" text-anchor="middle">E zostaje wspólne</text>
+<text x="8" y="204" font-size="15" class="g-t g-t-b">G lidyjski</text>
+<text x="352" y="204" font-size="13" class="g-t-m g-t-i" text-anchor="end">unoszące się</text>
+<g class="r-charakterystyczny"><rect x="8" y="214" width="70" height="44" rx="8" class="g-box-r"/><text x="43" y="235" font-size="17" class="g-t-on g-t-b" text-anchor="middle">A</text><text x="43" y="251" font-size="12" class="g-t-on" text-anchor="middle">II</text></g>
+<g class="r-tonika"><rect x="282" y="214" width="70" height="44" rx="8" class="g-box-r"/><text x="317" y="235" font-size="17" class="g-t-on g-t-b" text-anchor="middle">G</text><text x="317" y="251" font-size="12" class="g-t-on" text-anchor="middle">I</text></g>
+<line x1="84" y1="248" x2="271.1" y2="248" class="g-line-ink" stroke-width="1.6"/><polygon points="276,248 269.6,250.9 269.6,245.1" class="g-fill-ink"/>
+<text x="180" y="226" font-size="13" class="g-t" text-anchor="middle">C♯ → D: ♯4 → 5,</text>
+<text x="180" y="242" font-size="13" class="g-t" text-anchor="middle">półton w górę</text>
+<text x="8" y="296" font-size="15" class="g-t g-t-b">E frygijski</text>
+<text x="352" y="296" font-size="13" class="g-t-m g-t-i" text-anchor="end">mroczne, hiszpańskie</text>
+<g class="r-charakterystyczny"><rect x="8" y="306" width="70" height="44" rx="8" class="g-box-r"/><text x="43" y="327" font-size="17" class="g-t-on g-t-b" text-anchor="middle">F</text><text x="43" y="343" font-size="12" class="g-t-on" text-anchor="middle">♭II</text></g>
+<g class="r-tonika"><rect x="282" y="306" width="70" height="44" rx="8" class="g-box-r"/><text x="317" y="327" font-size="17" class="g-t-on g-t-b" text-anchor="middle">Em</text><text x="317" y="343" font-size="12" class="g-t-on" text-anchor="middle">i</text></g>
+<line x1="84" y1="340" x2="271.1" y2="340" class="g-line-ink" stroke-width="1.6"/><polygon points="276,340 269.6,342.9 269.6,337.1" class="g-fill-ink"/>
+<text x="180" y="318" font-size="13" class="g-t" text-anchor="middle">F → E i C → B:</text>
+<text x="180" y="334" font-size="13" class="g-t" text-anchor="middle">dwa półtony w dół</text>
+<text x="8" y="388" font-size="15" class="g-t g-t-b">A eolski</text>
+<text x="352" y="388" font-size="13" class="g-t-m g-t-i" text-anchor="end">epickie</text>
+<g class="r-charakterystyczny"><rect x="8" y="398" width="70" height="44" rx="8" class="g-box-r"/><text x="43" y="419" font-size="17" class="g-t-on g-t-b" text-anchor="middle">F</text><text x="43" y="435" font-size="12" class="g-t-on" text-anchor="middle">♭VI</text></g>
+<g class="r-inne"><rect x="145" y="398" width="70" height="44" rx="8" class="g-box-r"/><text x="180" y="419" font-size="17" class="g-t-on g-t-b" text-anchor="middle">G</text><text x="180" y="435" font-size="12" class="g-t-on" text-anchor="middle">♭VII</text></g>
+<g class="r-tonika"><rect x="282" y="398" width="70" height="44" rx="8" class="g-box-r"/><text x="317" y="419" font-size="17" class="g-t-on g-t-b" text-anchor="middle">Am</text><text x="317" y="435" font-size="12" class="g-t-on" text-anchor="middle">i</text></g>
+<line x1="84" y1="432" x2="134.1" y2="432" class="g-line-ink" stroke-width="1.6"/><polygon points="139,432 132.6,434.9 132.6,429.1" class="g-fill-ink"/>
+<line x1="221" y1="432" x2="271.1" y2="432" class="g-line-ink" stroke-width="1.6"/><polygon points="276,432 269.6,434.9 269.6,429.1" class="g-fill-ink"/>
+<text x="180" y="460" font-size="13" class="g-t" text-anchor="middle">bas F → G → A: całe tony</text>
+<line x1="8" y1="476" x2="352" y2="476" class="g-line" stroke-width="1"/>
+<text x="8" y="500" font-size="14" class="g-t-m g-t-b">Dla porównania: kadencja doskonała</text>
+<rect x="8" y="512" width="70" height="44" rx="8" class="g-box-2"/><text x="43" y="533" font-size="17" class="g-t g-t-b" text-anchor="middle">E</text><text x="43" y="549" font-size="12" class="g-t-m" text-anchor="middle">V</text>
+<rect x="282" y="512" width="70" height="44" rx="8" class="g-box-2"/><text x="317" y="533" font-size="17" class="g-t g-t-b" text-anchor="middle">Am</text><text x="317" y="549" font-size="12" class="g-t-m" text-anchor="middle">i</text>
+<line x1="84" y1="546" x2="271.1" y2="546" class="g-line-ink" stroke-width="1.6"/><polygon points="276,546 269.6,548.9 269.6,543.1" class="g-fill-ink"/>
+<text x="180" y="524" font-size="13" class="g-t" text-anchor="middle">G♯ → A:</text>
+<text x="180" y="540" font-size="13" class="g-t" text-anchor="middle">dźwięk prowadzący</text>
+<g class="r-charakterystyczny"><rect x="32.8" y="572.6" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="50.8" y="584" font-size="13" class="g-t">akord charakterystyczny</text>
+<g class="r-tonika"><rect x="230" y="572.6" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="248" y="584" font-size="13" class="g-t">tonika trybu</text>
+</svg>

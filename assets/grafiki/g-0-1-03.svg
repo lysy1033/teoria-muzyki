@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226">
+<rect x="12" y="12" width="164" height="70" rx="10" class="g-box" stroke-width="1.2"/>
+<g class="r-wyrozniony"><circle cx="36" cy="36" r="12" class="g-dot"/><text x="36" y="41" font-size="14" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="56" y="42" font-size="17" class="g-t g-t-b">Usłysz</text>
+<text x="26" y="68" font-size="13.5" class="g-t-m">najpierw ucho</text>
+<rect x="224" y="12" width="164" height="70" rx="10" class="g-box" stroke-width="1.2"/>
+<g class="r-wyrozniony"><circle cx="248" cy="36" r="12" class="g-dot"/><text x="248" y="41" font-size="14" class="g-dot-t" text-anchor="middle">2</text></g>
+<text x="268" y="42" font-size="17" class="g-t g-t-b">Zagraj</text>
+<text x="238" y="68" font-size="13.5" class="g-t-m">palce na gryfie</text>
+<rect x="224" y="144" width="164" height="70" rx="10" class="g-box" stroke-width="1.2"/>
+<g class="r-wyrozniony"><circle cx="248" cy="168" r="12" class="g-dot"/><text x="248" y="173" font-size="14" class="g-dot-t" text-anchor="middle">3</text></g>
+<text x="268" y="174" font-size="17" class="g-t g-t-b">Zrozum</text>
+<text x="238" y="200" font-size="13.5" class="g-t-m">nazwa i definicja</text>
+<rect x="12" y="144" width="164" height="70" rx="10" class="g-box" stroke-width="1.2"/>
+<g class="r-wyrozniony"><circle cx="36" cy="168" r="12" class="g-dot"/><text x="36" y="173" font-size="14" class="g-dot-t" text-anchor="middle">4</text></g>
+<text x="56" y="174" font-size="17" class="g-t g-t-b">Użyj</text>
+<text x="26" y="200" font-size="13.5" class="g-t-m">we własnym pomyśle</text>
+<line x1="184" y1="47" x2="216" y2="47" class="g-line-ink" stroke-width="2"/><polygon points="216,47 207.8,50.7 207.8,43.3" class="g-fill-ink"/>
+<line x1="306" y1="90" x2="306" y2="136" class="g-line-ink" stroke-width="2"/><polygon points="306,136 302.3,127.8 309.7,127.8" class="g-fill-ink"/>
+<line x1="216" y1="179" x2="184" y2="179" class="g-line-ink" stroke-width="2"/><polygon points="184,179 192.2,175.3 192.2,182.7" class="g-fill-ink"/>
+<line x1="94" y1="136" x2="94" y2="90" class="g-line-ink" stroke-width="2"/><polygon points="94,90 97.7,98.2 90.3,98.2" class="g-fill-ink"/>
+<text x="200" y="110" font-size="14" class="g-t g-t-sb" text-anchor="middle">każda</text>
+<text x="200" y="127" font-size="14" class="g-t g-t-sb" text-anchor="middle">lekcja</text>
+</svg>

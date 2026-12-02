@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 730">
+<text x="4" y="20" font-size="16" class="g-t g-t-b">Opadający bas diatoniczny, G-dur</text>
+<rect x="82" y="62" width="266" height="140" rx="3" class="g-wood"/>
+<line x1="150" y1="62" x2="150" y2="202" class="g-fret" stroke-width="2"/>
+<line x1="216" y1="62" x2="216" y2="202" class="g-fret" stroke-width="2"/>
+<line x1="282" y1="62" x2="282" y2="202" class="g-fret" stroke-width="2"/>
+<line x1="348" y1="62" x2="348" y2="202" class="g-fret" stroke-width="2"/>
+<rect x="78" y="62" width="6" height="140" rx="1.5" class="g-nut"/>
+<line x1="40" y1="78" x2="348" y2="78" class="g-string" stroke-width="1.4"/>
+<text x="10" y="83" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">D</text>
+<line x1="40" y1="132" x2="348" y2="132" class="g-string" stroke-width="1.8"/>
+<text x="10" y="137" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">A</text>
+<line x1="40" y1="186" x2="348" y2="186" class="g-string" stroke-width="2.2"/>
+<text x="10" y="191" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">E</text>
+<text x="60" y="220" font-size="13" class="g-t-m" text-anchor="middle">0</text>
+<text x="117" y="220" font-size="13" class="g-t-m" text-anchor="middle">1</text>
+<text x="183" y="220" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="249" y="220" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<text x="315" y="220" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<line x1="232" y1="186" x2="206" y2="186" class="g-line-s" stroke-width="2"/>
+<polygon points="200,186 207.3,182.7 207.3,189.3" class="g-fill-muted"/>
+<line x1="166" y1="186" x2="83" y2="186" class="g-line-s" stroke-width="2"/>
+<polygon points="77,186 84.3,182.7 84.3,189.3" class="g-fill-muted"/>
+<path d="M 47 178 C 22 166 22 78 36 78 L 38 78" class="g-line-s" stroke-width="2" fill="none"/>
+<polygon points="42,78 34.7,81.3 34.7,74.7" class="g-fill-muted"/>
+<path d="M 78 79 Q 239 76 247 115" class="g-line-s" stroke-width="2" fill="none"/>
+<polygon points="247,115 242.3,108.5 248.7,107.2" class="g-fill-muted"/>
+<line x1="232" y1="132" x2="206" y2="132" class="g-line-s" stroke-width="2"/>
+<polygon points="200,132 207.3,128.7 207.3,135.3" class="g-fill-muted"/>
+<line x1="166" y1="132" x2="83" y2="132" class="g-line-s" stroke-width="2"/>
+<polygon points="77,132 84.3,128.7 84.3,135.3" class="g-fill-muted"/>
+<line x1="60" y1="115" x2="60" y2="96" class="g-line-s" stroke-width="2"/>
+<polygon points="60,96 63.3,103.3 56.7,103.3" class="g-fill-muted"/>
+<path d="M 60 61 L 60 56 Q 60 48 68 48 L 307 48 Q 315 48 315 56 L 315 160 Q 315 180 269 183" class="g-line-s" stroke-width="2" fill="none"/>
+<polygon points="267,183 274.1,179.3 274.5,185.8" class="g-fill-muted"/>
+<text x="187.5" y="41" font-size="13" class="g-t-m" text-anchor="middle">9: wraca do G</text>
+<g class="r-tonika"><circle cx="249" cy="186" r="16" class="g-dot"/><text x="249" y="190.3" font-size="12" class="g-dot-t" text-anchor="middle">1,9</text></g>
+<g class="r-inne"><circle cx="183" cy="186" r="15" class="g-dot"/><text x="183" y="191" font-size="14" class="g-dot-t" text-anchor="middle">2</text></g>
+<g class="r-inne"><circle cx="60" cy="186" r="15" class="g-dot"/><text x="60" y="191" font-size="14" class="g-dot-t" text-anchor="middle">3</text></g>
+<g class="r-kwinta"><circle cx="60" cy="78" r="16" class="g-dot"/><text x="60" y="82.3" font-size="12" class="g-dot-t" text-anchor="middle">4,8</text></g>
+<g class="r-inne"><circle cx="249" cy="132" r="15" class="g-dot"/><text x="249" y="137" font-size="14" class="g-dot-t" text-anchor="middle">5</text></g>
+<g class="r-inne"><circle cx="183" cy="132" r="15" class="g-dot"/><text x="183" y="137" font-size="14" class="g-dot-t" text-anchor="middle">6</text></g>
+<g class="r-inne"><circle cx="60" cy="132" r="15" class="g-dot"/><text x="60" y="137" font-size="14" class="g-dot-t" text-anchor="middle">7</text></g>
+<text x="4" y="242" font-size="13" class="g-t-m">po E bas skacze na D oktawę wyżej (niżej się nie da)</text>
+<text x="22" y="272" font-size="13" class="g-t-m" text-anchor="middle">1</text>
+<g class="r-tonika"><text x="22" y="293" font-size="16" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<text x="22" y="313" font-size="14" class="g-t" text-anchor="middle">G</text>
+<text x="61.5" y="272" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="61.5" y="293" font-size="16" class="g-t g-t-b" text-anchor="middle">F#</text>
+<text x="61.5" y="313" font-size="14" class="g-t" text-anchor="middle">D/F#</text>
+<text x="101" y="272" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<text x="101" y="293" font-size="16" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="101" y="313" font-size="14" class="g-t" text-anchor="middle">Em</text>
+<text x="140.5" y="272" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<g class="r-kwinta"><text x="140.5" y="293" font-size="16" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<text x="140.5" y="313" font-size="14" class="g-t" text-anchor="middle">G/D</text>
+<text x="180" y="272" font-size="13" class="g-t-m" text-anchor="middle">5</text>
+<text x="180" y="293" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="180" y="313" font-size="14" class="g-t" text-anchor="middle">C</text>
+<text x="219.5" y="272" font-size="13" class="g-t-m" text-anchor="middle">6</text>
+<text x="219.5" y="293" font-size="16" class="g-t g-t-b" text-anchor="middle">B</text>
+<text x="219.5" y="313" font-size="14" class="g-t" text-anchor="middle">G/B</text>
+<text x="259" y="272" font-size="13" class="g-t-m" text-anchor="middle">7</text>
+<text x="259" y="293" font-size="16" class="g-t g-t-b" text-anchor="middle">A</text>
+<text x="259" y="313" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<text x="298.5" y="272" font-size="13" class="g-t-m" text-anchor="middle">8</text>
+<g class="r-kwinta"><text x="298.5" y="293" font-size="16" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<text x="298.5" y="313" font-size="14" class="g-t" text-anchor="middle">D</text>
+<text x="338" y="272" font-size="13" class="g-t-m" text-anchor="middle">9</text>
+<g class="r-tonika"><text x="338" y="293" font-size="16" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<text x="338" y="313" font-size="14" class="g-t" text-anchor="middle">G</text>
+<path d="M 243 319 L 243 324 L 354 324 L 354 319" class="g-line-s" stroke-width="1.4" fill="none"/>
+<text x="298.5" y="341" font-size="13" class="g-t-m" text-anchor="middle">kadencja ii - V - I</text>
+<line x1="4" y1="360" x2="356" y2="360" class="g-line" stroke-width="1"/>
+<text x="4" y="388" font-size="16" class="g-t g-t-b">Chromatyczny bas, a-moll</text>
+<rect x="82" y="410" width="266" height="140" rx="3" class="g-wood"/>
+<line x1="150" y1="410" x2="150" y2="550" class="g-fret" stroke-width="2"/>
+<line x1="216" y1="410" x2="216" y2="550" class="g-fret" stroke-width="2"/>
+<line x1="282" y1="410" x2="282" y2="550" class="g-fret" stroke-width="2"/>
+<line x1="348" y1="410" x2="348" y2="550" class="g-fret" stroke-width="2"/>
+<rect x="78" y="410" width="6" height="140" rx="1.5" class="g-nut"/>
+<line x1="40" y1="426" x2="348" y2="426" class="g-string" stroke-width="1.4"/>
+<text x="10" y="431" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">D</text>
+<line x1="40" y1="480" x2="348" y2="480" class="g-string" stroke-width="1.8"/>
+<text x="10" y="485" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">A</text>
+<line x1="40" y1="534" x2="348" y2="534" class="g-string" stroke-width="2.2"/>
+<text x="10" y="539" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">E</text>
+<text x="60" y="568" font-size="13" class="g-t-m" text-anchor="middle">0</text>
+<text x="117" y="568" font-size="13" class="g-t-m" text-anchor="middle">1</text>
+<text x="183" y="568" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="249" y="568" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<text x="315" y="568" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<path d="M 77 481 Q 307 478 313 513" class="g-line-s" stroke-width="2" fill="none"/>
+<polygon points="313,513 308.6,506.4 315,505.2" class="g-fill-muted"/>
+<line x1="294" y1="534" x2="272" y2="534" class="g-line-s" stroke-width="2"/>
+<polygon points="266,534 273.3,530.7 273.3,537.3" class="g-fill-muted"/>
+<line x1="232" y1="534" x2="210" y2="534" class="g-line-s" stroke-width="2"/>
+<polygon points="204,534 211.3,530.7 211.3,537.3" class="g-fill-muted"/>
+<line x1="162" y1="534" x2="140" y2="534" class="g-line-s" stroke-width="2"/>
+<polygon points="134,534 141.3,530.7 141.3,537.3" class="g-fill-muted"/>
+<line x1="100" y1="534" x2="83" y2="534" class="g-line-s" stroke-width="2"/>
+<polygon points="77,534 84.3,530.7 84.3,537.3" class="g-fill-muted"/>
+<g class="r-tonika"><circle cx="60" cy="480" r="15" class="g-dot"/><text x="60" y="485" font-size="14" class="g-dot-t" text-anchor="middle">1</text></g>
+<g class="r-inne"><circle cx="315" cy="534" r="15" class="g-dot"/><text x="315" y="539" font-size="14" class="g-dot-t" text-anchor="middle">2</text></g>
+<g class="r-wyrozniony"><circle cx="315" cy="534" r="19" class="g-dot-ring" stroke-width="2.4"/></g>
+<g class="r-inne"><circle cx="249" cy="534" r="15" class="g-dot"/><text x="249" y="539" font-size="14" class="g-dot-t" text-anchor="middle">3</text></g>
+<g class="r-inne"><circle cx="183" cy="534" r="15" class="g-dot"/><text x="183" y="539" font-size="14" class="g-dot-t" text-anchor="middle">4</text></g>
+<g class="r-wyrozniony"><circle cx="183" cy="534" r="19" class="g-dot-ring" stroke-width="2.4"/></g>
+<g class="r-inne"><circle cx="117" cy="534" r="15" class="g-dot"/><text x="117" y="539" font-size="14" class="g-dot-t" text-anchor="middle">5</text></g>
+<g class="r-kwinta"><circle cx="60" cy="534" r="15" class="g-dot"/><text x="60" y="539" font-size="14" class="g-dot-t" text-anchor="middle">6</text></g>
+<text x="30" y="598" font-size="13" class="g-t-m" text-anchor="middle">1</text>
+<g class="r-tonika"><text x="30" y="619" font-size="16" class="g-t-r g-t-b" text-anchor="middle">A</text></g>
+<text x="30" y="639" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<text x="86.8" y="598" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="86.8" y="619" font-size="16" class="g-t g-t-b" text-anchor="middle">G#</text>
+<text x="86.8" y="639" font-size="14" class="g-t" text-anchor="middle">Am/G#</text>
+<text x="143.6" y="598" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<text x="143.6" y="619" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="143.6" y="639" font-size="14" class="g-t" text-anchor="middle">Am/G</text>
+<text x="200.4" y="598" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="200.4" y="619" font-size="16" class="g-t g-t-b" text-anchor="middle">F#</text>
+<text x="200.4" y="639" font-size="14" class="g-t" text-anchor="middle">D/F#</text>
+<text x="257.2" y="598" font-size="13" class="g-t-m" text-anchor="middle">5</text>
+<text x="257.2" y="619" font-size="16" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="257.2" y="639" font-size="14" class="g-t" text-anchor="middle">Fmaj7</text>
+<text x="314" y="598" font-size="13" class="g-t-m" text-anchor="middle">6</text>
+<g class="r-kwinta"><text x="314" y="619" font-size="16" class="g-t-r g-t-b" text-anchor="middle">E</text></g>
+<text x="314" y="639" font-size="14" class="g-t" text-anchor="middle">E</text>
+<text x="314" y="658" font-size="13" class="g-t-m" text-anchor="middle">półkadencja</text>
+<g class="r-tonika"><circle cx="11" cy="689.4" r="7" class="g-fill-r"/></g>
+<text x="24" y="694" font-size="14" class="g-t">tonika</text>
+<g class="r-kwinta"><circle cx="92.7" cy="689.4" r="7" class="g-fill-r"/></g>
+<text x="105.7" y="694" font-size="14" class="g-t">kwinta tonacji (V)</text>
+<g class="r-wyrozniony"><circle cx="11" cy="713.4" r="7" class="g-dot-ring" stroke-width="2.2"/></g>
+<text x="24" y="718" font-size="14" class="g-t">spoza a-moll naturalnej (z melodycznej)</text>
+</svg>

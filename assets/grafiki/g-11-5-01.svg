@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 550">
+<text x="32" y="16" font-size="14" class="g-t-m" text-anchor="middle">takt 1</text>
+<text x="90" y="16" font-size="14" class="g-t-m" text-anchor="middle">takt 2</text>
+<text x="148" y="16" font-size="14" class="g-t-m" text-anchor="middle">takt 3</text>
+<text x="206" y="16" font-size="14" class="g-t-m" text-anchor="middle">takt 4</text>
+<text x="287" y="16" font-size="14" class="g-t-m" text-anchor="middle">takt 5</text>
+<text x="368" y="16" font-size="14" class="g-t-m" text-anchor="middle">takt 6</text>
+<text x="4" y="41" font-size="14" class="g-t g-t-b">melodia</text>
+<rect x="4" y="48" width="56" height="34" rx="5" class="g-box-2"/>
+<text x="32" y="70.2" font-size="15" class="g-t g-t-sb" text-anchor="middle">G E E</text>
+<rect x="62" y="48" width="56" height="34" rx="5" class="g-box-2"/>
+<text x="90" y="70.2" font-size="15" class="g-t g-t-sb" text-anchor="middle">F D D</text>
+<rect x="120" y="48" width="56" height="34" rx="5" class="g-box-2"/>
+<text x="148" y="70.2" font-size="15" class="g-t g-t-sb" text-anchor="middle">C E G</text>
+<rect x="178" y="48" width="56" height="34" rx="5" class="g-box-2"/>
+<text x="206" y="70.2" font-size="15" class="g-t g-t-sb" text-anchor="middle">G E E</text>
+<rect x="236" y="48" width="102" height="34" rx="5" class="g-box-2"/>
+<text x="287" y="70.2" font-size="15" class="g-t g-t-sb" text-anchor="middle">F D D</text>
+<rect x="340" y="48" width="56" height="34" rx="5" class="g-box-2"/>
+<text x="368" y="70.2" font-size="15" class="g-t g-t-sb" text-anchor="middle">C E C</text>
+<text x="4" y="113" font-size="14" class="g-t g-t-sb">oryginał</text>
+<rect x="4" y="120" width="56" height="34" rx="5" class="g-box"/>
+<text x="32" y="142.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<rect x="62" y="120" width="56" height="34" rx="5" class="g-box"/>
+<text x="90" y="142.2" font-size="15" class="g-t" text-anchor="middle">G7</text>
+<rect x="120" y="120" width="56" height="34" rx="5" class="g-box"/>
+<text x="148" y="142.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<rect x="178" y="120" width="56" height="34" rx="5" class="g-box"/>
+<text x="206" y="142.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<rect x="236" y="120" width="102" height="34" rx="5" class="g-box"/>
+<text x="287" y="142.2" font-size="15" class="g-t" text-anchor="middle">G7</text>
+<rect x="340" y="120" width="56" height="34" rx="5" class="g-box"/>
+<text x="368" y="142.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="181" font-size="14" class="g-t g-t-sb">krok 1: zamienniki</text>
+<rect x="4" y="188" width="56" height="34" rx="5" class="g-box"/>
+<text x="32" y="210.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<rect x="62" y="188" width="56" height="34" rx="5" class="g-box"/>
+<text x="90" y="210.2" font-size="15" class="g-t" text-anchor="middle">G7</text>
+<rect x="120" y="188" width="56" height="34" rx="5" class="g-box"/>
+<text x="148" y="210.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="178" y="188" width="56" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="206" y="210.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Am7</text></g>
+<g class="r-wyrozniony"><rect x="236" y="188" width="102" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="287" y="210.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Dm · G7</text></g>
+<rect x="340" y="188" width="56" height="34" rx="5" class="g-box"/>
+<text x="368" y="210.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="249" font-size="14" class="g-t g-t-sb">krok 2: dominanta wtrącona</text>
+<rect x="4" y="256" width="56" height="34" rx="5" class="g-box"/>
+<text x="32" y="278.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<rect x="62" y="256" width="56" height="34" rx="5" class="g-box"/>
+<text x="90" y="278.2" font-size="15" class="g-t" text-anchor="middle">G7</text>
+<rect x="120" y="256" width="56" height="34" rx="5" class="g-box"/>
+<text x="148" y="278.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="178" y="256" width="56" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="206" y="278.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">A7</text></g>
+<rect x="236" y="256" width="102" height="34" rx="5" class="g-box"/>
+<text x="287" y="278.2" font-size="15" class="g-t" text-anchor="middle">Dm · G7</text>
+<rect x="340" y="256" width="56" height="34" rx="5" class="g-box"/>
+<text x="368" y="278.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="317" font-size="14" class="g-t g-t-sb">krok 3: pożyczki z c-moll</text>
+<rect x="4" y="324" width="56" height="34" rx="5" class="g-box"/>
+<text x="32" y="346.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="62" y="324" width="56" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="90" y="346.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Bb</text></g>
+<rect x="120" y="324" width="56" height="34" rx="5" class="g-box"/>
+<text x="148" y="346.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<rect x="178" y="324" width="56" height="34" rx="5" class="g-box"/>
+<text x="206" y="346.2" font-size="15" class="g-t" text-anchor="middle">A7</text>
+<g class="r-wyrozniony"><rect x="236" y="324" width="102" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="287" y="346.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Dm7b5 · G7</text></g>
+<rect x="340" y="324" width="56" height="34" rx="5" class="g-box"/>
+<text x="368" y="346.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="385" font-size="14" class="g-t g-t-sb">krok 4: pedał C w basie</text>
+<rect x="4" y="392" width="56" height="34" rx="5" class="g-box"/>
+<text x="32" y="414.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="62" y="392" width="56" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="90" y="414.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Bb/C</text></g>
+<rect x="120" y="392" width="56" height="34" rx="5" class="g-box"/>
+<text x="148" y="414.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<rect x="178" y="392" width="56" height="34" rx="5" class="g-box"/>
+<text x="206" y="414.2" font-size="15" class="g-t" text-anchor="middle">A7</text>
+<rect x="236" y="392" width="102" height="34" rx="5" class="g-box"/>
+<text x="287" y="414.2" font-size="15" class="g-t" text-anchor="middle">Dm7b5 · G7</text>
+<rect x="340" y="392" width="56" height="34" rx="5" class="g-box"/>
+<text x="368" y="414.2" font-size="15" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="453" font-size="14" class="g-t g-t-sb">krok 5: rozszerzenia i bas</text>
+<g class="r-wyrozniony"><rect x="4" y="460" width="56" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="32" y="482.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Cmaj7</text></g>
+<g class="r-wyrozniony"><rect x="62" y="460" width="56" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="90" y="482.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">Dm7</text></g>
+<g class="r-wyrozniony"><rect x="120" y="460" width="56" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="148" y="482.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C/E</text></g>
+<rect x="178" y="460" width="56" height="34" rx="5" class="g-box"/>
+<text x="206" y="482.2" font-size="15" class="g-t" text-anchor="middle">A7</text>
+<rect x="236" y="460" width="102" height="34" rx="5" class="g-box"/>
+<text x="287" y="482.2" font-size="15" class="g-t" text-anchor="middle">Dm7b5 · G7</text>
+<g class="r-wyrozniony"><rect x="340" y="460" width="56" height="34" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="368" y="482.4" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C6</text></g>
+<g class="r-wyrozniony"><rect x="4" y="504" width="16" height="16" rx="3" class="g-box-r"/></g>
+<text x="28" y="517" font-size="14" class="g-t">akord zmieniony względem wiersza wyżej</text>
+<text x="4" y="541" font-size="14" class="g-t-m">Dm · G7: dwa uderzenia i jedno uderzenie</text>
+</svg>

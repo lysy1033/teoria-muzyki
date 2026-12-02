@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 478">
+<text x="8" y="16" font-size="13" class="g-t-m">Rodzina C-dur: siedem akordów z tych samych dźwięków</text>
+<rect x="40" y="34" width="66" height="32" rx="7" class="g-box"/>
+<rect x="40" y="34" width="66" height="32" rx="7" class="g-none g-line-ink" stroke-width="2"/>
+<text x="73" y="56" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="120" y="55.5" font-size="15" class="g-t" text-anchor="middle">C</text>
+<text x="146" y="55.5" font-size="15" class="g-t" text-anchor="middle">E</text>
+<text x="172" y="55.5" font-size="15" class="g-t" text-anchor="middle">G</text>
+<path d="M200,60 L195,50 A6.3,6.3 0 1 1 205,50 Z" class="g-paper"/><path d="M200,60 L195,50 A6.3,6.3 0 1 1 205,50 Z" class="g-line-ink" stroke-width="1.8" fill="none" stroke-linejoin="round"/><circle cx="200" cy="46.5" r="2.3" class="g-fill-ink"/>
+<text x="214" y="55" font-size="14" class="g-t g-t-b">dom C-dur</text>
+<rect x="40" y="76" width="66" height="32" rx="7" class="g-box"/>
+<rect x="40" y="76" width="66" height="32" rx="7" class="g-none g-line-ink" stroke-width="2"/>
+<text x="73" y="98" font-size="16" class="g-t g-t-b" text-anchor="middle">Dm</text>
+<text x="120" y="97.5" font-size="15" class="g-t" text-anchor="middle">D</text>
+<text x="146" y="97.5" font-size="15" class="g-t" text-anchor="middle">F</text>
+<text x="172" y="97.5" font-size="15" class="g-t" text-anchor="middle">A</text>
+<path d="M200,102 L195,92 A6.3,6.3 0 1 1 205,92 Z" class="g-paper"/><path d="M200,102 L195,92 A6.3,6.3 0 1 1 205,92 Z" class="g-line-ink" stroke-width="1.8" fill="none" stroke-linejoin="round"/><circle cx="200" cy="88.5" r="2.3" class="g-fill-ink"/>
+<text x="214" y="97" font-size="14" class="g-t g-t-b">dom D doryckiego</text>
+<rect x="40" y="118" width="66" height="32" rx="7" class="g-box-2"/>
+<text x="73" y="140" font-size="16" class="g-t g-t-b" text-anchor="middle">Em</text>
+<text x="120" y="139.5" font-size="15" class="g-t" text-anchor="middle">E</text>
+<text x="146" y="139.5" font-size="15" class="g-t" text-anchor="middle">G</text>
+<text x="172" y="139.5" font-size="15" class="g-t" text-anchor="middle">B</text>
+<rect x="40" y="160" width="66" height="32" rx="7" class="g-box-2"/>
+<text x="73" y="182" font-size="16" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="120" y="181.5" font-size="15" class="g-t" text-anchor="middle">F</text>
+<text x="146" y="181.5" font-size="15" class="g-t" text-anchor="middle">A</text>
+<text x="172" y="181.5" font-size="15" class="g-t" text-anchor="middle">C</text>
+<rect x="40" y="202" width="66" height="32" rx="7" class="g-box-2"/>
+<text x="73" y="224" font-size="16" class="g-t g-t-b" text-anchor="middle">G7</text>
+<text x="120" y="223.5" font-size="15" class="g-t" text-anchor="middle">G</text>
+<g class="k-3"><rect x="135" y="207" width="22" height="22" rx="5" class="g-box-r"/><text x="146" y="223.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<text x="172" y="223.5" font-size="15" class="g-t" text-anchor="middle">D</text>
+<g class="k-3"><rect x="187" y="207" width="22" height="22" rx="5" class="g-box-r"/><text x="198" y="223.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="k-3"><text x="226" y="223" font-size="14" class="g-t-r g-t-b">ciągnie do C</text></g>
+<rect x="40" y="244" width="66" height="32" rx="7" class="g-box-2"/>
+<text x="73" y="266" font-size="16" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="120" y="265.5" font-size="15" class="g-t" text-anchor="middle">A</text>
+<text x="146" y="265.5" font-size="15" class="g-t" text-anchor="middle">C</text>
+<text x="172" y="265.5" font-size="15" class="g-t" text-anchor="middle">E</text>
+<rect x="40" y="286" width="66" height="32" rx="7" class="g-box-2"/>
+<text x="73" y="308" font-size="16" class="g-t g-t-b" text-anchor="middle">Bdim</text>
+<g class="k-3"><rect x="109" y="291" width="22" height="22" rx="5" class="g-box-r"/><text x="120" y="307.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<text x="146" y="307.5" font-size="15" class="g-t" text-anchor="middle">D</text>
+<g class="k-3"><rect x="161" y="291" width="22" height="22" rx="5" class="g-box-r"/><text x="172" y="307.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="k-3"><text x="226" y="307" font-size="14" class="g-t-r g-t-b">ciągnie do C</text></g>
+<g class="k-3"><path d="M37,218 H32 Q24,218 24,210 V62 Q24,54 32,54 H31" class="g-line-r" stroke-width="2" fill="none"/><polygon points="38,54 31.6,56.9 31.6,51.1" class="g-fill-ri"/></g>
+<g class="k-3"><path d="M37,302 H18 Q10,302 10,294 V54 Q10,46 18,46 H31" class="g-line-r" stroke-width="2" fill="none"/><polygon points="38,46 31.6,48.9 31.6,43.1" class="g-fill-ri"/></g>
+<line x1="8" y1="342" x2="352" y2="342" class="g-line" stroke-width="1"/>
+<text x="8" y="368" font-size="13" class="g-t-m g-t-b">Rozwiązanie trytonu:</text>
+<g class="k-3"><rect x="8" y="381" width="24" height="24" rx="5" class="g-box-r"/><text x="20" y="398.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<line x1="38" y1="393" x2="59.1" y2="393" class="g-line-ink" stroke-width="1.6"/><polygon points="64,393 57.6,395.9 57.6,390.1" class="g-fill-ink"/>
+<rect x="70" y="381" width="24" height="24" rx="5" class="g-box-2"/><text x="82" y="398.5" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="106" y="398" font-size="14" class="g-t">półton w górę</text>
+<g class="k-3"><rect x="8" y="415" width="24" height="24" rx="5" class="g-box-r"/><text x="20" y="432.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<line x1="38" y1="427" x2="59.1" y2="427" class="g-line-ink" stroke-width="1.6"/><polygon points="64,427 57.6,429.9 57.6,424.1" class="g-fill-ink"/>
+<rect x="70" y="415" width="24" height="24" rx="5" class="g-box-2"/><text x="82" y="432.5" font-size="15" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="106" y="432" font-size="14" class="g-t">półton w dół</text>
+<g class="k-3"><rect x="8" y="458" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="28" y="470" font-size="13" class="g-t">tryton B-F: silnik dominanty (lekcja 5.2)</text>
+</svg>

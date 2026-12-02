@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 332">
+<g class="k-7">
+<text x="10" y="20" font-size="15" class="g-t-r g-t-b">✓ Dobrze</text>
+</g>
+<text x="32.5" y="46" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<rect x="11" y="54" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<rect x="11" y="54" width="43" height="38" rx="3" class="g-line-ink" stroke-width="2.2"/>
+<text x="32.5" y="108" font-size="12" class="g-t-m" text-anchor="middle">mocna</text>
+<text x="77.5" y="46" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<rect x="56" y="54" width="43" height="38" rx="3" class="g-box" stroke-width="1"/>
+<text x="122.5" y="46" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<rect x="101" y="54" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<text x="167.5" y="46" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<rect x="146" y="54" width="43" height="38" rx="3" class="g-box" stroke-width="1"/>
+<text x="212.5" y="46" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<rect x="191" y="54" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<rect x="191" y="54" width="43" height="38" rx="3" class="g-line-ink" stroke-width="2.2"/>
+<text x="212.5" y="108" font-size="12" class="g-t-m" text-anchor="middle">mocna</text>
+<text x="257.5" y="46" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<rect x="236" y="54" width="43" height="38" rx="3" class="g-box" stroke-width="1"/>
+<text x="302.5" y="46" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<rect x="281" y="54" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<text x="347.5" y="46" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<rect x="326" y="54" width="43" height="38" rx="3" class="g-box" stroke-width="1"/>
+<line x1="374" y1="48" x2="374" y2="98" class="g-line-ink" stroke-width="2.4"/>
+<g class="k-7">
+<text x="32.5" y="78" font-size="14" class="g-t-r g-t-b" text-anchor="middle">CIEM</text>
+</g>
+<text x="77.5" y="78" font-size="14" class="g-t" text-anchor="middle">na</text>
+<g class="k-7">
+<text x="122.5" y="78" font-size="14" class="g-t-r g-t-b" text-anchor="middle">NOC</text>
+</g>
+<text x="167.5" y="78" font-size="14" class="g-t" text-anchor="middle">i</text>
+<g class="k-7">
+<text x="212.5" y="78" font-size="14" class="g-t-r g-t-b" text-anchor="middle">PUS</text>
+</g>
+<text x="257.5" y="78" font-size="14" class="g-t" text-anchor="middle">ty</text>
+<g class="k-7">
+<text x="302.5" y="78" font-size="14" class="g-t-r g-t-b" text-anchor="middle">PO</text>
+</g>
+<text x="347.5" y="78" font-size="14" class="g-t" text-anchor="middle">kój</text>
+<text x="10" y="134" font-size="13.5" class="g-t">słyszysz: <tspan class="g-t-b k-7 g-t-r">CIEM</tspan>-na <tspan class="g-t-b k-7 g-t-r">NOC</tspan> i <tspan class="g-t-b k-7 g-t-r">PUS</tspan>-ty <tspan class="g-t-b k-7 g-t-r">PO</tspan>-kój</text>
+<line x1="32.5" y1="168" x2="76.3" y2="168" class="g-line-ink" stroke-width="2.2"/>
+<polygon points="83.5,168 75.3,171.7 75.3,164.3" class="g-fill-ink"/>
+<text x="95.5" y="173" font-size="13.5" class="g-t g-t-sb">przesunięcie o jedną ósemkę</text>
+<g class="k-6">
+<text x="10" y="204" font-size="15" class="g-t-r g-t-b">✗ Źle</text>
+</g>
+<text x="32.5" y="230" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<rect x="11" y="238" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<rect x="11" y="238" width="43" height="38" rx="3" class="g-line-ink" stroke-width="2.2"/>
+<text x="32.5" y="292" font-size="12" class="g-t-m" text-anchor="middle">mocna</text>
+<text x="77.5" y="230" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<rect x="56" y="238" width="43" height="38" rx="3" class="g-box" stroke-width="1"/>
+<text x="122.5" y="230" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<rect x="101" y="238" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<text x="167.5" y="230" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<rect x="146" y="238" width="43" height="38" rx="3" class="g-box" stroke-width="1"/>
+<text x="212.5" y="230" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<rect x="191" y="238" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<rect x="191" y="238" width="43" height="38" rx="3" class="g-line-ink" stroke-width="2.2"/>
+<text x="212.5" y="292" font-size="12" class="g-t-m" text-anchor="middle">mocna</text>
+<text x="257.5" y="230" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<rect x="236" y="238" width="43" height="38" rx="3" class="g-box" stroke-width="1"/>
+<text x="302.5" y="230" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<rect x="281" y="238" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<text x="347.5" y="230" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<rect x="326" y="238" width="43" height="38" rx="3" class="g-box" stroke-width="1"/>
+<text x="400.5" y="230" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<rect x="379" y="238" width="43" height="38" rx="3" class="g-box-2" stroke-width="1"/>
+<rect x="379" y="238" width="43" height="38" rx="3" class="g-line-ink" stroke-width="2.2"/>
+<text x="400.5" y="292" font-size="12" class="g-t-m" text-anchor="middle">mocna</text>
+<line x1="374" y1="232" x2="374" y2="282" class="g-line-ink" stroke-width="2.4"/>
+<text x="32.5" y="268" font-size="30" class="g-t-music g-t" text-anchor="middle">𝄾</text>
+<text x="77.5" y="262" font-size="14" class="g-t-m" text-anchor="middle">ciem</text>
+<g class="k-6">
+<text x="122.5" y="262" font-size="14" class="g-t-r g-t-b" text-anchor="middle">NA</text>
+</g>
+<text x="167.5" y="262" font-size="14" class="g-t-m" text-anchor="middle">noc</text>
+<g class="k-6">
+<text x="212.5" y="262" font-size="14" class="g-t-r g-t-b" text-anchor="middle">I</text>
+</g>
+<text x="257.5" y="262" font-size="14" class="g-t-m" text-anchor="middle">pus</text>
+<g class="k-6">
+<text x="302.5" y="262" font-size="14" class="g-t-r g-t-b" text-anchor="middle">TY</text>
+</g>
+<text x="347.5" y="262" font-size="14" class="g-t-m" text-anchor="middle">po</text>
+<g class="k-6">
+<text x="400.5" y="262" font-size="14" class="g-t-r g-t-b" text-anchor="middle">KÓJ</text>
+</g>
+<text x="10" y="318" font-size="13.5" class="g-t">słyszysz: ciem-<tspan class="g-t-b k-6 g-t-r">NA</tspan> noc <tspan class="g-t-b k-6 g-t-r">I</tspan> pus-<tspan class="g-t-b k-6 g-t-r">TY</tspan> po-<tspan class="g-t-b k-6 g-t-r">KÓJ</tspan></text>
+</svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 310">
+<rect x="46" y="38" width="342" height="164" rx="2" class="g-wood"/>
+<g class="k-8">
+<rect x="161" y="38" width="36" height="164" class="g-box-soft-n"/>
+</g>
+<line x1="46" y1="38" x2="46" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="84" y1="38" x2="84" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="122" y1="38" x2="122" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="160" y1="38" x2="160" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="198" y1="38" x2="198" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="236" y1="38" x2="236" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="274" y1="38" x2="274" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="312" y1="38" x2="312" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="350" y1="38" x2="350" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="388" y1="38" x2="388" y2="202" class="g-fret" stroke-width="1.8"/>
+<line x1="46" y1="58" x2="388" y2="58" class="g-string" stroke-width="1.9"/>
+<line x1="46" y1="112" x2="388" y2="112" class="g-string" stroke-width="2.2"/>
+<line x1="46" y1="166" x2="388" y2="166" class="g-string" stroke-width="2.5"/>
+<text x="179" y="30" font-size="12.5" class="g-t-m" text-anchor="middle">ten sam próg</text>
+<text x="20" y="63" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">D</text>
+<text x="20" y="117" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">A</text>
+<text x="20" y="171" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">E</text>
+<text x="65" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="103" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="141" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<text x="179" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">5</text>
+<text x="217" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">6</text>
+<text x="255" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">7</text>
+<text x="293" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">8</text>
+<text x="331" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">9</text>
+<text x="369" y="220" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">10</text>
+<g class="k-1"><circle cx="103" cy="112" r="14.5" class="g-box-soft" stroke-width="1.8"/><text x="103" y="116.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<text x="103" y="141" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C</text>
+<g class="k-1"><circle cx="141" cy="112" r="14.5" class="g-dot"/><text x="141" y="116.7" font-size="13" class="g-dot-t" text-anchor="middle">3W</text></g>
+<text x="141" y="141" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C#</text>
+<g class="k-7"><circle cx="179" cy="112" r="14.5" class="g-dot"/><text x="179" y="116.7" font-size="13" class="g-dot-t" text-anchor="middle">4cz</text></g>
+<text x="179" y="141" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">D</text>
+<g class="k-3"><circle cx="217" cy="112" r="14.5" class="g-dot"/><text x="217" y="116.3" font-size="12" class="g-dot-t" text-anchor="middle">4zw</text></g>
+<text x="217" y="141" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">D#</text>
+<g class="k-7"><circle cx="255" cy="112" r="14.5" class="g-dot"/><text x="255" y="116.7" font-size="13" class="g-dot-t" text-anchor="middle">5cz</text></g>
+<text x="255" y="141" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">E</text>
+<g class="k-1"><circle cx="293" cy="112" r="14.5" class="g-box-soft" stroke-width="1.8"/><text x="293" y="116.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">6m</text></g>
+<text x="293" y="141" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">F</text>
+<g class="k-1"><circle cx="331" cy="112" r="14.5" class="g-dot"/><text x="331" y="116.7" font-size="13" class="g-dot-t" text-anchor="middle">6W</text></g>
+<text x="331" y="141" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">F#</text>
+<g class="k-1"><circle cx="141" cy="58" r="14.5" class="g-dot"/><text x="141" y="62.7" font-size="13" class="g-dot-t" text-anchor="middle">6W</text></g>
+<text x="141" y="87" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">F#</text>
+<g class="k-1"><circle cx="179" cy="58" r="14.5" class="g-box-soft" stroke-width="1.8"/><text x="179" y="62.7" font-size="13" class="g-t-r g-t-b" text-anchor="middle">7m</text></g>
+<text x="179" y="87" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<g class="k-1"><circle cx="217" cy="58" r="14.5" class="g-dot"/><text x="217" y="62.7" font-size="13" class="g-dot-t" text-anchor="middle">7W</text></g>
+<text x="217" y="87" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G#</text>
+<g class="k-7"><circle cx="255" cy="58" r="14.5" class="g-dot"/><text x="255" y="62.7" font-size="13" class="g-dot-t" text-anchor="middle">8cz</text></g>
+<text x="255" y="87" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">A</text>
+<g class="r-wyrozniony"><circle cx="179" cy="166" r="14.5" class="g-dot"/><text x="179" y="171" font-size="14" class="g-dot-t" text-anchor="middle">A</text></g>
+<text x="179" y="195" font-size="12.5" class="g-t g-t-b" text-anchor="middle">start</text>
+<line x1="165" y1="248" x2="50" y2="248" class="g-line-s" stroke-width="1.6"/><polygon points="50,248 57.3,244.7 57.3,251.3" class="g-fill-muted"/>
+<line x1="193" y1="248" x2="384" y2="248" class="g-line-s" stroke-width="1.6"/><polygon points="384,248 376.7,251.3 376.7,244.7" class="g-fill-muted"/>
+<text x="50" y="266" font-size="12.5" class="g-t-m">w lewo: mniejsze</text>
+<text x="384" y="266" font-size="12.5" class="g-t-m" text-anchor="end">w prawo: większe</text>
+<g class="k-7"><rect x="53.8" y="289.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="72.8" y="300" font-size="13" class="g-t">czyste</text>
+<g class="k-1"><rect x="133.7" y="289.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="152.7" y="300" font-size="13" class="g-t">wielkie</text>
+<g class="k-1"><rect x="214.8" y="289.3" width="13" height="13" rx="2" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="233.8" y="300" font-size="13" class="g-t">małe</text>
+<g class="k-3"><rect x="284.4" y="289.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="303.4" y="300" font-size="13" class="g-t">tryton</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 470">
+<text x="4" y="22" font-size="15" class="g-t g-t-b">1. Zmiana trybu, ta sama tonika</text>
+<text x="52" y="48" font-size="14" class="g-t-m g-t-b" text-anchor="middle">A</text>
+<text x="180" y="48" font-size="14" class="g-t g-t-b" text-anchor="middle">B</text>
+<text x="308" y="48" font-size="14" class="g-t-m g-t-b" text-anchor="middle">A</text>
+<rect x="4" y="56" width="96" height="52" rx="7" class="g-box"/>
+<text x="52" y="78" font-size="15" class="g-t g-t-b" text-anchor="middle">A dorycki</text>
+<text x="52" y="97" font-size="14" class="g-t" text-anchor="middle">Am7 - D</text>
+<rect x="108" y="56" width="144" height="52" rx="7" class="g-box-2"/>
+<rect x="109" y="57" width="142" height="50" rx="6" class="g-line-s" stroke-width="2"/>
+<text x="180" y="78" font-size="15" class="g-t g-t-b" text-anchor="middle">A eolski</text>
+<text x="180" y="97" font-size="14" class="g-t" text-anchor="middle">Am - F - G</text>
+<rect x="260" y="56" width="96" height="52" rx="7" class="g-box"/>
+<text x="308" y="78" font-size="15" class="g-t g-t-b" text-anchor="middle">A dorycki</text>
+<text x="308" y="97" font-size="14" class="g-t" text-anchor="middle">Am7 - D</text>
+<polygon points="173,110 187,110 180,118" class="g-fill-muted"/>
+<text x="180" y="136" font-size="14" class="g-t g-t-sb" text-anchor="middle">F# → F</text>
+<text x="4" y="168" font-size="15" class="g-t g-t-b">2. Zmiana centrum, te same dźwięki</text>
+<text x="52" y="194" font-size="14" class="g-t-m g-t-b" text-anchor="middle">A</text>
+<text x="180" y="194" font-size="14" class="g-t g-t-b" text-anchor="middle">B</text>
+<text x="308" y="194" font-size="14" class="g-t-m g-t-b" text-anchor="middle">A</text>
+<rect x="4" y="202" width="96" height="52" rx="7" class="g-box"/>
+<text x="52" y="224" font-size="15" class="g-t g-t-b" text-anchor="middle">A dorycki</text>
+<text x="52" y="243" font-size="14" class="g-t" text-anchor="middle">Am7 - D</text>
+<rect x="108" y="202" width="144" height="52" rx="7" class="g-box-2"/>
+<rect x="109" y="203" width="142" height="50" rx="6" class="g-line-s" stroke-width="2"/>
+<text x="180" y="224" font-size="15" class="g-t g-t-b" text-anchor="middle">D miksolidyjski</text>
+<text x="180" y="243" font-size="14" class="g-t" text-anchor="middle">D - C</text>
+<rect x="260" y="202" width="96" height="52" rx="7" class="g-box"/>
+<text x="308" y="224" font-size="15" class="g-t g-t-b" text-anchor="middle">A dorycki</text>
+<text x="308" y="243" font-size="14" class="g-t" text-anchor="middle">Am7 - D</text>
+<polygon points="173,256 187,256 180,264" class="g-fill-muted"/>
+<text x="180" y="282" font-size="14" class="g-t g-t-sb" text-anchor="middle">bas A → D, gama G-dur bez zmian</text>
+<text x="4" y="314" font-size="15" class="g-t g-t-b">3. Ten sam tryb, inna tonika</text>
+<text x="52" y="340" font-size="14" class="g-t-m g-t-b" text-anchor="middle">A</text>
+<text x="180" y="340" font-size="14" class="g-t g-t-b" text-anchor="middle">B</text>
+<text x="308" y="340" font-size="14" class="g-t-m g-t-b" text-anchor="middle">A</text>
+<rect x="4" y="348" width="96" height="40" rx="7" class="g-box"/>
+<text x="52" y="374" font-size="15" class="g-t g-t-b" text-anchor="middle">D dorycki</text>
+<rect x="108" y="348" width="144" height="40" rx="7" class="g-box-2"/>
+<rect x="109" y="349" width="142" height="38" rx="6" class="g-line-s" stroke-width="2"/>
+<text x="180" y="374" font-size="15" class="g-t g-t-b" text-anchor="middle">Eb dorycki</text>
+<rect x="260" y="348" width="96" height="40" rx="7" class="g-box"/>
+<text x="308" y="374" font-size="15" class="g-t g-t-b" text-anchor="middle">D dorycki</text>
+<polygon points="173,390 187,390 180,398" class="g-fill-muted"/>
+<text x="180" y="416" font-size="14" class="g-t g-t-sb" text-anchor="middle">wszystko o półton w górę</text>
+<text x="180" y="434" font-size="14" class="g-t" text-anchor="middle">(jak w „So What”)</text>
+<text x="4" y="460" font-size="14" class="g-t-m g-t-b">A</text>
+<text x="18" y="460" font-size="14" class="g-t">część główna</text>
+<text x="139.1" y="460" font-size="14" class="g-t g-t-b">B</text>
+<text x="153.1" y="460" font-size="14" class="g-t">kontrast (szerszy blok)</text>
+</svg>

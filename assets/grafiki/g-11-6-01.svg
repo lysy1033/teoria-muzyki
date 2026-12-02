@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 634">
+<rect x="8" y="8" width="344" height="36" rx="8" class="g-box-2"/>
+<text x="180" y="31" font-size="15" class="g-t g-t-b" text-anchor="middle">te same akordy: C G Am F</text>
+<rect x="8" y="56" width="344" height="88" rx="8" class="g-box"/>
+<line x1="24" y1="85" x2="56" y2="85" class="g-line-s" stroke-width="1.2"/>
+<line x1="24" y1="91" x2="56" y2="91" class="g-line-s" stroke-width="1.2"/>
+<line x1="24" y1="97" x2="56" y2="97" class="g-line-s" stroke-width="1.2"/>
+<line x1="24" y1="103" x2="56" y2="103" class="g-line-s" stroke-width="1.2"/>
+<line x1="24" y1="109" x2="56" y2="109" class="g-line-s" stroke-width="1.2"/>
+<line x1="24" y1="115" x2="56" y2="115" class="g-line-s" stroke-width="1.2"/>
+<line x1="36" y1="78" x2="36" y2="117.1" class="g-line-ink" stroke-width="2"/><polygon points="36,122 33.1,115.6 38.9,115.6" class="g-fill-ink"/>
+<line x1="46" y1="122" x2="46" y2="82.9" class="g-line-ink" stroke-width="2"/><polygon points="46,78 48.9,84.4 43.1,84.4" class="g-fill-ink"/>
+<text x="78" y="78" font-size="16" class="g-t g-t-b">1. Strumming</text>
+<text x="78" y="99" font-size="13" class="g-t-m">jak</text>
+<text x="124" y="99" font-size="14" class="g-t">wszystkie struny naraz</text>
+<text x="78" y="117" font-size="13" class="g-t-m">brzmi</text>
+<text x="124" y="117" font-size="14" class="g-t">pełne, wyraźny puls</text>
+<text x="78" y="135" font-size="13" class="g-t-m">gdzie</text>
+<text x="124" y="135" font-size="14" class="g-t">refren, ognisko</text>
+<rect x="8" y="152" width="344" height="88" rx="8" class="g-box"/>
+<line x1="22" y1="181" x2="58" y2="181" class="g-line-s" stroke-width="1.2"/>
+<line x1="22" y1="187" x2="58" y2="187" class="g-line-s" stroke-width="1.2"/>
+<line x1="22" y1="193" x2="58" y2="193" class="g-line-s" stroke-width="1.2"/>
+<line x1="22" y1="199" x2="58" y2="199" class="g-line-s" stroke-width="1.2"/>
+<line x1="22" y1="205" x2="58" y2="205" class="g-line-s" stroke-width="1.2"/>
+<line x1="22" y1="211" x2="58" y2="211" class="g-line-s" stroke-width="1.2"/>
+<circle cx="26" cy="205" r="3.6" class="g-fill-ink"/>
+<circle cx="35.5" cy="199" r="3.6" class="g-fill-ink"/>
+<circle cx="45" cy="193" r="3.6" class="g-fill-ink"/>
+<circle cx="54.5" cy="187" r="3.6" class="g-fill-ink"/>
+<text x="78" y="174" font-size="16" class="g-t g-t-b">2. Arpeggio</text>
+<text x="78" y="195" font-size="13" class="g-t-m">jak</text>
+<text x="124" y="195" font-size="14" class="g-t">dźwięki po kolei, kostką</text>
+<text x="78" y="213" font-size="13" class="g-t-m">brzmi</text>
+<text x="124" y="213" font-size="14" class="g-t">przejrzyste, płynące</text>
+<text x="78" y="231" font-size="13" class="g-t-m">gdzie</text>
+<text x="124" y="231" font-size="14" class="g-t">intro, zwrotka</text>
+<rect x="8" y="248" width="344" height="88" rx="8" class="g-box"/>
+<circle cx="26" cy="304" r="7.5" class="g-line-ink" stroke-width="1.5"/>
+<text x="26" y="308.4" font-size="12" class="g-t g-t-b" text-anchor="middle">p</text>
+<circle cx="28" cy="286" r="7.5" class="g-line-ink" stroke-width="1.5"/>
+<text x="28" y="290.4" font-size="12" class="g-t g-t-b" text-anchor="middle">i</text>
+<circle cx="42" cy="279" r="7.5" class="g-line-ink" stroke-width="1.5"/>
+<text x="42" y="283.4" font-size="12" class="g-t g-t-b" text-anchor="middle">m</text>
+<circle cx="56" cy="285" r="7.5" class="g-line-ink" stroke-width="1.5"/>
+<text x="56" y="289.4" font-size="12" class="g-t g-t-b" text-anchor="middle">a</text>
+<text x="78" y="270" font-size="16" class="g-t g-t-b">3. Fingerpicking</text>
+<text x="78" y="291" font-size="13" class="g-t-m">jak</text>
+<text x="124" y="291" font-size="14" class="g-t">kciuk bas, palce resztę</text>
+<text x="78" y="309" font-size="13" class="g-t-m">brzmi</text>
+<text x="124" y="309" font-size="14" class="g-t">jak dwie gitary naraz</text>
+<text x="78" y="327" font-size="13" class="g-t-m">gdzie</text>
+<text x="124" y="327" font-size="14" class="g-t">intro, cicha zwrotka</text>
+<rect x="8" y="344" width="344" height="88" rx="8" class="g-box"/>
+<g class="r-kwinta"><circle cx="40" cy="377" r="10" class="g-dot"/><text x="40" y="381.3" font-size="12" class="g-dot-t" text-anchor="middle">5</text></g>
+<g class="r-tonika"><circle cx="40" cy="400" r="10" class="g-dot"/><text x="40" y="404.3" font-size="12" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="78" y="366" font-size="16" class="g-t g-t-b">4. Power chordy</text>
+<text x="78" y="387" font-size="13" class="g-t-m">jak</text>
+<text x="124" y="387" font-size="14" class="g-t">tylko 1 i 5</text>
+<text x="78" y="405" font-size="13" class="g-t-m">brzmi</text>
+<text x="124" y="405" font-size="14" class="g-t">mocne, ani dur, ani mol</text>
+<text x="78" y="423" font-size="13" class="g-t-m">gdzie</text>
+<text x="124" y="423" font-size="14" class="g-t">rock, z przesterem</text>
+<rect x="8" y="440" width="344" height="88" rx="8" class="g-box"/>
+<path d="M 47.5 471.0 A 15 15 0 1 1 32.5 471.0" class="g-line-ink" stroke-width="2" fill="none"/>
+<polygon points="34.5,468 31.1,475.2 26.8,470.3" class="g-fill-ink"/>
+<circle cx="34" cy="486" r="2.6" class="g-fill-ink"/>
+<circle cx="40" cy="482" r="2.6" class="g-fill-ink"/>
+<circle cx="46" cy="486" r="2.6" class="g-fill-ink"/>
+<text x="78" y="462" font-size="16" class="g-t g-t-b">5. Riff</text>
+<text x="78" y="483" font-size="13" class="g-t-m">jak</text>
+<text x="124" y="483" font-size="14" class="g-t">krótka figura w kółko</text>
+<text x="78" y="501" font-size="13" class="g-t-m">brzmi</text>
+<text x="124" y="501" font-size="14" class="g-t">sam bywa hookiem</text>
+<text x="78" y="519" font-size="13" class="g-t-m">gdzie</text>
+<text x="124" y="519" font-size="14" class="g-t">intro, zwrotka rockowa</text>
+<text x="180" y="554" font-size="14" class="g-t g-t-b" text-anchor="middle">gęstość i energia</text>
+<polygon points="20,575 328,568 328,582" class="g-fill-line"/>
+<polygon points="326,564 342,575 326,586" class="g-fill-muted"/>
+<text x="20" y="562" font-size="13" class="g-t-m">mało</text>
+<text x="340" y="562" font-size="13" class="g-t-m" text-anchor="end">dużo</text>
+<text x="20" y="606" font-size="14" class="g-t">arpeggio,</text>
+<text x="20" y="624" font-size="14" class="g-t">fingerpicking</text>
+<text x="180" y="606" font-size="14" class="g-t" text-anchor="middle">riff</text>
+<text x="340" y="606" font-size="14" class="g-t" text-anchor="end">strumming,</text>
+<text x="340" y="624" font-size="14" class="g-t" text-anchor="end">power chordy</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242">
+<rect x="28" y="34" width="43" height="64" class="g-box"/>
+<rect x="114" y="34" width="43" height="64" class="g-box"/>
+<rect x="200" y="34" width="43" height="64" class="g-box"/>
+<rect x="286" y="34" width="43" height="64" class="g-box"/>
+<text x="49.5" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="92.5" y="24" font-size="16" class="g-t-m" text-anchor="middle">i</text>
+<text x="135.5" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="178.5" y="24" font-size="16" class="g-t-m" text-anchor="middle">i</text>
+<text x="221.5" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="264.5" y="24" font-size="16" class="g-t-m" text-anchor="middle">i</text>
+<text x="307.5" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="350.5" y="24" font-size="16" class="g-t-m" text-anchor="middle">i</text>
+<line x1="31" y1="40" x2="60.6" y2="81.6" class="g-line-ink" stroke-width="3.2"/>
+<polygon points="68,92 56.8,85.4 65.4,79.3" class="g-fill-ink"/>
+<line x1="74" y1="92" x2="103.6" y2="50.4" class="g-line-s g-dash" stroke-width="2.2"/>
+<polygon points="111,40 108.4,52.7 99.8,46.6" class="g-dot-hollow"/>
+<line x1="117" y1="40" x2="146.6" y2="81.6" class="g-line-ink" stroke-width="3.2"/>
+<polygon points="154,92 142.8,85.4 151.4,79.3" class="g-fill-ink"/>
+<line x1="160" y1="92" x2="189.6" y2="50.4" class="g-line-ink" stroke-width="3.2"/>
+<polygon points="197,40 194.4,52.7 185.8,46.6" class="g-fill-ink"/>
+<line x1="203" y1="40" x2="232.6" y2="81.6" class="g-line-s g-dash" stroke-width="2.2"/>
+<polygon points="240,92 228.8,85.4 237.4,79.3" class="g-dot-hollow"/>
+<line x1="246" y1="92" x2="275.6" y2="50.4" class="g-line-ink" stroke-width="3.2"/>
+<polygon points="283,40 280.4,52.7 271.8,46.6" class="g-fill-ink"/>
+<line x1="289" y1="40" x2="318.6" y2="81.6" class="g-line-ink" stroke-width="3.2"/>
+<polygon points="326,92 314.8,85.4 323.4,79.3" class="g-fill-ink"/>
+<line x1="332" y1="92" x2="361.6" y2="50.4" class="g-line-ink" stroke-width="3.2"/>
+<polygon points="369,40 366.4,52.7 357.8,46.6" class="g-fill-ink"/>
+<rect x="30" y="112" width="82" height="28" rx="5" class="g-box-2"/>
+<circle cx="39" cy="126" r="4.5" class="g-fill-ink"/>
+<rect x="116" y="112" width="39" height="28" rx="5" class="g-box-2"/>
+<circle cx="125" cy="126" r="4.5" class="g-fill-ink"/>
+<g class="k-6"><rect x="159" y="112" width="82" height="28" rx="5" class="g-box-soft" stroke-width="1.6"/></g>
+<circle cx="168" cy="126" r="4.5" class="g-fill-ink"/>
+<rect x="245" y="112" width="39" height="28" rx="5" class="g-box-2"/>
+<circle cx="254" cy="126" r="4.5" class="g-fill-ink"/>
+<rect x="288" y="112" width="39" height="28" rx="5" class="g-box-2"/>
+<circle cx="297" cy="126" r="4.5" class="g-fill-ink"/>
+<rect x="331" y="112" width="39" height="28" rx="5" class="g-box-2"/>
+<circle cx="340" cy="126" r="4.5" class="g-fill-ink"/>
+<line x1="28" y1="106" x2="28" y2="146" class="g-line-ink" stroke-width="2"/>
+<line x1="372" y1="106" x2="372" y2="146" class="g-line-ink" stroke-width="2"/>
+<g class="k-6"><line x1="200" y1="142" x2="200" y2="154" class="g-line-r" stroke-width="1.6"/></g>
+<g class="k-6"><text x="200" y="172" font-size="15" class="g-t-r g-t-b" text-anchor="middle">synkopa: „2 i” trwa przez „3”</text></g>
+<line x1="12" y1="201" x2="40" y2="201" class="g-line-ink" stroke-width="3.2"/>
+<text x="48" y="206" font-size="14" class="g-t">uderzenie</text>
+<line x1="150" y1="201" x2="178" y2="201" class="g-line-s g-dash" stroke-width="2.2"/>
+<text x="186" y="206" font-size="14" class="g-t">ruch na pusto</text>
+<rect x="12" y="219" width="28" height="14" rx="4" class="g-box-2"/>
+<circle cx="19" cy="226" r="3.5" class="g-fill-ink"/>
+<text x="48" y="232" font-size="14" class="g-t">jak długo brzmi uderzenie</text>
+</svg>

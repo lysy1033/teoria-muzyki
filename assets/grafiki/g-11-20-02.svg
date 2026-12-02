@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 319">
+<text x="111" y="22" font-size="15" class="g-t g-t-b" text-anchor="middle">bohater: A → F</text>
+<text x="38" y="48" font-size="14" class="g-t-m g-t-b" text-anchor="middle">A</text>
+<text x="184" y="48" font-size="14" class="g-t-m g-t-b" text-anchor="middle">F</text>
+<g class="k-3"><line x1="55" y1="86" x2="158.8" y2="77.6" class="g-line-r" stroke-width="2.6"/><polygon points="166,77 158.1,81.3 157.5,74" class="g-fill-ri"/></g>
+<g class="k-3"><text x="111" y="67" font-size="13" class="g-t-r g-t-b" text-anchor="middle">+1 półton</text></g>
+<g class="k-3"><circle cx="38" cy="86" r="16" class="g-fill-r"/></g>
+<g class="k-3"><text x="38" y="91" font-size="14" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="k-3"><circle cx="184" cy="77" r="16" class="g-fill-r"/></g>
+<g class="k-3"><text x="184" y="82" font-size="14" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="k-3"><line x1="55" y1="144" x2="158.8" y2="152.4" class="g-line-r" stroke-width="2.6"/><polygon points="166,153 157.5,156 158.1,148.7" class="g-fill-ri"/></g>
+<g class="k-3"><text x="111" y="134" font-size="13" class="g-t-r g-t-b" text-anchor="middle">-1 półton</text></g>
+<g class="k-3"><circle cx="38" cy="144" r="16" class="g-fill-r"/></g>
+<g class="k-3"><text x="38" y="149" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C#</text></g>
+<g class="k-3"><circle cx="184" cy="153" r="16" class="g-fill-r"/></g>
+<g class="k-3"><text x="184" y="158" font-size="14" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="k-6"><line x1="55" y1="202" x2="167" y2="202" class="g-line-r" stroke-width="3"/></g>
+<g class="k-6"><text x="111" y="192" font-size="13" class="g-t-r g-t-b" text-anchor="middle">dźwięk wspólny</text></g>
+<g class="k-6"><circle cx="38" cy="202" r="16" class="g-fill-r"/></g>
+<g class="k-6"><text x="38" y="207" font-size="14" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="k-6"><circle cx="184" cy="202" r="16" class="g-fill-r"/></g>
+<g class="k-6"><text x="184" y="207" font-size="14" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<line x1="220" y1="10" x2="220" y2="224" class="g-line" stroke-width="1"/>
+<text x="329" y="22" font-size="15" class="g-t g-t-b" text-anchor="middle">złoczyńca: Am → Fm</text>
+<text x="256" y="48" font-size="14" class="g-t-m g-t-b" text-anchor="middle">Am</text>
+<text x="402" y="48" font-size="14" class="g-t-m g-t-b" text-anchor="middle">Fm</text>
+<g class="k-3"><line x1="273" y1="86" x2="376.8" y2="77.6" class="g-line-r" stroke-width="2.6"/><polygon points="384,77 376.1,81.3 375.5,74" class="g-fill-ri"/></g>
+<g class="k-3"><text x="329" y="67" font-size="13" class="g-t-r g-t-b" text-anchor="middle">+1 półton</text></g>
+<g class="k-3"><circle cx="256" cy="86" r="16" class="g-fill-r"/></g>
+<g class="k-3"><text x="256" y="91" font-size="14" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="k-3"><circle cx="402" cy="77" r="16" class="g-fill-r"/></g>
+<g class="k-3"><text x="402" y="82" font-size="14" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="k-6"><line x1="273" y1="144" x2="385" y2="144" class="g-line-r" stroke-width="3"/></g>
+<g class="k-6"><text x="329" y="134" font-size="13" class="g-t-r g-t-b" text-anchor="middle">dźwięk wspólny</text></g>
+<g class="k-6"><circle cx="256" cy="144" r="16" class="g-fill-r"/></g>
+<g class="k-6"><text x="256" y="149" font-size="14" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="k-6"><circle cx="402" cy="144" r="16" class="g-fill-r"/></g>
+<g class="k-6"><text x="402" y="149" font-size="14" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="k-3"><line x1="273" y1="202" x2="376.8" y2="210.4" class="g-line-r" stroke-width="2.6"/><polygon points="384,211 375.5,214 376.1,206.7" class="g-fill-ri"/></g>
+<g class="k-3"><text x="329" y="192" font-size="13" class="g-t-r g-t-b" text-anchor="middle">-1 półton</text></g>
+<g class="k-3"><circle cx="256" cy="202" r="16" class="g-fill-r"/></g>
+<g class="k-3"><text x="256" y="207" font-size="14" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="k-3"><circle cx="402" cy="211" r="16" class="g-fill-r"/></g>
+<g class="k-3"><text x="402" y="216" font-size="13" class="g-t-on g-t-b" text-anchor="middle">Ab</text></g>
+<text x="220" y="250" font-size="13.5" class="g-t g-t-sb" text-anchor="middle">prymy A i F dzieli tercja wielka;</text>
+<text x="220" y="269" font-size="13.5" class="g-t" text-anchor="middle">brak funkcji T, S, D: działa tylko ruch głosów</text>
+<g class="k-6"><circle cx="14" cy="295.7" r="6" class="g-fill-r"/></g>
+<text x="24" y="300" font-size="13" class="g-t">dźwięk wspólny</text>
+<g class="k-3"><circle cx="146.1" cy="295.7" r="6" class="g-fill-r"/></g>
+<text x="156.1" y="300" font-size="13" class="g-t">dźwięk przesuwany o półton</text>
+</svg>

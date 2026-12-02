@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 350">
+<rect x="10" y="10" width="360" height="330" rx="10" class="g-box" stroke-width="1.3"/>
+<text x="26" y="44" font-size="13" class="g-t-m">Data</text>
+<text x="138" y="44" font-size="15" class="g-t g-t-sb g-t-i">14 marca</text>
+<line x1="134" y1="53" x2="354" y2="53" class="g-line" stroke-width="1"/>
+<text x="26" y="86" font-size="13" class="g-t-m">Zalążek</text>
+<rect x="138" y="74" width="14" height="14" rx="2" class="g-box" stroke-width="1.3"/>
+<text x="158" y="86" font-size="13" class="g-t">riff</text>
+<rect x="214" y="74" width="14" height="14" rx="2" class="g-box" stroke-width="1.3"/>
+<path d="M216.5 81.5 L220 85 L226.5 76.5" class="g-line-ink" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="234" y="86" font-size="13" class="g-t g-t-sb">akordy</text>
+<rect x="290" y="74" width="14" height="14" rx="2" class="g-box" stroke-width="1.3"/>
+<text x="310" y="86" font-size="13" class="g-t">melodia</text>
+<rect x="138" y="100" width="14" height="14" rx="2" class="g-box" stroke-width="1.3"/>
+<text x="158" y="112" font-size="13" class="g-t">tekst</text>
+<rect x="214" y="100" width="14" height="14" rx="2" class="g-box" stroke-width="1.3"/>
+<text x="234" y="112" font-size="13" class="g-t">tytuł</text>
+<rect x="290" y="100" width="14" height="14" rx="2" class="g-box" stroke-width="1.3"/>
+<text x="310" y="112" font-size="13" class="g-t">rytm</text>
+<text x="26" y="154" font-size="13" class="g-t-m">Akordy</text>
+<text x="138" y="154" font-size="15" class="g-t g-t-sb g-t-i">Am - F - C - G</text>
+<line x1="134" y1="163" x2="354" y2="163" class="g-line" stroke-width="1"/>
+<text x="26" y="196" font-size="13" class="g-t-m">Jak to grać</text>
+<text x="138" y="196" font-size="15" class="g-t g-t-sb g-t-i">wolno, cicho, kciukiem</text>
+<line x1="134" y1="205" x2="354" y2="205" class="g-line" stroke-width="1"/>
+<text x="26" y="238" font-size="13" class="g-t-m">Skojarzenia</text>
+<text x="138" y="238" font-size="15" class="g-t g-t-sb g-t-i">noc, tramwaj, ktoś nie zdążył</text>
+<line x1="134" y1="247" x2="354" y2="247" class="g-line" stroke-width="1"/>
+<rect x="26" y="276" width="22" height="38" rx="4" class="g-line-ink" stroke-width="1.8"/>
+<line x1="34" y1="309" x2="40" y2="309" class="g-line-ink" stroke-width="1.8"/>
+<line x1="56" y1="292" x2="56" y2="298" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="61" y1="289" x2="61" y2="301" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="66" y1="286" x2="66" y2="304" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="71" y1="290" x2="71" y2="300" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<line x1="76" y1="293" x2="76" y2="297" class="g-line-ink" stroke-width="1.8" stroke-linecap="round"/>
+<text x="88" y="290" font-size="13" class="g-t-m">nagranie</text>
+<text x="88" y="308" font-size="14" class="g-t g-t-sb g-t-mono">2026-03-14 akordy Am nocny</text>
+</svg>

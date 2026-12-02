@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 828">
+<text x="29" y="16" font-size="13" class="g-t-m" text-anchor="middle">takt 1</text>
+<text x="85" y="16" font-size="13" class="g-t-m" text-anchor="middle">takt 2</text>
+<text x="139" y="16" font-size="13" class="g-t-m" text-anchor="middle">takt 3</text>
+<text x="206" y="16" font-size="13" class="g-t-m" text-anchor="middle">takt 4</text>
+<text x="275" y="16" font-size="13" class="g-t-m" text-anchor="middle">takt 5</text>
+<text x="325" y="16" font-size="13" class="g-t-m" text-anchor="middle">takt 6</text>
+<text x="373" y="16" font-size="13" class="g-t-m" text-anchor="middle">takt 7</text>
+<text x="4" y="44" font-size="14" class="g-t g-t-b">fraza testowa</text>
+<rect x="4" y="52" width="50" height="32" rx="5" class="g-box-2"/>
+<text x="29" y="73" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="56" y="52" width="58" height="32" rx="5" class="g-box-2"/>
+<text x="85" y="73" font-size="15" class="g-t g-t-b" text-anchor="middle">Am</text>
+<rect x="116" y="52" width="46" height="32" rx="5" class="g-box-2"/>
+<text x="139" y="73" font-size="15" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="164" y="52" width="84" height="32" rx="5" class="g-box-2"/>
+<text x="206" y="73" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="250" y="52" width="50" height="32" rx="5" class="g-box-2"/>
+<text x="275" y="73" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="4" y="110" font-size="14" class="g-t g-t-b">1. molowe iv</text>
+<rect x="4" y="118" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="139" font-size="14" class="g-t" text-anchor="middle">C</text>
+<rect x="56" y="118" width="58" height="32" rx="5" class="g-box"/>
+<text x="85" y="139" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<rect x="116" y="118" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="139" font-size="14" class="g-t" text-anchor="middle">F</text>
+<g class="r-wyrozniony"><rect x="164" y="118" width="84" height="32" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="206" y="139" font-size="14" class="g-t-on g-t-b" text-anchor="middle">Fm</text></g>
+<rect x="250" y="118" width="50" height="32" rx="5" class="g-box"/>
+<text x="275" y="139" font-size="14" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="176" font-size="14" class="g-t g-t-b">2. bVII przed I</text>
+<rect x="4" y="184" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="205" font-size="14" class="g-t" text-anchor="middle">C</text>
+<rect x="56" y="184" width="58" height="32" rx="5" class="g-box"/>
+<text x="85" y="205" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<rect x="116" y="184" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="205" font-size="14" class="g-t" text-anchor="middle">F</text>
+<g class="r-wyrozniony"><rect x="164" y="184" width="84" height="32" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="206" y="205" font-size="14" class="g-t-on g-t-b" text-anchor="middle">Bb</text></g>
+<rect x="250" y="184" width="50" height="32" rx="5" class="g-box"/>
+<text x="275" y="205" font-size="14" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="242" font-size="14" class="g-t g-t-b">3. bVI - bVII - I</text>
+<rect x="4" y="250" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="271" font-size="14" class="g-t" text-anchor="middle">C</text>
+<rect x="56" y="250" width="58" height="32" rx="5" class="g-box"/>
+<text x="85" y="271" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<rect x="116" y="250" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="271" font-size="14" class="g-t" text-anchor="middle">F</text>
+<g class="r-wyrozniony"><rect x="164" y="250" width="84" height="32" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="206" y="271" font-size="14" class="g-t-on g-t-b" text-anchor="middle">Ab · Bb</text></g>
+<rect x="250" y="250" width="50" height="32" rx="5" class="g-box"/>
+<text x="275" y="271" font-size="14" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="308" font-size="14" class="g-t"><tspan class="g-t-b">4. II durowe</tspan><tspan> (po II idzie IV, nie V)</tspan></text>
+<rect x="4" y="316" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="337" font-size="14" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="56" y="316" width="58" height="32" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="85" y="337" font-size="14" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<rect x="116" y="316" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="337" font-size="14" class="g-t" text-anchor="middle">F</text>
+<rect x="164" y="316" width="84" height="32" rx="5" class="g-box"/>
+<text x="206" y="337" font-size="14" class="g-t" text-anchor="middle">G</text>
+<rect x="250" y="316" width="50" height="32" rx="5" class="g-box"/>
+<text x="275" y="337" font-size="14" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="374" font-size="14" class="g-t g-t-b">5. III durowe</text>
+<rect x="4" y="382" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="403" font-size="14" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="56" y="382" width="58" height="32" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="85" y="403" font-size="14" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<rect x="116" y="382" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="403" font-size="14" class="g-t" text-anchor="middle">F</text>
+<g class="r-wyrozniony"><rect x="164" y="382" width="84" height="32" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="206" y="403" font-size="14" class="g-t-on g-t-b" text-anchor="middle">Fm</text></g>
+<rect x="250" y="382" width="50" height="32" rx="5" class="g-box"/>
+<text x="275" y="403" font-size="14" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="440" font-size="14" class="g-t"><tspan class="g-t-b">6. zwodnicze V - vi</tspan><tspan> (takt 5 otwiera refren)</tspan></text>
+<rect x="4" y="448" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="469" font-size="14" class="g-t" text-anchor="middle">C</text>
+<rect x="56" y="448" width="58" height="32" rx="5" class="g-box"/>
+<text x="85" y="469" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<rect x="116" y="448" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="469" font-size="14" class="g-t" text-anchor="middle">F</text>
+<g class="r-wyrozniony"><rect x="164" y="448" width="84" height="32" rx="5" class="g-box-line-r" stroke-width="2.2"/></g>
+<text x="206" y="469" font-size="14" class="g-t g-t-b" text-anchor="middle">G7</text>
+<g class="r-wyrozniony"><rect x="250" y="448" width="50" height="32" rx="5" class="g-box-line-r" stroke-width="2.2"/></g>
+<text x="275" y="469" font-size="14" class="g-t g-t-b" text-anchor="middle">Am</text>
+<line x1="246.5" y1="444" x2="246.5" y2="484" class="g-line-ink" stroke-width="1.6"/>
+<line x1="250.5" y1="444" x2="250.5" y2="484" class="g-line-ink" stroke-width="3"/>
+<text x="4" y="506" font-size="14" class="g-t"><tspan class="g-t-b">7. plagalne amen</tspan><tspan> (po V - I jeszcze IV - I)</tspan></text>
+<rect x="4" y="514" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="535" font-size="14" class="g-t" text-anchor="middle">C</text>
+<rect x="56" y="514" width="58" height="32" rx="5" class="g-box"/>
+<text x="85" y="535" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<rect x="116" y="514" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="535" font-size="14" class="g-t" text-anchor="middle">F</text>
+<rect x="164" y="514" width="84" height="32" rx="5" class="g-box"/>
+<text x="206" y="535" font-size="14" class="g-t" text-anchor="middle">G</text>
+<rect x="250" y="514" width="50" height="32" rx="5" class="g-box"/>
+<text x="275" y="535" font-size="14" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="302" y="514" width="46" height="32" rx="5" class="g-box-line-r" stroke-width="2.2"/></g>
+<text x="325" y="535" font-size="14" class="g-t g-t-b" text-anchor="middle">F</text>
+<g class="r-wyrozniony"><rect x="350" y="514" width="46" height="32" rx="5" class="g-box-line-r" stroke-width="2.2"/></g>
+<text x="373" y="535" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="4" y="572" font-size="14" class="g-t"><tspan class="g-t-b">8. tercja pikardyjska</tspan><tspan> (w a-moll)</tspan></text>
+<rect x="4" y="580" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="601" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<rect x="56" y="580" width="58" height="32" rx="5" class="g-box"/>
+<text x="85" y="601" font-size="14" class="g-t" text-anchor="middle">Dm</text>
+<rect x="116" y="580" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="601" font-size="14" class="g-t" text-anchor="middle">E</text>
+<rect x="164" y="580" width="84" height="32" rx="5" class="g-box"/>
+<text x="206" y="601" font-size="14" class="g-t" text-anchor="middle">E</text>
+<g class="r-wyrozniony"><rect x="250" y="580" width="50" height="32" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="275" y="601" font-size="14" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<text x="4" y="638" font-size="14" class="g-t g-t-b">9. I - I7 - IV</text>
+<rect x="4" y="646" width="50" height="32" rx="5" class="g-box"/>
+<text x="29" y="667" font-size="14" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="56" y="646" width="58" height="32" rx="5" class="g-box-r"/></g>
+<g class="r-wyrozniony"><text x="85" y="667" font-size="14" class="g-t-on g-t-b" text-anchor="middle">C · C7</text></g>
+<rect x="116" y="646" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="667" font-size="14" class="g-t" text-anchor="middle">F</text>
+<rect x="164" y="646" width="84" height="32" rx="5" class="g-box"/>
+<text x="206" y="667" font-size="14" class="g-t" text-anchor="middle">G</text>
+<rect x="250" y="646" width="50" height="32" rx="5" class="g-box"/>
+<text x="275" y="667" font-size="14" class="g-t" text-anchor="middle">C</text>
+<text x="4" y="704" font-size="14" class="g-t g-t-b">10. sus4 → 3 i add9</text>
+<g class="r-wyrozniony"><rect x="4" y="712" width="50" height="32" rx="5" class="g-box-line-r" stroke-width="2.2"/></g>
+<text x="29" y="733" font-size="14" class="g-t g-t-b" text-anchor="middle">Cadd9</text>
+<rect x="56" y="712" width="58" height="32" rx="5" class="g-box"/>
+<text x="85" y="733" font-size="14" class="g-t" text-anchor="middle">Am</text>
+<rect x="116" y="712" width="46" height="32" rx="5" class="g-box"/>
+<text x="139" y="733" font-size="14" class="g-t" text-anchor="middle">F</text>
+<g class="r-wyrozniony"><rect x="164" y="712" width="84" height="32" rx="5" class="g-box-line-r" stroke-width="2.2"/></g>
+<text x="206" y="733" font-size="14" class="g-t g-t-b" text-anchor="middle">Gsus4 · G</text>
+<rect x="250" y="712" width="50" height="32" rx="5" class="g-box"/>
+<text x="275" y="733" font-size="14" class="g-t" text-anchor="middle">C</text>
+<g class="r-wyrozniony"><rect x="4" y="759" width="16" height="16" rx="3" class="g-box-r"/></g>
+<text x="28" y="772" font-size="14" class="g-t">akord z dźwiękiem spoza tonacji</text>
+<g class="r-wyrozniony"><rect x="4" y="783" width="16" height="16" rx="3" class="g-box-line-r" stroke-width="2.2"/></g>
+<text x="28" y="796" font-size="14" class="g-t">akord z tonacji w nowej roli lub kolorze</text>
+<text x="4" y="820" font-size="13" class="g-t-m">Ab · Bb: dwa akordy w takcie, po dwa uderzenia</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 456">
+<text x="12" y="26" font-size="15.5" class="g-t g-t-b">Panie Janie</text>
+<text x="112.7" y="26" font-size="12.5" class="g-t-m">cała piosenka, 31 interwałów</text>
+<line x1="56" y1="158" x2="390" y2="158" class="g-line" stroke-width="1.4"/>
+<text x="48" y="162.5" font-size="12" class="g-t-m g-t-mono" text-anchor="end">0</text>
+<line x1="56" y1="110.5" x2="390" y2="110.5" class="g-line g-dash" stroke-width="1"/>
+<text x="48" y="115" font-size="12" class="g-t-m g-t-mono" text-anchor="end">5</text>
+<line x1="56" y1="63" x2="390" y2="63" class="g-line g-dash" stroke-width="1"/>
+<text x="48" y="67.5" font-size="12" class="g-t-m g-t-mono" text-anchor="end">10</text>
+<g class="k-8">
+<rect x="64.9" y="120" width="30" height="38" rx="3" class="g-box-r"/>
+</g>
+<text x="79.9" y="114" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="79.9" y="176" font-size="13" class="g-t g-t-sb" text-anchor="middle">1cz</text>
+<g class="k-1">
+<rect x="112.6" y="120" width="30" height="38" rx="3" class="g-box-r"/>
+</g>
+<text x="127.6" y="114" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="127.6" y="176" font-size="13" class="g-t g-t-sb" text-anchor="middle">2m</text>
+<g class="k-1">
+<rect x="160.3" y="44" width="30" height="114" rx="3" class="g-box-r"/>
+</g>
+<text x="175.3" y="38" font-size="13" class="g-t g-t-b" text-anchor="middle">12</text>
+<text x="175.3" y="176" font-size="13" class="g-t g-t-sb" text-anchor="middle">2W</text>
+<g class="k-3">
+<rect x="208" y="148.5" width="30" height="9.5" rx="3" class="g-box-r"/>
+</g>
+<text x="223" y="142.5" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="223" y="176" font-size="13" class="g-t g-t-sb" text-anchor="middle">3m</text>
+<g class="k-3">
+<rect x="255.7" y="110.5" width="30" height="47.5" rx="3" class="g-box-r"/>
+</g>
+<text x="270.7" y="104.5" font-size="13" class="g-t g-t-b" text-anchor="middle">5</text>
+<text x="270.7" y="176" font-size="13" class="g-t g-t-sb" text-anchor="middle">3W</text>
+<g class="k-3">
+<rect x="303.4" y="120" width="30" height="38" rx="3" class="g-box-r"/>
+</g>
+<text x="318.4" y="114" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="318.4" y="176" font-size="13" class="g-t g-t-sb" text-anchor="middle">4cz</text>
+<g class="k-3">
+<rect x="351.1" y="148.5" width="30" height="9.5" rx="3" class="g-box-r"/>
+</g>
+<text x="366.1" y="142.5" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="366.1" y="176" font-size="13" class="g-t g-t-sb" text-anchor="middle">5cz</text>
+<text x="12" y="200" font-size="13" class="g-t-m g-t-sb">rozpiętość: nona wielka</text>
+<text x="12" y="236" font-size="15.5" class="g-t g-t-b">Oda do radości</text>
+<text x="138" y="236" font-size="12.5" class="g-t-m">początek, 14 interwałów</text>
+<line x1="56" y1="368" x2="390" y2="368" class="g-line" stroke-width="1.4"/>
+<text x="48" y="372.5" font-size="12" class="g-t-m g-t-mono" text-anchor="end">0</text>
+<line x1="56" y1="320.5" x2="390" y2="320.5" class="g-line g-dash" stroke-width="1"/>
+<text x="48" y="325" font-size="12" class="g-t-m g-t-mono" text-anchor="end">5</text>
+<line x1="56" y1="273" x2="390" y2="273" class="g-line g-dash" stroke-width="1"/>
+<text x="48" y="277.5" font-size="12" class="g-t-m g-t-mono" text-anchor="end">10</text>
+<g class="k-8">
+<rect x="64.9" y="320.5" width="30" height="47.5" rx="3" class="g-box-r"/>
+</g>
+<text x="79.9" y="314.5" font-size="13" class="g-t g-t-b" text-anchor="middle">5</text>
+<text x="79.9" y="386" font-size="13" class="g-t g-t-sb" text-anchor="middle">1cz</text>
+<g class="k-1">
+<rect x="112.6" y="349" width="30" height="19" rx="3" class="g-box-r"/>
+</g>
+<text x="127.6" y="343" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="127.6" y="386" font-size="13" class="g-t g-t-sb" text-anchor="middle">2m</text>
+<g class="k-1">
+<rect x="160.3" y="301.5" width="30" height="66.5" rx="3" class="g-box-r"/>
+</g>
+<text x="175.3" y="295.5" font-size="13" class="g-t g-t-b" text-anchor="middle">7</text>
+<text x="175.3" y="386" font-size="13" class="g-t g-t-sb" text-anchor="middle">2W</text>
+<text x="223" y="362" font-size="13" class="g-t-m" text-anchor="middle">0</text>
+<text x="223" y="386" font-size="13" class="g-t g-t-sb" text-anchor="middle">3m</text>
+<text x="270.7" y="362" font-size="13" class="g-t-m" text-anchor="middle">0</text>
+<text x="270.7" y="386" font-size="13" class="g-t g-t-sb" text-anchor="middle">3W</text>
+<text x="318.4" y="362" font-size="13" class="g-t-m" text-anchor="middle">0</text>
+<text x="318.4" y="386" font-size="13" class="g-t g-t-sb" text-anchor="middle">4cz</text>
+<text x="366.1" y="362" font-size="13" class="g-t-m" text-anchor="middle">0</text>
+<text x="366.1" y="386" font-size="13" class="g-t g-t-sb" text-anchor="middle">5cz</text>
+<text x="12" y="410" font-size="13" class="g-t-m g-t-sb">rozpiętość: kwinta czysta</text>
+<g class="k-8"><rect x="51.1" y="435.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="70.1" y="446" font-size="13" class="g-t">powtórzenie</text>
+<g class="k-1"><rect x="167.4" y="435.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="186.4" y="446" font-size="13" class="g-t">krok (sekunda)</text>
+<g class="k-3"><rect x="301.3" y="435.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="320.3" y="446" font-size="13" class="g-t">skok</text>
+</svg>

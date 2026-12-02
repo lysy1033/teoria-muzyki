@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 584">
+<text x="25" y="26" font-size="12" class="g-t-m g-t-b" text-anchor="middle">takt</text>
+<text x="62" y="26" font-size="12" class="g-t-m g-t-b" text-anchor="middle">akord</text>
+<text x="106" y="26" font-size="12" class="g-t-m g-t-b" text-anchor="middle">cyfra</text>
+<text x="163" y="26" font-size="12" class="g-t-m g-t-b" text-anchor="middle">funkcja</text>
+<text x="163" y="40" font-size="12" class="g-t-m g-t-b" text-anchor="middle">/ rola</text>
+<text x="234" y="26" font-size="12" class="g-t-m g-t-b" text-anchor="middle">skala</text>
+<text x="234" y="40" font-size="12" class="g-t-m g-t-b" text-anchor="middle">nad</text>
+<text x="234" y="54" font-size="12" class="g-t-m g-t-b" text-anchor="middle">akordem</text>
+<text x="297" y="26" font-size="12" class="g-t-m g-t-b" text-anchor="middle">zmiana</text>
+<text x="297" y="40" font-size="12" class="g-t-m g-t-b" text-anchor="middle">dźwięków</text>
+<text x="297" y="54" font-size="12" class="g-t-m g-t-b" text-anchor="middle">(od E-dur)</text>
+<text x="353" y="26" font-size="12" class="g-t-m g-t-b" text-anchor="middle">nie</text>
+<text x="353" y="40" font-size="12" class="g-t-m g-t-b" text-anchor="middle">trzymaj</text>
+<text x="401" y="26" font-size="12" class="g-t-m g-t-b" text-anchor="middle">cel na</text>
+<text x="401" y="40" font-size="12" class="g-t-m g-t-b" text-anchor="middle">„raz”</text>
+<rect x="14" y="66" width="412" height="24" rx="6" class="g-box-2"/>
+<text x="22" y="82.5" font-size="13" class="g-t g-t-b">Część I: takty 1-4 (grana dwa razy)</text>
+<rect x="14" y="94" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="115.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">1</text>
+<text x="62" y="116" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<line x1="91" y1="119" x2="121" y2="119" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="119" x2="194" y2="119" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="119" x2="263" y2="119" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="119" x2="321" y2="119" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="119" x2="374" y2="119" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="119" x2="418" y2="119" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="131" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="152.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">2</text>
+<text x="62" y="153" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<line x1="91" y1="156" x2="121" y2="156" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="156" x2="194" y2="156" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="156" x2="263" y2="156" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="156" x2="321" y2="156" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="156" x2="374" y2="156" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="156" x2="418" y2="156" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="168" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="189.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">3</text>
+<text x="62" y="190" font-size="14" class="g-t g-t-b" text-anchor="middle">A</text>
+<line x1="91" y1="193" x2="121" y2="193" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="193" x2="194" y2="193" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="193" x2="263" y2="193" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="193" x2="321" y2="193" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="193" x2="374" y2="193" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="193" x2="418" y2="193" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="205" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="226.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">4</text>
+<text x="62" y="227" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<line x1="91" y1="230" x2="121" y2="230" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="230" x2="194" y2="230" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="230" x2="263" y2="230" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="230" x2="321" y2="230" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="230" x2="374" y2="230" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="230" x2="418" y2="230" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="252" width="412" height="24" rx="6" class="g-box-2"/>
+<text x="22" y="268.5" font-size="13" class="g-t g-t-b">Część II: takty 5-12</text>
+<rect x="14" y="280" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="301.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">5</text>
+<text x="62" y="302" font-size="14" class="g-t g-t-b" text-anchor="middle">C♯m7</text>
+<line x1="91" y1="305" x2="121" y2="305" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="305" x2="194" y2="305" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="305" x2="263" y2="305" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="305" x2="321" y2="305" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="305" x2="374" y2="305" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="305" x2="418" y2="305" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="317" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="338.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">6</text>
+<text x="62" y="339" font-size="14" class="g-t g-t-b" text-anchor="middle">F♯7</text>
+<line x1="91" y1="342" x2="121" y2="342" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="342" x2="194" y2="342" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="342" x2="263" y2="342" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="342" x2="321" y2="342" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="342" x2="374" y2="342" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="342" x2="418" y2="342" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="354" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="375.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">7</text>
+<text x="62" y="376" font-size="14" class="g-t g-t-b" text-anchor="middle">B7</text>
+<line x1="91" y1="379" x2="121" y2="379" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="379" x2="194" y2="379" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="379" x2="263" y2="379" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="379" x2="321" y2="379" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="379" x2="374" y2="379" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="379" x2="418" y2="379" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="391" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="412.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">8</text>
+<text x="62" y="413" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<line x1="91" y1="416" x2="121" y2="416" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="416" x2="194" y2="416" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="416" x2="263" y2="416" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="416" x2="321" y2="416" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="416" x2="374" y2="416" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="416" x2="418" y2="416" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="428" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="449.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">9</text>
+<text x="62" y="450" font-size="14" class="g-t g-t-b" text-anchor="middle">A</text>
+<line x1="91" y1="453" x2="121" y2="453" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="453" x2="194" y2="453" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="453" x2="263" y2="453" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="453" x2="321" y2="453" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="453" x2="374" y2="453" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="453" x2="418" y2="453" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="465" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="486.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">10</text>
+<text x="62" y="487" font-size="14" class="g-t g-t-b" text-anchor="middle">Am</text>
+<line x1="91" y1="490" x2="121" y2="490" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="490" x2="194" y2="490" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="490" x2="263" y2="490" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="490" x2="321" y2="490" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="490" x2="374" y2="490" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="490" x2="418" y2="490" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="502" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="523.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">11</text>
+<text x="62" y="524" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<line x1="91" y1="527" x2="121" y2="527" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="527" x2="194" y2="527" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="527" x2="263" y2="527" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="527" x2="321" y2="527" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="527" x2="374" y2="527" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="527" x2="418" y2="527" class="g-line-s" stroke-width="1"/>
+<rect x="14" y="539" width="412" height="34" rx="4" class="g-box" stroke-width="0.8"/>
+<text x="27" y="560.5" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">12</text>
+<text x="62" y="561" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<line x1="91" y1="564" x2="121" y2="564" class="g-line-s" stroke-width="1"/>
+<line x1="132" y1="564" x2="194" y2="564" class="g-line-s" stroke-width="1"/>
+<line x1="205" y1="564" x2="263" y2="564" class="g-line-s" stroke-width="1"/>
+<line x1="273" y1="564" x2="321" y2="564" class="g-line-s" stroke-width="1"/>
+<line x1="332" y1="564" x2="374" y2="564" class="g-line-s" stroke-width="1"/>
+<line x1="384" y1="564" x2="418" y2="564" class="g-line-s" stroke-width="1"/>
+</svg>

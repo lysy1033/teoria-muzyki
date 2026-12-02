@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 368 430">
+<g transform="translate(4 0)">
+<text x="4" y="20" font-size="15.5" class="g-t g-t-b">a-moll naturalna</text>
+<text x="4" y="39" font-size="13" class="g-t-m">tryton B-F z akordu G7</text>
+<path d="M56 70 L48 70 L48 128 L56 128" class="g-line-ink g-dash" stroke-width="1.4" fill="none"/>
+<g class="r-inne">
+<circle cx="72" cy="70" r="13" class="g-dot"/>
+<text x="72" y="74.9" font-size="13.5" class="g-dot-t" text-anchor="middle">F</text>
+</g>
+<line x1="88" y1="70" x2="170.3" y2="83.2" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="175,84 167.3,86.1 168.3,79.6" class="g-fill-ink"/>
+<g class="r-kwinta">
+<circle cx="192" cy="84" r="13" class="g-dot"/>
+<text x="192" y="89" font-size="14" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<text x="132" y="68" font-size="12.5" class="g-t g-t-b" text-anchor="middle">półton</text>
+<g class="r-inne">
+<circle cx="72" cy="128" r="13" class="g-dot"/>
+<text x="72" y="132.9" font-size="13.5" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<line x1="88" y1="128" x2="170.3" y2="114.8" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="175,114 168.3,118.4 167.3,111.9" class="g-fill-ink"/>
+<g class="r-tercja">
+<circle cx="192" cy="114" r="13" class="g-dot"/>
+<text x="192" y="119" font-size="14" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<text x="132" y="139" font-size="12.5" class="g-t g-t-b" text-anchor="middle">półton</text>
+<text x="42" y="103.5" font-size="12.5" class="g-t-m" text-anchor="end">tryton</text>
+<rect x="214" y="68" width="142" height="76" rx="8" class="g-box"/>
+<text x="224" y="91" font-size="13.5" class="g-t g-t-b">ląduje na C i E</text>
+<text x="224" y="110" font-size="13" class="g-t">to akord C (III),</text>
+<text x="224" y="129" font-size="13" class="g-t">a nie Am</text>
+<g class="r-inne">
+<circle cx="72" cy="180" r="12" class="g-dot"/>
+<text x="72" y="184.9" font-size="13.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<line x1="86" y1="180" x2="173.2" y2="180" class="g-line-ink g-dash" stroke-width="1.6"/>
+<polygon points="178,180 170.7,183.3 170.7,176.7" class="g-fill-ink"/>
+<g class="r-tonika">
+<circle cx="192" cy="180" r="12" class="g-dot"/>
+<text x="192" y="184.9" font-size="13.5" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<text x="132" y="172" font-size="12.5" class="g-t g-t-b" text-anchor="middle">cały ton</text>
+<text x="4" y="185" font-size="13" class="g-t g-t-b">Em:</text>
+<text x="224" y="176" font-size="13" class="g-t">w Em brak dźwięku</text>
+<text x="224" y="193" font-size="13" class="g-t">półton pod A</text>
+<line x1="4" y1="214" x2="356" y2="214" class="g-line" stroke-width="1"/>
+<text x="4" y="240" font-size="15.5" class="g-t g-t-b">a-moll harmoniczna</text>
+<text x="4" y="259" font-size="13" class="g-t-m">tryton G#-D z akordu E7</text>
+<path d="M56 290 L48 290 L48 348 L56 348" class="g-line-ink g-dash" stroke-width="1.4" fill="none"/>
+<g class="r-inne">
+<circle cx="72" cy="290" r="13" class="g-dot"/>
+<text x="72" y="294.9" font-size="13.5" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<line x1="88" y1="290" x2="170.3" y2="303.2" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="175,304 167.3,306.1 168.3,299.6" class="g-fill-ink"/>
+<g class="r-tercja">
+<circle cx="192" cy="304" r="13" class="g-dot"/>
+<text x="192" y="309" font-size="14" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<text x="132" y="288" font-size="12.5" class="g-t g-t-b" text-anchor="middle">cały ton, 4 → 3</text>
+<g class="r-prowadzacy">
+<circle cx="72" cy="348" r="13" class="g-dot"/>
+<text x="72" y="352.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G#</text>
+</g>
+<line x1="88" y1="348" x2="170.3" y2="334.8" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="175,334 168.3,338.4 167.3,331.9" class="g-fill-ink"/>
+<g class="r-tonika">
+<circle cx="192" cy="334" r="13" class="g-dot"/>
+<text x="192" y="339" font-size="14" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<text x="132" y="359" font-size="12.5" class="g-t g-t-b" text-anchor="middle">półton, 7 → 1</text>
+<text x="42" y="323.5" font-size="12.5" class="g-t-m" text-anchor="end">tryton</text>
+<rect x="214" y="288" width="142" height="76" rx="8" class="g-box"/>
+<text x="224" y="311" font-size="13.5" class="g-t g-t-b">ląduje na A i C</text>
+<text x="224" y="330" font-size="13" class="g-t">to Am (i):</text>
+<text x="224" y="349" font-size="13" class="g-t">dom</text>
+<text x="4" y="396" font-size="13" class="g-t-m">wobec Am:</text>
+<g class="r-tonika">
+<circle cx="88.1" cy="391.5" r="7" class="g-fill-r"/>
+</g>
+<text x="100.1" y="396" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja">
+<circle cx="162.7" cy="391.5" r="7" class="g-fill-r"/>
+</g>
+<text x="174.7" y="396" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta">
+<circle cx="240.6" cy="391.5" r="7" class="g-fill-r"/>
+</g>
+<text x="252.6" y="396" font-size="13" class="g-t">kwinta</text>
+<g class="r-prowadzacy">
+<circle cx="11" cy="415.5" r="7" class="g-fill-r"/>
+</g>
+<text x="23" y="420" font-size="13" class="g-t">G# = dźwięk prowadzący (podniesiony 7. stopień)</text>
+</g>
+</svg>

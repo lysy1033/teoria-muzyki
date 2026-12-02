@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+<g class="k-1">
+<rect x="246" y="26" width="144" height="170" rx="5" class="g-box-soft-n"/>
+<text x="318" y="43" font-size="14" class="g-t-r g-t-b" text-anchor="middle">V pozycja</text>
+</g>
+<rect x="102" y="52" width="288" height="144" rx="3" class="g-wood"/>
+<circle cx="192" cy="124" r="4.5" class="g-inlay"/>
+<circle cx="264" cy="124" r="4.5" class="g-inlay"/>
+<circle cx="336" cy="124" r="4.5" class="g-inlay"/>
+<rect x="97" y="52" width="6" height="144" rx="1.5" class="g-nut"/>
+<line x1="138" y1="52" x2="138" y2="196" class="g-fret" stroke-width="2"/>
+<line x1="174" y1="52" x2="174" y2="196" class="g-fret" stroke-width="2"/>
+<line x1="210" y1="52" x2="210" y2="196" class="g-fret" stroke-width="2"/>
+<line x1="246" y1="52" x2="246" y2="196" class="g-fret" stroke-width="2"/>
+<line x1="282" y1="52" x2="282" y2="196" class="g-fret" stroke-width="2"/>
+<line x1="318" y1="52" x2="318" y2="196" class="g-fret" stroke-width="2"/>
+<line x1="354" y1="52" x2="354" y2="196" class="g-fret" stroke-width="2"/>
+<line x1="390" y1="52" x2="390" y2="196" class="g-fret" stroke-width="2"/>
+<line x1="72" y1="64" x2="390" y2="64" class="g-string" stroke-width="1"/>
+<line x1="72" y1="88" x2="390" y2="88" class="g-string" stroke-width="1.3"/>
+<line x1="72" y1="112" x2="390" y2="112" class="g-string" stroke-width="1.6"/>
+<line x1="72" y1="136" x2="390" y2="136" class="g-string" stroke-width="1.9"/>
+<line x1="72" y1="160" x2="390" y2="160" class="g-string" stroke-width="2.2"/>
+<line x1="72" y1="184" x2="390" y2="184" class="g-string" stroke-width="2.5"/>
+<text x="50" y="43" font-size="13" class="g-t-m" text-anchor="middle">struna</text>
+<text x="50" y="69" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">1</text>
+<text x="50" y="93" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">2</text>
+<text x="50" y="117" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">3</text>
+<text x="50" y="141" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">4</text>
+<text x="50" y="165" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">5</text>
+<text x="50" y="189" font-size="14" class="g-t g-t-b g-t-mono" text-anchor="middle">6</text>
+<text x="50" y="214" font-size="13" class="g-t-m" text-anchor="middle">próg</text>
+<text x="120" y="214" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="156" y="214" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="192" y="214" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="228" y="214" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<text x="264" y="214" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">5</text>
+<text x="300" y="214" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">6</text>
+<text x="336" y="214" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">7</text>
+<text x="372" y="214" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">8</text>
+<g class="r-neutral">
+<circle cx="87" cy="64" r="10" class="g-dot-hollow"/>
+<text x="87" y="68.7" font-size="13" class="g-t g-t-b" text-anchor="middle">0</text>
+</g>
+<line x1="97" y1="56" x2="109" y2="38" class="g-line-s" stroke-width="1.2"/>
+<text x="112" y="38" font-size="13" class="g-t">0 = struna pusta</text>
+<g class="k-1">
+<circle cx="264" cy="160" r="10" class="g-dot"/>
+<text x="264" y="164.7" font-size="13" class="g-dot-t" text-anchor="middle">1</text>
+</g>
+<g class="k-1">
+<circle cx="300" cy="160" r="10" class="g-dot"/>
+<text x="300" y="164.7" font-size="13" class="g-dot-t" text-anchor="middle">2</text>
+</g>
+<g class="k-1">
+<circle cx="336" cy="160" r="10" class="g-dot"/>
+<text x="336" y="164.7" font-size="13" class="g-dot-t" text-anchor="middle">3</text>
+</g>
+<g class="k-1">
+<circle cx="372" cy="160" r="10" class="g-dot"/>
+<text x="372" y="164.7" font-size="13" class="g-dot-t" text-anchor="middle">4</text>
+</g>
+<g class="r-wyrozniony">
+<circle cx="192" cy="184" r="10" class="g-dot"/>
+</g>
+<line x1="100" y1="198" x2="100" y2="226" class="g-line-s" stroke-width="1.2"/>
+<text x="100" y="240" font-size="13" class="g-t g-t-b" text-anchor="middle">siodełko</text>
+<text x="100" y="256" font-size="12" class="g-t-m" text-anchor="middle">stąd liczysz progi</text>
+<line x1="192" y1="195" x2="232" y2="226" class="g-line-s" stroke-width="1.2"/>
+<text x="232" y="240" font-size="13" class="g-t g-t-b">struna 6., 3. próg</text>
+<line x1="188" y1="290" x2="24.8" y2="290" class="g-line-s" stroke-width="1.6"/>
+<polygon points="20,290 27.3,286.7 27.3,293.3" class="g-fill-muted"/>
+<text x="20" y="309" font-size="13" class="g-t-m">w stronę główki: niżej</text>
+<line x1="212" y1="290" x2="379.2" y2="290" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="384,290 376.7,293.3 376.7,286.7" class="g-fill-ink"/>
+<text x="384" y="309" font-size="13" class="g-t g-t-b" text-anchor="end">w stronę korpusu: wyżej</text>
+</svg>

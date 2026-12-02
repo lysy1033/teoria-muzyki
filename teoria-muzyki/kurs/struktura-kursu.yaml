@@ -1,0 +1,1392 @@
+# =====================================================================
+# STRUKTURA KURSU – źródło prawdy (curriculum + rejestr pojęć), wersja v3
+# Kurs: Teoria muzyki i komponowanie dla gitarzystów
+# Przebudowa v3 „Od akordów, które grasz”: kurs/przebudowa-v3-od-akordow.md
+# Mapa numeracji v2 -> v3: narzedzia/mapa-v2-v3.yaml
+#
+# Zasady:
+#  - "wprowadza"  = pojęcia, które lekcja definiuje PO RAZ PIERWSZY.
+#  - "wymaga"     = lekcje, które uczeń musi znać wcześniej.
+#  - Lekcja może używać WYŁĄCZNIE pojęć wprowadzonych w lekcjach
+#    o wcześniejszym numerze (lub w kursie pobocznym oznaczonym jako
+#    wymagany). Jeśli musi wspomnieć pojęcie późniejsze – robi to
+#    słowami potocznymi + odsyłaczem "(więcej w lekcji X.Y)".
+#  - Kolejność lekcji głównych = kolejność numerów.
+#  - Kursy poboczne (A–E) mają własne "wymaga" wskazujące lekcje główne.
+#  - Po zmianie: python3 narzedzia/renumeruj_v3.py --synchronizuj
+#    oraz python3 narzedzia/generuj_pochodne.py
+# =====================================================================
+
+kurs:
+  tytul: "Teoria muzyki i komponowanie dla gitarzystów"
+  podtytul: "Od akordów, które już grasz, do piosenek, które piszesz świadomie"
+  grupa_docelowa: "Gitarzyści, którzy już grają (akordy, piosenki), ale nie rozumieją teorii i nie potrafią komponować celowo"
+  notacja: "Międzynarodowa (C D E F G A B, Bb). Polski zapis (H, B, cis, es…) wyjaśniony w lekcji 1.4."
+  jezyk: "pl"
+
+moduly:
+
+  # -------------------------------------------------------------------
+  - numer: 0
+    slug: start
+    tytul: "Start: co już umiesz i czego ci brakuje"
+    cel: "Ustalić, co uczeń już umie i czego mu brakuje, pokazać drogę do świadomego komponowania i założyć projekt „piosenka z szuflady”."
+    lekcje:
+      - id: "0.1"
+        slug: co-juz-umiesz
+        tytul: "Co już umiesz, czego ci brakuje"
+        zakres:
+          - "Dla kogo jest ten kurs: grasz akordy i piosenki, ale nie wiesz, dlaczego działają, a własne utwory wychodzą przypadkiem"
+          - "Autodiagnoza: co zakładamy (akordy otwarte, barré z wysiłkiem, power chordy, bicie na wyczucie, strojenie) i gdzie uzupełnić braki (kursy A, B1, E1)"
+          - "Teoria muzyki jako opis, nie zbiór zakazów – analogia gramatyki języka, którym już mówisz; trzy filary: melodia, harmonia, rytm"
+          - "Ramka „Konwencje kursu”: numeracja strun i palców, próg, struna pusta, siodełko, pozycja na gryfie"
+          - "Mapa kursu: 12 modułów (0–11), projekt „piosenka z szuflady” (lekcja 0.2), pierwsza świadoma piosenka w lekcji 5.9; metoda: usłysz → zagraj → zrozum → użyj"
+        wprowadza: ["teoria muzyki", "melodia", "harmonia", "rytm", "struna", "próg", "struna pusta", "siodełko", "numeracja strun", "numeracja palców", "pozycja na gryfie"]
+        wymaga: []
+        poboczne: ["E1", "A1", "B1"]
+
+      - id: "0.2"
+        slug: twoja-piosenka-z-szuflady
+        tytul: "Twoja piosenka z szuflady"
+        zakres:
+          - "Kompozycja i songwriting: czym jest pisanie piosenek i dlaczego da się go nauczyć"
+          - "Songwriting i sześć drzwi do tej samej piosenki (punkt wyjścia: riff, progresja, melodia, tekst, rytm, nastrój)"
+          - "Projekt „piosenka z szuflady”: nagraj 1–3 swoje pomysły, załóż notatnik pomysłów i kartę piosenki (tytuł, zalążek, akordy, tonacja, cyfry, rytm, budowa, nagrania, notatki – uzupełniane w modułach 1–5); cztery briefy startowe dla tych, którzy nie mają pomysłu"
+          - "Notatnik pomysłów: nagrywanie telefonem, nawyk i porządek w pomysłach"
+          - "Jak projekt będzie wracał: warsztaty w laboratoriach 1.7–10.9, pierwsza piosenka w 5.9, druga w 11.22"
+        wprowadza: ["kompozycja", "songwriting", "punkt wyjścia (zalążek piosenki)", "notatnik pomysłów", "karta piosenki"]
+        wymaga: ["0.1"]
+        poboczne: ["E3"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 1
+    slug: dzwieki-i-gryf
+    tytul: "Dźwięki i gryf"
+    cel: "Nazwać każdy dźwięk na gryfie, zaczynając od prym akordów, które uczeń już gra."
+    lekcje:
+      - id: "1.1"
+        slug: alfabet-muzyczny
+        tytul: "Siedem liter: alfabet muzyczny i oktawa"
+        zakres:
+          - "Wysokość dźwięku: dlaczego krótsza struna brzmi wyżej (przyciskanie progu skraca strunę); częstotliwość, głośność, barwa i czas trwania w skrócie"
+          - "Nazwy dźwięków C D E F G A B; kółko, które się powtarza – analogia dni tygodnia"
+          - "Oktawa: ten sam dźwięk wyżej lub niżej; dźwięki naturalne"
+          - "Ciekawostka: alikwoty; flażolet naturalny na 12. progu"
+        wprowadza: ["dźwięk", "częstotliwość", "wysokość dźwięku", "głośność", "barwa", "czas trwania", "alikwoty (ciekawostka)", "flażolet naturalny", "nazwy dźwięków", "alfabet muzyczny", "oktawa", "dźwięki naturalne"]
+        wymaga: ["0.2"]
+
+      - id: "1.2"
+        slug: polton-i-caly-ton
+        tytul: "Półton i cały ton: kroki w muzyce"
+        zakres:
+          - "Półton = najmniejszy krok w muzyce zachodniej = 1 próg na gitarze"
+          - "Cały ton = 2 półtony = 2 progi"
+          - "Naturalne półtony E–F i B–C (brak czarnego klawisza) – analogia schodów z krótszymi stopniami"
+          - "Ćwiczenie: wędrówka po jednej strunie"
+        wprowadza: ["półton", "cały ton"]
+        wymaga: ["1.1"]
+        poboczne: ["D1"]
+
+      - id: "1.3"
+        slug: krzyzyki-i-bemole
+        tytul: "Krzyżyki, bemole i 12 dźwięków"
+        zakres:
+          - "Krzyżyk (#) podwyższa o półton, bemol (b) obniża o półton, kasownik (♮) odwołuje"
+          - "Enharmonia: C# = Db – jedna osoba, dwa imiona (analogia: imię i ksywka)"
+          - "12 różnych dźwięków w oktawie; skala chromatyczna jako 'drabina wszystkich 12 dźwięków' (słowo 'skala' w pełni w 3.1)"
+          - "Wyjątki: E#, Fb, B#, Cb; podwójny krzyżyk/bemol – tylko wzmianka"
+        wprowadza: ["znaki chromatyczne", "krzyżyk", "bemol", "kasownik", "enharmonia", "skala chromatyczna"]
+        wymaga: ["1.2"]
+        poboczne: ["C1"]
+
+      - id: "1.4"
+        slug: polski-zapis-dzwiekow
+        tytul: "Polski zapis: H, B, cis i es"
+        zakres:
+          - "Dlaczego w Polsce (i Niemczech) jest H: historia b quadratum / b rotundum"
+          - "Tabela: międzynarodowe B = polskie H; międzynarodowe Bb = polskie B"
+          - "Końcówki -is (krzyżyk) i -es (bemol): cis, dis, fis, gis, ais / des, es, ges, as, b; wyjątki (es, as, b)"
+          - "Gdzie spotkasz polski zapis (śpiewniki, szkoły muzyczne) i jak się nie pogubić; zasada w tym kursie"
+          - "Solmizacja do-re-mi: krótko, solmizacja względna jako narzędzie do śpiewania"
+        wprowadza: ["polskie nazwy dźwięków", "H", "solmizacja"]
+        wymaga: ["1.3"]
+
+      - id: "1.5"
+        slug: struny-e-i-a-nazwij-akord
+        tytul: "Struny E i A: nazwij swój akord barré"
+        zakres:
+          - "Strój standardowy E A D G B e i nazwy pustych strun"
+          - "Dźwięki naturalne i chromatyczne na strunach E (6.) i A (5.) – punkty orientacyjne na 3., 5., 7. i 12. progu"
+          - "Twój chwyt barré lub power chord (potocznie; fachowo w lekcjach 2.1 i 2.6): pryma na strunie 6. lub 5. nadaje nazwę akordowi – F na 1. progu, G na 3."
+          - "Mapa gryfu: jak szybko znaleźć dowolny dźwięk na dwóch najgrubszych strunach"
+        wprowadza: ["strój standardowy", "mapa gryfu"]
+        wymaga: ["1.4"]
+        poboczne: ["A1"]
+
+      - id: "1.6"
+        slug: oktawy-na-gryfie
+        tytul: "Oktawy na gryfie"
+        zakres:
+          - "Unisono: ten sam dźwięk w dwóch miejscach gryfu"
+          - "Kształty oktaw na gryfie (dwa progi w górę o dwie struny, z poprawką na strunę B)"
+          - "Oktawy jako sposób na przenoszenie riffu w inne miejsce i rozszerzenie mapy gryfu na wszystkie struny"
+        wprowadza: ["unisono", "kształty oktaw"]
+        wymaga: ["1.5"]
+        poboczne: ["C2"]
+
+      - id: "1.7"
+        slug: laboratorium-1
+        tytul: "Laboratorium 1: gryf bez tajemnic"
+        typ: laboratorium
+        zakres:
+          - "Nawigacja po gryfie na czas: dźwięk → wszystkie jego miejsca"
+          - "Unisono i oktawy jako sieć połączeń między strunami (zagadki o strojeniu bez stroika tylko jako zastosowanie unisono; strojenie relatywne w kursie E2)"
+          - "Zadania z zapisem H/B i enharmonią"
+          - "Flażolety jako ukryte pary unisono (wyjątek G–B)"
+          - "Warsztat: nazwy dźwięków i akordów pomysłu z szuflady, przeniesienie riffu unisono i o oktawę"
+        wprowadza: []
+        wymaga: ["1.6"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 2
+    slug: akordy-od-srodka
+    tytul: "Akordy, które znasz, od środka"
+    cel: "Rozłożyć znane chwyty na składniki: interwały, trójdźwięki, septymy, sus i add; zrozumieć, dlaczego kształty barré są przesuwalne."
+    lekcje:
+      - id: "2.1"
+        slug: power-chord-i-kwinta
+        tytul: "Power chord: kwinta, pierwszy interwał"
+        zakres:
+          - "Power chord, który już grasz: dwa różne dźwięki, pryma i kwinta (plus oktawa)"
+          - "Interwał: odległość między dwoma dźwiękami; interwał melodyczny i harmoniczny"
+          - "Nazwy ogólne interwałów przez liczenie liter: pryma, sekunda, tercja, kwarta, kwinta, seksta, septyma (oktawa z lekcji 1.1)"
+          - "Kwinta jako „stabilny szkielet” akordu; dlaczego power chord nie jest ani durowy, ani molowy"
+          - "Na gryfie: kształt kwinty na strunach 6.–5. i 5.–4.; riff (krótka powtarzana figura) na samych power chordach"
+        wprowadza: ["interwał", "interwał melodyczny", "interwał harmoniczny", "pryma", "sekunda", "tercja", "kwarta", "kwinta", "seksta", "septyma", "power chord", "riff"]
+        wymaga: ["1.7"]
+
+      - id: "2.2"
+        slug: tercja-i-trojdzwiek
+        tytul: "E kontra Em: tercja wielka i mała, trójdźwięk"
+        zakres:
+          - "Zagraj E i Em: różni je jeden palec, czyli jeden półton – to różnica między tercją wielką a małą"
+          - "Tercja wielka (4 półtony) i tercja mała (3 półtony)"
+          - "Trójdźwięk: budowa tercjowa (tercja na tercji) – akord durowy (3W + 3m) i molowy (3m + 3W), liczony od prymy, bez stopni gamy"
+          - "Pryma akordu (root), składniki akordu, symbol akordu (C, Cm)"
+          - "Na gryfie: znajdź prymę, tercję i kwintę w chwytach E, Em, A, Am"
+        wprowadza: ["tercja wielka", "tercja mała", "akord", "trójdźwięk", "budowa tercjowa", "pryma akordu (root)", "składniki akordu", "akord durowy", "akord molowy", "symbol akordu"]
+        wymaga: ["2.1"]
+        poboczne: ["B1"]
+
+      - id: "2.3"
+        slug: rodzaje-interwalow
+        tytul: "Interwały: pełna lista i jakości"
+        zakres:
+          - "Jakość interwału: czyste (1,4,5,8), wielkie i małe (2,3,6,7)"
+          - "Tabela 0–12 półtonów z nazwami i skrótami (np. 3m, 3W / b3, 3)"
+          - "Zwiększone i zmniejszone; tryton (6 półtonów) i jego 'diabelska' sława"
+          - "Piosenki-podpowiedzi do zapamiętania brzmienia interwałów"
+        wprowadza: ["jakość interwału", "interwał czysty", "interwał wielki", "interwał mały", "interwał zwiększony", "interwał zmniejszony", "tryton"]
+        wymaga: ["2.2"]
+        poboczne: ["D2"]
+
+      - id: "2.4"
+        slug: interwaly-na-gryfie
+        tytul: "Interwały na gryfie: kształty pod palcami"
+        zakres:
+          - "Interwały na jednej strunie (liczenie progów)"
+          - "Kształty interwałów na sąsiednich strunach; wyjątek pary strun G–B"
+          - "Gryf jako siatka: każdy kształt można przesuwać"
+        wprowadza: ["kształty interwałów"]
+        wymaga: ["2.3"]
+
+      - id: "2.5"
+        slug: akordy-otwarte-od-srodka
+        tytul: "Twoje akordy otwarte od środka"
+        zakres:
+          - "C, A, G, E, D, Am, Em, Dm, które grasz – z jakich składników są zbudowane (analiza na diagramie)"
+          - "Dublowanie składników: sześć strun, a tylko trzy różne dźwięki"
+          - "Voicing: konkretny układ dźwięków akordu na gryfie; dlaczego ten sam akord brzmi różnie w różnych chwytach"
+        wprowadza: ["akord otwarty", "dublowanie składników", "voicing"]
+        wymaga: ["2.4"]
+
+      - id: "2.6"
+        slug: barre-jeden-chwyt
+        tytul: "Barré: jeden chwyt, dwanaście akordów"
+        zakres:
+          - "Barré jako przesunięty akord otwarty: kształt E i kształt A z palcem wskazującym jako „przenośnym siodełkiem”"
+          - "Akord przesuwalny: jeden chwyt, dwanaście akordów – nazwa zależy od progu prymy (lekcja 1.5)"
+          - "Wersje durowe, molowe i power chord w kształtach E i A"
+          - "Przesuwanie kształtu jako zapowiedź transpozycji (fachowo w lekcji 3.2)"
+        wprowadza: ["barré", "akord przesuwalny"]
+        wymaga: ["2.5"]
+
+      - id: "2.7"
+        slug: zmniejszony-zwiekszony-konsonans
+        tytul: "Zmniejszony, zwiększony, tryton; konsonans i dysonans"
+        zakres:
+          - "Akord zmniejszony (3m + 3m) i zwiększony (3W + 3W): budowa i brzmienie"
+          - "Tryton – „diabeł w muzyce”, sześć półtonów"
+          - "Konsonans i dysonans, napięcie i rozwiązanie – na przykładach akordów, które grasz"
+          - "Przewrót interwału; interwały złożone: nona, decyma, undecyma, tercdecyma (potrzebne do add9 i rozszerzeń)"
+        wprowadza: ["akord zmniejszony", "akord zwiększony", "konsonans", "dysonans", "napięcie", "rozwiązanie", "przewrót interwału", "interwał złożony", "nona", "decyma", "undecyma", "tercdecyma"]
+        wymaga: ["2.2"]
+
+      - id: "2.8"
+        slug: akordy-septymowe
+        tytul: "Akordy septymowe: czterodźwięki"
+        zakres:
+          - "Punkt wyjścia: chwyty E7, A7, D7, G7, Am7, Em7, Dm7, Cmaj7, które uczeń gra; składniki opisane interwałami od prymy (bez stopni gamy)"
+          - "Dokładamy kolejną tercję: czterodźwięk"
+          - "maj7 (1-3-5-7), 7 (1-3-5-b7; nazwa 'dominantowy' – wyjaśnienie w 5.2), m7 (1-b3-5-b7), m7b5/ø (1-b3-b5-b7), dim7/°7 (1-b3-b5-bb7)"
+          - "Brzmienie, chwyty podstawowe z pryma na 6. i 5. strunie"
+          - "m(maj7) (1 b3 5 7, np. Cm(maj7)) – rzadki, ale kompletny katalog czterodźwięków"
+        wprowadza: ["czterodźwięk", "akord septymowy", "maj7", "akord 7 (septymowy dominantowy)", "m7", "m7b5 (półzmniejszony)", "dim7", "m(maj7)"]
+        wymaga: ["2.7"]
+
+      - id: "2.9"
+        slug: sus-add-6
+        tytul: "Akordy sus, add i sekstowe"
+        zakres:
+          - "Punkt wyjścia: chwyty Dsus4, Asus2, Cadd9; 7sus4 jako połączenie sus4 i septymy małej (bez osobnego pojęcia)"
+          - "sus2 i sus4 – akordy 'zawieszone' bez tercji (ani dur, ani mol; napięcie)"
+          - "add9 vs 9 (różnica: brak septymy), akordy 6 i m6"
+          - "Kolor brzmienia – ozdabianie prostych progresji"
+        wprowadza: ["sus2", "sus4", "add9", "akord sekstowy (6, m6)"]
+        wymaga: ["2.8"]
+
+      - id: "2.10"
+        slug: laboratorium-2
+        tytul: "Laboratorium 2: akordy od środka"
+        typ: laboratorium
+        zakres:
+          - "Analiza: „Panie Janie” w kanonie – interwały melodyczne i harmoniczne, akordy powstające z trzech i czterech głosów"
+          - "Akordy od środka: symbol → dźwięki i dźwięki → symbol (trójdźwięki, dim/aug, septymowe, sus/add/6), także akordy o dwóch poprawnych nazwach; tryton w E7 → Am"
+          - "Interwały w prawdziwej muzyce: rozpoznawanie, kształty na gryfie, konsonans i dysonans"
+          - "Warsztat: rozkład własnych akordów na składniki, podmiana akordu na septymowy/sus/add, riff na jednym interwale; patenty dostępne po module 2"
+        wprowadza: []
+        wymaga: ["2.9"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 3
+    slug: tonacja
+    tytul: "Tonacja: dlaczego te akordy do siebie pasują"
+    cel: "Odpowiedzieć na pytanie „dlaczego te akordy do siebie pasują”: gama, tonacja, koło kwintowe, moll, pięć pozycji i akordy tonacji z cyframi rzymskimi."
+    lekcje:
+      - id: "3.1"
+        slug: gama-durowa
+        tytul: "Od piosenki do siedmiu dźwięków: gama durowa"
+        zakres:
+          - "Pytanie modułu: dlaczego G, C, D i Em pasują do siebie? Zbierz dźwięki tych akordów – wyjdzie siedem różnych dźwięków"
+          - "Ułóż je od G: wzór C – C – P – C – C – C – P, czyli gama durowa"
+          - "Skala, stopień skali, tonika, dźwięk prowadzący"
+          - "Ta sama metoda dla innej piosenki ucznia (intuicyjny krok 1 detektywa tonacji; pełna odpowiedź na pytanie modułu w lekcji 3.7)"
+        wprowadza: ["skala", "gama durowa", "wzór interwałowy skali", "stopień skali", "tonika", "dźwięk prowadzący"]
+        wymaga: ["2.10"]
+
+      - id: "3.2"
+        slug: gama-durowa-na-gryfie
+        tytul: "Gama durowa na gryfie i transpozycja"
+        zakres:
+          - "Gama na jednej strunie (widać wzór)"
+          - "Kształt w pozycji z toniką na 6. i na 5. strunie"
+          - "Przesuwanie kształtu = transpozycja (zmiana tonacji bez nowej nauki)"
+        wprowadza: ["kształt skali (pozycja/pattern)", "transpozycja"]
+        wymaga: ["3.1"]
+
+      - id: "3.3"
+        slug: tonacja-i-znaki-przykluczowe
+        tytul: "Tonacja: rodzina dźwięków z jednym domem"
+        zakres:
+          - "Tonacja = tonika + dźwięki, które do niej 'należą' (dźwięki diatoniczne) – analogia drużyny/rodziny"
+          - "Budowa gam od G, D, F, Bb – dlaczego pojawiają się krzyżyki i bemole"
+          - "Znaki przykluczowe (pojęcie; zapis na pięciolinii w kursie C4); kolejność krzyżyków F C G D A E B i bemoli B E A D G C F"
+          - "Tonacja vs skala – różnica"
+        wprowadza: ["tonacja", "dźwięki diatoniczne", "znaki przykluczowe", "kolejność krzyżyków i bemoli", "dźwięki chromatyczne (w tonacji)"]
+        wymaga: ["3.2"]
+
+      - id: "3.4"
+        slug: kolo-kwintowe-i-kapodaster
+        tytul: "Koło kwintowe i kapodaster"
+        zakres:
+          - "Koło kwintowe: mapa wszystkich tonacji, liczba znaków i sąsiedztwo tonacji"
+          - "Kapodaster jako narzędzie transpozycji: te same chwyty, inna tonacja (np. tonacja pod twój głos)"
+          - "Kiedy przenieść piosenkę chwytami, a kiedy kapodasterem; kapodaster a nazwy akordów"
+        wprowadza: ["koło kwintowe", "kapodaster"]
+        wymaga: ["3.3"]
+
+      - id: "3.5"
+        slug: skala-molowa-naturalna
+        tytul: "Skala molowa naturalna i tonacje równoległe"
+        zakres:
+          - "Wzór: cały–pół–cały–cały–pół–cały–cały; brzmienie 'poważne/smutne'"
+          - "Tercja nad toniką decyduje: wielka = dur, mała = mol"
+          - "Zapis nazw tonacji: C-dur (wielka litera), a-moll (mała litera) i międzynarodowy (C major, A minor / Am)"
+          - "Tonacje równoległe (PL: te same znaki, np. C-dur i a-moll; ang. relative) vs jednoimienne (PL: ta sama tonika, np. C-dur i c-moll; ang. parallel) – UWAGA na fałszywych przyjaciół w terminologii"
+          - "Znajdowanie tonacji równoległej: 6. stopień gamy durowej / 3 półtony w dół"
+        wprowadza: ["skala molowa naturalna", "tonacja molowa", "tonacja durowa", "tonacje równoległe", "tonacje jednoimienne", "zapis nazw tonacji"]
+        wymaga: ["3.4"]
+
+      - id: "3.6"
+        slug: tonacja-na-calym-gryfie
+        tytul: "Tonacja na całym gryfie: pięć pozycji gamy"
+        zakres:
+          - "Pięć pozycji gamy durowej, które razem pokrywają cały gryf; jak się zazębiają (wspólne dźwięki na granicach)"
+          - "Te same pozycje = gama molowa równoległa (inny dom): gdzie leży tonika dur i tonika moll w każdej pozycji"
+          - "Przenoszenie całej mapy do innych tonacji (transpozycja z 3.2)"
+          - "Pierwsza 'mapa tonacji': wszystkie dźwięki tonacji na gryfie, z zaznaczonymi stopniami (zapowiedź: w tej mapie zamieszkają akordy i tryby)"
+        wprowadza: ["pięć pozycji gamy", "mapa gryfu tonacji"]
+        wymaga: ["3.5"]
+
+      - id: "3.7"
+        slug: akordy-w-tonacji
+        tytul: "Akordy w tonacji, cyfry rzymskie i system Nashville"
+        zakres:
+          - "Odpowiedź na pytanie modułu: harmonizacja gamy – trójdźwięk na każdym stopniu z dźwięków tonacji"
+          - "Wzór dur–mol–mol–dur–dur–mol–zmniejszony; cyfry rzymskie I ii iii IV V vi vii°"
+          - "Progresja akordów; cyfry rzymskie jako uniwersalny język (transpozycja progresji)"
+          - "System Nashville: cyfry arabskie zamiast rzymskich – jak zapisują progresje muzycy sesyjni"
+          - "Na gryfie: akordy tonacji leżą wewnątrz pięciu pozycji gamy (3.6)"
+        wprowadza: ["harmonizacja skali", "akordy diatoniczne", "cyfry rzymskie", "progresja akordów", "system Nashville (Nashville Number System)"]
+        wymaga: ["3.6"]
+        poboczne: ["B2"]
+
+      - id: "3.8"
+        slug: septymowe-w-tonacji
+        tytul: "Akordy septymowe w tonacji: odcisk palca tonacji"
+        zakres:
+          - "Imaj7 ii7 iii7 IVmaj7 V7 vi7 viiø7"
+          - "Odcisk palca tonacji: jedyny akord 7 (V7), jedyny m7b5 (viiø7), jedyna para durowych akordów o cały ton (IV–V) – każdy z nich wskazuje tonację"
+          - "Brzmienie 'jazzowe' vs 'popowe' tych samych progresji"
+        wprowadza: ["diatoniczne akordy septymowe", "odcisk palca tonacji"]
+        wymaga: ["3.7"]
+
+      - id: "3.9"
+        slug: laboratorium-3
+        tytul: "Laboratorium 3: tonacja i mapa gryfu"
+        typ: laboratorium
+        zakres:
+          - "Detektyw tonacji, kroki 1–3 (zbierz dźwięki, odcisk palca, dopasuj tonację i odłóż podejrzanych) na rozpiskach akordów; dom rozstrzygany tylko w melodiach"
+          - "Cyfry rzymskie, system Nashville i kapodaster: transpozycja chwytami i kapodasterem (akordy brzmiące)"
+          - "Rozpoznawanie tonacji z zestawu dźwięków / melodii (znaki, koło kwintowe), dur czy moll równoległy; ta sama melodia w trzech pozycjach"
+          - "Mini-kompozycja: melodia z 4 krótkich odcinków (ok. 16–24 dźwięki) w tonacji molowej, kończąca się na tonice"
+          - "Warsztat: tonacja własnej piosenki, cyfry i Nashville, transpozycja pod głos, odcisk palca"
+        wprowadza: []
+        wymaga: ["3.8"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 4
+    slug: rytm
+    tytul: "Rytm i groove: to, co grasz na wyczucie"
+    cel: "Nazwać i świadomie zmieniać to, co uczeń gra rytmicznie na wyczucie: metrum, wartości, groove, wzorce bicia i rytm harmoniczny."
+    lekcje:
+      - id: "4.1"
+        slug: puls-tempo-metrum
+        tytul: "Puls, tempo i metrum"
+        zakres:
+          - "Puls – bicie serca muzyki; tempo i BPM; metronom"
+          - "Akcent; grupowanie uderzeń w takty; kreska taktowa"
+          - "Metrum 4/4, 3/4, 2/4 – co oznaczają liczby; liczenie na głos 'raz-dwa-trzy-cztery'"
+          - "Ćwiczenie: wyklaskiwanie, granie akordów na stałym pulsie z równym biciem"
+          - "Mocna i słaba część taktu: gdzie w takcie pada ciężar (potrzebne do synkopy, groove'u i rytmu harmonicznego)"
+        wprowadza: ["puls", "tempo", "BPM", "metronom", "akcent", "takt", "kreska taktowa", "metrum", "mocna i słaba część taktu"]
+        wymaga: ["3.9"]
+        poboczne: ["E2"]
+
+      - id: "4.2"
+        slug: wartosci-rytmiczne
+        tytul: "Wartości rytmiczne, kropka i łuk"
+        zakres:
+          - "Wartości rytmiczne: cała nuta, półnuta, ćwierćnuta, ósemka, szesnastka i pauzy – nazwij to, co grasz"
+          - "Podział rytmiczny i liczenie: 1 i 2 i, 1 e i a"
+          - "Kropka przy nucie i łuk: dłuższe dźwięki ponad kreskę taktową"
+        wprowadza: ["wartości rytmiczne", "cała nuta", "półnuta", "ćwierćnuta", "ósemka", "szesnastka", "pauza", "podział rytmiczny", "kropka przy nucie", "łuk"]
+        wymaga: ["4.1"]
+        poboczne: ["A3", "C3"]
+
+      - id: "4.3"
+        slug: triola-swing-6-8
+        tytul: "Triola, swing, shuffle i metrum 6/8"
+        zakres:
+          - "Triola: trzy zamiast dwóch"
+          - "Swing i shuffle: nierówne ósemki, które grasz w bluesie i rocku"
+          - "Metrum proste i złożone (polska tradycja kontra angielskie simple/compound – ramka ostrzegawcza); 6/8 i 12/8"
+        wprowadza: ["triola", "swing", "shuffle", "metrum proste", "metrum złożone", "6/8", "12/8"]
+        wymaga: ["4.2"]
+
+      - id: "4.4"
+        slug: synkopa-groove-bicie
+        tytul: "Synkopa, groove i wzorce bicia"
+        zakres:
+          - "Synkopa: akcent tam, gdzie się go nie spodziewasz"
+          - "Groove: dlaczego ten sam rytm „buja” albo nie"
+          - "Wzorce bicia (strumming), które grasz na wyczucie, rozpisane na wartości i akcenty; jak je świadomie zmieniać"
+        wprowadza: ["synkopa", "groove", "wzorzec strummingu"]
+        wymaga: ["4.3"]
+
+      - id: "4.5"
+        slug: rytm-harmoniczny
+        tytul: "Rytm harmoniczny"
+        zakres:
+          - "Rytm harmoniczny: jak często zmieniają się akordy i co to robi z energią piosenki"
+          - "Wolny i szybki rytm harmoniczny; zmiana akordu na mocnej i słabej części taktu"
+          - "Ta sama progresja z różnym rytmem harmonicznym: zwrotka kontra refren"
+          - "Na gryfie: zagraj swoją progresję w trzech wersjach rytmu harmonicznego"
+        wprowadza: ["rytm harmoniczny"]
+        wymaga: ["4.4"]
+
+      - id: "4.6"
+        slug: laboratorium-4
+        tytul: "Laboratorium 4: rytm pod lupą"
+        typ: laboratorium
+        zakres:
+          - "Rozpisanie rytmu znanych utworów (strumming, riff) na wartości"
+          - "Zadania: ten sam rytm w 4/4 i 6/8, synkopa w miejsce rytmu prostego"
+          - "Mini-kompozycja: 2-taktowy groove do pętli akordów"
+          - "Rytm harmoniczny progresji zapisanej cyframi (ukośniki, blues 12-taktowy w 12/8); długość akordu jako sygnał domu (bez kroku 4 detektywa, więcej w 5.5)"
+          - "Warsztat: trzy wersje rytmiczne własnej progresji, zmiana rytmu harmonicznego w refrenie, wersja w 6/8"
+        wprowadza: []
+        wymaga: ["4.5"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 5
+    slug: pierwsza-piosenka
+    tytul: "Pierwsza świadoma piosenka"
+    cel: "Zrozumieć funkcje dźwięków i akordów, kadencje, progresje, formę i melodię do akordów, a potem świadomie napisać pierwszą piosenkę."
+    lekcje:
+      - id: "5.1"
+        slug: funkcje-dzwiekow
+        tytul: "Funkcje dźwięków: stopnie stabilne i ciążące"
+        zakres:
+          - "Każdy stopień tonacji ma rolę: stabilne 1, 3, 5 i ciążące 7→1, 4→3, 6→5, 2→1/3 – analogia: meble, na których się siedzi, i drzwi, przez które się przechodzi"
+          - "Ciążenie półtonowe (7→1, 4→3) jest najsilniejsze; tryton 4–7 jako 'sprężyna'"
+          - "Ćwiczenie ucha: zatrzymaj melodię na każdym stopniu i poczuj, dokąd chce iść"
+          - "Ten sam dźwięk w różnych akordach tonacji: F jest prymą w F, tercją w Dm, septymą w G7 – zapowiedź lekcji 5.2 i 5.6"
+        wprowadza: ["funkcja dźwięku", "stopnie stabilne", "stopnie ciążące", "ciążenie"]
+        wymaga: ["4.6"]
+
+      - id: "5.2"
+        slug: funkcje-akordow
+        tytul: "Funkcje akordów: tonika, subdominanta, dominanta"
+        zakres:
+          - "Analogia podróży: dom (T) – wyjście w świat (S) – tęsknota za domem (D) – powrót (T)"
+          - "Funkcja akordu wynika z jego dźwięków: T zawiera stabilne 1-3-5; S zawiera 4 (i 6); D zawiera 7 i 4 (tryton) – dlatego V7 'musi' rozwiązać się do I (7→1, 4→3)"
+          - "Zastępcze akordy funkcji: vi i iii (T), ii (S), vii° (D) – wspólne dźwięki decydują o pokrewieństwie"
+          - "Polskie oznaczenia T, S, D (mała litera dla akordów molowych) vs cyfry rzymskie"
+        wprowadza: ["funkcja harmoniczna", "tonika (funkcja)", "subdominanta", "dominanta", "rozwiązanie dominanty", "zastępstwo funkcyjne"]
+        wymaga: ["5.1"]
+        poboczne: ["D4"]
+
+      - id: "5.3"
+        slug: kadencje
+        tytul: "Kadencje: interpunkcja muzyki"
+        zakres:
+          - "Kadencja – zakończenie odcinka melodii (frazy – potocznie, formalnie w 5.7); analogia kropki, przecinka, znaku zapytania"
+          - "Doskonała/autentyczna V–I, plagalna IV–I ('amen'), półkadencja (…–V), zwodnicza V–vi"
+          - "Kadencje na poziomie dźwięków: co robią 7 i 4 w V–I, a co dzieje się z nimi w V–vi"
+          - "Kadencje jako wskazówka, gdzie jest tonika – narzędzie detektywa (5.5)"
+        wprowadza: ["kadencja", "kadencja doskonała (autentyczna)", "kadencja plagalna", "półkadencja", "kadencja zwodnicza"]
+        wymaga: ["5.2"]
+
+      - id: "5.4"
+        slug: popularne-progresje
+        tytul: "Progresje, które napisały tysiące piosenek"
+        zakres:
+          - "I–V–vi–IV, vi–IV–I–V, I–vi–IV–V (lata 50.), I–IV–V, ii–V–I – czytane jako ruch funkcji (T–D–T–S itd.)"
+          - "Ruch prym akordów (o kwartę/kwintę, o sekundę, o tercję) – co brzmi 'mocno', a co 'miękko', i dlaczego (wspólne dźwięki)"
+          - "Pętla akordowa; 12-taktowy blues z akordami 7 na I, IV i V – blues jako osobny 'dialekt'"
+        wprowadza: ["ruch prym (root motion)", "pętla akordowa", "ii–V–I", "blues 12-taktowy"]
+        wymaga: ["5.3"]
+
+      - id: "5.5"
+        slug: detektyw-tonacji
+        tytul: "Detektyw tonacji: tonacja i centrum z akordów"
+        zakres:
+          - "Algorytm kroki 1–4 (przebudowa-v2, sekcja 5): zbierz dźwięki → odcisk palca → dopasuj tonację → znajdź centrum"
+          - "Centrum tonalne: początek i koniec fraz, kadencje, najczęstszy akord, bas"
+          - "Dur czy moll równoległy? Te same akordy, inne centrum (C–Am–F–G vs Am–F–C–G)"
+          - "Ćwiczenia na wielu tonacjach gitarowych; pułapki (piosenka zaczyna się nie od toniki, pętla bez kadencji)"
+        wprowadza: ["identyfikacja tonacji", "centrum tonalne"]
+        wymaga: ["5.4"]
+
+      - id: "5.6"
+        slug: dzwieki-akordowe-i-docelowe
+        tytul: "Dźwięki akordowe, nieakordowe i docelowe"
+        zakres:
+          - "Arpeggio: akord, który stał się melodią"
+          - "Dźwięki akordowe i nieakordowe; co stawiać na mocnych i słabych częściach taktu (przypomnienie z 4.1)"
+          - "Dźwięk docelowy: dźwięk akordowy, do którego melodia zmierza na mocnej części taktu"
+          - "Dźwięki przejściowe, pomocnicze i opóźnienie"
+          - "Jeden dźwięk, dwie role: ten sam dźwięk tonacji nad różnymi akordami"
+        wprowadza: ["dźwięk akordowy", "dźwięk nieakordowy", "dźwięk przejściowy", "dźwięk pomocniczy", "opóźnienie", "arpeggio", "dźwięk docelowy"]
+        wymaga: ["5.5"]
+
+      - id: "5.7"
+        slug: motyw-fraza-melodia-do-akordow
+        tytul: "Motyw, fraza i melodia do gotowych akordów"
+        zakres:
+          - "Motyw i fraza: zdania muzyczne; przedtakt, wariacja, sekwencja melodyczna"
+          - "Melodia do gotowych akordów: metoda krok po kroku (dźwięki docelowe na mocnych częściach, przejścia między nimi, motyw i jego wariacje)"
+          - "Ćwiczenie: melodia do własnej progresji ucznia"
+        wprowadza: ["motyw", "fraza", "zdanie muzyczne", "przedtakt", "wariacja", "sekwencja melodyczna"]
+        wymaga: ["5.6"]
+
+      - id: "5.8"
+        slug: forma-piosenki
+        tytul: "Forma piosenki i kontrast"
+        zakres:
+          - "Części: intro, zwrotka, przedrefren, refren, bridge, solo, outro"
+          - "Formy: zwrotka–refren, AABA, ABABCB; frazy 4- i 8-taktowe"
+          - "Kontrast vs powtórzenie: rejestr, rytm, harmonia, gęstość; krzywa energii; refren 'wyżej i szerzej'"
+          - "Przeniesienie ostatniego refrenu do wyższej tonacji (transpozycja z 3.2; termin „modulacja” potocznie, w pełni w 7.3)"
+          - "Kontrast funkcyjny zwrotki i refrenu: funkcje (5.2), kadencje na końcach części (5.3), rytm harmoniczny (4.5) – przygotowanie do projektu 5.9"
+          - "Kolejność pracy nad pierwszą piosenką: harmonia obu części, plan formy, melodia zwrotki i refrenu, przejścia, nagranie i karta piosenki (plan dla projektu 5.9)"
+        wprowadza: ["forma utworu", "intro", "zwrotka", "przedrefren", "refren", "bridge", "outro", "forma AABA", "kontrast", "krzywa energii"]
+        wymaga: ["5.7"]
+
+      - id: "5.9"
+        slug: laboratorium-5-pierwsza-piosenka
+        tytul: "Laboratorium 5 i projekt: pierwsza piosenka"
+        typ: laboratorium
+        zakres:
+          - "Laboratorium modułów 1–5 w formacie laboratorium (analiza, zadania problemowe, wyzwanie na gryfie, test przekrojowy)"
+          - "Projekt: pierwsza świadomie napisana piosenka – forma co najmniej zwrotka–refren z kontrastem funkcyjnym, świadome kadencje i rytm harmoniczny"
+          - "Melodia (śpiewana albo grana) oparta na dźwiękach docelowych i motywie, napisana metodą z lekcji 5.7; tekst opcjonalny"
+          - "Nagranie, karta piosenki, detektyw tonacji na własnej piosence i krótkie pisemne uzasadnienie decyzji"
+          - "Analiza: „Cicha noc” (D-dur, 6/8) – funkcje, kadencje fraz, dźwięki docelowe, rytm harmoniczny, motyw i budowa"
+          - "Projekt wzorcowy „Ostatni tramwaj” (kontynuacja karty z lekcji 0.1)"
+          - "Patenty: odroczenie toniki, fałszywe zakończenie, przyspieszenie rytmu harmonicznego (skrócone karty; pełne w module 11)"
+        wprowadza: []
+        wymaga: ["5.8"]
+        poboczne: ["E3"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 6
+    slug: akordy-na-gryfie
+    tytul: "Akordy na całym gryfie"
+    cel: "Grać i aranżować akordy na całym gryfie: przewroty, akordy z basem, CAGED i rozszerzenia."
+    lekcje:
+      - id: "6.1"
+        slug: przewroty-akordow
+        tytul: "Przewroty akordów i akordy z basem"
+        zakres:
+          - "Postać zasadnicza, I i II przewrót; bas (najniższy dźwięk) ≠ pryma"
+          - "Akord ze wskazanym basem: C/E, G/B (slash chord)"
+          - "Trójdźwięki na grupach 3 strun (1-2-3, 2-3-4) – małe, lekkie kształty"
+        wprowadza: ["przewrót akordu", "postać zasadnicza", "bas", "akord z basem (slash chord)", "trójdźwięki na grupach strun"]
+        wymaga: ["5.9"]
+
+      - id: "6.2"
+        slug: system-caged
+        tytul: "System CAGED: jeden akord, pięć miejsc"
+        zakres:
+          - "Pięć kształtów C-A-G-E-D i ich kolejność na gryfie"
+          - "Ten sam akord w 5 miejscach; każdy kształt akordu leży wewnątrz jednej z pięciu pozycji gamy (3.6)"
+        wprowadza: ["CAGED"]
+        wymaga: ["6.1"]
+
+      - id: "6.3"
+        slug: rozszerzenia-i-czytanie-symboli
+        tytul: "Rozszerzenia 9, 11, 13 i czytanie dowolnego symbolu"
+        zakres:
+          - "Budowanie dalej tercjami: 9, 11, 13 (interwały złożone z 2.7)"
+          - "Pomijanie składników na gitarze (najpierw kwinta)"
+          - "Alteracje b9, #9, #11, b13 – krótko (np. 'akord Hendrixa' 7#9)"
+          - "Algorytm czytania dowolnego symbolu akordu krok po kroku"
+        wprowadza: ["rozszerzenia akordu", "akord 9", "akord 11", "akord 13", "alteracje", "pomijanie składników"]
+        wymaga: ["2.9"]
+
+      - id: "6.4"
+        slug: laboratorium-6
+        tytul: "Laboratorium 6: akordy na całym gryfie"
+        typ: laboratorium
+        zakres:
+          - "Rozpisywanie dowolnych symboli akordów i odwrotnie: nazwanie akordu z dźwięków"
+          - "Ten sam akord w pięciu miejscach gryfu, przewroty, prowadzenie basu"
+          - "Cała tonacja w jednej pozycji gamy: akordy, przewroty i rozszerzenia bez opuszczania pozycji"
+          - "Warsztat: przewroty i bas prowadzony krokami we własnej piosence (linia basu potocznie, pełniej w 7.4), rozszerzenia, aranżacja w innej pozycji CAGED"
+        wprowadza: []
+        wymaga: ["6.3"]
+        poboczne: ["D3", "D4"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 7
+    slug: poza-tonacje
+    tytul: "Poza tonację"
+    cel: "Wyjść poza tonację: harmonia molowa, dominanty wtrącone, modulacja, prowadzenie głosów, akordy zapożyczone i pełna analiza utworu."
+    lekcje:
+      - id: "7.1"
+        slug: harmonia-w-molu
+        tytul: "Harmonia w tonacji molowej i skala harmoniczna"
+        zakres:
+          - "Akordy molowej naturalnej: i ii° III iv v VI VII (i drugi zapis od gamy durowej z bemolami – przewodnik)"
+          - "Problem 'słabej' dominanty v: brak dźwięku prowadzącego → podniesiony 7. stopień → skala molowa harmoniczna → V i V7 w molu (funkcje dźwięków z 5.1 w praktyce)"
+          - "Sekunda zwiększona; skala molowa melodyczna (krótko, rola w melodii)"
+          - "Detektyw: durowe V (np. E lub E7 przy Am) to najsilniejszy sygnał tonacji molowej"
+        wprowadza: ["skala molowa harmoniczna", "skala molowa melodyczna", "dominanta w molu", "sekunda zwiększona", "kadencja andaluzyjska"]
+        wymaga: ["6.4"]
+
+      - id: "7.2"
+        slug: dominanty-wtracone
+        tytul: "Dominanty wtrącone: chwilowe domy"
+        zakres:
+          - "Każdy akord dur/mol tonacji może mieć 'swoją' dominantę: V/V, V/vi, V/ii, V/IV, V/iii"
+          - "Tonikalizacja – analogia: wizyta u znajomych, ale nocujesz w domu"
+          - "Na poziomie dźwięków: dominanta wtrącona wnosi nowy dźwięk prowadzący (np. G# w E7 ciągnie do A)"
+          - "Detektyw: jak rozpoznać wtrącenie i nie dać się zmylić (D7 w C-dur to V/V, nie zmiana tonacji)"
+          - "Podstawienie trytonowe – tylko wzmianka"
+        wprowadza: ["dominanta wtrącona", "tonikalizacja", "podstawienie trytonowe (wzmianka)"]
+        wymaga: ["7.1"]
+
+      - id: "7.3"
+        slug: modulacja
+        tytul: "Modulacja: przeprowadzka do nowej tonacji"
+        zakres:
+          - "Modulacja vs tonikalizacja (przeprowadzka vs wizyta) – kryterium detektywa: trwała zmiana zbioru dźwięków + kadencja w nowej tonacji"
+          - "Modulacja przez akord wspólny (pivot) – akord, który ma funkcję w obu mapach; bezpośrednia; 'o półton w górę' w ostatnim refrenie"
+          - "Tonacje bliskie (sąsiedzi w kole kwintowym + równoległe) – mapy różniące się jednym dźwiękiem"
+        wprowadza: ["modulacja", "akord wspólny (pivot)", "modulacja bezpośrednia", "tonacje pokrewne (bliskie)"]
+        wymaga: ["7.2"]
+
+      - id: "7.4"
+        slug: prowadzenie-glosow
+        tytul: "Prowadzenie głosów: płynne przejścia między akordami"
+        zakres:
+          - "Akord jako kilka 'śpiewaków' (głosów); zasada najmniejszego ruchu i wspólnych dźwięków"
+          - "Funkcje dźwięków w ruchu: 7→1 i 4→3 w V7–I jako głosy; wspólne dźwięki akordów pokrewnych funkcyjnie"
+          - "Linia basu: przewroty w praktyce (C–G/B–Am–Am/G–F); line cliché (Am–Am(maj7)–Am7–Am6)"
+          - "Na gitarze: wybór voicingów blisko siebie na gryfie, w jednej pozycji gamy"
+        wprowadza: ["głos (w harmonii)", "prowadzenie głosów", "linia basu", "line cliché"]
+        wymaga: ["7.3"]
+
+      - id: "7.5"
+        slug: akordy-zapozyczone
+        tytul: "Akordy zapożyczone: pożyczka z tonacji jednoimiennej"
+        zakres:
+          - "Pożyczanie akordów z tonacji jednoimiennej molowej do durowej: iv, bVI, bVII, bIII, ii°"
+          - "Zapis 'b' przed cyfrą rzymską; jaki dźwięk 'spoza mapy' wnosi każdy akord (Ab, Eb, Bb) i jak zmienia funkcje dźwięków"
+          - "Brzmienie 'słodko-gorzkie'; przykłady"
+          - "Detektyw: akordy z bemolem w tonacji durowej to najczęściej zapożyczenia, nie zmiana tonacji; zapowiedź: moduł 10 rozszerzy to na wszystkie tryby (mieszanie trybów, 10.5)"
+        wprowadza: ["akord zapożyczony", "mieszanie dur–moll", "cyfry rzymskie z bemolem (bVI, bVII, bIII)"]
+        wymaga: ["7.4"]
+
+      - id: "7.6"
+        slug: analiza-utworu
+        tytul: "Analiza harmoniczna utworu: pełny algorytm detektywa"
+        zakres:
+          - "Pełny algorytm (kroki 1–6): dźwięki → odcisk palca → tonacja → centrum → wyjaśnienie podejrzanych (wtrącenia, V w molu, zapożyczenia, modulacja) → sprawdzenie uchem"
+          - "Analiza 3 znanych piosenek krok po kroku (tylko akordy, bez tekstów)"
+          - "Karta analizy do wielokrotnego użytku"
+        wprowadza: ["analiza harmoniczna"]
+        wymaga: ["7.5"]
+
+      - id: "7.7"
+        slug: laboratorium-7
+        tytul: "Laboratorium 7: poza tonację"
+        typ: laboratorium
+        zakres:
+          - "Detektyw tonacji na 6+ progresjach o rosnącej trudności (dur, moll z V, wtrącenia, zapożyczenia, modulacja)"
+          - "Zadania 'dlaczego': funkcje akordów z funkcji dźwięków; prowadzenie głosów 7→1, 4→3"
+          - "Wyzwanie na gryfie: progresja w jednej pozycji gamy z dobrym prowadzeniem głosów"
+          - "Mini-kompozycja: 8 taktów z min. 1 dominantą wtrąconą i 1 akordem zapożyczonym"
+          - "Rozpiska z akordami z basem, rozszerzeniami i alteracją łącząca moduły 6 i 7 (b9 jako kolor skali chwilowego domu)"
+          - "Warsztat: pełna analiza własnej piosenki detektywem, dominanta wtrącona, pożyczka, modulacja w ostatnim refrenie"
+        wprowadza: []
+        wymaga: ["7.6"]
+        poboczne: ["D4", "D5"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 8
+    slug: melodia
+    tytul: "Melodia i improwizacja"
+    cel: "Budować melodie i improwizować pod zmiany akordów: pentatonika jako szkielet, kontur, kulminacja, granie zmian."
+    lekcje:
+      - id: "8.1"
+        slug: pentatonika-i-skala-bluesowa
+        tytul: "Pentatonika i skala bluesowa: szkielet gamy"
+        zakres:
+          - "Pentatonika = gama bez dwóch dźwięków tworzących półtony: durowa bez 4 i 7, molowa bez 2 i b6"
+          - "Uczciwy bilans: zalety (brak półtonów, 'bezpieczna', blues, riffy) i braki (wycięte są właśnie dźwięki ciążące, które dają kierunek – 5.1 – i definiują tryby – moduł 9)"
+          - "Pentatonika wewnątrz pięciu pozycji gamy z 3.6 – bez uczenia osobnych kształtów"
+          - "Skala bluesowa = pentatonika molowa + b5 (blue note); ekspresja: bending, slajd, wibrato (kurs A2)"
+        wprowadza: ["skala pentatoniczna", "pentatonika molowa", "pentatonika durowa", "skala bluesowa", "blue note"]
+        wymaga: ["7.7"]
+        poboczne: ["A2"]
+
+      - id: "8.2"
+        slug: kontur-i-budowa-melodii
+        tytul: "Kontur, kulminacja i pytanie–odpowiedź"
+        zakres:
+          - "Kontur melodii (łuk, fala, schody); ambitus; kulminacja"
+          - "Ruch krokowy i skokowy (po skoku – krok w przeciwną stronę)"
+          - "Pytanie–odpowiedź (call & response): pytanie kończy się na stopniu ciążącym (5.1) lub nad dominantą, odpowiedź na stabilnym nad toniką – powiązanie z kadencjami"
+        wprowadza: ["kontur melodii", "ambitus", "kulminacja", "ruch krokowy", "ruch skokowy", "pytanie–odpowiedź"]
+        wymaga: ["5.7"]
+
+      - id: "8.3"
+        slug: improwizacja-nad-akordami
+        tytul: "Improwizacja nad akordami: jedna tonacja, zmieniające się cele"
+        zakres:
+          - "Od 'jednej skali na wszystko' do grania zmian akordów (playing the changes): skala tonacji zostaje, zmieniają się dźwięki docelowe"
+          - "Dźwięki docelowe na zmianie akordu (najlepiej 3 i 7 akordu); łączenie arpeggiów ze skalą w jednej pozycji gamy (3.6)"
+          - "Nad bluesem: dlaczego sama okrojona skala nie wystarcza – granie akordów I7, IV7, V7 (dźwięki 3 i b7)"
+          - "Budowanie słownika zagrywek (lick)"
+        wprowadza: ["improwizacja", "granie zmian", "lick (zagrywka)"]
+        wymaga: ["8.2"]
+
+      - id: "8.4"
+        slug: laboratorium-8
+        tytul: "Laboratorium 8: melodia na mapie tonacji"
+        typ: laboratorium
+        zakres:
+          - "Analiza melodii (domena publiczna): funkcje dźwięków względem tonacji i względem akordów"
+          - "Zadania: zharmonizuj tę samą melodię dwoma zestawami akordów i opisz, jak zmieniły się role dźwięków"
+          - "Wyzwanie na gryfie: improwizacja z celowaniem w 3 i 7 każdego akordu"
+          - "Mini-kompozycja: melodia 8 taktów w formie pytanie–odpowiedź nad zadaną progresją"
+          - "Pentatonika jako szkielet bez adresu: ta sama melodia w trzech tonacjach – jaki dźwięk rozstrzyga adres"
+          - "Warsztat: kontur, kulminacja i pytanie–odpowiedź we własnej piosence; intro lub solo nad własną progresją"
+        wprowadza: []
+        wymaga: ["8.3"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 9
+    slug: tryby
+    tytul: "Skale modalne (tryby)"
+    cel: "Rozumieć tryby jako perspektywy jednej tonacji (tryb nad każdym akordem), znać napięcia i dźwięki unikane, słyszeć i grać siedem trybów jako barwy."
+    lekcje:
+      - id: "9.1"
+        slug: czym-sa-tryby
+        tytul: "Czym są tryby? Ta sama rodzina, inny dom"
+        zakres:
+          - "Tryb (skala modalna) – te same dźwięki, inne centrum; analogia: ta sama obsada aktorów, inny główny bohater"
+          - "Siedem trybów z dźwięków C-dur: C joński … B lokrycki; joński = gama durowa, eolski = molowa naturalna"
+          - "Dlaczego 'D dorycki' to NIE 'C-dur zaczęty od D' – rola centrum (test z burdonem)"
+          - "Na gryfie: pięć pozycji gamy z 3.6 zawiera już wszystkie tryby – zmienia się tylko dom"
+        wprowadza: ["tryb (skala modalna)", "tryby względne (wyprowadzanie z gamy durowej)", "joński", "eolski", "nazwy siedmiu trybów", "burdon (drone)"]
+        wymaga: ["8.4"]
+
+      - id: "9.2"
+        slug: tryb-nad-kazdym-akordem
+        tytul: "Tryb nad każdym akordem: akord–skala"
+        zakres:
+          - "Każdy akord tonacji 'patrzy' na tę samą siódemkę dźwięków od swojej prymy: Cmaj7–joński, Dm7–dorycki, Em7–frygijski, Fmaj7–lidyjski, G7–miksolidyjski, Am7–eolski, Bm7b5–lokrycki (tabela kanoniczna)"
+          - "Dźwięki się nie zmieniają, zmieniają się role: które są akordowe (1-3-5-7 trybu), a które są pomiędzy"
+          - "Granie przez progresję ii–V–I i I–vi–IV–V z nazywaniem trybu nad każdym akordem; na gryfie: ta sama pozycja, inne cele"
+          - "Dlaczego to praktyczne: z cyfry rzymskiej od razu wiesz, jaki tryb, i odwrotnie"
+        wprowadza: ["akord–skala (chord-scale)", "tryb akordu"]
+        wymaga: ["9.1"]
+
+      - id: "9.3"
+        slug: napiecia-i-dzwieki-unikane
+        tytul: "Napięcia i dźwięki unikane: co grać nad akordem"
+        zakres:
+          - "Trzy role dźwięku nad akordem: akordowy (cel), napięcie (9, 11, 13 – kolor), dźwięk unikany (zgrzyt, gdy przytrzymany)"
+          - "Reguła półtonu: dźwięk półton nad dźwiękiem akordowym = unikany (np. F nad Cmaj7, C nad G7)"
+          - "Tabela napięć i dźwięków unikanych dla siedmiu akordów tonacji (kanoniczna); dorycka 13 jako szczególny przypadek"
+          - "Zastosowanie: wybór voicingów z rozszerzeniami (6.3) i dźwięków długich w melodii"
+        wprowadza: ["napięcie akordowe (tension)", "dźwięk unikany (avoid note)"]
+        wymaga: ["9.2"]
+
+      - id: "9.4"
+        slug: tryby-od-jednego-dzwieku
+        tytul: "Tryby od jednego dźwięku: jasność i dźwięk charakterystyczny"
+        zakres:
+          - "Drugie spojrzenie: wszystkie tryby od C (jednoimienne) – tryby jako barwy, nie tylko perspektywy"
+          - "Tryby durowe (joński, lidyjski, miksolidyjski), molowe (eolski, dorycki, frygijski) i lokrycki"
+          - "Wzory jako zmiany względem dur/mol: lidyjski #4, miksolidyjski b7, dorycki 6, frygijski b2, lokrycki b2 i b5"
+          - "Skala jasności; dźwięk charakterystyczny; gama macierzysta (E frygijski → C-dur) – most między dwoma spojrzeniami"
+        wprowadza: ["tryby jednoimienne (podejście jednoimienne, ang. parallel)", "jasność trybów", "dźwięk charakterystyczny", "gama macierzysta", "tryby durowe i molowe"]
+        wymaga: ["9.3"]
+
+      - id: "9.5"
+        slug: tryb-dorycki
+        tytul: "Tryb dorycki: mol z jasną sekstą"
+        zakres:
+          - "Wzór, porównanie z eolskim, dźwięk charakterystyczny (6)"
+          - "Gdzie żyje w tonacji: nad ii (Dm7 w C-dur) – i jako tryb całego utworu"
+          - "Charakter i przykłady utworów; na gryfie (pozycje gamy z centrum na 2. stopniu); ćwiczenie z burdonem"
+        wprowadza: ["tryb dorycki"]
+        wymaga: ["9.4"]
+
+      - id: "9.6"
+        slug: tryb-miksolidyjski
+        tytul: "Tryb miksolidyjski: dur z rockowym pazurem"
+        zakres:
+          - "Wzór, porównanie z jońskim, dźwięk charakterystyczny (b7)"
+          - "Gdzie żyje w tonacji: nad V7 (G7 w C-dur) – i jako tryb całego utworu (rock, blues, folk)"
+          - "Przykłady utworów; na gryfie; ćwiczenie z burdonem"
+        wprowadza: ["tryb miksolidyjski"]
+        wymaga: ["9.5"]
+
+      - id: "9.7"
+        slug: tryb-lidyjski
+        tytul: "Tryb lidyjski: dur, który unosi się w powietrzu"
+        zakres:
+          - "Wzór, porównanie z jońskim, dźwięk charakterystyczny (#4)"
+          - "Gdzie żyje w tonacji: nad IVmaj7 (Fmaj7 w C-dur) – jedyny akord durowy bez dźwięku unikanego; i jako tryb całego utworu"
+          - "Charakter (marzycielski, filmowy), przykłady; na gryfie; ćwiczenie z burdonem"
+        wprowadza: ["tryb lidyjski"]
+        wymaga: ["9.6"]
+
+      - id: "9.8"
+        slug: tryb-frygijski
+        tytul: "Tryb frygijski: mrok, Hiszpania i metal"
+        zakres:
+          - "Wzór, porównanie z eolskim, dźwięk charakterystyczny (b2)"
+          - "Gdzie żyje w tonacji: nad iii (Em7 w C-dur) – dlatego iii ma aż dwa dźwięki unikane; i jako tryb całego utworu"
+          - "Charakter (flamenco, metal), przykłady; na gryfie; ćwiczenie z burdonem; zapowiedź frygijskiej dominanty (10.6)"
+        wprowadza: ["tryb frygijski"]
+        wymaga: ["9.7"]
+
+      - id: "9.9"
+        slug: tryb-lokrycki
+        tytul: "Tryb lokrycki: niestabilny outsider"
+        zakres:
+          - "Wzór, dźwięki charakterystyczne (b2, b5); dlaczego tonika jest niestabilna (akord zmniejszony)"
+          - "Gdzie żyje w tonacji: nad viiø7 (Bm7b5 w C-dur) i nad ii° w molu; rzadko jako 'dom'"
+        wprowadza: ["tryb lokrycki"]
+        wymaga: ["9.8"]
+
+      - id: "9.10"
+        slug: tryby-na-gryfie
+        tytul: "Tryby na całym gryfie i jak je ćwiczyć"
+        zakres:
+          - "Pięć pozycji gamy (3.6) jako mapa wszystkich trybów: ta sama mapa, inne centrum; system 3 dźwięki na strunę (7 kształtów) jako alternatywa"
+          - "Metoda: znajdź prymę akordu → kształt akordu w pozycji → tryb wokół niego (akord + dźwięki charakterystyczne)"
+          - "Ćwiczenie uchem: burdon, backing track, śpiewanie dźwięku charakterystycznego; granie przez progresję z nazywaniem trybów"
+        wprowadza: ["3 dźwięki na strunę (3NPS)"]
+        wymaga: ["9.9"]
+        poboczne: ["D6"]
+
+      - id: "9.11"
+        slug: laboratorium-9
+        tytul: "Laboratorium 9: tryby w progresjach"
+        typ: laboratorium
+        zakres:
+          - "Dla podanych progresji: tonacja, cyfry, funkcje, tryb nad każdym akordem, napięcia i dźwięki unikane"
+          - "Zadania 'dlaczego': czemu nad Fmaj7 można trzymać B, a nad Cmaj7 nie F"
+          - "Wyzwanie na gryfie: solo przez ii–V–I w trzech tonacjach z nazywaniem trybów"
+          - "Mini-kompozycja: krótka melodia, w której nad każdym akordem pada jego dźwięk charakterystyczny lub napięcie"
+          - "Warsztat: tryb nad każdym akordem własnej piosenki, kontrola dźwięków unikanych, wersja modalna fragmentu (tryb jednoimienny na burdonie)"
+        wprowadza: []
+        wymaga: ["9.10"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 10
+    slug: harmonia-modalna
+    tytul: "Harmonia modalna i wielka synteza"
+    cel: "Budować progresje, które utrzymują tryb; odróżniać tonację od trybu; dobierać skale nad akordami spoza tonacji; połączyć wszystko w jedną mapę tonacji."
+    lekcje:
+      - id: "10.1"
+        slug: modalna-vs-funkcyjna
+        tytul: "Harmonia modalna vs funkcyjna: dwa sposoby używania trybów"
+        zakres:
+          - "Funkcyjna = podróż z napięciem i powrotem; modalna = krajobraz, w którym się przebywa"
+          - "Dwa użycia trybów: akord–skala w tonacji (tryb zmienia się z akordem, 9.2) vs tryb całego utworu (jedno centrum)"
+          - "Jak utrzymać centrum bez dominanty: powtarzanie, rytm, bas, nuta pedałowa (pedał); vamp"
+          - "'Grawitacja jońska' – dlaczego tryby łatwo 'uciekają' do dur/moll (tryton, dźwięk prowadzący)"
+        wprowadza: ["harmonia modalna", "vamp", "nuta pedałowa (pedał)"]
+        wymaga: ["9.11"]
+
+      - id: "10.2"
+        slug: akordy-charakterystyczne-trybow
+        tytul: "Akordy charakterystyczne każdego trybu"
+        zakres:
+          - "Harmonizacja trybów cyframi rzymskimi względem toniki trybu"
+          - "Akord charakterystyczny (zawiera dźwięk charakterystyczny): dorycki IV, miksolidyjski bVII (i v), lidyjski II, frygijski bII, eolski bVI, lokrycki bV"
+          - "Akord-'zdrajca' z trytonem 4–7 gamy macierzystej (np. vi° w doryckim) ciągnie do jońskiego centrum"
+          - "Kadencje modalne: bVII–I, IV–i, II–I, bII–i, bVI–bVII–i"
+        wprowadza: ["harmonizacja trybów", "akord charakterystyczny", "kadencja modalna"]
+        wymaga: ["10.1"]
+
+      - id: "10.3"
+        slug: detektyw-tonacji-tryby
+        tytul: "Detektyw tonacji II: tonacja czy tryb?"
+        zakres:
+          - "Te same akordy, różne centra: G–Am–C–D jako G-dur, A dorycki, D miksolidyjski, e-moll (tabela kanoniczna)"
+          - "Gama macierzysta (zbiór dźwięków) vs centrum (dom) – dwa osobne pytania detektywa"
+          - "Sygnały centrum modalnego: vamp, pedał, akord charakterystyczny przy tonice, brak kadencji V–I"
+          - "Przypadki graniczne: piosenka dur z bVII (zapożyczenie czy miksolidyjski?), moll z IV (dorycki?)"
+        wprowadza: ["niejednoznaczność tonalna"]
+        wymaga: ["10.2"]
+
+      - id: "10.4"
+        slug: pisanie-progresji-modalnych
+        tytul: "Pisanie progresji modalnych: przepisy"
+        zakres:
+          - "Vampy 2-akordowe (tonika + akord charakterystyczny), kiedy dodać trzeci akord"
+          - "Pedał w basie + zmieniające się akordy (akordy z basem)"
+          - "Riff (przypomnienie z 2.1) jako nośnik trybu: powtarzana figura gitarowa; puste struny jako burdon"
+          - "Akordy kwartowe i sus – brzmienie 'otwarte', nie ciągnące do dur/moll"
+        wprowadza: ["akordy kwartowe", "struny burdonowe"]
+        wymaga: ["10.3"]
+
+      - id: "10.5"
+        slug: mieszanie-trybow
+        tytul: "Mieszanie trybów (modal interchange)"
+        zakres:
+          - "Rozszerzenie akordów zapożyczonych (7.5) na wszystkie tryby jednoimienne"
+          - "Paleta akordów od jednej toniki: II (lidyjski), bVII (miksolidyjski), IV w molu (dorycki), bII (frygijski; akord neapolitański), bVI (eolski)"
+          - "Akord zapożyczony przynosi swoją skalę: tryb nad nim (tabela kanoniczna: Fm → F dorycki, Ab → Ab lidyjski, Bb → Bb miksolidyjski…)"
+          - "Łączenie światów: modalna zwrotka + funkcyjny refren"
+        wprowadza: ["mieszanie trybów (modal interchange)", "paleta akordów jednoimiennych", "akord neapolitański"]
+        wymaga: ["10.4"]
+
+      - id: "10.6"
+        slug: skale-nad-akordami-spoza-tonacji
+        tytul: "Skale nad akordami spoza tonacji"
+        zakres:
+          - "Idea: tryby można budować z każdej skali, nie tylko z gamy durowej"
+          - "Dominanty wtrącone: do akordu durowego → miksolidyjski (D7→G: D miksolidyjski); do molowego → frygijska dominanta, 5. tryb skali harmonicznej (E7→Am)"
+          - "Lidyjska dominanta (4. tryb melodycznej) nad 7#11 i bVII7; skala alterowana (7. tryb melodycznej) nad V7alt – krótko"
+          - "Reguła: skala akordu spoza tonacji = mapa jego chwilowego domu widziana od jego prymy"
+        wprowadza: ["frygijska dominanta", "lidyjska dominanta", "skala alterowana"]
+        wymaga: ["10.5"]
+
+      - id: "10.7"
+        slug: harmonizacja-dowolnej-skali
+        tytul: "Harmonizacja dowolnej skali: tryb spoza gamy durowej jako dom"
+        zakres:
+          - "Metoda z 3.7 działa dla każdej skali: akordy skali molowej harmonicznej i melodycznej (skąd Am(maj7), Caug, Cmaj7#5, G#dim7)"
+          - "Frygijska dominanta jako dom: pełna paleta akordów (A7, Bbmaj7, C#dim7, Dm(maj7), Eø7, Fmaj7#5, Gm7), akordy charakterystyczne, kadencje bII–I, bvii–I, iv–I i andaluzyjska; akord-'zdrajca' (A7 → Dm)"
+          - "Mieszanie frygijskiego i frygijskiej dominanty (C kontra C#) jak we flamenco – zastosowanie mieszania trybów z 10.5"
+          - "Studium przypadku: Am – Bb – Am – C – Am w wersji 'egzotycznej' krok po kroku (detektyw → skala → akordy → brzmienie)"
+          - "Krótko: 'jazzowy mol' (melodyczna jako dom: Am(maj7) – D7) i lidyjska dominanta jako dom (vamp D7 – E7)"
+        wprowadza: ["harmonizacja skal molowych", "tryb spoza gamy durowej jako dom", "akord maj7#5"]
+        wymaga: ["10.6"]
+
+      - id: "10.8"
+        slug: mapa-tonacji-synteza
+        tytul: "Mapa tonacji: wielka synteza"
+        zakres:
+          - "Jedna tonacja, trzy warstwy: 7 dźwięków z funkcjami → 7 akordów z funkcjami → 7 trybów z napięciami i dźwiękami unikanymi; plus 'satelity': dominanty wtrącone i akordy zapożyczone z ich skalami"
+          - "Ta sama mapa w tonacji molowej (z V ze skali harmonicznej) i w trybie (centrum modalne)"
+          - "Na gryfie: jedna pozycja gamy jako kompletna mapa – akordy, tryby, dźwięki docelowe"
+          - "Prowadzenie krok po kroku przez kompletną progresję: tonacja → funkcje → tryby → cele → napięcia → akordy spoza tonacji"
+          - "Schemat-plakat mapy tonacji do powieszenia nad biurkiem"
+        wprowadza: ["mapa tonacji"]
+        wymaga: ["10.7"]
+
+      - id: "10.9"
+        slug: laboratorium-10
+        tytul: "Laboratorium 10: wielka synteza"
+        typ: laboratorium
+        zakres:
+          - "Kompletna analiza 2–3 utworów: tonacja/centrum, funkcje, tryb nad każdym akordem, akordy spoza tonacji i ich skale"
+          - "Detektyw: progresje niejednoznaczne (tonacja czy tryb?)"
+          - "Wyzwanie na gryfie: improwizacja przez progresję z wtrąceniem i zapożyczeniem, ze świadomą zmianą skali"
+          - "Mini-kompozycja: 16 taktów łączących część modalną i funkcyjną"
+          - "Warsztat: mostek w innym trybie we własnej piosence (ten sam dom innym trybem albo nowy dom z tej samej gamy), szwy i detektyw na całości"
+        wprowadza: []
+        wymaga: ["10.8"]
+
+
+  # -------------------------------------------------------------------
+  - numer: 11
+    slug: songwriting
+    tytul: "Songwriting i kompozycja"
+    cel: "Używać całej teorii jako narzędzi do pisania piosenek i utworów instrumentalnych."
+    lekcje:
+      - id: "11.1"
+        slug: warsztat-kompozytora
+        tytul: "Warsztat kompozytora: od pierwszej piosenki do własnej metody"
+        zakres:
+          - "Od pierwszej piosenki do własnej metody: co już umiesz po modułach 0–10 i jak pracować dalej"
+          - "Teoria to przybornik, nie kajdany"
+          - "Ucz się od mistrzów (legalnie): analiza, kopiowanie zasad, nie utworów"
+          - "Nawyk i cele liczone w sztukach; przypomnienie notatnika pomysłów i sześciu drzwi (lekcja 0.1); przegląd pierwszej piosenki w czterech pytaniach i cykl pracy w sześciu etapach"
+        wprowadza: []
+        wymaga: ["10.9"]
+        poboczne: ["E3"]
+
+      - id: "11.2"
+        slug: harmonia-dla-emocji
+        tytul: "Harmonia dla emocji: paleta nastrojów"
+        zakres:
+          - "Tabela 'nastrój → tryb/tonacja, tempo, progresja, kolory akordów'"
+          - "Sterowanie napięciem: kiedy unikać toniki, zwrotka od vi, refren od IV"
+          - "Rytm harmoniczny (przypomnienie z 4.5) w służbie nastroju i napięcia: plan zwrotka–przedrefren–refren"
+        wprowadza: ["paleta nastrojów"]
+        wymaga: ["5.8"]
+
+      - id: "11.3"
+        slug: melodia-do-akordow
+        tytul: "Melodia do akordów i akordy do melodii"
+        zakres:
+          - "Przypomnienie metody z 5.7 (melodia do gotowych akordów) i jej rozszerzenie: septymy, napięcia na długich dźwiękach, kulminacja"
+          - "Hook – haczyk, który zostaje w głowie; rejestr: zwrotka niżej, refren wyżej"
+          - "Kontrast rytmiczny melodii i akompaniamentu"
+          - "Harmonizacja melodii: dobieranie akordów zawierających dźwięki melodii"
+        wprowadza: ["hook", "harmonizacja melodii"]
+        wymaga: ["11.2"]
+
+      - id: "11.4"
+        slug: tekst-i-prozodia
+        tytul: "Tekst i melodia: prozodia po polsku"
+        zakres:
+          - "Prozodia – zgodność akcentów słów z akcentami muzyki"
+          - "Akcent w języku polskim (zwykle przedostatnia sylaba) i wyjątki; co to znaczy dla taktu"
+          - "Rymy: męskie, żeńskie (dominują w polszczyźnie), niedokładne; liczba sylab"
+          - "Pokaż, nie mów; tytuł jako hook tekstowy"
+        wprowadza: ["prozodia", "akcent wyrazowy", "rym męski", "rym żeński", "rym niedokładny"]
+        wymaga: ["11.3"]
+
+      - id: "11.5"
+        slug: reharmonizacja
+        tytul: "Reharmonizacja: nowe akordy pod starą melodię"
+        zakres:
+          - "Zamienniki funkcyjne, dominanty wtrącone, akordy zapożyczone, mieszanie trybów, pedał, rozszerzenia"
+          - "Przykład krok po kroku na prostej melodii ludowej z domeny publicznej"
+          - "Kiedy przestać: melodia musi nadal 'pasować'"
+        wprowadza: ["reharmonizacja"]
+        wymaga: ["11.4"]
+
+      - id: "11.6"
+        slug: aranzacja-na-gitare
+        tytul: "Aranżacja na gitarę: faktura, kapodaster i stroje"
+        zakres:
+          - "Faktura: strumming, fingerpicking, arpeggia, power chordy, riff"
+          - "Kapodaster w aranżacji (transpozycja: lekcja 3.4): nowe voicingi i barwy, dwie gitary w różnych pozycjach"
+          - "Stroje alternatywne: drop D, DADGAD, open G – i ich związek z burdonem i trybami"
+          - "Dynamika i przestrzeń: gitara w zespole"
+        wprowadza: ["faktura", "fingerpicking", "strój alternatywny", "drop D", "DADGAD", "strój otwarty"]
+        wymaga: ["11.5"]
+
+      - id: "11.7"
+        slug: kompozycja-modalna-i-instrumentalna
+        tytul: "Komponowanie modalne i utwór instrumentalny"
+        zakres:
+          - "Wybór trybu pod nastrój; vamp + riff + melodia z dźwiękiem charakterystycznym"
+          - "Forma przez kontrast trybów (np. A dorycki, B eolski) i przez zmianę centrum"
+          - "Style: lidyjski filmowy, frygijski metalowy, miksolidyjski rockowy, dorycki funkowy"
+        wprowadza: []
+        wymaga: ["11.6"]
+
+      - id: "11.8"
+        slug: przybornik-songwritera
+        tytul: "Przybornik songwritera: 50 podpowiedzi na blokadę twórczą"
+        zakres:
+          - "Blokada twórcza – skąd się bierze i jak ją obejść"
+          - "Lista co najmniej 50 podpowiedzi/ograniczeń kreatywnych pogrupowanych: harmonia, melodia, rytm, forma, tekst, gitara, proces"
+          - "Checklista 'czy moja piosenka działa?'"
+        wprowadza: ["ograniczenie kreatywne"]
+        wymaga: ["11.7"]
+
+      - id: "11.9"
+        slug: patenty-harmoniczne-jeden-akord
+        tytul: "Patenty harmoniczne I: jeden akord zmienia wszystko"
+        zakres:
+          - "Karta patentu: efekt, mechanizm na mapie tonacji, przepis, przykłady, pułapka"
+          - "Molowe iv w dur, bVII przed I, bVI–bVII–I, II durowe, III durowe (V/vi), zwodnicze V–vi przed refrenem"
+          - "Plagalne 'amen', tercja pikardyjska, I–I7–IV, sus4→3 i add9 jako błysk"
+          - "Demonstracje 'przed/po' w C-dur i w tonacji gitarowej"
+        wprowadza: ["patent songwriterski", "tercja pikardyjska"]
+        wymaga: ["11.8"]
+
+      - id: "11.10"
+        slug: patenty-bas-pedal-ruch
+        tytul: "Patenty harmoniczne II: bas, pedał i ruch"
+        zakres:
+          - "Pedał basu pod zmianami akordów, opadający bas diatoniczny i chromatyczny"
+          - "Durowy line cliché, IV/V przed refrenem, inwersja na wejście refrenu"
+          - "Ostinato i wspólny dźwięk na górze (puste struny B i e)"
+        wprowadza: ["ostinato"]
+        wymaga: ["11.9"]
+
+      - id: "11.11"
+        slug: patenty-napiecia-i-odroczenia
+        tytul: "Patenty napięcia i odroczenia"
+        zakres:
+          - "Odroczenie toniki, refren od IV lub vi, przedrefren kończący się na V"
+          - "Długa dominanta lub pedał V, podwójna dominanta II7–V, zatrzymanie na sus4"
+          - "Fałszywe zakończenie i turnaround"
+        wprowadza: ["odroczenie toniki", "turnaround"]
+        wymaga: ["11.10"]
+
+      - id: "11.12"
+        slug: patenty-modulacyjne-i-kolorystyczne
+        tytul: "Patenty modulacyjne i kolorystyczne"
+        zakres:
+          - "Modulacja w ostatnim refrenie (o półton i o cały ton, z dominantą i bez)"
+          - "Mediant chromatyczny – filmowe 'przesunięcie świata'"
+          - "Bridge w tonacji jednoimiennej, zmiana trybu w ostatnim refrenie, fałszywa modulacja, powroty z bridge'u"
+        wprowadza: ["mediant chromatyczny"]
+        wymaga: ["11.11"]
+
+      - id: "11.13"
+        slug: patenty-melodyczne-i-hooki
+        tytul: "Patenty melodyczne i hooki"
+        zakres:
+          - "Tytuł na najwyższym dźwięku, skok na początek refrenu, AAB w obrębie frazy, sekwencja"
+          - "Rytmiczny hook i antycypacja (push)"
+          - "Jeden dźwięk zmieniający rolę nad akordami, napięcie na długiej nucie, chromatyka przejściowa, kontrast rejestru, pytanie–odpowiedź z gitarą"
+        wprowadza: ["antycypacja (push)"]
+        wymaga: ["11.12"]
+
+      - id: "11.14"
+        slug: patenty-rytmu-formy-energii
+        tytul: "Patenty rytmu, formy i energii"
+        zakres:
+          - "Pauza przed refrenem, half-time i double-time, przyspieszenie rytmu harmonicznego"
+          - "Post-chorus, tag, podwójny refren na końcu, start od refrenu"
+          - "Nieparzyste długości fraz, takt w innym metrum, budowanie i breakdown"
+        wprowadza: ["half-time", "double-time", "zrzut (breakdown)", "post-chorus", "tag"]
+        wymaga: ["11.13"]
+
+      - id: "11.15"
+        slug: patenty-tekstowe
+        tytul: "Patenty tekstowe"
+        zakres:
+          - "Miejsce tytułu, zwrot akcji (twist), obraz zamiast nazwy emocji, zmiana perspektywy"
+          - "Rym wewnętrzny, zmiana schematu rymów, długość linijek, słowo-hook"
+          - "Polskie patenty prozodii"
+        wprowadza: ["rym wewnętrzny", "zwrot akcji (twist)"]
+        wymaga: ["11.14"]
+
+      - id: "11.16"
+        slug: patenty-gitarowe
+        tytul: "Patenty gitarowe"
+        zakres:
+          - "Puste struny jako burdon nad przesuwanymi chwytami, kapodaster i dwie gitary, strój Nashville"
+          - "Drop D, DADGAD, open G jako generatory pomysłów; riff jako refren"
+          - "Trójdźwięki na górnych strunach, dwudźwięki (tercje i seksty), ozdobniki akordowe, flażolety, tłumienie vs otwarte struny"
+        wprowadza: ["strój Nashville", "dwudźwięki (double stops)"]
+        wymaga: ["11.15"]
+
+      - id: "11.17"
+        slug: patenty-pop-i-rock
+        tytul: "Patenty gatunkowe: pop i rock"
+        zakres:
+          - "Warianty pętli czterech akordów, power ballad z modulacją"
+          - "Rockowe bVII i bIII, miksolidyjski refren, zwrotka na tłumionych power chordach"
+          - "Pompujące ósemki, refren chóralny; przykłady międzynarodowe i polskie (tylko pewne)"
+        wprowadza: []
+        wymaga: ["11.16"]
+
+      - id: "11.18"
+        slug: patenty-metal
+        tytul: "Patenty gatunkowe: metal i ciężkie brzmienia"
+        zakres:
+          - "Riff na pedale pustej struny, frygijski b2 i tryton, chromatyczne riffy, power chordy z b5"
+          - "Zharmonizowane linie gitar w tercjach, obniżone stroje, breakdown"
+          - "Nieparzyste metra, modulacja o półton dla siły"
+        wprowadza: []
+        wymaga: ["11.17"]
+
+      - id: "11.19"
+        slug: patenty-jazz-funk-soul
+        tytul: "Patenty gatunkowe: jazz, funk, soul"
+        zakres:
+          - "Łańcuchy ii–V, podstawienie trytonowe, backdoor ii–V"
+          - "Funkowy vamp na akordzie 9, gitara rytmiczna szesnastkami, akordy podejścia chromatycznego"
+          - "Soulowe IV/V i ii7/V, voicingi neo-soulowe (maj9, m11, 13), dominanta wtrącona jako kolor"
+        wprowadza: ["backdoor ii–V", "akord podejścia chromatycznego"]
+        wymaga: ["11.18"]
+
+      - id: "11.20"
+        slug: patenty-folk-i-film
+        tytul: "Patenty gatunkowe: singer-songwriter, folk i muzyka filmowa"
+        zakres:
+          - "Stroje otwarte i burdony, wzór Travisa, modalny folk, kapodaster dla barwy, akordy zawieszone jako oddech"
+          - "Filmowe: mediant chromatyczny, lidyjski zachwyt, molowe iv w dur, ostinato z pedałem, wolny rytm harmoniczny"
+        wprowadza: ["wzór Travisa"]
+        wymaga: ["11.19"]
+
+      - id: "11.21"
+        slug: laboratorium-patentow
+        tytul: "Laboratorium 11: patenty w praktyce"
+        typ: laboratorium
+        zakres:
+          - "Rozbiór patentów w znanych utworach z różnych gatunków"
+          - "Zastosuj trzy patenty w jednej piosence; ta sama piosenka w trzech wersjach gatunkowych"
+          - "Test przekrojowy z rozwiązaniami"
+          - "Warsztat: patenty w pierwszej piosence (objawy z przeglądu 11.1 → dwa patenty → przed/po → karta piosenki)"
+        wprowadza: []
+        wymaga: ["11.20"]
+
+      - id: "11.22"
+        slug: projekt-koncowy
+        tytul: "Projekt końcowy: twoja piosenka i twój utwór modalny"
+        zakres:
+          - "Projekt 1: piosenka zwrotka–refren w tonacji durowej lub molowej z min. 1 dominantą wtrąconą i 1 akordem zapożyczonym, z tekstem"
+          - "Projekt 2: utwór modalny (instrumentalny lub piosenka) z akordem charakterystycznym"
+          - "Nawiązanie do pierwszej piosenki z 5.9: przegląd, osobiste wymagania, porównanie w samoocenie (druga, ambitniejsza piosenka)"
+          - "Prowadzenie krok po kroku, checklista teoretyczna, samodzielna analiza i samoocena"
+          - "Co dalej: harmonia jazzowa, kontrapunkt, aranżacja, produkcja"
+        wprowadza: []
+        wymaga: ["11.21"]
+
+
+kursy_poboczne:
+
+  - kod: A
+    slug: tabulatura
+    tytul: "Czytanie tabulatury"
+    lekcje:
+      - id: "A1"
+        slug: podstawy-tabulatury
+        tytul: "Tabulatura: podstawy"
+        zakres: ["Linie = struny (najcieńsza na górze!)", "Liczby = progi, 0 = struna pusta", "Czytanie od lewej; dźwięki jeden nad drugim = razem", "Typowe pomyłki"]
+        wymaga: ["0.1"]
+        wprowadza: ["tabulatura", "linia tabulatury", "tabulatura tekstowa (ASCII)"]
+        opcjonalna: true
+      - id: "A2"
+        slug: symbole-technik-w-tabulaturze
+        tytul: "Symbole technik w tabulaturze"
+        zakres: ["h, p, /, \\, b, r, pb, ~, x, PM, harm., let ring, t (tapping)", "Przykłady i ćwiczenia"]
+        wymaga: ["A1"]
+        wprowadza: ["hammer-on", "pull-off", "slajd", "podciąganie (bending)", "opuszczenie (release)", "pre-bend", "wibrato", "dźwięk stłumiony (dead note)", "palm muting", "zapis flażoletu (harm., <12>)", "let ring", "tapping", "legenda tabulatury"]
+        opcjonalna: true
+      - id: "A3"
+        slug: rytm-w-tabulaturze
+        tytul: "Rytm w tabulaturze i programy (Guitar Pro, Songsterr)"
+        zakres: ["Tabulatura bez rytmu – ograniczenia", "Tabulatura z rytmem (laseczki nad liczbami)", "Tab + nuty; programy i serwisy; jak oceniać jakość tabów z internetu"]
+        wymaga: ["A2", "4.2"]
+        wprowadza: ["tabulatura z rytmem", "laseczka i belka", "zapis podwójny (nuty + tabulatura)", "edytor tabulatur"]
+        opcjonalna: true
+
+  - kod: B
+    slug: diagramy-i-zapisy-akordow
+    tytul: "Diagramy akordowe i zapisy akordów"
+    lekcje:
+      - id: "B1"
+        slug: diagram-akordowy
+        tytul: "Jak czytać diagram akordowy"
+        zakres: ["Diagram pionowy i poziomy", "x i o, numery palców, kreska barré, numer progu startowego", "Nazwy akordów nad diagramem – co znaczą, dowiesz się w module 2"]
+        wymaga: ["0.1"]
+        wprowadza: ["diagram akordowy", "diagram pionowy", "diagram poziomy", "symbole x i o", "kreska barré", "numer progu startowego", "zapis cyfrowy chwytu"]
+        opcjonalna: true
+      - id: "B2"
+        slug: spiewniki-i-rozpiski-akordow
+        tytul: "Śpiewniki i rozpiski akordów"
+        zakres: ["Akordy nad tekstem; polski zapis w śpiewnikach (małe litery = moll, H)", "Chord chart z kreskami taktowymi, znaki powtórzeń"]
+        wymaga: ["1.4", "3.7", "4.1"]
+        wprowadza: ["akordy nad tekstem", "polski zapis akordów w śpiewnikach", "rozpiska akordów (chord chart)", "znak powtórzenia taktu (%)", "znaki repetycji"]
+        opcjonalna: true
+
+  - kod: C
+    slug: czytanie-nut
+    tytul: "Czytanie nut dla gitarzystów"
+    lekcje:
+      - id: "C1"
+        slug: piecioline-i-klucz
+        tytul: "Pięciolinia, klucz wiolinowy i nuty naturalne"
+        zakres: ["Pięciolinia, linie i pola, linie dodane", "Klucz wiolinowy (G)", "Mnemotechniki po polsku"]
+        wymaga: ["1.3"]
+        wprowadza: ["nuta (znak zapisu)", "pięciolinia", "linia i pole", "główka nuty", "klucz wiolinowy", "linie dodane", "środkowe C na pięciolinii"]
+      - id: "C2"
+        slug: gitara-w-nutach
+        tytul: "Gitara w nutach: gdzie leży każda nuta"
+        zakres: ["Gitara brzmi oktawę niżej niż zapis (klucz z ósemką)", "Nuty w I pozycji na każdej strunie", "Ta sama nuta w wielu miejscach – wybór pozycji"]
+        wymaga: ["C1", "1.6"]
+        wprowadza: ["zapis gitary oktawę wyżej", "klucz wiolinowy z ósemką", "puste struny w nutach", "nuty w I pozycji", "oznaczenia struny, palca i pozycji w nutach"]
+      - id: "C3"
+        slug: rytm-na-pieciolinii
+        tytul: "Rytm na pięciolinii"
+        zakres: ["Nuty i pauzy na pięciolinii, laseczki i chorągiewki, belki", "Metrum, takty, kropki, łuki, triole w zapisie"]
+        wymaga: ["C1", "4.3"]
+        wprowadza: ["laseczka", "chorągiewka", "belka", "kierunek laseczek", "znaki pauz", "oznaczenie metrum na pięciolinii", "kreska podwójna i końcowa", "oznaczenie tempa w nutach"]
+      - id: "C4"
+        slug: znaki-i-oznaczenia
+        tytul: "Znaki przykluczowe, chromatyczne i oznaczenia wykonawcze"
+        zakres: ["Znaki przykluczowe na pięciolinii; znaki przygodne i ich zasięg (do końca taktu)", "Repetycje, volty, D.C., D.S., coda, fine", "Dynamika (p, mf, f, crescendo) i artykulacja (staccato, legato, akcent)"]
+        wymaga: ["C3", "3.3"]
+        wprowadza: ["znaki przykluczowe na pięciolinii", "znak przygodny", "zasięg znaku przygodnego", "znak ostrzegawczy", "repetycja", "volta", "D.C. (da capo)", "D.S. (dal segno)", "coda", "fine", "dynamika", "crescendo i decrescendo", "artykulacja", "staccato", "legato (łuk legato)", "akcent (znak)", "fermata"]
+      - id: "C5"
+        slug: czytanie-a-vista
+        tytul: "Czytanie a vista: metoda ćwiczeń"
+        zakres: ["Plan ćwiczeń 10 min dziennie", "Czytanie w pozycjach (I, V, VII)", "Akordy i dwudźwięki w nutach"]
+        wymaga: ["C2", "C4"]
+        wprowadza: ["czytanie a vista", "skanowanie zapisu", "czytanie interwałami", "nuty w V i VII pozycji", "dwudźwięk w nutach", "współbrzmienie w nutach"]
+
+  - kod: D
+    slug: ksztalcenie-sluchu
+    tytul: "Kształcenie słuchu"
+    lekcje:
+      - id: "D1"
+        slug: aktywne-sluchanie-i-spiew
+        tytul: "Aktywne słuchanie i śpiew – nawet jeśli 'nie umiesz śpiewać'"
+        zakres: ["Dlaczego śpiewać", "Dopasowanie wysokości do struny", "Wyśpiewywanie 'domu' w znanej piosence"]
+        wymaga: ["1.2"]
+        wprowadza: ["kształcenie słuchu", "aktywne słuchanie", "dopasowanie wysokości", "dudnienie", "słuch wewnętrzny"]
+      - id: "D2"
+        slug: interwaly-ze-sluchu
+        tytul: "Interwały ze słuchu"
+        zakres: ["Metoda piosenek-skojarzeń", "Ćwiczenia z gitarą i aplikacjami", "Interwały wznoszące i opadające"]
+        wymaga: ["D1", "2.3"]
+        wprowadza: ["interwał wznoszący", "interwał opadający", "piosenka-skojarzenie", "dyktando interwałowe"]
+      - id: "D3"
+        slug: akordy-ze-sluchu
+        tytul: "Akordy ze słuchu"
+        zakres: ["Dur vs mol vs zmniejszony vs zwiększony", "7, maj7, m7, sus"]
+        wymaga: ["D2", "2.8"]
+        wprowadza: ["jakość akordu (rozpoznawanie słuchowe)", "drzewo decyzyjne akordu"]
+      - id: "D4"
+        slug: stopnie-i-progresje-ze-sluchu
+        tytul: "Stopnie skali i progresje ze słuchu"
+        zakres: ["Słyszenie stopni względem toniki", "Rozpoznawanie I, IV, V, vi; ruch basu"]
+        wymaga: ["D3", "5.2"]
+        wprowadza: ["słuch relatywny", "ciążenie stopni", "dyktando harmoniczne"]
+      - id: "D5"
+        slug: transkrypcja
+        tytul: "Transkrypcja: zrzucanie piosenek ze słuchu"
+        zakres: ["Metoda krok po kroku: tonika → bas → akordy → melodia", "Spowalnianie nagrań, narzędzia", "Zapis wyników"]
+        wymaga: ["D4"]
+        wprowadza: ["transkrypcja", "spowalnianie nagrania", "pętla A–B", "karta transkrypcji"]
+      - id: "D6"
+        slug: tryby-ze-sluchu
+        tytul: "Tryby ze słuchu"
+        zakres: ["Burdon + skala; rozpoznawanie dźwięku charakterystycznego", "Rozpoznawanie trybu w utworze"]
+        wymaga: ["D5", "9.10"]
+        wprowadza: ["stopnie kontrolne trybu", "drzewo decyzyjne trybu"]
+
+  - kod: E
+    slug: warsztat-praktyka
+    tytul: "Warsztat praktyka"
+    lekcje:
+      - id: "E1"
+        slug: jak-cwiczyc
+        tytul: "Jak ćwiczyć teorię na gitarze"
+        zakres: ["Plan sesji (rozgrzewka, technika, teoria w praktyce, granie dla przyjemności)", "Ćwiczenie celowe, małe kroki, powtórki rozłożone w czasie", "Dziennik postępów"]
+        wymaga: ["0.1"]
+        wprowadza: ["plan sesji", "ćwiczenie celowe", "małe kroki", "powtórki rozłożone w czasie", "przeplatanie", "dziennik postępów"]
+      - id: "E2"
+        slug: narzedzia
+        tytul: "Narzędzia: stroik, metronom, burdon, backing tracki, looper"
+        zakres: ["Darmowe i płatne aplikacje (kategorie, nie reklamy)", "Jak ćwiczyć z burdonem i backing trackiem", "Looper jako generator akompaniamentu"]
+        wymaga: ["4.1"]
+        wprowadza: ["stroik (tuner)", "stroik chromatyczny", "burdon jako narzędzie do ćwiczeń", "backing track (podkład)", "looper", "pętla (loop)", "dogrywanie warstw (overdub)"]
+      - id: "E3"
+        slug: nagrywanie-pomyslow
+        tytul: "Nagrywanie pomysłów i pierwsze kroki w DAW"
+        zakres: ["Telefon jako notatnik", "Darmowe DAW, interfejs audio – minimum sprzętu", "Szkic utworu: perkusja z pętli, gitara, głos"]
+        wymaga: ["0.2"]
+        wprowadza: ["notatka głosowa", "DAW", "ścieżka (track)", "klik (click)", "pętla perkusyjna", "interfejs audio", "latencja", "przesterowanie cyfrowe (clipping)", "szkic utworu (demo)"]
+
+dodatki:
+  - id: Z1
+    tytul: "Ściąga: interwały"
+  - id: Z2
+    tytul: "Ściąga: koło kwintowe i znaki przykluczowe"
+  - id: Z3
+    tytul: "Ściąga: formuły akordów"
+  - id: Z4
+    tytul: "Ściąga: tryby – wzory, dźwięki i akordy charakterystyczne"
+  - id: Z5
+    tytul: "Ściąga: progresje i przepisy na nastroje"
+  - id: Z6
+    tytul: "Słowniczek pojęć PL–EN (z odnośnikiem do lekcji)"
+  - id: Z7
+    tytul: "Ściąga-plakat: mapa tonacji"
+  - id: Z8
+    tytul: "Ściąga: patenty songwriterskie"

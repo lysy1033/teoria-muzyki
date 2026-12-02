@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 766">
+<g>
+<rect x="120" y="8" width="180" height="34" rx="6" class="g-box-2"/>
+<text x="210" y="29.9" font-size="14" class="g-t g-t-b" text-anchor="middle">Akord spoza tonacji</text>
+</g>
+<text x="312" y="18" font-size="12" class="g-t-m">pytaj od góry,</text>
+<text x="312" y="32" font-size="12" class="g-t-m">zatrzymaj się na</text>
+<text x="312" y="46" font-size="12" class="g-t-m">pierwszym „tak”</text>
+<g>
+<line x1="210" y1="42" x2="210" y2="51.2" class="g-line-s" stroke-width="1.6"/>
+<polygon points="210,56 207.6,50.5 212.4,50.5" class="g-fill-muted"/>
+</g>
+<polygon points="14,83 28,58 386,58 400,83 386,108 28,108" class="g-box-2"/>
+<path d="M14 83.0 L28 58 L386 58 L400 83.0 L386 108 L28 108 Z" class="g-line-s" stroke-width="1.4"/>
+<text x="207" y="79.4" font-size="13.5" class="g-t g-t-b" text-anchor="middle">Akord durowy lub 7 idzie kwintę w dół</text>
+<text x="207" y="96.3" font-size="13.5" class="g-t g-t-b" text-anchor="middle">do akordu tonacji?</text>
+<g>
+<line x1="207" y1="108" x2="207" y2="124.4" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="207,130 204.1,123.6 209.9,123.6" class="g-fill-ink"/>
+</g>
+<text x="214" y="124" font-size="12.5" class="g-t-m g-t-b">tak</text>
+<polygon points="107,152 121,132 293,132 307,152 293,172 121,172" class="g-box-2"/>
+<path d="M107 152.0 L121 132 L293 132 L307 152.0 L293 172 L121 172 Z" class="g-line-s" stroke-width="1.4"/>
+<text x="207" y="156.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Cel durowy czy molowy?</text>
+<path d="M107 152 L60 152 L60 196" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="60,204 57.1,197.6 62.9,197.6" class="g-fill-ink"/>
+<text x="84" y="146" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">durowy</text>
+<path d="M307 152 L354 152 L354 196" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="354,204 351.1,197.6 356.9,197.6" class="g-fill-ink"/>
+<text x="330" y="146" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">molowy</text>
+<g class="k-4"><rect x="14" y="204" width="182" height="84" rx="7" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-4"><text x="24" y="224" font-size="14" class="g-t-r g-t-b">miksolidyjski</text></g>
+<text x="24" y="241" font-size="12.5" class="g-t">D7 → G: D E F# G A B C</text>
+<text x="24" y="258" font-size="12" class="g-t-m">unikany: 11 (półton nad</text>
+<text x="24" y="274" font-size="12" class="g-t-m">tercją)</text>
+<g class="k-6"><rect x="206" y="204" width="198" height="84" rx="7" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-6"><text x="216" y="224" font-size="14" class="g-t-r g-t-b">frygijska dominanta</text></g>
+<text x="216" y="241" font-size="12.5" class="g-t">E7 → Am: E F G# A B C D</text>
+<text x="216" y="258" font-size="12" class="g-t-m">unikany: 11 (półton nad</text>
+<text x="216" y="274" font-size="12" class="g-t-m">tercją)</text>
+<path d="M200 172 L200 302 L305.0 302 L305.0 306" class="g-line-ink g-dash" stroke-width="1.6"/>
+<polygon points="305,314 302.1,307.6 307.9,307.6" class="g-fill-ink"/>
+<text x="200" y="322" font-size="12.5" class="g-t-m g-t-b" text-anchor="end">chcesz max. napięcia (7alt)</text>
+<g class="k-5"><rect x="206" y="314" width="198" height="84" rx="7" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-5"><text x="216" y="334" font-size="14" class="g-t-r g-t-b">alterowana</text></g>
+<text x="216" y="351" font-size="12.5" class="g-t">E7alt → Am: E F G Ab Bb C D</text>
+<text x="216" y="368" font-size="12" class="g-t-m">unikany: brak (wszystko to</text>
+<text x="216" y="384" font-size="12" class="g-t-m">napięcia)</text>
+<polygon points="14,448 28,422 386,422 400,448 386,474 28,474" class="g-box-2"/>
+<path d="M14 448.0 L28 422 L386 422 L400 448.0 L386 474 L28 474 Z" class="g-line-s" stroke-width="1.4"/>
+<text x="207" y="444.6" font-size="13" class="g-t g-t-b" text-anchor="middle">Akord 7, który prowadzi do celu inną drogą</text>
+<text x="207" y="460.8" font-size="13" class="g-t g-t-b" text-anchor="middle">(cały ton w górę, półton w dół) albo 7#11?</text>
+<path d="M400 83 L422 83 L422 448 L410 448" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="402,448 408.4,445.1 408.4,450.9" class="g-fill-ink"/>
+<text x="411" y="77" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">nie</text>
+<g>
+<line x1="108" y1="474" x2="108" y2="496.4" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="108,502 105.1,495.6 110.9,495.6" class="g-fill-ink"/>
+</g>
+<text x="114" y="492" font-size="12.5" class="g-t-m g-t-b">tak</text>
+<g>
+<line x1="308" y1="474" x2="308" y2="496.4" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="308,502 305.1,495.6 310.9,495.6" class="g-fill-ink"/>
+</g>
+<text x="314" y="492" font-size="12.5" class="g-t-m g-t-b">nie</text>
+<g class="k-5"><rect x="14" y="502" width="182" height="116" rx="7" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-5"><text x="24" y="522" font-size="14" class="g-t-r g-t-b">lidyjska dominanta</text></g>
+<text x="24" y="539" font-size="12.5" class="g-t">Bb7 → C: Bb C D E F G Ab</text>
+<text x="24" y="556" font-size="12" class="g-t-m">unikany: brak</text>
+<g class="k-4"><rect x="206" y="502" width="198" height="116" rx="7" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-4"><text x="216" y="522" font-size="14" class="g-t-r g-t-b">Tryb źródłowy od</text></g>
+<g class="k-4"><text x="216" y="538" font-size="14" class="g-t-r g-t-b">prymy akordu (10.5)</text></g>
+<text x="216" y="555" font-size="12.5" class="g-t">Fm w C-dur → F dorycki; II,</text>
+<text x="216" y="571" font-size="12.5" class="g-t">bVII, v, iv, bVI, bIII, bII</text>
+<text x="216" y="588" font-size="12" class="g-t-m">unikany: jak w zwykłym</text>
+<text x="216" y="604" font-size="12" class="g-t-m">trybie (9.3)</text>
+<rect x="14" y="638" width="412" height="46" rx="7" class="g-box-2" stroke-dasharray="5 4"/>
+<text x="24" y="657" font-size="13" class="g-t g-t-b">Akord 7, który stoi w miejscu (vamp, blues)</text>
+<text x="24" y="675" font-size="13" class="g-t">→ miksolidyjski; to nie gość.</text>
+<g class="k-4"><rect x="18" y="698" width="18" height="16" rx="4" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="44" y="711" font-size="13" class="g-t">tryb gamy durowej</text>
+<g class="k-6"><rect x="18" y="720" width="18" height="16" rx="4" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="44" y="733" font-size="13" class="g-t">tryb skali harmonicznej</text>
+<g class="k-5"><rect x="18" y="742" width="18" height="16" rx="4" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="44" y="755" font-size="13" class="g-t">tryb skali melodycznej</text>
+</svg>

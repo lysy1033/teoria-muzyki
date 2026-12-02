@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 514">
+<g transform="translate(8 0)">
+<text x="14" y="18" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">takt</text>
+<text x="56" y="18" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">akord</text>
+<text x="106" y="18" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">cyfra</text>
+<text x="156" y="18" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">na pulsie</text>
+<text x="190" y="18" font-size="12.5" class="g-t-m g-t-b">nieakordowe</text>
+<text x="294" y="18" font-size="12.5" class="g-t-m g-t-b">kadencja</text>
+<rect x="0" y="30" width="284" height="62" rx="4" class="g-box"/>
+<text x="14" y="50" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<rect x="30" y="34" width="52" height="54" rx="5" class="g-box-2"/>
+<text x="56" y="66" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-7"><text x="106" y="50.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<g class="r-kwinta">
+<circle cx="140" cy="45.5" r="11.5" class="g-dot"/>
+<text x="140" y="50.4" font-size="13.5" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<g class="r-tercja">
+<circle cx="172" cy="45.5" r="11.5" class="g-dot"/>
+<text x="172" y="50" font-size="12.5" class="g-dot-t" text-anchor="middle">F#</text>
+</g>
+<text x="190" y="50" font-size="12.5" class="g-t-m">B pomocniczy</text>
+<text x="14" y="81" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<g class="k-7"><text x="106" y="81.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<g class="r-kwinta">
+<circle cx="140" cy="76.5" r="11.5" class="g-dot"/>
+<text x="140" y="81.4" font-size="13.5" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<g class="r-tercja">
+<circle cx="172" cy="76.5" r="11.5" class="g-dot"/>
+<text x="172" y="81" font-size="12.5" class="g-dot-t" text-anchor="middle">F#</text>
+</g>
+<text x="190" y="81" font-size="12.5" class="g-t-m">B pomocniczy</text>
+<rect x="0" y="92" width="284" height="62" rx="4" class="g-box"/>
+<text x="14" y="112" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<rect x="30" y="96" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="112.5" font-size="14" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-3"><text x="106" y="112.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">V7</text></g>
+<g class="r-kwinta">
+<circle cx="140" cy="107.5" r="11.5" class="g-dot"/>
+<text x="140" y="112.4" font-size="13.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-tercja">
+<circle cx="172" cy="107.5" r="11.5" class="g-dot"/>
+<text x="172" y="112" font-size="12.5" class="g-dot-t" text-anchor="middle">C#</text>
+</g>
+<text x="14" y="143" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<rect x="30" y="127" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="143.5" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-7"><text x="106" y="143.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<g class="r-tonika">
+<circle cx="140" cy="138.5" r="11.5" class="g-dot"/>
+<text x="140" y="143.4" font-size="13.5" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<g class="r-kwinta">
+<circle cx="172" cy="138.5" r="11.5" class="g-dot"/>
+<text x="172" y="143.4" font-size="13.5" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<rect x="0" y="154" width="284" height="62" rx="4" class="g-box"/>
+<text x="14" y="174" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">5</text>
+<rect x="30" y="158" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="174.5" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-2"><text x="106" y="174.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">IV</text></g>
+<g class="r-tercja">
+<circle cx="140" cy="169.5" r="11.5" class="g-dot"/>
+<text x="140" y="174.4" font-size="13.5" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<g class="r-kwinta">
+<circle cx="172" cy="169.5" r="11.5" class="g-dot"/>
+<text x="172" y="174.4" font-size="13.5" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<text x="190" y="174" font-size="12.5" class="g-t-m">C# przejściowy</text>
+<text x="14" y="205" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">6</text>
+<rect x="30" y="189" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="205.5" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-7"><text x="106" y="205.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<g class="r-kwinta">
+<circle cx="140" cy="200.5" r="11.5" class="g-dot"/>
+<text x="140" y="205.4" font-size="13.5" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<g class="r-tercja">
+<circle cx="172" cy="200.5" r="11.5" class="g-dot"/>
+<text x="172" y="205" font-size="12.5" class="g-dot-t" text-anchor="middle">F#</text>
+</g>
+<text x="190" y="205" font-size="12.5" class="g-t-m">B pomocniczy</text>
+<rect x="0" y="216" width="284" height="62" rx="4" class="g-box"/>
+<text x="14" y="236" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">7</text>
+<rect x="30" y="220" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="236.5" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-2"><text x="106" y="236.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">IV</text></g>
+<g class="r-tercja">
+<circle cx="140" cy="231.5" r="11.5" class="g-dot"/>
+<text x="140" y="236.4" font-size="13.5" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<g class="r-kwinta">
+<circle cx="172" cy="231.5" r="11.5" class="g-dot"/>
+<text x="172" y="236.4" font-size="13.5" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<text x="190" y="236" font-size="12.5" class="g-t-m">C# przejściowy</text>
+<text x="14" y="267" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">8</text>
+<rect x="30" y="251" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="267.5" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-7"><text x="106" y="267.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<g class="r-kwinta">
+<circle cx="140" cy="262.5" r="11.5" class="g-dot"/>
+<text x="140" y="267.4" font-size="13.5" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<g class="r-tercja">
+<circle cx="172" cy="262.5" r="11.5" class="g-dot"/>
+<text x="172" y="267" font-size="12.5" class="g-dot-t" text-anchor="middle">F#</text>
+</g>
+<text x="190" y="267" font-size="12.5" class="g-t-m">B pomocniczy</text>
+<rect x="0" y="278" width="284" height="62" rx="4" class="g-box"/>
+<text x="14" y="298" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">9</text>
+<rect x="30" y="282" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="298.5" font-size="14" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-3"><text x="106" y="298.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">V7</text></g>
+<g class="r-kwinta">
+<circle cx="140" cy="293.5" r="11.5" class="g-dot"/>
+<text x="140" y="298.4" font-size="13.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-septyma">
+<circle cx="172" cy="293.5" r="11.5" class="g-dot"/>
+<text x="172" y="298.4" font-size="13.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<circle cx="172" cy="293.5" r="14.5" class="g-line-ink" stroke-width="1.8"/>
+<text x="14" y="329" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">10</text>
+<rect x="30" y="313" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="329.5" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-7"><text x="106" y="329.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<g class="r-tonika">
+<circle cx="140" cy="324.5" r="11.5" class="g-dot"/>
+<text x="140" y="329.4" font-size="13.5" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<g class="r-tercja">
+<circle cx="172" cy="324.5" r="11.5" class="g-dot"/>
+<text x="172" y="329" font-size="12.5" class="g-dot-t" text-anchor="middle">F#</text>
+</g>
+<rect x="0" y="340" width="284" height="62" rx="4" class="g-box"/>
+<text x="14" y="360" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">11</text>
+<rect x="30" y="344" width="24" height="23" rx="5" class="g-box-2"/>
+<rect x="58" y="344" width="24" height="23" rx="5" class="g-box-2"/>
+<text x="43" y="360" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="70" y="360" font-size="12.5" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-7"><text x="95" y="360.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<g class="k-3"><text x="115" y="360.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">V7</text></g>
+<g class="r-tonika">
+<circle cx="140" cy="355.5" r="11.5" class="g-dot"/>
+<text x="140" y="360.4" font-size="13.5" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<g class="r-tonika">
+<circle cx="172" cy="355.5" r="11.5" class="g-dot"/>
+<text x="172" y="360.4" font-size="13.5" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<text x="14" y="391" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">12</text>
+<rect x="30" y="375" width="52" height="23" rx="5" class="g-box-2"/>
+<text x="56" y="391.5" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-7"><text x="106" y="391.5" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">I</text></g>
+<g class="r-tonika">
+<circle cx="140" cy="386.5" r="11.5" class="g-dot"/>
+<text x="140" y="391.4" font-size="13.5" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<path d="M290 35 L295 35 L295 87 L290 87" class="g-line-s" stroke-width="1.4" fill="none"/>
+<text x="302" y="65.5" font-size="13" class="g-t g-t-m">bez kadencji</text>
+<path d="M290 97 L295 97 L295 149 L290 149" class="g-line-s" stroke-width="1.4" fill="none"/>
+<text x="302" y="127.5" font-size="13" class="g-t">doskonała</text>
+<path d="M290 159 L295 159 L295 211 L290 211" class="g-line-s" stroke-width="1.4" fill="none"/>
+<text x="302" y="189.5" font-size="13" class="g-t">plagalna</text>
+<path d="M290 221 L295 221 L295 273 L290 273" class="g-line-s" stroke-width="1.4" fill="none"/>
+<text x="302" y="251.5" font-size="13" class="g-t">plagalna</text>
+<path d="M290 283 L295 283 L295 335 L290 335" class="g-line-s" stroke-width="1.4" fill="none"/>
+<text x="302" y="313.5" font-size="13" class="g-t">doskonała</text>
+<path d="M290 345 L295 345 L295 397 L290 397" class="g-line-s" stroke-width="1.4" fill="none"/>
+<text x="302" y="371" font-size="13" class="g-t g-t-b">doskonała</text>
+<text x="302" y="387" font-size="12.5" class="g-t-m">melodia na D</text>
+<g class="r-tonika">
+<circle cx="8" cy="419.5" r="6.5" class="g-fill-r"/>
+</g>
+<text x="19" y="424" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja">
+<circle cx="78.7" cy="419.5" r="6.5" class="g-fill-r"/>
+</g>
+<text x="89.7" y="424" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta">
+<circle cx="152.6" cy="419.5" r="6.5" class="g-fill-r"/>
+</g>
+<text x="163.6" y="424" font-size="13" class="g-t">kwinta</text>
+<g class="r-septyma">
+<circle cx="227.1" cy="419.5" r="6.5" class="g-fill-r"/>
+</g>
+<text x="238.1" y="424" font-size="13" class="g-t">septyma</text>
+<g class="k-7"><text x="2" y="446" font-size="13.5" class="g-t-r g-t-b">T</text></g>
+<text x="15" y="446" font-size="13" class="g-t">tonika</text>
+<g class="k-2"><text x="70.7" y="446" font-size="13.5" class="g-t-r g-t-b">S</text></g>
+<text x="83.7" y="446" font-size="13" class="g-t">subdominanta</text>
+<g class="k-3"><text x="186.1" y="446" font-size="13.5" class="g-t-r g-t-b">D</text></g>
+<text x="199.1" y="446" font-size="13" class="g-t">dominanta</text>
+<text x="2" y="468" font-size="12.5" class="g-t-m">kolor cyfry = funkcja; kolor dźwięku = rola wobec akordu</text>
+<text x="2" y="486" font-size="12.5" class="g-t-m">ramka akordu = czas jego trwania</text>
+<circle cx="8.5" cy="501.5" r="6.5" class="g-line-ink" stroke-width="1.8"/>
+<text x="21" y="506" font-size="12.5" class="g-t-m">obwódka = najwyższy dźwięk melodii</text>
+</g>
+</svg>

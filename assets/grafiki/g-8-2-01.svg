@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 318">
+<text x="10" y="16" font-size="15" class="g-t g-t-b">Łuk</text>
+<line x1="18" y1="128" x2="18" y2="34" class="g-line-s" stroke-width="1.4"/><polygon points="18,34 20.4,39.5 15.6,39.5" class="g-fill-muted"/>
+<line x1="18" y1="128" x2="210" y2="128" class="g-line-s" stroke-width="1.4"/><polygon points="210,128 204.5,130.4 204.5,125.6" class="g-fill-muted"/>
+<text x="208" y="144" font-size="12" class="g-t-m" text-anchor="end">czas</text>
+<text x="24" y="38" font-size="12" class="g-t-m">wysokość</text>
+<path d="M34 116.4 C37.9 113.4 49.4 103.8 57.1 98.4 C64.9 93 72.6 89 80.3 84 C88 79 95.7 73 103.4 68.2 C111.1 63.4 118.9 58.6 126.6 55.2 C134.3 51.8 142 43.8 149.7 48 C157.4 52.2 165.1 69 172.9 80.4 C180.6 91.8 192.1 110.4 196 116.4" class="g-line-ink" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="34" cy="116.4" r="4.5" class="g-paper"/>
+<circle cx="34" cy="116.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="57.1" cy="98.4" r="4.5" class="g-paper"/>
+<circle cx="57.1" cy="98.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="80.3" cy="84" r="4.5" class="g-paper"/>
+<circle cx="80.3" cy="84" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="103.4" cy="68.2" r="4.5" class="g-paper"/>
+<circle cx="103.4" cy="68.2" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="126.6" cy="55.2" r="4.5" class="g-paper"/>
+<circle cx="126.6" cy="55.2" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<g class="k-6"><circle cx="149.7" cy="48" r="7.5" class="g-fill-r"/></g>
+<circle cx="172.9" cy="80.4" r="4.5" class="g-paper"/>
+<circle cx="172.9" cy="80.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="196" cy="116.4" r="4.5" class="g-paper"/>
+<circle cx="196" cy="116.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<g class="k-6"><text x="149.7" y="35" font-size="13" class="g-t-r g-t-b" text-anchor="middle">kulminacja</text></g>
+<text x="228" y="16" font-size="15" class="g-t g-t-b">Fala</text>
+<line x1="236" y1="128" x2="236" y2="34" class="g-line-s" stroke-width="1.4"/><polygon points="236,34 238.4,39.5 233.6,39.5" class="g-fill-muted"/>
+<line x1="236" y1="128" x2="428" y2="128" class="g-line-s" stroke-width="1.4"/><polygon points="428,128 422.5,130.4 422.5,125.6" class="g-fill-muted"/>
+<text x="426" y="144" font-size="12" class="g-t-m" text-anchor="end">czas</text>
+<text x="242" y="38" font-size="12" class="g-t-m">wysokość</text>
+<path d="M252 98.4 C255.4 94.6 265.5 75.6 272.2 75.4 C279 75.1 285.8 91 292.5 97 C299.2 103 306 115 312.8 111.4 C319.5 107.8 326.2 77.8 333 75.4 C339.8 73 346.5 91.2 353.2 97 C360 102.7 366.8 113.3 373.5 109.9 C380.2 106.6 387 79.3 393.8 76.8 C400.5 74.3 410.6 91.8 414 94.8" class="g-line-ink" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="252" cy="98.4" r="4.5" class="g-paper"/>
+<circle cx="252" cy="98.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="272.2" cy="75.4" r="4.5" class="g-paper"/>
+<circle cx="272.2" cy="75.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="292.5" cy="97" r="4.5" class="g-paper"/>
+<circle cx="292.5" cy="97" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="312.8" cy="111.4" r="4.5" class="g-paper"/>
+<circle cx="312.8" cy="111.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="333" cy="75.4" r="4.5" class="g-paper"/>
+<circle cx="333" cy="75.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="353.2" cy="97" r="4.5" class="g-paper"/>
+<circle cx="353.2" cy="97" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="373.5" cy="109.9" r="4.5" class="g-paper"/>
+<circle cx="373.5" cy="109.9" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="393.8" cy="76.8" r="4.5" class="g-paper"/>
+<circle cx="393.8" cy="76.8" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="414" cy="94.8" r="4.5" class="g-paper"/>
+<circle cx="414" cy="94.8" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<line x1="10" y1="158" x2="430" y2="158" class="g-line" stroke-width="1"/>
+<line x1="220" y1="10" x2="220" y2="148" class="g-line" stroke-width="1"/>
+<text x="10" y="182" font-size="15" class="g-t g-t-b">Schody</text>
+<line x1="18" y1="294" x2="18" y2="200" class="g-line-s" stroke-width="1.4"/><polygon points="18,200 20.4,205.5 15.6,205.5" class="g-fill-muted"/>
+<line x1="18" y1="294" x2="210" y2="294" class="g-line-s" stroke-width="1.4"/><polygon points="210,294 204.5,296.4 204.5,291.6" class="g-fill-muted"/>
+<text x="208" y="310" font-size="12" class="g-t-m" text-anchor="end">czas</text>
+<text x="24" y="204" font-size="12" class="g-t-m">wysokość</text>
+<path d="M34 274.5 C37 271.8 46 260.2 52 258.6 C58 257.1 64 265.7 70 265.1 C76 264.5 82 259.4 88 255 C94 250.7 100 240.8 106 239.2 C112 237.6 118 246.3 124 245.7 C130 245.1 136 239.9 142 235.6 C148 231.3 154 221.3 160 219.8 C166 218.2 172 227.2 178 226.2 C184 225.3 193 216 196 214" class="g-line-ink" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="34" cy="274.5" r="4.5" class="g-paper"/>
+<circle cx="34" cy="274.5" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="52" cy="258.6" r="4.5" class="g-paper"/>
+<circle cx="52" cy="258.6" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="70" cy="265.1" r="4.5" class="g-paper"/>
+<circle cx="70" cy="265.1" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="88" cy="255" r="4.5" class="g-paper"/>
+<circle cx="88" cy="255" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="106" cy="239.2" r="4.5" class="g-paper"/>
+<circle cx="106" cy="239.2" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="124" cy="245.7" r="4.5" class="g-paper"/>
+<circle cx="124" cy="245.7" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="142" cy="235.6" r="4.5" class="g-paper"/>
+<circle cx="142" cy="235.6" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="160" cy="219.8" r="4.5" class="g-paper"/>
+<circle cx="160" cy="219.8" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="178" cy="226.2" r="4.5" class="g-paper"/>
+<circle cx="178" cy="226.2" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="196" cy="214" r="4.5" class="g-paper"/>
+<circle cx="196" cy="214" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<path d="M30 281.5 Q30 286.5 35 286.5 L47 286.5 Q52 286.5 52 291.5 Q52 286.5 57 286.5 L69 286.5 Q74 286.5 74 281.5" class="g-line-s" stroke-width="1.4"/>
+<path d="M84 262 Q84 267 89 267 L101 267 Q106 267 106 272 Q106 267 111 267 L123 267 Q128 267 128 262" class="g-line-s" stroke-width="1.4"/>
+<path d="M138 242.6 Q138 247.6 143 247.6 L155 247.6 Q160 247.6 160 252.6 Q160 247.6 165 247.6 L177 247.6 Q182 247.6 182 242.6" class="g-line-s" stroke-width="1.4"/>
+<text x="110" y="286" font-size="13" class="g-t-m g-t-sb" text-anchor="middle">sekwencja</text>
+<text x="228" y="182" font-size="15" class="g-t g-t-b">Zjazd</text>
+<line x1="236" y1="294" x2="236" y2="200" class="g-line-s" stroke-width="1.4"/><polygon points="236,200 238.4,205.5 233.6,205.5" class="g-fill-muted"/>
+<line x1="236" y1="294" x2="428" y2="294" class="g-line-s" stroke-width="1.4"/><polygon points="428,294 422.5,296.4 422.5,291.6" class="g-fill-muted"/>
+<text x="426" y="310" font-size="12" class="g-t-m" text-anchor="end">czas</text>
+<text x="242" y="204" font-size="12" class="g-t-m">wysokość</text>
+<path d="M252 214 C255.4 215.7 265.5 222.9 272.2 224.1 C279 225.3 285.8 218.6 292.5 221.2 C299.2 223.8 306 237.5 312.8 239.9 C319.5 242.3 326.2 233.2 333 235.6 C339.8 238 346.5 251.7 353.2 254.3 C360 257 366.8 248.6 373.5 251.4 C380.2 254.3 387 266.4 393.8 271.6 C400.5 276.8 410.6 280.6 414 282.4" class="g-line-ink" stroke-width="3" fill="none" stroke-linecap="round"/>
+<circle cx="252" cy="214" r="4.5" class="g-paper"/>
+<circle cx="252" cy="214" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="272.2" cy="224.1" r="4.5" class="g-paper"/>
+<circle cx="272.2" cy="224.1" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="292.5" cy="221.2" r="4.5" class="g-paper"/>
+<circle cx="292.5" cy="221.2" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="312.8" cy="239.9" r="4.5" class="g-paper"/>
+<circle cx="312.8" cy="239.9" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="333" cy="235.6" r="4.5" class="g-paper"/>
+<circle cx="333" cy="235.6" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="353.2" cy="254.3" r="4.5" class="g-paper"/>
+<circle cx="353.2" cy="254.3" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="373.5" cy="251.4" r="4.5" class="g-paper"/>
+<circle cx="373.5" cy="251.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="393.8" cy="271.6" r="4.5" class="g-paper"/>
+<circle cx="393.8" cy="271.6" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<circle cx="414" cy="282.4" r="4.5" class="g-paper"/>
+<circle cx="414" cy="282.4" r="4.5" class="g-none g-line-ink" stroke-width="2"/>
+<line x1="220" y1="170" x2="220" y2="306" class="g-line" stroke-width="1"/>
+</svg>

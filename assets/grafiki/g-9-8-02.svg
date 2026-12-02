@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 426">
+<rect x="56" y="4" width="300" height="202" rx="3" class="g-wood"/>
+<line x1="56" y1="4" x2="56" y2="206" class="g-fret" stroke-width="2"/>
+<line x1="156" y1="4" x2="156" y2="206" class="g-fret" stroke-width="2"/>
+<line x1="256" y1="4" x2="256" y2="206" class="g-fret" stroke-width="2"/>
+<line x1="356" y1="4" x2="356" y2="206" class="g-fret" stroke-width="2"/>
+<rect x="53" y="4" width="6" height="202" class="g-nut"/>
+<line x1="22" y1="20" x2="356" y2="20" class="g-string" stroke-width="0.9"/>
+<text x="10" y="24.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">e</text>
+<line x1="22" y1="54" x2="356" y2="54" class="g-string" stroke-width="1.1800000000000002"/>
+<text x="10" y="58.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">B</text>
+<line x1="22" y1="88" x2="356" y2="88" class="g-string" stroke-width="1.46"/>
+<text x="10" y="92.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">G</text>
+<line x1="22" y1="122" x2="356" y2="122" class="g-string" stroke-width="1.7400000000000002"/>
+<text x="10" y="126.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">D</text>
+<line x1="22" y1="156" x2="356" y2="156" class="g-string" stroke-width="2.02"/>
+<text x="10" y="160.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">A</text>
+<line x1="22" y1="190" x2="356" y2="190" class="g-string" stroke-width="2.3000000000000003"/>
+<text x="10" y="194.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">E</text>
+<text x="106" y="223" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="206" y="223" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="306" y="223" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="37" y="223" font-size="13" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<g class="r-charakterystyczny"><path d="M91,181 Q72,166 56.1,177.7" class="g-line-r" stroke-width="1.8" fill="none"/><polygon points="53,180 56.2,174.3 59.4,178.6" class="g-fill-ri"/></g>
+<g class="r-charakterystyczny"><path d="M291,113 Q256.5,98 225.6,110.5" class="g-line-r" stroke-width="1.8" fill="none"/><polygon points="222,112 226.5,107.3 228.5,112.2" class="g-fill-ri"/></g>
+<g class="r-charakterystyczny"><path d="M91,11 Q72,-4 56.1,7.7" class="g-line-r" stroke-width="1.8" fill="none"/><polygon points="53,10 56.2,4.3 59.4,8.6" class="g-fill-ri"/></g>
+<g class="r-tonika"><circle cx="37" cy="190" r="13" class="g-dot"/><circle cx="37" cy="190" r="16.5" class="g-dot-ring"/><text x="37" y="195" font-size="14" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-charakterystyczny"><circle cx="106" cy="190" r="13" class="g-dot"/><text x="106" y="195" font-size="14" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="k-6"><circle cx="116.1" cy="179.9" r="6" class="g-paper"/><circle cx="116.1" cy="179.9" r="6" class="g-none g-line-r" stroke-width="1.6"/><path d="M113.4,177.2 L118.8,182.6 M118.8,177.2 L113.4,182.6" class="g-line-r" stroke-width="2" fill="none"/></g>
+<g class="r-tercja"><circle cx="306" cy="190" r="13" class="g-dot"/><text x="306" y="195" font-size="14" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-dodany"><circle cx="37" cy="156" r="13" class="g-box-line-r" stroke-width="2.2"/><text x="37" y="161" font-size="14" class="g-t-r g-t-b" text-anchor="middle">A</text></g>
+<g class="r-kwinta"><circle cx="206" cy="156" r="13" class="g-dot"/><text x="206" y="161" font-size="14" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-nieakordowy"><circle cx="306" cy="156" r="13" class="g-dot"/><text x="306" y="161" font-size="14" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="k-6"><circle cx="316.1" cy="145.9" r="6" class="g-paper"/><circle cx="316.1" cy="145.9" r="6" class="g-none g-line-r" stroke-width="1.6"/><path d="M313.4,143.2 L318.8,148.6 M318.8,143.2 L313.4,148.6" class="g-line-r" stroke-width="2" fill="none"/></g>
+<g class="r-septyma"><circle cx="37" cy="122" r="13" class="g-dot"/><text x="37" y="127" font-size="14" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-tonika"><circle cx="206" cy="122" r="13" class="g-dot"/><circle cx="206" cy="122" r="16.5" class="g-dot-ring"/><text x="206" y="127" font-size="14" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-charakterystyczny"><circle cx="306" cy="122" r="13" class="g-dot"/><text x="306" y="127" font-size="14" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="k-6"><circle cx="316.1" cy="111.9" r="6" class="g-paper"/><circle cx="316.1" cy="111.9" r="6" class="g-none g-line-r" stroke-width="1.6"/><path d="M313.4,109.2 L318.8,114.6 M318.8,109.2 L313.4,114.6" class="g-line-r" stroke-width="2" fill="none"/></g>
+<g class="r-tercja"><circle cx="37" cy="88" r="13" class="g-dot"/><text x="37" y="93" font-size="14" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-dodany"><circle cx="206" cy="88" r="13" class="g-box-line-r" stroke-width="2.2"/><text x="206" y="93" font-size="14" class="g-t-r g-t-b" text-anchor="middle">A</text></g>
+<g class="r-kwinta"><circle cx="37" cy="54" r="13" class="g-dot"/><text x="37" y="59" font-size="14" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-nieakordowy"><circle cx="106" cy="54" r="13" class="g-dot"/><text x="106" y="59" font-size="14" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="k-6"><circle cx="116.1" cy="43.9" r="6" class="g-paper"/><circle cx="116.1" cy="43.9" r="6" class="g-none g-line-r" stroke-width="1.6"/><path d="M113.4,41.2 L118.8,46.6 M118.8,41.2 L113.4,46.6" class="g-line-r" stroke-width="2" fill="none"/></g>
+<g class="r-septyma"><circle cx="306" cy="54" r="13" class="g-dot"/><text x="306" y="59" font-size="14" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-tonika"><circle cx="37" cy="20" r="13" class="g-dot"/><circle cx="37" cy="20" r="16.5" class="g-dot-ring"/><text x="37" y="25" font-size="14" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-charakterystyczny"><circle cx="106" cy="20" r="13" class="g-dot"/><text x="106" y="25" font-size="14" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="k-6"><circle cx="116.1" cy="9.9" r="6" class="g-paper"/><circle cx="116.1" cy="9.9" r="6" class="g-none g-line-r" stroke-width="1.6"/><path d="M113.4,7.2 L118.8,12.6 M118.8,7.2 L113.4,12.6" class="g-line-r" stroke-width="2" fill="none"/></g>
+<g class="r-tercja"><circle cx="306" cy="20" r="13" class="g-dot"/><text x="306" y="25" font-size="14" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-tonika"><circle cx="18" cy="247.6" r="5" class="g-fill-r"/><circle cx="18" cy="247.6" r="7.5" class="g-dot-ring"/></g>
+<text x="34" y="252" font-size="13" class="g-t">E: dom, pryma Em7</text>
+<g class="r-tercja"><circle cx="18" cy="270.6" r="6.5" class="g-fill-r"/></g>
+<text x="34" y="275" font-size="13" class="g-t">G: tercja Em7</text>
+<g class="r-kwinta"><circle cx="18" cy="293.6" r="6.5" class="g-fill-r"/></g>
+<text x="34" y="298" font-size="13" class="g-t">B: kwinta Em7</text>
+<g class="r-septyma"><circle cx="18" cy="316.6" r="6.5" class="g-fill-r"/></g>
+<text x="34" y="321" font-size="13" class="g-t">D: septyma Em7</text>
+<g class="r-charakterystyczny"><circle cx="18" cy="339.6" r="6.5" class="g-fill-r"/></g>
+<text x="34" y="344" font-size="13" class="g-t">F: ♭2, dźwięk charakterystyczny</text>
+<g class="r-charakterystyczny"><line x1="10" y1="362.6" x2="22.8" y2="362.6" class="g-line-r" stroke-width="1.8"/><polygon points="27,362.6 21.5,365 21.5,360.1" class="g-fill-ri"/></g>
+<text x="34" y="367" font-size="13" class="g-t">F schodzi o próg na E</text>
+<g class="r-dodany"><circle cx="18" cy="385.6" r="6.5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="34" y="390" font-size="13" class="g-t">A: napięcie 11</text>
+<g class="k-6"><circle cx="18" cy="408.6" r="7" class="g-paper"/><circle cx="18" cy="408.6" r="7" class="g-none g-line-r" stroke-width="1.6"/><path d="M14.8,405.4 L21.1,411.7 M21.1,405.4 L14.8,411.7" class="g-line-r" stroke-width="2" fill="none"/></g>
+<text x="34" y="413" font-size="13" class="g-t">dźwięki unikane: F (♭9) i C (♭13)</text>
+</svg>

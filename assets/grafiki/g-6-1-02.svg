@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 302">
+<text x="180" y="16" font-size="13.5" class="g-t-m" text-anchor="middle">dolny klocek idzie oktawę w górę</text>
+<text x="62" y="44" font-size="13.5" class="g-t g-t-b" text-anchor="middle">postać zasadnicza</text>
+<text x="62" y="66" font-size="18" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="r-tonika">
+<rect x="33" y="182" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="56" y="208" font-size="18" class="g-t-on g-t-b" text-anchor="middle">C</text>
+<text x="76" y="208" font-size="13" class="g-t-on" text-anchor="middle">1</text>
+</g>
+<rect x="29" y="178" width="66" height="48" rx="8" class="g-none g-line-ink" stroke-width="2.4"/>
+<g class="r-tercja">
+<rect x="33" y="136" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="56" y="162" font-size="18" class="g-t-on g-t-b" text-anchor="middle">E</text>
+<text x="76" y="162" font-size="13" class="g-t-on" text-anchor="middle">3</text>
+</g>
+<g class="r-kwinta">
+<rect x="33" y="90" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="56" y="116" font-size="18" class="g-t-on g-t-b" text-anchor="middle">G</text>
+<text x="76" y="116" font-size="13" class="g-t-on" text-anchor="middle">5</text>
+</g>
+<text x="56" y="248" font-size="14" class="g-t" text-anchor="end">bas =</text>
+<g class="r-tonika"><text x="60" y="248" font-size="16" class="g-t-r g-t-b">C</text></g>
+<text x="180" y="44" font-size="13.5" class="g-t g-t-b" text-anchor="middle">I przewrót</text>
+<text x="180" y="66" font-size="18" class="g-t g-t-b" text-anchor="middle">C/E</text>
+<g class="r-tercja">
+<rect x="151" y="182" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="174" y="208" font-size="18" class="g-t-on g-t-b" text-anchor="middle">E</text>
+<text x="194" y="208" font-size="13" class="g-t-on" text-anchor="middle">3</text>
+</g>
+<rect x="147" y="178" width="66" height="48" rx="8" class="g-none g-line-ink" stroke-width="2.4"/>
+<g class="r-kwinta">
+<rect x="151" y="136" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="174" y="162" font-size="18" class="g-t-on g-t-b" text-anchor="middle">G</text>
+<text x="194" y="162" font-size="13" class="g-t-on" text-anchor="middle">5</text>
+</g>
+<g class="r-tonika">
+<rect x="151" y="90" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="174" y="116" font-size="18" class="g-t-on g-t-b" text-anchor="middle">C</text>
+<text x="194" y="116" font-size="13" class="g-t-on" text-anchor="middle">1</text>
+</g>
+<text x="174" y="248" font-size="14" class="g-t" text-anchor="end">bas =</text>
+<g class="r-tercja"><text x="178" y="248" font-size="16" class="g-t-r g-t-b">E</text></g>
+<text x="298" y="44" font-size="13.5" class="g-t g-t-b" text-anchor="middle">II przewrót</text>
+<text x="298" y="66" font-size="18" class="g-t g-t-b" text-anchor="middle">C/G</text>
+<g class="r-kwinta">
+<rect x="269" y="182" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="292" y="208" font-size="18" class="g-t-on g-t-b" text-anchor="middle">G</text>
+<text x="312" y="208" font-size="13" class="g-t-on" text-anchor="middle">5</text>
+</g>
+<rect x="265" y="178" width="66" height="48" rx="8" class="g-none g-line-ink" stroke-width="2.4"/>
+<g class="r-tonika">
+<rect x="269" y="136" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="292" y="162" font-size="18" class="g-t-on g-t-b" text-anchor="middle">C</text>
+<text x="312" y="162" font-size="13" class="g-t-on" text-anchor="middle">1</text>
+</g>
+<g class="r-tercja">
+<rect x="269" y="90" width="58" height="40" rx="6" class="g-box-r"/>
+<text x="292" y="116" font-size="18" class="g-t-on g-t-b" text-anchor="middle">E</text>
+<text x="312" y="116" font-size="13" class="g-t-on" text-anchor="middle">3</text>
+</g>
+<text x="292" y="248" font-size="14" class="g-t" text-anchor="end">bas =</text>
+<g class="r-kwinta"><text x="296" y="248" font-size="16" class="g-t-r g-t-b">G</text></g>
+<path d="M97 202 C131 202 111 110 140 110" class="g-line-ink" stroke-width="1.8" fill="none"/>
+<polygon points="145,110 137.7,113.3 137.7,106.7" class="g-fill-ink"/>
+<path d="M215 202 C249 202 229 110 258 110" class="g-line-ink" stroke-width="1.8" fill="none"/>
+<polygon points="263,110 255.7,113.3 255.7,106.7" class="g-fill-ink"/>
+<line x1="20" y1="266" x2="340" y2="266" class="g-line" stroke-width="1"/>
+<text x="180" y="290" font-size="14" class="g-t g-t-b" text-anchor="middle">pryma za każdym razem =</text>
+<g class="r-tonika"><text x="279.1" y="290" font-size="16" class="g-t-r g-t-b">C</text></g>
+</svg>

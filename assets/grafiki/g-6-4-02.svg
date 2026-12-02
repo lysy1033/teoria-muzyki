@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 636">
+<line x1="197.1" y1="36.2" x2="210" y2="42.5" class="g-line-s" stroke-width="1.4"/>
+<polygon points="213.8,44.3 206.8,44.1 209.3,38.9" class="g-fill-muted"/>
+<line x1="234.3" y1="70.6" x2="237.5" y2="84.6" class="g-line-s" stroke-width="1.4"/>
+<polygon points="238.4,88.7 234.2,83.1 239.8,81.8" class="g-fill-muted"/>
+<line x1="230.5" y1="121.1" x2="221.6" y2="132.3" class="g-line-s" stroke-width="1.4"/>
+<polygon points="219,135.6 220.7,128.8 225.2,132.4" class="g-fill-muted"/>
+<line x1="188.8" y1="149.7" x2="174.4" y2="149.7" class="g-line-s" stroke-width="1.4"/>
+<polygon points="170.2,149.7 176.6,146.8 176.6,152.5" class="g-fill-muted"/>
+<line x1="140.4" y1="134.8" x2="131.4" y2="123.6" class="g-line-s" stroke-width="1.4"/>
+<polygon points="128.8,120.3 135,123.5 130.6,127.1" class="g-fill-muted"/>
+<line x1="121.8" y1="87.7" x2="125" y2="73.7" class="g-line-s" stroke-width="1.4"/>
+<polygon points="126,69.6 127.3,76.5 121.8,75.2" class="g-fill-muted"/>
+<line x1="147.1" y1="43.9" x2="160" y2="37.6" class="g-line-s" stroke-width="1.4"/>
+<polygon points="163.8,35.8 159.3,41.2 156.8,36" class="g-fill-muted"/>
+<circle cx="180" cy="28" r="15" class="g-box-2"/>
+<text x="180" y="33.5" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<circle cx="230" cy="52.1" r="15" class="g-box-2"/>
+<text x="230" y="57.6" font-size="15" class="g-t g-t-b" text-anchor="middle">E</text>
+<circle cx="242.4" cy="106.2" r="15" class="g-box-2"/>
+<text x="242.4" y="111.7" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<circle cx="207.8" cy="149.7" r="15" class="g-box-2"/>
+<text x="207.8" y="155.2" font-size="15" class="g-t g-t-b" text-anchor="middle">B</text>
+<circle cx="152.2" cy="149.7" r="15" class="g-box-2"/>
+<text x="152.2" y="155.2" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<circle cx="117.6" cy="106.2" r="15" class="g-box-2"/>
+<text x="117.6" y="111.7" font-size="15" class="g-t g-t-b" text-anchor="middle">F</text>
+<circle cx="130" cy="52.1" r="15" class="g-box-2"/>
+<text x="130" y="57.6" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<text x="180" y="90" font-size="13" class="g-t-m" text-anchor="middle">co</text>
+<text x="180" y="106" font-size="13" class="g-t-m" text-anchor="middle">tercję</text>
+<text x="180" y="186" font-size="13" class="g-t g-t-b" text-anchor="middle">co druga litera alfabetu = łańcuch tercji</text>
+<rect x="2" y="206" width="356" height="32" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="20" cy="224" r="10.5" class="g-fill-r"/>
+<text x="20" y="228.5" font-size="12.5" class="g-t-on g-t-b" text-anchor="middle">1</text>
+</g>
+<text x="40" y="229" font-size="13.5" class="g-t">Wypisz dźwięki bez powtórzeń.</text>
+<rect x="2" y="244" width="356" height="48" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="20" cy="262" r="10.5" class="g-fill-r"/>
+<text x="20" y="266.5" font-size="12.5" class="g-t-on g-t-b" text-anchor="middle">2</text>
+</g>
+<text x="40" y="267" font-size="13.5" class="g-t">Ułóż je po kole, co tercję.</text>
+<text x="40" y="283" font-size="12.5" class="g-t-m g-t-i">dziura w łańcuchu = brak składnika, np. kwinty</text>
+<rect x="2" y="298" width="356" height="32" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="20" cy="316" r="10.5" class="g-fill-r"/>
+<text x="20" y="320.5" font-size="12.5" class="g-t-on g-t-b" text-anchor="middle">3</text>
+</g>
+<text x="40" y="321" font-size="13.5" class="g-t">Pierwszy dźwięk łańcucha = pryma.</text>
+<rect x="2" y="336" width="356" height="50" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="20" cy="354" r="10.5" class="g-fill-r"/>
+<text x="20" y="358.5" font-size="12.5" class="g-t-on g-t-b" text-anchor="middle">4</text>
+</g>
+<text x="40" y="359" font-size="13.5" class="g-t">Zmierz od prymy tercję, kwintę, septymę,</text>
+<text x="40" y="377" font-size="13.5" class="g-t">dalej 9, 11, 13 i nazwij akord.</text>
+<rect x="2" y="392" width="356" height="32" rx="7" class="g-box"/>
+<g class="r-wyrozniony">
+<circle cx="20" cy="410" r="10.5" class="g-fill-r"/>
+<text x="20" y="414.5" font-size="12.5" class="g-t-on g-t-b" text-anchor="middle">5</text>
+</g>
+<text x="40" y="415" font-size="13.5" class="g-t">Najniższy dźwięk to nie pryma? Dopisz /bas.</text>
+<text x="4" y="452" font-size="14" class="g-t g-t-b">Przykład: F A C D, dwie nazwy</text>
+<g class="r-tonika">
+<rect x="30" y="469" width="50" height="26" rx="13" class="g-box-r"/>
+<text x="55" y="486.9" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F 1</text>
+</g>
+<g class="r-tercja">
+<rect x="86" y="469" width="50" height="26" rx="13" class="g-box-r"/>
+<text x="111" y="486.9" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A 3</text>
+</g>
+<g class="r-kwinta">
+<rect x="142" y="469" width="50" height="26" rx="13" class="g-box-r"/>
+<text x="167" y="486.9" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C 5</text>
+</g>
+<text x="203" y="487.5" font-size="17" class="g-t g-t-b" text-anchor="middle">+</text>
+<g class="r-dodany">
+<rect x="214" y="469" width="50" height="26" rx="13" class="g-box-r"/>
+<text x="239" y="486.9" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D 6</text>
+</g>
+<text x="274" y="488" font-size="15" class="g-t g-t-b">= F6</text>
+<text x="274" y="505" font-size="12" class="g-t-m">z F w basie</text>
+<g class="r-tonika">
+<rect x="30" y="513" width="50" height="26" rx="13" class="g-box-r"/>
+<text x="55" y="530.9" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D 1</text>
+</g>
+<g class="r-tercja">
+<rect x="86" y="513" width="50" height="26" rx="13" class="g-box-r"/>
+<text x="111" y="530.9" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F ♭3</text>
+</g>
+<g class="r-kwinta">
+<rect x="142" y="513" width="50" height="26" rx="13" class="g-box-r"/>
+<text x="167" y="530.9" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A 5</text>
+</g>
+<g class="r-septyma">
+<rect x="198" y="513" width="50" height="26" rx="13" class="g-box-r"/>
+<text x="223" y="530.9" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C ♭7</text>
+</g>
+<text x="258" y="532" font-size="15" class="g-t g-t-b">= Dm7</text>
+<text x="258" y="549" font-size="12" class="g-t-m">z D w basie</text>
+<text x="4" y="574" font-size="13" class="g-t-m">te same dźwięki: o nazwie decyduje bas i kontekst</text>
+<g class="r-tonika">
+<circle cx="11" cy="600" r="7" class="g-fill-r"/>
+</g>
+<text x="23" y="604.5" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja">
+<circle cx="81.7" cy="600" r="7" class="g-fill-r"/>
+</g>
+<text x="93.7" y="604.5" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta">
+<circle cx="155.6" cy="600" r="7" class="g-fill-r"/>
+</g>
+<text x="167.6" y="604.5" font-size="13" class="g-t">kwinta</text>
+<g class="r-septyma">
+<circle cx="230.1" cy="600" r="7" class="g-fill-r"/>
+</g>
+<text x="242.1" y="604.5" font-size="13" class="g-t">septyma</text>
+<g class="r-dodany">
+<circle cx="11" cy="622" r="7" class="g-fill-r"/>
+</g>
+<text x="23" y="626.5" font-size="13" class="g-t">seksta</text>
+</svg>

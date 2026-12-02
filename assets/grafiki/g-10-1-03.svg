@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 613">
+<g class="r-tonika"><text x="8" y="16" font-size="14" class="g-t-r g-t-b">pedał: D w basie przez cały czas</text></g>
+<g class="r-tonika"><line x1="12" y1="24" x2="12" y2="484" class="g-line-r" stroke-width="3"/></g>
+<rect x="58" y="34" width="174" height="102" rx="2" class="g-wood"/>
+<line x1="58" y1="34" x2="58" y2="136" class="g-fret" stroke-width="1.6"/>
+<line x1="116" y1="34" x2="116" y2="136" class="g-fret" stroke-width="1.6"/>
+<line x1="174" y1="34" x2="174" y2="136" class="g-fret" stroke-width="1.6"/>
+<line x1="232" y1="34" x2="232" y2="136" class="g-fret" stroke-width="1.6"/>
+<rect x="55" y="34" width="5" height="102" class="g-nut"/>
+<line x1="28" y1="46" x2="232" y2="46" class="g-string" stroke-width="0.9"/>
+<text x="246" y="50.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">e</text>
+<line x1="28" y1="72" x2="232" y2="72" class="g-string" stroke-width="1.2"/>
+<text x="246" y="76.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">B</text>
+<line x1="28" y1="98" x2="232" y2="98" class="g-string" stroke-width="1.5"/>
+<text x="246" y="102.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">G</text>
+<line x1="28" y1="124" x2="232" y2="124" class="g-string" stroke-width="1.7999999999999998"/>
+<text x="246" y="128.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">D</text>
+<g class="r-tonika"><line x1="12" y1="124" x2="31.5" y2="124" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tonika"><circle cx="42" cy="124" r="10.5" class="g-dot"/><text x="42" y="128.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="145" cy="98" r="10.5" class="g-dot"/><text x="145" y="102.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="r-inne"><circle cx="203" cy="72" r="10.5" class="g-dot"/><text x="203" y="76.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="145" cy="46" r="10.5" class="g-dot"/><text x="145" y="50.3" font-size="12" class="g-dot-t" text-anchor="middle">F♯</text></g>
+<text x="264" y="52" font-size="18" class="g-t g-t-b">D</text>
+<g class="r-tonika"><text x="264" y="100" font-size="15" class="g-t-r g-t-b">D = 1</text></g>
+<text x="264" y="130" font-size="13" class="g-t">pryma</text>
+<rect x="58" y="154" width="174" height="102" rx="2" class="g-wood"/>
+<line x1="58" y1="154" x2="58" y2="256" class="g-fret" stroke-width="1.6"/>
+<line x1="116" y1="154" x2="116" y2="256" class="g-fret" stroke-width="1.6"/>
+<line x1="174" y1="154" x2="174" y2="256" class="g-fret" stroke-width="1.6"/>
+<line x1="232" y1="154" x2="232" y2="256" class="g-fret" stroke-width="1.6"/>
+<rect x="55" y="154" width="5" height="102" class="g-nut"/>
+<line x1="28" y1="166" x2="232" y2="166" class="g-string" stroke-width="0.9"/>
+<text x="246" y="170.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">e</text>
+<line x1="28" y1="192" x2="232" y2="192" class="g-string" stroke-width="1.2"/>
+<text x="246" y="196.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">B</text>
+<line x1="28" y1="218" x2="232" y2="218" class="g-string" stroke-width="1.5"/>
+<text x="246" y="222.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">G</text>
+<line x1="28" y1="244" x2="232" y2="244" class="g-string" stroke-width="1.7999999999999998"/>
+<text x="246" y="248.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">D</text>
+<g class="r-tonika"><line x1="12" y1="244" x2="31.5" y2="244" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tonika"><circle cx="42" cy="244" r="10.5" class="g-dot"/><text x="42" y="248.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="42" cy="218" r="10.5" class="g-dot"/><text x="42" y="222.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-charakterystyczny"><circle cx="87" cy="192" r="10.5" class="g-dot"/><text x="87" y="196.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-inne"><circle cx="42" cy="166" r="10.5" class="g-dot"/><text x="42" y="170.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text></g>
+<text x="264" y="172" font-size="18" class="g-t g-t-b">C/D</text>
+<g class="r-tonika"><text x="264" y="220" font-size="15" class="g-t-r g-t-b">D = 9</text></g>
+<text x="264" y="250" font-size="13" class="g-t">nona, napięcie</text>
+<rect x="58" y="274" width="174" height="102" rx="2" class="g-wood"/>
+<line x1="58" y1="274" x2="58" y2="376" class="g-fret" stroke-width="1.6"/>
+<line x1="116" y1="274" x2="116" y2="376" class="g-fret" stroke-width="1.6"/>
+<line x1="174" y1="274" x2="174" y2="376" class="g-fret" stroke-width="1.6"/>
+<line x1="232" y1="274" x2="232" y2="376" class="g-fret" stroke-width="1.6"/>
+<rect x="55" y="274" width="5" height="102" class="g-nut"/>
+<line x1="28" y1="286" x2="232" y2="286" class="g-string" stroke-width="0.9"/>
+<text x="246" y="290.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">e</text>
+<line x1="28" y1="312" x2="232" y2="312" class="g-string" stroke-width="1.2"/>
+<text x="246" y="316.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">B</text>
+<line x1="28" y1="338" x2="232" y2="338" class="g-string" stroke-width="1.5"/>
+<text x="246" y="342.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">G</text>
+<line x1="28" y1="364" x2="232" y2="364" class="g-string" stroke-width="1.7999999999999998"/>
+<text x="246" y="368.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">D</text>
+<g class="r-tonika"><line x1="12" y1="364" x2="31.5" y2="364" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tonika"><circle cx="42" cy="364" r="10.5" class="g-dot"/><text x="42" y="368.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="42" cy="338" r="10.5" class="g-dot"/><text x="42" y="342.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-inne"><circle cx="42" cy="312" r="10.5" class="g-dot"/><text x="42" y="316.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-inne"><circle cx="203" cy="286" r="10.5" class="g-dot"/><text x="203" y="290.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text></g>
+<text x="264" y="292" font-size="18" class="g-t g-t-b">G/D</text>
+<g class="r-tonika"><text x="264" y="340" font-size="15" class="g-t-r g-t-b">D = 5</text></g>
+<text x="264" y="370" font-size="13" class="g-t">kwinta</text>
+<rect x="58" y="394" width="174" height="102" rx="2" class="g-wood"/>
+<line x1="58" y1="394" x2="58" y2="496" class="g-fret" stroke-width="1.6"/>
+<line x1="116" y1="394" x2="116" y2="496" class="g-fret" stroke-width="1.6"/>
+<line x1="174" y1="394" x2="174" y2="496" class="g-fret" stroke-width="1.6"/>
+<line x1="232" y1="394" x2="232" y2="496" class="g-fret" stroke-width="1.6"/>
+<rect x="55" y="394" width="5" height="102" class="g-nut"/>
+<line x1="28" y1="406" x2="232" y2="406" class="g-string" stroke-width="0.9"/>
+<text x="246" y="410.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">e</text>
+<line x1="28" y1="432" x2="232" y2="432" class="g-string" stroke-width="1.2"/>
+<text x="246" y="436.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">B</text>
+<line x1="28" y1="458" x2="232" y2="458" class="g-string" stroke-width="1.5"/>
+<text x="246" y="462.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">G</text>
+<line x1="28" y1="484" x2="232" y2="484" class="g-string" stroke-width="1.7999999999999998"/>
+<text x="246" y="488.5" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">D</text>
+<g class="r-tonika"><line x1="12" y1="484" x2="31.5" y2="484" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tonika"><circle cx="42" cy="484" r="10.5" class="g-dot"/><text x="42" y="488.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="145" cy="458" r="10.5" class="g-dot"/><text x="145" y="462.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="r-inne"><circle cx="203" cy="432" r="10.5" class="g-dot"/><text x="203" y="436.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="r-inne"><circle cx="145" cy="406" r="10.5" class="g-dot"/><text x="145" y="410.3" font-size="12" class="g-dot-t" text-anchor="middle">F♯</text></g>
+<text x="264" y="412" font-size="18" class="g-t g-t-b">D</text>
+<g class="r-tonika"><text x="264" y="460" font-size="15" class="g-t-r g-t-b">D = 1</text></g>
+<text x="264" y="490" font-size="13" class="g-t">pryma</text>
+<g class="r-tonika"><circle cx="16" cy="513.5" r="6.5" class="g-fill-r"/></g>
+<text x="30" y="518" font-size="13" class="g-t">D: pusta struna D (4.), pedał</text>
+<g class="r-charakterystyczny"><circle cx="16" cy="534.5" r="6.5" class="g-fill-r"/></g>
+<text x="30" y="539" font-size="13" class="g-t">C: ♭7, dźwięk charakterystyczny</text>
+<text x="30" y="560" font-size="13" class="g-t">miksolidyjskiego</text>
+<g class="r-inne"><circle cx="16" cy="576.5" r="6.5" class="g-fill-r"/></g>
+<text x="30" y="581" font-size="13" class="g-t">pozostałe dźwięki akordów</text>
+<text x="30" y="602" font-size="13" class="g-t-m">struny A (5.) i E (6.) nie grają</text>
+</svg>

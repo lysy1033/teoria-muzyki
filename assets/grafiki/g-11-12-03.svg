@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 612">
+<text x="4" y="30" font-size="18" class="g-t g-t-b">C</text>
+<text x="4" y="50" font-size="13" class="g-t-m">akord wyjściowy</text>
+<rect x="174" y="6" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="177" y="45.7" width="20" height="20.3" rx="3" class="g-key-b"/>
+<rect x="200" y="6" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="226" y="6" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="229" y="45.7" width="20" height="20.3" rx="3" class="g-key-b"/>
+<rect x="252" y="6" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="278" y="6" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="281" y="45.7" width="20" height="20.3" rx="3" class="g-key-b"/>
+<rect x="304" y="6" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="330" y="6" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="191.9" y="6" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="217.9" y="6" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="269.9" y="6" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="295.9" y="6" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="321.9" y="6" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<text x="4" y="72" font-size="15" class="g-t"><tspan class="r-wyrozniony g-t-r g-t-b">C  </tspan><tspan class="r-wyrozniony g-t-r g-t-b">E  </tspan><tspan class="r-wyrozniony g-t-r g-t-b">G</tspan></text>
+<line x1="4" y1="88" x2="356" y2="88" class="g-line-s" stroke-width="1.2"/>
+<text x="4" y="122" font-size="18" class="g-t g-t-b">C → E</text>
+<text x="4" y="142" font-size="13" class="g-t-m">tercja wielka w górę</text>
+<rect x="174" y="98" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="200" y="98" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="226" y="98" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="229" y="137.7" width="20" height="20.3" rx="3" class="g-key-b"/>
+<rect x="252" y="98" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="278" y="98" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="304" y="98" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="330" y="98" width="26" height="64" rx="2" class="g-key-w"/>
+<g class="k-8"><rect x="333" y="137.7" width="20" height="20.3" rx="3" class="g-box-r"/></g>
+<rect x="191.9" y="98" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="217.9" y="98" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="269.9" y="98" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="295.9" y="98" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="321.9" y="98" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<g class="k-3"><rect x="297.9" y="114.4" width="12.1" height="19" rx="2.5" class="g-box-r"/></g>
+<text x="4" y="164" font-size="15" class="g-t"><tspan class="r-wyrozniony g-t-r g-t-b">E  </tspan><tspan class="k-3 g-t-r g-t-b">G#  </tspan><tspan class="k-8 g-t-r g-t-b">B</tspan></text>
+<text x="4" y="186" font-size="13" class="g-t">E zostaje, C → B, G → G#</text>
+<text x="4" y="226" font-size="18" class="g-t g-t-b">C → A</text>
+<text x="4" y="246" font-size="13" class="g-t-m">tercja mała w dół</text>
+<rect x="174" y="202" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="200" y="202" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="226" y="202" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="229" y="241.7" width="20" height="20.3" rx="3" class="g-key-b"/>
+<rect x="252" y="202" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="278" y="202" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="304" y="202" width="26" height="64" rx="2" class="g-key-w"/>
+<g class="k-8"><rect x="307" y="241.7" width="20" height="20.3" rx="3" class="g-box-r"/></g>
+<rect x="330" y="202" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="191.9" y="202" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="217.9" y="202" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="269.9" y="202" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="295.9" y="202" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="321.9" y="202" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<g class="k-3"><rect x="193.9" y="218.4" width="12.1" height="19" rx="2.5" class="g-box-r"/></g>
+<text x="4" y="268" font-size="15" class="g-t"><tspan class="k-8 g-t-r g-t-b">A  </tspan><tspan class="k-3 g-t-r g-t-b">C#  </tspan><tspan class="r-wyrozniony g-t-r g-t-b">E</tspan></text>
+<text x="4" y="290" font-size="13" class="g-t">E zostaje, C → C#, G → A</text>
+<text x="4" y="330" font-size="18" class="g-t g-t-b">C → Ab</text>
+<text x="4" y="350" font-size="13" class="g-t-m">tercja wielka w dół</text>
+<rect x="174" y="306" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="177" y="345.7" width="20" height="20.3" rx="3" class="g-key-b"/>
+<rect x="200" y="306" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="226" y="306" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="252" y="306" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="278" y="306" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="304" y="306" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="330" y="306" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="191.9" y="306" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="217.9" y="306" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="269.9" y="306" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="295.9" y="306" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="321.9" y="306" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<g class="k-5"><rect x="297.9" y="322.4" width="12.1" height="19" rx="2.5" class="g-box-r"/></g>
+<g class="k-5"><rect x="219.9" y="322.4" width="12.1" height="19" rx="2.5" class="g-box-r"/></g>
+<text x="4" y="372" font-size="15" class="g-t"><tspan class="k-5 g-t-r g-t-b">Ab  </tspan><tspan class="r-wyrozniony g-t-r g-t-b">C  </tspan><tspan class="k-5 g-t-r g-t-b">Eb</tspan></text>
+<text x="4" y="394" font-size="13" class="g-t">C zostaje, E → Eb, G → Ab</text>
+<text x="4" y="434" font-size="18" class="g-t g-t-b">C → Eb</text>
+<text x="4" y="454" font-size="13" class="g-t-m">tercja mała w górę</text>
+<rect x="174" y="410" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="200" y="410" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="226" y="410" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="252" y="410" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="278" y="410" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="281" y="449.7" width="20" height="20.3" rx="3" class="g-key-b"/>
+<rect x="304" y="410" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="330" y="410" width="26" height="64" rx="2" class="g-key-w"/>
+<rect x="191.9" y="410" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="217.9" y="410" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="269.9" y="410" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="295.9" y="410" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<rect x="321.9" y="410" width="16.1" height="38.4" rx="2" class="g-key-b"/>
+<g class="k-5"><rect x="219.9" y="426.4" width="12.1" height="19" rx="2.5" class="g-box-r"/></g>
+<g class="k-5"><rect x="323.9" y="426.4" width="12.1" height="19" rx="2.5" class="g-box-r"/></g>
+<text x="4" y="476" font-size="15" class="g-t"><tspan class="k-5 g-t-r g-t-b">Eb  </tspan><tspan class="r-wyrozniony g-t-r g-t-b">G  </tspan><tspan class="k-5 g-t-r g-t-b">Bb</tspan></text>
+<text x="4" y="498" font-size="13" class="g-t">G zostaje, C → Bb, E → Eb</text>
+<rect x="4" y="514" width="16" height="20" rx="2" class="g-key-w"/>
+<rect x="6.5" y="522" width="11" height="9.5" rx="2" class="g-key-b"/>
+<text x="26" y="530" font-size="14" class="g-t">dźwięk akordu C (wspólny)</text>
+<g class="k-3"><rect x="4" y="542.4" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="554" font-size="14" class="g-t">podwyższony, spoza C-dur</text>
+<g class="k-5"><rect x="4" y="566.4" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="578" font-size="14" class="g-t">obniżony, spoza C-dur</text>
+<g class="k-8"><rect x="4" y="590.4" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="602" font-size="14" class="g-t">inny dźwięk z C-dur</text>
+</svg>

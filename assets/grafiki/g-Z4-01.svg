@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 508">
+<text x="8" y="18" font-size="12.5" class="g-t-m g-t-i">najjaśniejszy</text>
+<rect x="8" y="28" width="344" height="42" rx="8" class="g-box" stroke-width="1.2"/>
+<text x="18" y="47" font-size="14.5" class="g-t g-t-b">lidyjski</text>
+<text x="18" y="62" font-size="12" class="g-t-m">dur</text>
+<g class="r-tonika"><circle cx="142" cy="49" r="13.5" class="g-dot"/><text x="142" y="53.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g><circle cx="173" cy="49" r="13.5" class="g-dot-hollow"/><text x="173" y="53.7" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text></g>
+<g><circle cx="204" cy="49" r="13.5" class="g-dot-hollow"/><text x="204" y="53.7" font-size="13" class="g-t g-t-b" text-anchor="middle">E</text></g>
+<g class="r-charakterystyczny"><circle cx="235" cy="49" r="13.5" class="g-dot"/><text x="235" y="53.7" font-size="13" class="g-dot-t" text-anchor="middle">F#</text></g>
+<g><circle cx="266" cy="49" r="13.5" class="g-dot-hollow"/><text x="266" y="53.7" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text></g>
+<g><circle cx="297" cy="49" r="13.5" class="g-dot-hollow"/><text x="297" y="53.7" font-size="13" class="g-t g-t-b" text-anchor="middle">A</text></g>
+<g><circle cx="328" cy="49" r="13.5" class="g-dot-hollow"/><text x="328" y="53.7" font-size="13" class="g-t g-t-b" text-anchor="middle">B</text></g>
+<line x1="235" y1="72" x2="235" y2="85.2" class="g-line-ink" stroke-width="1.4"/><polygon points="235,90 232.6,84.5 237.4,84.5" class="g-fill-ink"/>
+<text x="242" y="86" font-size="12.5" class="g-t g-t-sb">#4 → 4</text>
+<rect x="8" y="92" width="344" height="42" rx="8" class="g-box" stroke-width="1.2"/>
+<text x="18" y="111" font-size="14.5" class="g-t g-t-b">joński</text>
+<text x="18" y="126" font-size="12" class="g-t-m">dur (odniesienie)</text>
+<g class="r-tonika"><circle cx="142" cy="113" r="13.5" class="g-dot"/><text x="142" y="117.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g><circle cx="173" cy="113" r="13.5" class="g-dot-hollow"/><text x="173" y="117.7" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text></g>
+<g><circle cx="204" cy="113" r="13.5" class="g-dot-hollow"/><text x="204" y="117.7" font-size="13" class="g-t g-t-b" text-anchor="middle">E</text></g>
+<g><circle cx="235" cy="113" r="13.5" class="g-dot-hollow"/><text x="235" y="117.7" font-size="13" class="g-t g-t-b" text-anchor="middle">F</text></g>
+<g><circle cx="266" cy="113" r="13.5" class="g-dot-hollow"/><text x="266" y="117.7" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text></g>
+<g><circle cx="297" cy="113" r="13.5" class="g-dot-hollow"/><text x="297" y="117.7" font-size="13" class="g-t g-t-b" text-anchor="middle">A</text></g>
+<g><circle cx="328" cy="113" r="13.5" class="g-dot-hollow"/><text x="328" y="117.7" font-size="13" class="g-t g-t-b" text-anchor="middle">B</text></g>
+<line x1="328" y1="136" x2="328" y2="149.2" class="g-line-ink" stroke-width="1.4"/><polygon points="328,154 325.6,148.5 330.4,148.5" class="g-fill-ink"/>
+<text x="321" y="150" font-size="12.5" class="g-t g-t-sb" text-anchor="end">7 → b7</text>
+<rect x="8" y="156" width="344" height="42" rx="8" class="g-box" stroke-width="1.2"/>
+<text x="18" y="175" font-size="14.5" class="g-t g-t-b">miksolidyjski</text>
+<text x="18" y="190" font-size="12" class="g-t-m">dur</text>
+<g class="r-tonika"><circle cx="142" cy="177" r="13.5" class="g-dot"/><text x="142" y="181.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g><circle cx="173" cy="177" r="13.5" class="g-dot-hollow"/><text x="173" y="181.7" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text></g>
+<g><circle cx="204" cy="177" r="13.5" class="g-dot-hollow"/><text x="204" y="181.7" font-size="13" class="g-t g-t-b" text-anchor="middle">E</text></g>
+<g><circle cx="235" cy="177" r="13.5" class="g-dot-hollow"/><text x="235" y="181.7" font-size="13" class="g-t g-t-b" text-anchor="middle">F</text></g>
+<g><circle cx="266" cy="177" r="13.5" class="g-dot-hollow"/><text x="266" y="181.7" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text></g>
+<g><circle cx="297" cy="177" r="13.5" class="g-dot-hollow"/><text x="297" y="181.7" font-size="13" class="g-t g-t-b" text-anchor="middle">A</text></g>
+<g class="r-charakterystyczny"><circle cx="328" cy="177" r="13.5" class="g-dot"/><text x="328" y="181.7" font-size="13" class="g-dot-t" text-anchor="middle">Bb</text></g>
+<line x1="204" y1="200" x2="204" y2="213.2" class="g-line-ink" stroke-width="1.4"/><polygon points="204,218 201.6,212.5 206.4,212.5" class="g-fill-ink"/>
+<text x="211" y="214" font-size="12.5" class="g-t g-t-sb">3 → b3</text>
+<rect x="8" y="220" width="344" height="42" rx="8" class="g-box" stroke-width="1.2"/>
+<text x="18" y="239" font-size="14.5" class="g-t g-t-b">dorycki</text>
+<text x="18" y="254" font-size="12" class="g-t-m">mol</text>
+<g class="r-tonika"><circle cx="142" cy="241" r="13.5" class="g-dot"/><text x="142" y="245.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g><circle cx="173" cy="241" r="13.5" class="g-dot-hollow"/><text x="173" y="245.7" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text></g>
+<g><circle cx="204" cy="241" r="13.5" class="g-dot-hollow"/><text x="204" y="245.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Eb</text></g>
+<g><circle cx="235" cy="241" r="13.5" class="g-dot-hollow"/><text x="235" y="245.7" font-size="13" class="g-t g-t-b" text-anchor="middle">F</text></g>
+<g><circle cx="266" cy="241" r="13.5" class="g-dot-hollow"/><text x="266" y="245.7" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text></g>
+<g class="r-charakterystyczny"><circle cx="297" cy="241" r="13.5" class="g-dot"/><text x="297" y="245.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text></g>
+<g><circle cx="328" cy="241" r="13.5" class="g-dot-hollow"/><text x="328" y="245.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Bb</text></g>
+<line x1="297" y1="264" x2="297" y2="277.2" class="g-line-ink" stroke-width="1.4"/><polygon points="297,282 294.6,276.5 299.4,276.5" class="g-fill-ink"/>
+<text x="304" y="278" font-size="12.5" class="g-t g-t-sb">6 → b6</text>
+<rect x="8" y="284" width="344" height="42" rx="8" class="g-box" stroke-width="1.2"/>
+<text x="18" y="303" font-size="14.5" class="g-t g-t-b">eolski</text>
+<text x="18" y="318" font-size="12" class="g-t-m">mol (odniesienie)</text>
+<g class="r-tonika"><circle cx="142" cy="305" r="13.5" class="g-dot"/><text x="142" y="309.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g><circle cx="173" cy="305" r="13.5" class="g-dot-hollow"/><text x="173" y="309.7" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text></g>
+<g><circle cx="204" cy="305" r="13.5" class="g-dot-hollow"/><text x="204" y="309.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Eb</text></g>
+<g><circle cx="235" cy="305" r="13.5" class="g-dot-hollow"/><text x="235" y="309.7" font-size="13" class="g-t g-t-b" text-anchor="middle">F</text></g>
+<g><circle cx="266" cy="305" r="13.5" class="g-dot-hollow"/><text x="266" y="309.7" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text></g>
+<g><circle cx="297" cy="305" r="13.5" class="g-dot-hollow"/><text x="297" y="309.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Ab</text></g>
+<g><circle cx="328" cy="305" r="13.5" class="g-dot-hollow"/><text x="328" y="309.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Bb</text></g>
+<line x1="173" y1="328" x2="173" y2="341.2" class="g-line-ink" stroke-width="1.4"/><polygon points="173,346 170.6,340.5 175.4,340.5" class="g-fill-ink"/>
+<text x="180" y="342" font-size="12.5" class="g-t g-t-sb">2 → b2</text>
+<rect x="8" y="348" width="344" height="42" rx="8" class="g-box" stroke-width="1.2"/>
+<text x="18" y="367" font-size="14.5" class="g-t g-t-b">frygijski</text>
+<text x="18" y="382" font-size="12" class="g-t-m">mol</text>
+<g class="r-tonika"><circle cx="142" cy="369" r="13.5" class="g-dot"/><text x="142" y="373.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-charakterystyczny"><circle cx="173" cy="369" r="13.5" class="g-dot"/><text x="173" y="373.7" font-size="13" class="g-dot-t" text-anchor="middle">Db</text></g>
+<g><circle cx="204" cy="369" r="13.5" class="g-dot-hollow"/><text x="204" y="373.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Eb</text></g>
+<g><circle cx="235" cy="369" r="13.5" class="g-dot-hollow"/><text x="235" y="373.7" font-size="13" class="g-t g-t-b" text-anchor="middle">F</text></g>
+<g><circle cx="266" cy="369" r="13.5" class="g-dot-hollow"/><text x="266" y="373.7" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text></g>
+<g><circle cx="297" cy="369" r="13.5" class="g-dot-hollow"/><text x="297" y="373.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Ab</text></g>
+<g><circle cx="328" cy="369" r="13.5" class="g-dot-hollow"/><text x="328" y="373.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Bb</text></g>
+<line x1="266" y1="392" x2="266" y2="405.2" class="g-line-ink" stroke-width="1.4"/><polygon points="266,410 263.6,404.5 268.4,404.5" class="g-fill-ink"/>
+<text x="273" y="406" font-size="12.5" class="g-t g-t-sb">5 → b5</text>
+<rect x="8" y="412" width="344" height="42" rx="8" class="g-box" stroke-width="1.2"/>
+<text x="18" y="431" font-size="14.5" class="g-t g-t-b">lokrycki</text>
+<text x="18" y="446" font-size="12" class="g-t-m">zmniejszony</text>
+<g class="r-tonika"><circle cx="142" cy="433" r="13.5" class="g-dot"/><text x="142" y="437.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="r-charakterystyczny"><circle cx="173" cy="433" r="13.5" class="g-dot"/><text x="173" y="437.7" font-size="13" class="g-dot-t" text-anchor="middle">Db</text></g>
+<g><circle cx="204" cy="433" r="13.5" class="g-dot-hollow"/><text x="204" y="437.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Eb</text></g>
+<g><circle cx="235" cy="433" r="13.5" class="g-dot-hollow"/><text x="235" y="437.7" font-size="13" class="g-t g-t-b" text-anchor="middle">F</text></g>
+<g class="r-charakterystyczny"><circle cx="266" cy="433" r="13.5" class="g-dot"/><text x="266" y="437.7" font-size="13" class="g-dot-t" text-anchor="middle">Gb</text></g>
+<g><circle cx="297" cy="433" r="13.5" class="g-dot-hollow"/><text x="297" y="437.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Ab</text></g>
+<g><circle cx="328" cy="433" r="13.5" class="g-dot-hollow"/><text x="328" y="437.7" font-size="13" class="g-t g-t-b" text-anchor="middle">Bb</text></g>
+<text x="8" y="472" font-size="12.5" class="g-t-m g-t-i">najciemniejszy</text>
+<text x="352" y="472" font-size="12.5" class="g-t-m" text-anchor="end">strzałka: stopień, który się obniża</text>
+<g class="r-tonika"><circle cx="14" cy="493.4" r="6" class="g-fill-r"/></g>
+<text x="26" y="498" font-size="13" class="g-t">tonika C</text>
+<g class="r-charakterystyczny"><circle cx="100.1" cy="493.4" r="6" class="g-fill-r"/></g>
+<text x="112.1" y="498" font-size="13" class="g-t">dźwięk charakterystyczny</text>
+</svg>

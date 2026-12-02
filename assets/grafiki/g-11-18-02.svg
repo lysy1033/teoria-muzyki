@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 443">
+<text x="8" y="20" font-size="13" class="g-t-m g-t-sb">coraz ciemniej</text>
+<text x="432" y="34" font-size="14" class="g-t g-t-b" text-anchor="end">E eolski (e-moll naturalna)</text>
+<g class="r-tonika"><rect x="39" y="42" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-tonika"><text x="54.4" y="59" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tonika"><text x="54.4" y="75" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<rect x="71.8" y="42" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="104.7" y="42" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="120.1" y="59" font-size="13" class="g-t-on g-t-b" text-anchor="middle">F#</text></g>
+<g class="r-inne"><text x="120.1" y="75" font-size="12" class="g-t-on" text-anchor="middle">2</text></g>
+<g class="r-inne"><rect x="137.5" y="42" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="152.9" y="59" font-size="13" class="g-t-on g-t-b" text-anchor="middle">G</text></g>
+<g class="r-inne"><text x="152.9" y="75" font-size="12" class="g-t-on" text-anchor="middle">b3</text></g>
+<rect x="170.3" y="42" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="203.2" y="42" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="218.6" y="59" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-inne"><text x="218.6" y="75" font-size="12" class="g-t-on" text-anchor="middle">4</text></g>
+<rect x="236" y="42" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="268.8" y="42" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="284.3" y="59" font-size="13" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<g class="r-inne"><text x="284.3" y="75" font-size="12" class="g-t-on" text-anchor="middle">5</text></g>
+<g class="r-inne"><rect x="301.7" y="42" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="317.1" y="59" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-inne"><text x="317.1" y="75" font-size="12" class="g-t-on" text-anchor="middle">b6</text></g>
+<rect x="334.5" y="42" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="367.3" y="42" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="382.8" y="59" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-inne"><text x="382.8" y="75" font-size="12" class="g-t-on" text-anchor="middle">b7</text></g>
+<rect x="400.2" y="42" width="30.8" height="40" rx="3" class="g-box"/>
+<text x="432" y="124" font-size="14" class="g-t g-t-b" text-anchor="end">E frygijski</text>
+<g class="r-tonika"><rect x="39" y="132" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-tonika"><text x="54.4" y="149" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tonika"><text x="54.4" y="165" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<g class="r-charakterystyczny"><rect x="71.8" y="132" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-charakterystyczny"><text x="87.3" y="149" font-size="13" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="r-charakterystyczny"><text x="87.3" y="165" font-size="12" class="g-t-on" text-anchor="middle">b2</text></g>
+<rect x="104.7" y="132" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="137.5" y="132" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="152.9" y="149" font-size="13" class="g-t-on g-t-b" text-anchor="middle">G</text></g>
+<g class="r-inne"><text x="152.9" y="165" font-size="12" class="g-t-on" text-anchor="middle">b3</text></g>
+<rect x="170.3" y="132" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="203.2" y="132" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="218.6" y="149" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-inne"><text x="218.6" y="165" font-size="12" class="g-t-on" text-anchor="middle">4</text></g>
+<rect x="236" y="132" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="268.8" y="132" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="284.3" y="149" font-size="13" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<g class="r-inne"><text x="284.3" y="165" font-size="12" class="g-t-on" text-anchor="middle">5</text></g>
+<g class="r-inne"><rect x="301.7" y="132" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="317.1" y="149" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-inne"><text x="317.1" y="165" font-size="12" class="g-t-on" text-anchor="middle">b6</text></g>
+<rect x="334.5" y="132" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="367.3" y="132" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="382.8" y="149" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-inne"><text x="382.8" y="165" font-size="12" class="g-t-on" text-anchor="middle">b7</text></g>
+<rect x="400.2" y="132" width="30.8" height="40" rx="3" class="g-box"/>
+<text x="432" y="214" font-size="14" class="g-t g-t-b" text-anchor="end">E lokrycki</text>
+<g class="r-tonika"><rect x="39" y="222" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-tonika"><text x="54.4" y="239" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tonika"><text x="54.4" y="255" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<g class="r-charakterystyczny"><rect x="71.8" y="222" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-charakterystyczny"><text x="87.3" y="239" font-size="13" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="r-charakterystyczny"><text x="87.3" y="255" font-size="12" class="g-t-on" text-anchor="middle">b2</text></g>
+<rect x="104.7" y="222" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="137.5" y="222" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="152.9" y="239" font-size="13" class="g-t-on g-t-b" text-anchor="middle">G</text></g>
+<g class="r-inne"><text x="152.9" y="255" font-size="12" class="g-t-on" text-anchor="middle">b3</text></g>
+<rect x="170.3" y="222" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="203.2" y="222" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="218.6" y="239" font-size="13" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-inne"><text x="218.6" y="255" font-size="12" class="g-t-on" text-anchor="middle">4</text></g>
+<g class="r-charakterystyczny"><rect x="236" y="222" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-charakterystyczny"><text x="251.4" y="239" font-size="13" class="g-t-on g-t-b" text-anchor="middle">Bb</text></g>
+<g class="r-charakterystyczny"><text x="251.4" y="255" font-size="12" class="g-t-on" text-anchor="middle">b5</text></g>
+<rect x="268.8" y="222" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="301.7" y="222" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="317.1" y="239" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-inne"><text x="317.1" y="255" font-size="12" class="g-t-on" text-anchor="middle">b6</text></g>
+<rect x="334.5" y="222" width="30.8" height="40" rx="3" class="g-box"/>
+<g class="r-inne"><rect x="367.3" y="222" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-inne"><text x="382.8" y="239" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-inne"><text x="382.8" y="255" font-size="12" class="g-t-on" text-anchor="middle">b7</text></g>
+<rect x="400.2" y="222" width="30.8" height="40" rx="3" class="g-box"/>
+<text x="432" y="304" font-size="14" class="g-t g-t-b" text-anchor="end">Chromatyka (bez trybu)</text>
+<g class="r-tonika"><rect x="39" y="312" width="30.8" height="40" rx="3" class="g-box-r"/></g>
+<g class="r-tonika"><text x="54.4" y="329" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tonika"><text x="54.4" y="345" font-size="12" class="g-t-on" text-anchor="middle">1</text></g>
+<rect x="71.8" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="87.3" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="104.7" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="120.1" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">F#</text>
+<rect x="137.5" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="152.9" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="170.3" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="185.8" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">G#</text>
+<rect x="203.2" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="218.6" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">A</text>
+<rect x="236" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="251.4" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">Bb</text>
+<rect x="268.8" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="284.3" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">B</text>
+<rect x="301.7" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="317.1" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="334.5" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="349.9" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">C#</text>
+<rect x="367.3" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="382.8" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text>
+<rect x="400.2" y="312" width="30.8" height="40" rx="3" class="g-box-2"/>
+<text x="415.6" y="337" font-size="13" class="g-t g-t-b" text-anchor="middle">D#</text>
+<rect x="37" y="310" width="34.8" height="44" rx="4" class="g-line-ink" stroke-width="2.6"/>
+<rect x="266.8" y="310" width="34.8" height="44" rx="4" class="g-line-ink" stroke-width="2.6"/>
+<g class="r-charakterystyczny"><line x1="120.1" y1="85" x2="93.4" y2="124.4" class="g-line-r" stroke-width="2.2"/><polygon points="90.3,129 91.5,122.1 96.2,125.3" class="g-fill-ri"/></g>
+<g class="r-charakterystyczny"><text x="132.1" y="112" font-size="13" class="g-t-r g-t-b">2 → b2</text></g>
+<g class="r-charakterystyczny"><line x1="284.3" y1="175" x2="257.6" y2="214.4" class="g-line-r" stroke-width="2.2"/><polygon points="254.4,219 255.6,212.1 260.4,215.3" class="g-fill-ri"/></g>
+<g class="r-charakterystyczny"><text x="243.4" y="202" font-size="13" class="g-t-r g-t-b" text-anchor="end">5 → b5 (tryton od toniki)</text></g>
+<text x="169.3" y="372" font-size="13" class="g-t g-t-b" text-anchor="middle">kotwice: tonika i kwinta</text>
+<line x1="54.4" y1="356" x2="54.4" y2="362" class="g-line-ink" stroke-width="2"/>
+<line x1="284.3" y1="356" x2="284.3" y2="362" class="g-line-ink" stroke-width="2"/>
+<line x1="16" y1="40" x2="16" y2="344.8" class="g-line-ink" stroke-width="2.4"/><polygon points="16,352 12.3,343.8 19.7,343.8" class="g-fill-ink"/>
+<g class="r-tonika"><rect x="8" y="391.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="24" y="402" font-size="13" class="g-t">tonika E</text>
+<g class="r-charakterystyczny"><rect x="94.1" y="391.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="110.1" y="402" font-size="13" class="g-t">dźwięk przyciemniony względem e-moll (b2, b5)</text>
+<g class="r-inne"><rect x="8" y="413.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="24" y="424" font-size="13" class="g-t">pozostałe dźwięki skali</text>
+</svg>

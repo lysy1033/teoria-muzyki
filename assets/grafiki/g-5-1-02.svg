@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380">
+<g class="r-wyrozniony"><circle cx="36" cy="34" r="24" class="g-fill-r"/></g>
+<g class="r-wyrozniony"><text x="36" y="41.5" font-size="21" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<text x="72" y="29" font-size="15" class="g-t g-t-b">rola w tonacji: 4. stopień C-dur</text>
+<text x="72" y="50" font-size="14" class="g-t-m">ciąży półtonem w dół do E, zawsze</text>
+<text x="12" y="92" font-size="15" class="g-t g-t-b">rola w akordzie: zmienia się</text>
+<line x1="12" y1="106" x2="368" y2="106" class="g-line" stroke-width="1"/>
+<text x="14" y="141" font-size="19" class="g-t g-t-b">F</text>
+<g class="r-tonika"><rect x="84" y="117" width="34" height="34" rx="6" class="g-box-r"/></g>
+<g class="r-tonika"><text x="101" y="140" font-size="17" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<rect x="124" y="117" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="141" y="140" font-size="16" class="g-t" text-anchor="middle">A</text>
+<rect x="164" y="117" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="181" y="140" font-size="16" class="g-t" text-anchor="middle">C</text>
+<g class="r-tonika"><text x="254" y="140" font-size="15" class="g-t-r g-t-b">pryma</text></g>
+<line x1="12" y1="162" x2="368" y2="162" class="g-line" stroke-width="1"/>
+<text x="14" y="197" font-size="19" class="g-t g-t-b">Dm</text>
+<rect x="84" y="173" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="101" y="196" font-size="16" class="g-t" text-anchor="middle">D</text>
+<g class="r-tercja"><rect x="124" y="173" width="34" height="34" rx="6" class="g-box-r"/></g>
+<g class="r-tercja"><text x="141" y="196" font-size="17" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<rect x="164" y="173" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="181" y="196" font-size="16" class="g-t" text-anchor="middle">A</text>
+<g class="r-tercja"><text x="254" y="196" font-size="15" class="g-t-r g-t-b">tercja</text></g>
+<line x1="12" y1="218" x2="368" y2="218" class="g-line" stroke-width="1"/>
+<text x="14" y="253" font-size="19" class="g-t g-t-b">Bdim</text>
+<rect x="84" y="229" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="101" y="252" font-size="16" class="g-t" text-anchor="middle">B</text>
+<rect x="124" y="229" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="141" y="252" font-size="16" class="g-t" text-anchor="middle">D</text>
+<g class="r-kwinta"><rect x="164" y="229" width="34" height="34" rx="6" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="181" y="252" font-size="17" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="r-kwinta"><text x="254" y="243" font-size="15" class="g-t-r g-t-b">kwinta</text></g>
+<text x="254" y="261" font-size="14" class="g-t-m">zmniejszona</text>
+<line x1="12" y1="274" x2="368" y2="274" class="g-line" stroke-width="1"/>
+<text x="14" y="309" font-size="19" class="g-t g-t-b">G7</text>
+<rect x="84" y="285" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="101" y="308" font-size="16" class="g-t" text-anchor="middle">G</text>
+<rect x="124" y="285" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="141" y="308" font-size="16" class="g-t" text-anchor="middle">B</text>
+<rect x="164" y="285" width="34" height="34" rx="6" class="g-box-2"/>
+<text x="181" y="308" font-size="16" class="g-t" text-anchor="middle">D</text>
+<g class="r-septyma"><rect x="204" y="285" width="34" height="34" rx="6" class="g-box-r"/></g>
+<g class="r-septyma"><text x="221" y="308" font-size="17" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="r-septyma"><text x="254" y="299" font-size="15" class="g-t-r g-t-b">septyma</text></g>
+<text x="254" y="317" font-size="14" class="g-t-m">w trytonie B-F</text>
+<line x1="221" y1="320" x2="221" y2="330.8" class="g-line-ink" stroke-width="2.4"/><polygon points="221,338 217.3,329.8 224.7,329.8" class="g-fill-ink"/>
+<rect x="204" y="340" width="34" height="30" rx="6" class="g-box g-dash" stroke-width="1.4"/>
+<text x="221" y="361" font-size="16" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="251" y="352" font-size="14" class="g-t g-t-sb">tu ciążenie</text>
+<text x="251" y="369" font-size="14" class="g-t g-t-sb">słychać najmocniej</text>
+</svg>

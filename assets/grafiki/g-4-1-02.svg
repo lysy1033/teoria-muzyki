@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 331">
+<text x="62" y="18" font-size="13" class="g-t-m">to samo tempo: uderzenia w równych odstępach</text>
+<text x="10" y="70" font-size="18" class="g-t g-t-b">4/4</text>
+<line x1="62" y1="46" x2="62" y2="82" class="g-line-ink" stroke-width="2.2"/>
+<g class="k-6"><circle cx="76" cy="64" r="9" class="g-dot"/></g>
+<g class="k-6"><text x="76" y="95" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="104" cy="64" r="4.5" class="g-fill-muted"/>
+<text x="104" y="95" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<g class="k-6"><circle cx="132" cy="64" r="7.5" class="g-dot-ring"/></g>
+<g class="k-6"><text x="132" y="95" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">3</text></g>
+<circle cx="160" cy="64" r="4.5" class="g-fill-muted"/>
+<text x="160" y="95" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<line x1="174" y1="46" x2="174" y2="82" class="g-line-ink" stroke-width="2.2"/>
+<g class="k-6"><circle cx="188" cy="64" r="9" class="g-dot"/></g>
+<g class="k-6"><text x="188" y="95" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="216" cy="64" r="4.5" class="g-fill-muted"/>
+<text x="216" y="95" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<g class="k-6"><circle cx="244" cy="64" r="7.5" class="g-dot-ring"/></g>
+<g class="k-6"><text x="244" y="95" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">3</text></g>
+<circle cx="272" cy="64" r="4.5" class="g-fill-muted"/>
+<text x="272" y="95" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<line x1="286" y1="46" x2="286" y2="82" class="g-line-ink" stroke-width="2.2"/>
+<text x="300" y="69" font-size="13.5" class="g-t-m g-t-i">rock, pop</text>
+<text x="10" y="144" font-size="18" class="g-t g-t-b">3/4</text>
+<line x1="62" y1="120" x2="62" y2="156" class="g-line-ink" stroke-width="2.2"/>
+<g class="k-6"><circle cx="76" cy="138" r="9" class="g-dot"/></g>
+<g class="k-6"><text x="76" y="169" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="104" cy="138" r="4.5" class="g-fill-muted"/>
+<text x="104" y="169" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<circle cx="132" cy="138" r="4.5" class="g-fill-muted"/>
+<text x="132" y="169" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<line x1="146" y1="120" x2="146" y2="156" class="g-line-ink" stroke-width="2.2"/>
+<g class="k-6"><circle cx="160" cy="138" r="9" class="g-dot"/></g>
+<g class="k-6"><text x="160" y="169" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="188" cy="138" r="4.5" class="g-fill-muted"/>
+<text x="188" y="169" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<circle cx="216" cy="138" r="4.5" class="g-fill-muted"/>
+<text x="216" y="169" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<line x1="230" y1="120" x2="230" y2="156" class="g-line-ink" stroke-width="2.2"/>
+<text x="244" y="143" font-size="13.5" class="g-t-m g-t-i">walc</text>
+<text x="10" y="218" font-size="18" class="g-t g-t-b">2/4</text>
+<line x1="62" y1="194" x2="62" y2="230" class="g-line-ink" stroke-width="2.2"/>
+<g class="k-6"><circle cx="76" cy="212" r="9" class="g-dot"/></g>
+<g class="k-6"><text x="76" y="243" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="104" cy="212" r="4.5" class="g-fill-muted"/>
+<text x="104" y="243" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<line x1="118" y1="194" x2="118" y2="230" class="g-line-ink" stroke-width="2.2"/>
+<g class="k-6"><circle cx="132" cy="212" r="9" class="g-dot"/></g>
+<g class="k-6"><text x="132" y="243" font-size="14" class="g-t-r g-t-b" text-anchor="middle">1</text></g>
+<circle cx="160" cy="212" r="4.5" class="g-fill-muted"/>
+<text x="160" y="243" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<line x1="174" y1="194" x2="174" y2="230" class="g-line-ink" stroke-width="2.2"/>
+<text x="188" y="217" font-size="13.5" class="g-t-m g-t-i">marsz</text>
+<g class="k-6"><circle cx="18" cy="267.5" r="8" class="g-dot"/></g>
+<text x="34" y="272" font-size="13.5" class="g-t">akcent: „raz”</text>
+<g class="k-6"><circle cx="18" cy="289.5" r="6.5" class="g-dot-ring"/></g>
+<text x="34" y="294" font-size="13.5" class="g-t">lżejszy akcent („trzy” w 4/4)</text>
+<circle cx="18" cy="311.5" r="4.5" class="g-fill-muted"/>
+<text x="34" y="316" font-size="13.5" class="g-t">pozostałe uderzenia</text>
+</svg>

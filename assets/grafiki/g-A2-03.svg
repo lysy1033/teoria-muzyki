@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 319">
+<path d="M8 64 H330 Q392 64 392 139.0 Q392 214 330 214 H8 Z" class="g-wood" stroke-width="1.5"/>
+<text x="14" y="52" font-size="12.5" class="g-t-m">← w stronę gryfu</text>
+<g class="k-6">
+<rect x="166" y="74" width="40" height="130" rx="4" class="g-box-soft g-dash"/>
+</g>
+<g class="k-7">
+<rect x="290" y="74" width="30" height="130" rx="4" class="g-box-soft"/>
+</g>
+<line x1="8" y1="92" x2="334" y2="92" class="g-string" stroke-width="1"/>
+<circle cx="334" cy="92" r="3" class="g-fill-ink"/>
+<line x1="8" y1="111" x2="334" y2="111" class="g-string" stroke-width="1.3"/>
+<circle cx="334" cy="111" r="3" class="g-fill-ink"/>
+<line x1="8" y1="130" x2="334" y2="130" class="g-string" stroke-width="1.6"/>
+<circle cx="334" cy="130" r="3" class="g-fill-ink"/>
+<line x1="8" y1="149" x2="334" y2="149" class="g-string" stroke-width="1.9"/>
+<circle cx="334" cy="149" r="3" class="g-fill-ink"/>
+<line x1="8" y1="168" x2="334" y2="168" class="g-string" stroke-width="2.2"/>
+<circle cx="334" cy="168" r="3" class="g-fill-ink"/>
+<line x1="8" y1="187" x2="334" y2="187" class="g-string" stroke-width="2.5"/>
+<circle cx="334" cy="187" r="3" class="g-fill-ink"/>
+<rect x="322" y="78" width="26" height="122" rx="4" class="g-box-2"/>
+<line x1="328" y1="82" x2="328" y2="196" class="g-line-ink" stroke-width="3"/>
+<circle cx="334" cy="92" r="3" class="g-fill-ink"/>
+<circle cx="334" cy="111" r="3" class="g-fill-ink"/>
+<circle cx="334" cy="130" r="3" class="g-fill-ink"/>
+<circle cx="334" cy="149" r="3" class="g-fill-ink"/>
+<circle cx="334" cy="168" r="3" class="g-fill-ink"/>
+<circle cx="334" cy="187" r="3" class="g-fill-ink"/>
+<text x="348" y="30" font-size="13.5" class="g-t g-t-b" text-anchor="middle">mostek</text>
+<line x1="348" y1="36" x2="339.4" y2="70.6" class="g-line-ink" stroke-width="1.5"/>
+<polygon points="338,76 336.8,69.1 342.3,70.5" class="g-fill-ink"/>
+<rect x="293" y="20" width="24" height="180" rx="12" class="g-none g-line-ink" stroke-width="2"/>
+<text x="282" y="30" font-size="13.5" class="g-t g-t-b" text-anchor="end">krawędź dłoni</text>
+<line x1="284" y1="26" x2="292" y2="30" class="g-line-ink" stroke-width="1.5"/>
+<g class="k-6">
+<line x1="186" y1="204" x2="186" y2="230" class="g-line-r" stroke-width="1.5"/>
+<text x="186" y="244" font-size="14" class="g-t-r g-t-b" text-anchor="middle">za daleko</text>
+</g>
+<text x="186" y="263" font-size="13" class="g-t" text-anchor="middle">struna w ogóle nie brzmi</text>
+<g class="k-7">
+<line x1="305" y1="204" x2="305" y2="270" class="g-line-r" stroke-width="1.5"/>
+<text x="392" y="286" font-size="14" class="g-t-r g-t-b" text-anchor="end">tu: tuż przy mostku</text>
+</g>
+<text x="392" y="305" font-size="13" class="g-t" text-anchor="end">dźwięk głuchy, ale wyraźny</text>
+</svg>

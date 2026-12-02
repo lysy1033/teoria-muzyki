@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560">
+<g class="r-wyrozniony"><rect x="8" y="8" width="344" height="36" rx="8" class="g-box-line-r" stroke-width="1.6"/></g>
+<text x="20" y="32" font-size="15" class="g-t g-t-b">1. Znajdź tonikę</text>
+<text x="342" y="32" font-size="13" class="g-t-m" text-anchor="end">D1, D5</text>
+<line x1="56" y1="44" x2="56" y2="56.4" class="g-line-s" stroke-width="1.6"/><polygon points="56,62 53.1,55.6 58.9,55.6" class="g-fill-muted"/>
+<g class="r-wyrozniony"><rect x="8" y="64" width="344" height="36" rx="8" class="g-box-line-r" stroke-width="1.6"/></g>
+<text x="20" y="88" font-size="15" class="g-t g-t-b">2. Jaki akord na tonice?</text>
+<line x1="26" y1="131" x2="42" y2="131" class="g-line-s" stroke-width="1.6"/>
+<rect x="42" y="116" width="310" height="30" rx="15" class="g-box-2"/>
+<text x="58" y="136" font-size="15" class="g-t g-t-b">durowy</text>
+<text x="123.2" y="136" font-size="13" class="g-t-m">(tercja wielka)</text>
+<text x="62" y="166" font-size="13" class="g-t-m g-t-sb">3. Sprawdź stopnie 4 i 7</text>
+<line x1="50" y1="168" x2="50" y2="188" class="g-line" stroke-width="1.2"/>
+<line x1="50" y1="188" x2="60" y2="188" class="g-line" stroke-width="1.2"/>
+<g class="r-charakterystyczny"><rect x="60" y="174" width="292" height="28" rx="6" class="g-box-line-r" stroke-width="1.4"/></g>
+<g class="r-charakterystyczny"><text x="72" y="193" font-size="13.5" class="g-t-r g-t-b">♯4</text></g>
+<line x1="196" y1="188" x2="215.2" y2="188" class="g-line-s" stroke-width="1.4"/><polygon points="220,188 214.5,190.4 214.5,185.6" class="g-fill-muted"/>
+<text x="228" y="193" font-size="15" class="g-t g-t-b">lidyjski</text>
+<line x1="50" y1="202" x2="50" y2="222" class="g-line" stroke-width="1.2"/>
+<line x1="50" y1="222" x2="60" y2="222" class="g-line" stroke-width="1.2"/>
+<g class="r-charakterystyczny"><rect x="60" y="208" width="292" height="28" rx="6" class="g-box-line-r" stroke-width="1.4"/></g>
+<g class="r-charakterystyczny"><text x="72" y="227" font-size="13.5" class="g-t-r g-t-b">♭7</text></g>
+<line x1="196" y1="222" x2="215.2" y2="222" class="g-line-s" stroke-width="1.4"/><polygon points="220,222 214.5,224.4 214.5,219.6" class="g-fill-muted"/>
+<text x="228" y="227" font-size="15" class="g-t g-t-b">miksolidyjski</text>
+<line x1="50" y1="236" x2="50" y2="256" class="g-line" stroke-width="1.2"/>
+<line x1="50" y1="256" x2="60" y2="256" class="g-line" stroke-width="1.2"/>
+<rect x="60" y="242" width="292" height="28" rx="6" class="g-box"/>
+<text x="72" y="261" font-size="13.5" class="g-t-m">4 i 7 zwykłe</text>
+<line x1="196" y1="256" x2="215.2" y2="256" class="g-line-s" stroke-width="1.4"/><polygon points="220,256 214.5,258.4 214.5,253.6" class="g-fill-muted"/>
+<text x="228" y="261" font-size="15" class="g-t g-t-b">joński</text>
+<line x1="26" y1="301" x2="42" y2="301" class="g-line-s" stroke-width="1.6"/>
+<rect x="42" y="286" width="310" height="30" rx="15" class="g-box-2"/>
+<text x="58" y="306" font-size="15" class="g-t g-t-b">molowy</text>
+<text x="124" y="306" font-size="13" class="g-t-m">(tercja mała)</text>
+<text x="62" y="336" font-size="13" class="g-t-m g-t-sb">3. Sprawdź stopnie 2 i 6</text>
+<line x1="50" y1="338" x2="50" y2="358" class="g-line" stroke-width="1.2"/>
+<line x1="50" y1="358" x2="60" y2="358" class="g-line" stroke-width="1.2"/>
+<g class="r-charakterystyczny"><rect x="60" y="344" width="292" height="28" rx="6" class="g-box-line-r" stroke-width="1.4"/></g>
+<g class="r-charakterystyczny"><text x="72" y="363" font-size="13.5" class="g-t-r g-t-b">6 (seksta wielka)</text></g>
+<line x1="196" y1="358" x2="215.2" y2="358" class="g-line-s" stroke-width="1.4"/><polygon points="220,358 214.5,360.4 214.5,355.6" class="g-fill-muted"/>
+<text x="228" y="363" font-size="15" class="g-t g-t-b">dorycki</text>
+<line x1="50" y1="372" x2="50" y2="392" class="g-line" stroke-width="1.2"/>
+<line x1="50" y1="392" x2="60" y2="392" class="g-line" stroke-width="1.2"/>
+<g class="r-charakterystyczny"><rect x="60" y="378" width="292" height="28" rx="6" class="g-box-line-r" stroke-width="1.4"/></g>
+<g class="r-charakterystyczny"><text x="72" y="397" font-size="13.5" class="g-t-r g-t-b">♭2</text></g>
+<line x1="196" y1="392" x2="215.2" y2="392" class="g-line-s" stroke-width="1.4"/><polygon points="220,392 214.5,394.4 214.5,389.6" class="g-fill-muted"/>
+<text x="228" y="397" font-size="15" class="g-t g-t-b">frygijski</text>
+<line x1="50" y1="406" x2="50" y2="426" class="g-line" stroke-width="1.2"/>
+<line x1="50" y1="426" x2="60" y2="426" class="g-line" stroke-width="1.2"/>
+<rect x="60" y="412" width="292" height="28" rx="6" class="g-box"/>
+<text x="72" y="431" font-size="13.5" class="g-t-m">2 i ♭6 zwykłe</text>
+<line x1="196" y1="426" x2="215.2" y2="426" class="g-line-s" stroke-width="1.4"/><polygon points="220,426 214.5,428.4 214.5,423.6" class="g-fill-muted"/>
+<text x="228" y="431" font-size="15" class="g-t g-t-b">eolski</text>
+<line x1="26" y1="471" x2="42" y2="471" class="g-line-s" stroke-width="1.6"/>
+<rect x="42" y="456" width="310" height="30" rx="15" class="g-box-2"/>
+<text x="58" y="476" font-size="15" class="g-t g-t-b">zmniejszony</text>
+<text x="163" y="476" font-size="13" class="g-t-m">(3m i ♭5)</text>
+<line x1="50" y1="486" x2="50" y2="506" class="g-line" stroke-width="1.2"/>
+<line x1="50" y1="506" x2="60" y2="506" class="g-line" stroke-width="1.2"/>
+<g class="r-charakterystyczny"><rect x="60" y="492" width="292" height="28" rx="6" class="g-box-line-r" stroke-width="1.4"/></g>
+<g class="r-charakterystyczny"><text x="72" y="511" font-size="13.5" class="g-t-r g-t-b">♭2 i ♭5</text></g>
+<line x1="196" y1="506" x2="215.2" y2="506" class="g-line-s" stroke-width="1.4"/><polygon points="220,506 214.5,508.4 214.5,503.6" class="g-fill-muted"/>
+<text x="228" y="511" font-size="15" class="g-t g-t-b">lokrycki</text>
+<line x1="26" y1="100" x2="26" y2="471" class="g-line-s" stroke-width="1.6"/>
+<g class="r-charakterystyczny"><rect x="10" y="537" width="26" height="16" rx="4" class="g-box-line-r" stroke-width="1.4"/></g>
+<text x="44" y="550" font-size="13" class="g-t">tryb z dźwiękiem charakterystycznym</text>
+</svg>

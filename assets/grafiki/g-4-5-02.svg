@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 312">
+<text x="14" y="18" font-size="14" class="g-t-m">to samo tempo i te same akordy: I - V - vi - IV</text>
+<text x="25.6" y="44" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="48.9" y="44" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="72.1" y="44" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<text x="95.4" y="44" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="118.6" y="44" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="141.9" y="44" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="165.1" y="44" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<text x="188.4" y="44" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="211.6" y="44" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="234.9" y="44" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="258.1" y="44" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<text x="281.4" y="44" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="304.6" y="44" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="327.9" y="44" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="351.1" y="44" font-size="13" class="g-t-m" text-anchor="middle">3</text>
+<text x="374.4" y="44" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<line x1="14" y1="30" x2="14" y2="49" class="g-line-ink" stroke-width="2"/>
+<line x1="107" y1="30" x2="107" y2="49" class="g-line-s" stroke-width="1.3"/>
+<line x1="200" y1="30" x2="200" y2="49" class="g-line-s" stroke-width="1.3"/>
+<line x1="293" y1="30" x2="293" y2="49" class="g-line-s" stroke-width="1.3"/>
+<line x1="386" y1="30" x2="386" y2="49" class="g-line-ink" stroke-width="2"/>
+<text x="14" y="74" font-size="15" class="g-t g-t-b">wolny</text>
+<text x="64.5" y="74" font-size="14" class="g-t-m">akord na 2 takty, potem Am i F</text>
+<line x1="14" y1="79" x2="14" y2="125" class="g-line-ink" stroke-width="2"/>
+<line x1="107" y1="79" x2="107" y2="125" class="g-line-s" stroke-width="1.3"/>
+<line x1="200" y1="79" x2="200" y2="125" class="g-line-s" stroke-width="1.3"/>
+<line x1="293" y1="79" x2="293" y2="125" class="g-line-s" stroke-width="1.3"/>
+<line x1="386" y1="79" x2="386" y2="125" class="g-line-ink" stroke-width="2"/>
+<rect x="16" y="84" width="182" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="16" y="84" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="109" y="107.6" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="202" y="84" width="182" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="202" y="84" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="295" y="107.6" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="14" y="150" font-size="15" class="g-t g-t-b">średni</text>
+<text x="68.5" y="150" font-size="14" class="g-t-m">akord na takt</text>
+<line x1="14" y1="155" x2="14" y2="201" class="g-line-ink" stroke-width="2"/>
+<line x1="107" y1="155" x2="107" y2="201" class="g-line-s" stroke-width="1.3"/>
+<line x1="200" y1="155" x2="200" y2="201" class="g-line-s" stroke-width="1.3"/>
+<line x1="293" y1="155" x2="293" y2="201" class="g-line-s" stroke-width="1.3"/>
+<line x1="386" y1="155" x2="386" y2="201" class="g-line-ink" stroke-width="2"/>
+<rect x="16" y="160" width="89" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="16" y="160" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="62.5" y="183.6" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="109" y="160" width="89" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="109" y="160" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="155.5" y="183.6" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="202" y="160" width="89" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="202" y="160" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="248.5" y="183.6" font-size="16" class="g-t g-t-b" text-anchor="middle">Am</text>
+<rect x="295" y="160" width="89" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="295" y="160" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="341.5" y="183.6" font-size="16" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="14" y="226" font-size="15" class="g-t g-t-b">szybki</text>
+<text x="68.5" y="226" font-size="14" class="g-t-m">dwa akordy na takt</text>
+<line x1="14" y1="231" x2="14" y2="277" class="g-line-ink" stroke-width="2"/>
+<line x1="107" y1="231" x2="107" y2="277" class="g-line-s" stroke-width="1.3"/>
+<line x1="200" y1="231" x2="200" y2="277" class="g-line-s" stroke-width="1.3"/>
+<line x1="293" y1="231" x2="293" y2="277" class="g-line-s" stroke-width="1.3"/>
+<line x1="386" y1="231" x2="386" y2="277" class="g-line-ink" stroke-width="2"/>
+<rect x="16" y="236" width="42.5" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="16" y="236" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="39.2" y="259.6" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="62.5" y="236" width="42.5" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="62.5" y="236" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="85.8" y="259.6" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="109" y="236" width="42.5" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="109" y="236" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="132.2" y="259.6" font-size="16" class="g-t g-t-b" text-anchor="middle">Am</text>
+<rect x="155.5" y="236" width="42.5" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="155.5" y="236" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="178.8" y="259.6" font-size="16" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="202" y="236" width="42.5" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="202" y="236" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="225.2" y="259.6" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="248.5" y="236" width="42.5" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="248.5" y="236" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="271.8" y="259.6" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="295" y="236" width="42.5" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="295" y="236" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="318.2" y="259.6" font-size="16" class="g-t g-t-b" text-anchor="middle">Am</text>
+<rect x="341.5" y="236" width="42.5" height="36" rx="5" class="g-box-2"/>
+<g class="k-6"><rect x="341.5" y="236" width="5" height="36" rx="2" class="g-box-r"/></g>
+<text x="364.8" y="259.6" font-size="16" class="g-t g-t-b" text-anchor="middle">F</text>
+<g class="k-6"><rect x="14" y="289" width="5" height="16" rx="2" class="g-box-r"/></g>
+<text x="26" y="302" font-size="14" class="g-t">zmiana akordu</text>
+</svg>

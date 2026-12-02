@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 331.4">
+<g class="k-8">
+<rect x="36.6" y="52" width="18.7" height="201.4" class="g-box-soft-n"/>
+<text x="45.9" y="244.4" font-size="13" class="g-t-r g-t-b" text-anchor="middle">I</text>
+</g>
+<g class="k-1">
+<rect x="56.5" y="52" width="38.5" height="201.4" class="g-box-soft-n"/>
+<text x="75.8" y="244.4" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">Z1</text>
+</g>
+<g class="k-7">
+<rect x="96.2" y="52" width="18.7" height="201.4" class="g-box-soft-n"/>
+<text x="105.6" y="244.4" font-size="13" class="g-t-r g-t-b" text-anchor="middle">P</text>
+</g>
+<g class="k-6">
+<rect x="116.1" y="52" width="38.5" height="201.4" class="g-box-soft-n"/>
+<text x="135.4" y="244.4" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">R1</text>
+</g>
+<g class="k-1">
+<rect x="155.8" y="52" width="38.5" height="201.4" class="g-box-soft-n"/>
+<text x="175.1" y="244.4" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">Z2</text>
+</g>
+<g class="k-7">
+<rect x="195.6" y="52" width="18.7" height="201.4" class="g-box-soft-n"/>
+<text x="204.9" y="244.4" font-size="13" class="g-t-r g-t-b" text-anchor="middle">P</text>
+</g>
+<g class="k-6">
+<rect x="215.5" y="52" width="38.5" height="201.4" class="g-box-soft-n"/>
+<text x="234.8" y="244.4" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">R2</text>
+</g>
+<g class="k-3">
+<rect x="255.2" y="52" width="38.5" height="201.4" class="g-box-soft-n"/>
+<text x="274.5" y="244.4" font-size="13" class="g-t-r g-t-b" text-anchor="middle">B</text>
+</g>
+<g class="k-6">
+<rect x="295" y="52" width="38.5" height="201.4" class="g-box-soft-n"/>
+<text x="314.2" y="244.4" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">R3</text>
+</g>
+<g class="k-8">
+<rect x="334.7" y="52" width="18.7" height="201.4" class="g-box-soft-n"/>
+<text x="344.1" y="244.4" font-size="13" class="g-t-r g-t-b" text-anchor="middle">O</text>
+</g>
+<line x1="36" y1="253.4" x2="354" y2="253.4" class="g-line g-dash" stroke-width="0.8"/>
+<text x="29" y="257.9" font-size="12.5" class="g-t-m g-t-mono" text-anchor="end">0</text>
+<line x1="36" y1="215.4" x2="354" y2="215.4" class="g-line g-dash" stroke-width="0.8"/>
+<text x="29" y="219.9" font-size="12.5" class="g-t-m g-t-mono" text-anchor="end">2</text>
+<line x1="36" y1="177.4" x2="354" y2="177.4" class="g-line g-dash" stroke-width="0.8"/>
+<text x="29" y="181.9" font-size="12.5" class="g-t-m g-t-mono" text-anchor="end">4</text>
+<line x1="36" y1="139.4" x2="354" y2="139.4" class="g-line g-dash" stroke-width="0.8"/>
+<text x="29" y="143.9" font-size="12.5" class="g-t-m g-t-mono" text-anchor="end">6</text>
+<line x1="36" y1="101.4" x2="354" y2="101.4" class="g-line g-dash" stroke-width="0.8"/>
+<text x="29" y="105.9" font-size="12.5" class="g-t-m g-t-mono" text-anchor="end">8</text>
+<line x1="36" y1="63.4" x2="354" y2="63.4" class="g-line g-dash" stroke-width="0.8"/>
+<text x="29" y="67.9" font-size="12.5" class="g-t-m g-t-mono" text-anchor="end">10</text>
+<text x="4" y="42" font-size="13" class="g-t-m">energia</text>
+<line x1="36" y1="253.4" x2="354" y2="253.4" class="g-line-s" stroke-width="1.2"/>
+<line x1="135.4" y1="101.4" x2="314.2" y2="63.4" class="g-line-ink g-dash" stroke-width="1.4"/>
+<path d="M36 196.4 C41.6 196.4 47.3 196.4 52.9 196.4 C54.9 196.4 56.9 177.4 58.9 177.4 C70.1 177.4 81.4 177.4 92.6 177.4 C94.6 177.4 96.6 162.9 98.6 158.4 C103.2 147.8 107.9 146.1 112.5 133.7 C114.5 128.4 116.5 101.4 118.5 101.4 C129.7 101.4 141 101.4 152.3 101.4 C154.3 101.4 156.2 158.4 158.2 158.4 C169.5 158.4 180.8 158.4 192 158.4 C194 158.4 196 143.9 198 139.4 C202.6 128.8 207.3 127.1 211.9 114.7 C213.9 109.4 215.9 82.4 217.9 82.4 C229.1 82.4 240.4 82.4 251.6 82.4 C253.6 82.4 255.6 158.4 257.6 158.4 C264.1 158.4 270.5 158.4 277 158.4 C281.6 158.4 286.3 139.7 290.9 120.4 C293.1 111.4 295.2 63.4 297.4 63.4 C308.6 63.4 319.9 63.4 331.1 63.4 C333.1 63.4 335.1 126.2 337.1 139.4 C342.7 176.8 348.4 190.1 354 215.4" class="g-line-ink" stroke-width="3" fill="none"/>
+<circle cx="135.4" cy="101.4" r="4.5" class="g-fill-ink"/>
+<circle cx="234.8" cy="82.4" r="4.5" class="g-fill-ink"/>
+<g class="k-6">
+<polygon points="314.2,53.4 316.7,60 323.8,60.3 318.2,64.7 320.1,71.5 314.2,67.6 308.4,71.5 310.3,64.7 304.7,60.3 311.8,60" class="g-fill-r"/>
+</g>
+<text x="354" y="16" font-size="13" class="g-t g-t-b" text-anchor="end">szczyt: tu może wejść</text>
+<text x="354" y="32" font-size="13" class="g-t g-t-b" text-anchor="end">zmiana tonacji w górę</text>
+<g class="k-1">
+<rect x="4" y="268.4" width="14" height="14" rx="3" class="g-box-soft"/>
+</g>
+<g class="k-1"><text x="24" y="279.4" font-size="13" class="g-t-r g-t-b">Z</text></g>
+<text x="38.1" y="279.4" font-size="13" class="g-t">zwrotka</text>
+<g class="k-7">
+<rect x="104.4" y="268.4" width="14" height="14" rx="3" class="g-box-soft"/>
+</g>
+<g class="k-7"><text x="124.4" y="279.4" font-size="13" class="g-t-r g-t-b">P</text></g>
+<text x="138.5" y="279.4" font-size="13" class="g-t">przedrefren</text>
+<g class="k-6">
+<rect x="229.6" y="268.4" width="14" height="14" rx="3" class="g-box-soft"/>
+</g>
+<g class="k-6"><text x="249.6" y="279.4" font-size="13" class="g-t-r g-t-b">R</text></g>
+<text x="263.7" y="279.4" font-size="13" class="g-t">refren</text>
+<g class="k-3">
+<rect x="4" y="290.4" width="14" height="14" rx="3" class="g-box-soft"/>
+</g>
+<g class="k-3"><text x="24" y="301.4" font-size="13" class="g-t-r g-t-b">B</text></g>
+<text x="38.1" y="301.4" font-size="13" class="g-t">bridge</text>
+<g class="k-8">
+<rect x="90.1" y="290.4" width="14" height="14" rx="3" class="g-box-soft"/>
+</g>
+<g class="k-8"><text x="110.1" y="301.4" font-size="13" class="g-t-r g-t-b">I / O</text></g>
+<text x="144.2" y="301.4" font-size="13" class="g-t">intro, outro</text>
+<line x1="4" y1="319.4" x2="26" y2="319.4" class="g-line-ink g-dash" stroke-width="1.4"/>
+<text x="32" y="323.4" font-size="13" class="g-t">szczyty refrenów: 8, 9, 10</text>
+</svg>

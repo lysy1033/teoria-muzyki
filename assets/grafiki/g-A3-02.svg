@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 226">
+<line x1="32" y1="88" x2="302" y2="88" class="g-staff"/>
+<line x1="32" y1="76" x2="302" y2="76" class="g-staff"/>
+<line x1="32" y1="64" x2="302" y2="64" class="g-staff"/>
+<line x1="32" y1="52" x2="302" y2="52" class="g-staff"/>
+<line x1="32" y1="40" x2="302" y2="40" class="g-staff"/>
+<text x="36" y="88" font-size="48" class="g-t g-t-music">𝄞</text>
+<text x="51.6" y="121" font-size="13" class="g-t g-t-b" text-anchor="middle">8</text>
+<text x="90" y="63" font-size="27.6" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="90" y="87" font-size="27.6" class="g-t g-t-b" text-anchor="middle">4</text>
+<ellipse cx="128" cy="46" rx="7.9" ry="5.3" transform="rotate(-22 128 46)" class="g-head"/><line x1="120.8" y1="47.4" x2="120.8" y2="88" class="g-stem" stroke-width="1.4"/>
+<ellipse cx="160" cy="46" rx="7.9" ry="5.3" transform="rotate(-22 160 46)" class="g-head"/><line x1="152.8" y1="47.4" x2="152.8" y2="88" class="g-stem" stroke-width="1.4"/>
+<polygon points="120.1,82.6 153.5,82.6 153.5,88 120.1,88" class="g-beam"/>
+<ellipse cx="206" cy="40" rx="7.9" ry="5.3" transform="rotate(-22 206 40)" class="g-head"/>
+<line x1="198.8" y1="41.4" x2="198.8" y2="82" class="g-stem" stroke-width="1.4"/>
+<path d="M246.7 37 A7.9 5.3 -22 1 0 261.3 31 A7.9 5.3 -22 1 0 246.7 37 Z M248.8 37 A6 2.4 -30 1 0 259.2 31 A6 2.4 -30 1 0 248.8 37 Z" class="g-head" fill-rule="evenodd"/>
+<line x1="246.8" y1="35.4" x2="246.8" y2="76" class="g-stem" stroke-width="1.4"/>
+<line x1="293" y1="40" x2="293" y2="88" class="g-line-ink" stroke-width="1.3"/>
+<rect x="296.5" y="40" width="3.5" height="48" class="g-fill-ink"/>
+<line x1="32" y1="152" x2="302" y2="152" class="g-line-s" stroke-width="1.2"/>
+<line x1="32" y1="164" x2="302" y2="164" class="g-line-s" stroke-width="1.2"/>
+<line x1="32" y1="176" x2="302" y2="176" class="g-line-s" stroke-width="1.2"/>
+<line x1="32" y1="188" x2="302" y2="188" class="g-line-s" stroke-width="1.2"/>
+<line x1="32" y1="200" x2="302" y2="200" class="g-line-s" stroke-width="1.2"/>
+<line x1="32" y1="212" x2="302" y2="212" class="g-line-s" stroke-width="1.2"/>
+<line x1="32" y1="152" x2="32" y2="212" class="g-line-ink" stroke-width="1.4"/>
+<line x1="293" y1="152" x2="293" y2="212" class="g-line-ink" stroke-width="1.3"/>
+<rect x="296.5" y="152" width="3.5" height="60" class="g-fill-ink"/>
+<rect x="40" y="154" width="16" height="56" class="g-paper"/>
+<text x="48" y="169" font-size="14" class="g-t g-t-b" text-anchor="middle">T</text>
+<text x="48" y="188" font-size="14" class="g-t g-t-b" text-anchor="middle">A</text>
+<text x="48" y="207" font-size="14" class="g-t g-t-b" text-anchor="middle">B</text>
+<rect x="121" y="143" width="14" height="18" class="g-paper"/>
+<text x="128" y="157.5" font-size="16" class="g-t g-t-b g-t-mono" text-anchor="middle">0</text>
+<line x1="128" y1="100" x2="128" y2="138" class="g-line-s g-dash" stroke-width="1.2"/>
+<rect x="153" y="143" width="14" height="18" class="g-paper"/>
+<text x="160" y="157.5" font-size="16" class="g-t g-t-b g-t-mono" text-anchor="middle">0</text>
+<line x1="160" y1="100" x2="160" y2="138" class="g-line-s g-dash" stroke-width="1.2"/>
+<rect x="199" y="143" width="14" height="18" class="g-paper"/>
+<text x="206" y="157.5" font-size="16" class="g-t g-t-b g-t-mono" text-anchor="middle">1</text>
+<line x1="206" y1="100" x2="206" y2="138" class="g-line-s g-dash" stroke-width="1.2"/>
+<rect x="247" y="143" width="14" height="18" class="g-paper"/>
+<text x="254" y="157.5" font-size="16" class="g-t g-t-b g-t-mono" text-anchor="middle">3</text>
+<line x1="254" y1="100" x2="254" y2="138" class="g-line-s g-dash" stroke-width="1.2"/>
+<path d="M24 38 Q16 38 16 52 L16 114 Q16 126 9 126 Q16 126 16 138 L16 200 Q16 214 24 214" class="g-line-ink g-none" stroke-width="1.8"/>
+<text x="316" y="58" font-size="15" class="g-t g-t-b">nuty:</text>
+<text x="316" y="77" font-size="14" class="g-t-m">jaki dźwięk</text>
+<text x="316" y="95" font-size="14" class="g-t-m">i jak długo</text>
+<text x="316" y="170" font-size="15" class="g-t g-t-b">tabulatura:</text>
+<text x="316" y="189" font-size="14" class="g-t-m">która struna</text>
+<text x="316" y="207" font-size="14" class="g-t-m">i który próg</text>
+</svg>

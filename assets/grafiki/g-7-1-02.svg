@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 530">
+<text x="4" y="20" font-size="15" class="g-t g-t-b">a-moll naturalna</text>
+<rect x="12" y="32" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="54" y="32" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="96" y="32" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="138" y="32" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="180" y="32" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="222" y="32" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="264" y="32" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="306" y="32" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="41" y="32" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="125" y="32" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="167" y="32" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="251" y="32" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="293" y="32" width="26" height="44" rx="2" class="g-key-b"/>
+<g class="r-tonika">
+<circle cx="33" cy="88" r="11.5" class="g-dot"/>
+<text x="33" y="92.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<g class="r-inne">
+<circle cx="75" cy="88" r="11.5" class="g-dot"/>
+<text x="75" y="92.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<g class="r-inne">
+<circle cx="117" cy="88" r="11.5" class="g-dot"/>
+<text x="117" y="92.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-inne">
+<circle cx="159" cy="88" r="11.5" class="g-dot"/>
+<text x="159" y="92.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<g class="r-inne">
+<circle cx="201" cy="88" r="11.5" class="g-dot"/>
+<text x="201" y="92.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-inne">
+<circle cx="243" cy="88" r="11.5" class="g-dot"/>
+<text x="243" y="92.7" font-size="13" class="g-dot-t" text-anchor="middle">F</text>
+</g>
+<g class="r-inne">
+<circle cx="285" cy="88" r="11.5" class="g-dot"/>
+<text x="285" y="92.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<g class="r-tonika">
+<circle cx="327" cy="88" r="11.5" class="g-dot"/>
+<text x="327" y="92.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<rect x="44.5" y="109" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="54" y="123.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="86.5" y="109" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="96" y="123.5" font-size="13" class="g-t g-t-b" text-anchor="middle">P</text>
+<rect x="128.5" y="109" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="138" y="123.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="170.5" y="109" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="180" y="123.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="212.5" y="109" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="222" y="123.5" font-size="13" class="g-t g-t-b" text-anchor="middle">P</text>
+<rect x="254.5" y="109" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="264" y="123.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="296.5" y="109" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="306" y="123.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="4" y="160" font-size="15" class="g-t g-t-b">a-moll harmoniczna</text>
+<rect x="12" y="194" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="54" y="194" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="96" y="194" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="138" y="194" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="180" y="194" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="222" y="194" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="264" y="194" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="306" y="194" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="41" y="194" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="125" y="194" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="167" y="194" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="251" y="194" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="293" y="194" width="26" height="44" rx="2" class="g-key-b"/>
+<g class="r-tonika">
+<circle cx="33" cy="250" r="11.5" class="g-dot"/>
+<text x="33" y="254.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<g class="r-inne">
+<circle cx="75" cy="250" r="11.5" class="g-dot"/>
+<text x="75" y="254.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<g class="r-inne">
+<circle cx="117" cy="250" r="11.5" class="g-dot"/>
+<text x="117" y="254.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-inne">
+<circle cx="159" cy="250" r="11.5" class="g-dot"/>
+<text x="159" y="254.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<g class="r-inne">
+<circle cx="201" cy="250" r="11.5" class="g-dot"/>
+<text x="201" y="254.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-inne">
+<circle cx="243" cy="250" r="11.5" class="g-dot"/>
+<text x="243" y="254.7" font-size="13" class="g-dot-t" text-anchor="middle">F</text>
+</g>
+<g class="r-prowadzacy">
+<circle cx="306" cy="224" r="11.5" class="g-dot"/>
+<text x="306" y="228.3" font-size="12" class="g-dot-t" text-anchor="middle">G#</text>
+</g>
+<g class="r-tonika">
+<circle cx="327" cy="250" r="11.5" class="g-dot"/>
+<text x="327" y="254.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<circle cx="285" cy="250" r="11" class="g-dot-removed"/>
+<path d="M243 192 Q274.5 168 306 192" class="g-line-ink" stroke-width="1.8" fill="none"/>
+<text x="235" y="187" font-size="12.5" class="g-t g-t-b" text-anchor="end">sekunda zwiększona: 3 półtony</text>
+<rect x="44.5" y="271" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="54" y="285.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="86.5" y="271" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="96" y="285.5" font-size="13" class="g-t g-t-b" text-anchor="middle">P</text>
+<rect x="128.5" y="271" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="138" y="285.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="170.5" y="271" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="180" y="285.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="212.5" y="271" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="222" y="285.5" font-size="13" class="g-t g-t-b" text-anchor="middle">P</text>
+<g class="r-prowadzacy">
+<rect x="256.6" y="271" width="35.8" height="19" rx="5" class="g-box-soft"/>
+</g>
+<text x="274.5" y="285.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C+P</text>
+<rect x="307" y="271" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="316.5" y="285.5" font-size="13" class="g-t g-t-b" text-anchor="middle">P</text>
+<text x="4" y="322" font-size="15" class="g-t g-t-b">a-moll melodyczna (w górę)</text>
+<rect x="12" y="334" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="54" y="334" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="96" y="334" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="138" y="334" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="180" y="334" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="222" y="334" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="264" y="334" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="306" y="334" width="42" height="72" rx="3" class="g-key-w"/>
+<rect x="41" y="334" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="125" y="334" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="167" y="334" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="251" y="334" width="26" height="44" rx="2" class="g-key-b"/>
+<rect x="293" y="334" width="26" height="44" rx="2" class="g-key-b"/>
+<g class="r-tonika">
+<circle cx="33" cy="390" r="11.5" class="g-dot"/>
+<text x="33" y="394.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<g class="r-inne">
+<circle cx="75" cy="390" r="11.5" class="g-dot"/>
+<text x="75" y="394.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<g class="r-inne">
+<circle cx="117" cy="390" r="11.5" class="g-dot"/>
+<text x="117" y="394.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-inne">
+<circle cx="159" cy="390" r="11.5" class="g-dot"/>
+<text x="159" y="394.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<g class="r-inne">
+<circle cx="201" cy="390" r="11.5" class="g-dot"/>
+<text x="201" y="394.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="k-3">
+<circle cx="264" cy="364" r="11.5" class="g-dot"/>
+<text x="264" y="368.3" font-size="12" class="g-dot-t" text-anchor="middle">F#</text>
+</g>
+<g class="r-prowadzacy">
+<circle cx="306" cy="364" r="11.5" class="g-dot"/>
+<text x="306" y="368.3" font-size="12" class="g-dot-t" text-anchor="middle">G#</text>
+</g>
+<g class="r-tonika">
+<circle cx="327" cy="390" r="11.5" class="g-dot"/>
+<text x="327" y="394.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<circle cx="243" cy="390" r="11" class="g-dot-removed"/>
+<circle cx="285" cy="390" r="11" class="g-dot-removed"/>
+<rect x="44.5" y="411" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="54" y="425.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="86.5" y="411" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="96" y="425.5" font-size="13" class="g-t g-t-b" text-anchor="middle">P</text>
+<rect x="128.5" y="411" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="138" y="425.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="170.5" y="411" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="180" y="425.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="223" y="411" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="232.5" y="425.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="275.5" y="411" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="285" y="425.5" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="307" y="411" width="19.1" height="19" rx="5" class="g-box-2"/>
+<text x="316.5" y="425.5" font-size="13" class="g-t g-t-b" text-anchor="middle">P</text>
+<g class="r-tonika">
+<circle cx="11" cy="451.5" r="7" class="g-fill-r"/>
+</g>
+<text x="23" y="456" font-size="13" class="g-t">A = tonika</text>
+<g class="r-prowadzacy">
+<circle cx="109.2" cy="451.5" r="7" class="g-fill-r"/>
+</g>
+<text x="121.2" y="456" font-size="13" class="g-t">G# = dźwięk prowadzący</text>
+<g class="k-3">
+<circle cx="11" cy="473.5" r="7" class="g-fill-r"/>
+</g>
+<text x="23" y="478" font-size="13" class="g-t">F# = podniesiony 6. stopień</text>
+<circle cx="11" cy="495.5" r="7" class="g-dot-removed"/>
+<text x="23" y="500" font-size="13" class="g-t">stopień zastąpiony podniesionym</text>
+<text x="4" y="522" font-size="13" class="g-t-m">C = cały ton, P = półton, C+P = półtora tonu</text>
+</svg>

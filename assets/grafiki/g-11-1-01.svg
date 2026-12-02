@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 372">
+<g class="k-4"><rect x="12" y="14" width="162" height="72" rx="10" class="g-box-soft" stroke-width="1.6"/><circle cx="30" cy="33" r="10.5" class="g-fill-r"/><text x="30" y="37.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">1</text><text x="47" y="38" font-size="14.5" class="g-t-r g-t-b">Złap</text></g>
+<text x="24" y="59" font-size="12.5" class="g-t">notatnik pomysłów,</text>
+<text x="24" y="74.5" font-size="12.5" class="g-t">bez oceniania</text>
+<g class="k-1"><rect x="266" y="14" width="162" height="72" rx="10" class="g-box-soft" stroke-width="1.6"/><circle cx="284" cy="33" r="10.5" class="g-fill-r"/><text x="284" y="37.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">2</text><text x="301" y="38" font-size="14.5" class="g-t-r g-t-b">Wybierz</text></g>
+<text x="278" y="59" font-size="12.5" class="g-t">raz w tygodniu</text>
+<text x="278" y="74.5" font-size="12.5" class="g-t">jeden zalążek</text>
+<g class="k-1"><rect x="266" y="134" width="162" height="72" rx="10" class="g-box-soft" stroke-width="1.6"/><circle cx="284" cy="153" r="10.5" class="g-fill-r"/><text x="284" y="157.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">3</text><text x="301" y="158" font-size="14.5" class="g-t-r g-t-b">Szkielet</text></g>
+<text x="278" y="179" font-size="12.5" class="g-t">tonacja, funkcje, forma,</text>
+<text x="278" y="194.5" font-size="12.5" class="g-t">rytm harmoniczny</text>
+<g class="k-1"><rect x="266" y="254" width="162" height="72" rx="10" class="g-box-soft" stroke-width="1.6"/><circle cx="284" cy="273" r="10.5" class="g-fill-r"/><text x="284" y="277.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">4</text><text x="301" y="278" font-size="14.5" class="g-t-r g-t-b">Melodia</text></g>
+<text x="278" y="299" font-size="12.5" class="g-t">la-la, motyw, cele,</text>
+<text x="278" y="314.5" font-size="12.5" class="g-t">kulminacja</text>
+<g class="k-3"><rect x="12" y="254" width="162" height="72" rx="10" class="g-box-soft" stroke-width="1.6"/><circle cx="30" cy="273" r="10.5" class="g-fill-r"/><text x="30" y="277.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">5</text><text x="47" y="278" font-size="14.5" class="g-t-r g-t-b">Odłóż i zredaguj</text></g>
+<text x="24" y="299" font-size="12.5" class="g-t">noc przerwy, przegląd</text>
+<text x="24" y="314.5" font-size="12.5" class="g-t">w 4 pytaniach</text>
+<g class="k-4"><rect x="12" y="134" width="162" height="72" rx="10" class="g-box-soft" stroke-width="1.6"/><circle cx="30" cy="153" r="10.5" class="g-fill-r"/><text x="30" y="157.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">6</text><text x="47" y="158" font-size="14.5" class="g-t-r g-t-b">Nagraj i zamknij</text></g>
+<text x="24" y="179" font-size="12.5" class="g-t">karta piosenki,</text>
+<text x="24" y="194.5" font-size="12.5" class="g-t">folder „gotowe”</text>
+<line x1="180" y1="50" x2="252" y2="50" class="g-line-s" stroke-width="2.4"/>
+<polygon points="260,50 250.9,54.1 250.9,45.9" class="g-fill-muted"/>
+<line x1="347" y1="91" x2="347" y2="121" class="g-line-s" stroke-width="2.4"/>
+<polygon points="347,129 342.9,119.9 351.1,119.9" class="g-fill-muted"/>
+<line x1="347" y1="211" x2="347" y2="241" class="g-line-s" stroke-width="2.4"/>
+<polygon points="347,249 342.9,239.9 351.1,239.9" class="g-fill-muted"/>
+<line x1="260" y1="290" x2="188" y2="290" class="g-line-s" stroke-width="2.4"/>
+<polygon points="180,290 189.1,285.9 189.1,294.1" class="g-fill-muted"/>
+<line x1="93" y1="249" x2="93" y2="219" class="g-line-s" stroke-width="2.4"/>
+<polygon points="93,211 97.1,220.1 88.9,220.1" class="g-fill-muted"/>
+<line x1="53" y1="129" x2="53" y2="99" class="g-line-s" stroke-width="2.4"/>
+<polygon points="53,91 57.1,100.1 48.9,100.1" class="g-fill-muted"/>
+<text x="63" y="114" font-size="13" class="g-t-m g-t-i">następna piosenka</text>
+<g class="k-3"><path d="M148.0,250.0 Q210.0,246.0 255.0,193.0" class="g-line-r g-dash" stroke-width="2" fill="none"/></g>
+<g class="k-3"><polygon points="261,190 255.3,197 252,190.4" class="g-fill-r"/></g>
+<g class="k-3"><text x="220" y="158" font-size="12.5" class="g-t-r g-t-sb" text-anchor="middle">poprawki:</text></g>
+<g class="k-3"><text x="220" y="174" font-size="12.5" class="g-t-r g-t-sb" text-anchor="middle">najwyżej</text></g>
+<g class="k-3"><text x="220" y="190" font-size="12.5" class="g-t-r g-t-sb" text-anchor="middle">2 rundy</text></g>
+<g class="k-4"><rect x="90.2" y="349" width="14" height="14" rx="3" class="g-box-soft"/></g>
+<text x="110.2" y="361" font-size="13" class="g-t">nawyk</text>
+<g class="k-1"><rect x="177.8" y="349" width="14" height="14" rx="3" class="g-box-soft"/></g>
+<text x="197.8" y="361" font-size="13" class="g-t">budowa</text>
+<g class="k-3"><rect x="272.6" y="349" width="14" height="14" rx="3" class="g-box-soft"/></g>
+<text x="292.6" y="361" font-size="13" class="g-t">redakcja</text>
+</svg>

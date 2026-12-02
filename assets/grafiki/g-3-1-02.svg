@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 242">
+<rect x="16" y="10" width="46" height="120" rx="3" class="g-key-w" stroke-width="1.2"/>
+<rect x="62" y="10" width="46" height="120" rx="3" class="g-key-w" stroke-width="1.2"/>
+<rect x="108" y="10" width="46" height="120" rx="3" class="g-key-w" stroke-width="1.2"/>
+<rect x="154" y="10" width="46" height="120" rx="3" class="g-key-w" stroke-width="1.2"/>
+<rect x="200" y="10" width="46" height="120" rx="3" class="g-key-w" stroke-width="1.2"/>
+<rect x="246" y="10" width="46" height="120" rx="3" class="g-key-w" stroke-width="1.2"/>
+<rect x="292" y="10" width="46" height="120" rx="3" class="g-key-w" stroke-width="1.2"/>
+<rect x="338" y="10" width="46" height="120" rx="3" class="g-key-w" stroke-width="1.2"/>
+<rect x="48" y="10" width="28" height="72" rx="2" class="g-key-b"/>
+<rect x="94" y="10" width="28" height="72" rx="2" class="g-key-b"/>
+<rect x="186" y="10" width="28" height="72" rx="2" class="g-key-b"/>
+<rect x="232" y="10" width="28" height="72" rx="2" class="g-key-b"/>
+<rect x="278" y="10" width="28" height="72" rx="2" class="g-key-b"/>
+<g class="r-tonika"><rect x="22" y="96" width="34" height="26" rx="4" class="g-box-r"/><text x="39" y="114" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<text x="39" y="152" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="68" y="96" width="34" height="26" rx="4" class="g-none g-key-w" stroke-width="1.2"/>
+<text x="85" y="114" font-size="14" class="g-key-t" text-anchor="middle">2</text>
+<text x="85" y="152" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<rect x="114" y="96" width="34" height="26" rx="4" class="g-none g-key-w" stroke-width="1.2"/>
+<text x="131" y="114" font-size="14" class="g-key-t" text-anchor="middle">3</text>
+<text x="131" y="152" font-size="15" class="g-t g-t-b" text-anchor="middle">E</text>
+<rect x="160" y="96" width="34" height="26" rx="4" class="g-none g-key-w" stroke-width="1.2"/>
+<text x="177" y="114" font-size="14" class="g-key-t" text-anchor="middle">4</text>
+<text x="177" y="152" font-size="15" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="206" y="96" width="34" height="26" rx="4" class="g-none g-key-w" stroke-width="1.2"/>
+<text x="223" y="114" font-size="14" class="g-key-t" text-anchor="middle">5</text>
+<text x="223" y="152" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="252" y="96" width="34" height="26" rx="4" class="g-none g-key-w" stroke-width="1.2"/>
+<text x="269" y="114" font-size="14" class="g-key-t" text-anchor="middle">6</text>
+<text x="269" y="152" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<rect x="298" y="96" width="34" height="26" rx="4" class="g-none g-key-w" stroke-width="1.2"/>
+<text x="315" y="114" font-size="14" class="g-key-t" text-anchor="middle">7</text>
+<text x="315" y="152" font-size="15" class="g-t g-t-b" text-anchor="middle">B</text>
+<g class="r-tonika"><rect x="344" y="96" width="34" height="26" rx="4" class="g-box-r"/><text x="361" y="114" font-size="12.5" class="g-t-on g-t-b" text-anchor="middle">8=1</text></g>
+<text x="361" y="152" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="k-8">
+<path d="M45 160 Q62 176 79 160" class="g-line-r" stroke-width="2" fill="none"/>
+</g>
+<g class="k-8"><rect x="48" y="176" width="28" height="24" rx="12" class="g-box-soft" stroke-width="1.6"/><text x="62" y="193" font-size="14" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-8">
+<path d="M91 160 Q108 176 125 160" class="g-line-r" stroke-width="2" fill="none"/>
+</g>
+<g class="k-8"><rect x="94" y="176" width="28" height="24" rx="12" class="g-box-soft" stroke-width="1.6"/><text x="108" y="193" font-size="14" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-3">
+<path d="M137 160 Q154 176 171 160" class="g-line-r" stroke-width="2" fill="none"/>
+</g>
+<g class="k-3"><rect x="140" y="176" width="28" height="24" rx="12" class="g-box-r"/><text x="154" y="193" font-size="14" class="g-t-on g-t-b" text-anchor="middle">P</text></g>
+<g class="k-8">
+<path d="M183 160 Q200 176 217 160" class="g-line-r" stroke-width="2" fill="none"/>
+</g>
+<g class="k-8"><rect x="186" y="176" width="28" height="24" rx="12" class="g-box-soft" stroke-width="1.6"/><text x="200" y="193" font-size="14" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-8">
+<path d="M229 160 Q246 176 263 160" class="g-line-r" stroke-width="2" fill="none"/>
+</g>
+<g class="k-8"><rect x="232" y="176" width="28" height="24" rx="12" class="g-box-soft" stroke-width="1.6"/><text x="246" y="193" font-size="14" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-8">
+<path d="M275 160 Q292 176 309 160" class="g-line-r" stroke-width="2" fill="none"/>
+</g>
+<g class="k-8"><rect x="278" y="176" width="28" height="24" rx="12" class="g-box-soft" stroke-width="1.6"/><text x="292" y="193" font-size="14" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-3">
+<path d="M321 160 Q338 176 355 160" class="g-line-r" stroke-width="2" fill="none"/>
+</g>
+<g class="k-3"><rect x="324" y="176" width="28" height="24" rx="12" class="g-box-r"/><text x="338" y="193" font-size="14" class="g-t-on g-t-b" text-anchor="middle">P</text></g>
+<g class="r-tonika"><rect x="34.3" y="221.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="53.3" y="232" font-size="13" class="g-t">tonika C (1 i 8)</text>
+<g class="k-8"><rect x="165.8" y="221.3" width="13" height="13" rx="2" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="184.8" y="232" font-size="13" class="g-t">C = cały ton</text>
+<g class="k-3"><rect x="280.3" y="221.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="299.3" y="232" font-size="13" class="g-t">P = półton</text>
+</svg>

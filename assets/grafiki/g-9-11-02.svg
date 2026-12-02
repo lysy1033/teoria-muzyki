@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 814">
+<g class="r-wyrozniony"><circle cx="30" cy="32" r="22" class="g-dot"/><text x="30" y="39.9" font-size="22" class="g-dot-t" text-anchor="middle">C</text></g>
+<text x="64" y="28" font-size="16" class="g-t g-t-b">C = 4. stopień G-dur</text>
+<text x="64" y="48" font-size="13" class="g-t-m">Dokąd ciąży? (lekcja 5.1)</text>
+<rect x="8" y="70" width="170" height="176" rx="10" class="g-box"/>
+<text x="20" y="94" font-size="16" class="g-t g-t-b">Gmaj7</text>
+<text x="20" y="116" font-size="13" class="g-t-m">zawiera:</text>
+<rect x="80" y="105.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="96" y="116" font-size="13" class="g-t g-t-b">B</text>
+<rect x="116" y="105.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="132" y="116" font-size="13" class="g-t g-t-b">C</text>
+<text x="20" y="140" font-size="13" class="g-t">tryb:</text>
+<line x1="56" y1="143" x2="166" y2="143" class="g-line-s" stroke-width="1"/>
+<text x="20" y="164" font-size="13" class="g-t">C =</text>
+<line x1="50" y1="167" x2="166" y2="167" class="g-line-s" stroke-width="1"/>
+<rect x="20" y="175.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="186" font-size="13" class="g-t">akordowy</text>
+<rect x="20" y="193.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="204" font-size="13" class="g-t">napięcie</text>
+<rect x="20" y="211.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="222" font-size="13" class="g-t">unikany</text>
+<circle cx="26" cy="235.5" r="6" class="g-box" stroke-width="1.4"/>
+<text x="38" y="240" font-size="13" class="g-t">charakterystyczny?</text>
+<rect x="182" y="70" width="170" height="176" rx="10" class="g-box"/>
+<text x="194" y="94" font-size="16" class="g-t g-t-b">Am7</text>
+<text x="194" y="116" font-size="13" class="g-t-m">zawiera:</text>
+<rect x="254" y="105.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="270" y="116" font-size="13" class="g-t g-t-b">B</text>
+<rect x="290" y="105.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="306" y="116" font-size="13" class="g-t g-t-b">C</text>
+<text x="194" y="140" font-size="13" class="g-t">tryb:</text>
+<line x1="230" y1="143" x2="340" y2="143" class="g-line-s" stroke-width="1"/>
+<text x="194" y="164" font-size="13" class="g-t">C =</text>
+<line x1="224" y1="167" x2="340" y2="167" class="g-line-s" stroke-width="1"/>
+<rect x="194" y="175.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="186" font-size="13" class="g-t">akordowy</text>
+<rect x="194" y="193.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="204" font-size="13" class="g-t">napięcie</text>
+<rect x="194" y="211.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="222" font-size="13" class="g-t">unikany</text>
+<circle cx="200" cy="235.5" r="6" class="g-box" stroke-width="1.4"/>
+<text x="212" y="240" font-size="13" class="g-t">charakterystyczny?</text>
+<rect x="8" y="256" width="170" height="176" rx="10" class="g-box"/>
+<text x="20" y="280" font-size="16" class="g-t g-t-b">Bm7</text>
+<text x="20" y="302" font-size="13" class="g-t-m">zawiera:</text>
+<rect x="80" y="291.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="96" y="302" font-size="13" class="g-t g-t-b">B</text>
+<rect x="116" y="291.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="132" y="302" font-size="13" class="g-t g-t-b">C</text>
+<text x="20" y="326" font-size="13" class="g-t">tryb:</text>
+<line x1="56" y1="329" x2="166" y2="329" class="g-line-s" stroke-width="1"/>
+<text x="20" y="350" font-size="13" class="g-t">C =</text>
+<line x1="50" y1="353" x2="166" y2="353" class="g-line-s" stroke-width="1"/>
+<rect x="20" y="361.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="372" font-size="13" class="g-t">akordowy</text>
+<rect x="20" y="379.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="390" font-size="13" class="g-t">napięcie</text>
+<rect x="20" y="397.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="408" font-size="13" class="g-t">unikany</text>
+<circle cx="26" cy="421.5" r="6" class="g-box" stroke-width="1.4"/>
+<text x="38" y="426" font-size="13" class="g-t">charakterystyczny?</text>
+<rect x="182" y="256" width="170" height="176" rx="10" class="g-box"/>
+<text x="194" y="280" font-size="16" class="g-t g-t-b">Cmaj7</text>
+<text x="194" y="302" font-size="13" class="g-t-m">zawiera:</text>
+<rect x="254" y="291.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="270" y="302" font-size="13" class="g-t g-t-b">B</text>
+<rect x="290" y="291.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="306" y="302" font-size="13" class="g-t g-t-b">C</text>
+<text x="194" y="326" font-size="13" class="g-t">tryb:</text>
+<line x1="230" y1="329" x2="340" y2="329" class="g-line-s" stroke-width="1"/>
+<text x="194" y="350" font-size="13" class="g-t">C =</text>
+<line x1="224" y1="353" x2="340" y2="353" class="g-line-s" stroke-width="1"/>
+<rect x="194" y="361.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="372" font-size="13" class="g-t">akordowy</text>
+<rect x="194" y="379.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="390" font-size="13" class="g-t">napięcie</text>
+<rect x="194" y="397.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="408" font-size="13" class="g-t">unikany</text>
+<circle cx="200" cy="421.5" r="6" class="g-box" stroke-width="1.4"/>
+<text x="212" y="426" font-size="13" class="g-t">charakterystyczny?</text>
+<rect x="8" y="442" width="170" height="176" rx="10" class="g-box"/>
+<text x="20" y="466" font-size="16" class="g-t g-t-b">D7</text>
+<text x="20" y="488" font-size="13" class="g-t-m">zawiera:</text>
+<rect x="80" y="477.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="96" y="488" font-size="13" class="g-t g-t-b">B</text>
+<rect x="116" y="477.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="132" y="488" font-size="13" class="g-t g-t-b">C</text>
+<text x="20" y="512" font-size="13" class="g-t">tryb:</text>
+<line x1="56" y1="515" x2="166" y2="515" class="g-line-s" stroke-width="1"/>
+<text x="20" y="536" font-size="13" class="g-t">C =</text>
+<line x1="50" y1="539" x2="166" y2="539" class="g-line-s" stroke-width="1"/>
+<rect x="20" y="547.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="558" font-size="13" class="g-t">akordowy</text>
+<rect x="20" y="565.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="576" font-size="13" class="g-t">napięcie</text>
+<rect x="20" y="583.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="594" font-size="13" class="g-t">unikany</text>
+<circle cx="26" cy="607.5" r="6" class="g-box" stroke-width="1.4"/>
+<text x="38" y="612" font-size="13" class="g-t">charakterystyczny?</text>
+<rect x="182" y="442" width="170" height="176" rx="10" class="g-box"/>
+<text x="194" y="466" font-size="16" class="g-t g-t-b">Em7</text>
+<text x="194" y="488" font-size="13" class="g-t-m">zawiera:</text>
+<rect x="254" y="477.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="270" y="488" font-size="13" class="g-t g-t-b">B</text>
+<rect x="290" y="477.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="306" y="488" font-size="13" class="g-t g-t-b">C</text>
+<text x="194" y="512" font-size="13" class="g-t">tryb:</text>
+<line x1="230" y1="515" x2="340" y2="515" class="g-line-s" stroke-width="1"/>
+<text x="194" y="536" font-size="13" class="g-t">C =</text>
+<line x1="224" y1="539" x2="340" y2="539" class="g-line-s" stroke-width="1"/>
+<rect x="194" y="547.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="558" font-size="13" class="g-t">akordowy</text>
+<rect x="194" y="565.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="576" font-size="13" class="g-t">napięcie</text>
+<rect x="194" y="583.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="212" y="594" font-size="13" class="g-t">unikany</text>
+<circle cx="200" cy="607.5" r="6" class="g-box" stroke-width="1.4"/>
+<text x="212" y="612" font-size="13" class="g-t">charakterystyczny?</text>
+<rect x="8" y="628" width="170" height="176" rx="10" class="g-box"/>
+<text x="20" y="652" font-size="16" class="g-t g-t-b">F♯m7♭5</text>
+<text x="20" y="674" font-size="13" class="g-t-m">zawiera:</text>
+<rect x="80" y="663.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="96" y="674" font-size="13" class="g-t g-t-b">B</text>
+<rect x="116" y="663.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="132" y="674" font-size="13" class="g-t g-t-b">C</text>
+<text x="20" y="698" font-size="13" class="g-t">tryb:</text>
+<line x1="56" y1="701" x2="166" y2="701" class="g-line-s" stroke-width="1"/>
+<text x="20" y="722" font-size="13" class="g-t">C =</text>
+<line x1="50" y1="725" x2="166" y2="725" class="g-line-s" stroke-width="1"/>
+<rect x="20" y="733.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="744" font-size="13" class="g-t">akordowy</text>
+<rect x="20" y="751.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="762" font-size="13" class="g-t">napięcie</text>
+<rect x="20" y="769.5" width="12" height="12" rx="2" class="g-box" stroke-width="1.4"/><text x="38" y="780" font-size="13" class="g-t">unikany</text>
+<circle cx="26" cy="793.5" r="6" class="g-box" stroke-width="1.4"/>
+<text x="38" y="798" font-size="13" class="g-t">charakterystyczny?</text>
+<text x="192" y="698" font-size="14" class="g-t g-t-b">Wypełnij kratki.</text>
+<text x="192" y="720" font-size="13" class="g-t">Porównaj akordy,</text>
+<text x="192" y="738" font-size="13" class="g-t">nad którymi C</text>
+<text x="192" y="756" font-size="13" class="g-t">jest „unikany”.</text>
+</svg>

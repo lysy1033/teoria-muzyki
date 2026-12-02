@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 318">
+<text x="180" y="18" font-size="13" class="g-t-m g-t-b" text-anchor="middle">dźwięki melodii (c)</text>
+<g class="r-inne"><circle cx="112" cy="42" r="13" class="g-dot"/><text x="112" y="47" font-size="14" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-inne"><circle cx="146" cy="42" r="13" class="g-dot"/><text x="146" y="47" font-size="14" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="r-inne"><circle cx="180" cy="42" r="13" class="g-dot"/><text x="180" y="47" font-size="14" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="r-inne"><circle cx="214" cy="42" r="13" class="g-dot"/><text x="214" y="47" font-size="14" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-inne"><circle cx="248" cy="42" r="13" class="g-dot"/><text x="248" y="47" font-size="14" class="g-dot-t" text-anchor="middle">D</text></g>
+<path d="M71 104 V96 H289 V104" class="g-line-ink" stroke-width="1.4"/>
+<text x="180" y="86" font-size="13.5" class="g-t g-t-b" text-anchor="middle">mieszczą się w trzech gamach:</text>
+<rect x="14" y="112" width="48" height="48" rx="8" class="g-box-2"/>
+<text x="38" y="134" font-size="15" class="g-t-m g-t-b" text-anchor="middle">F</text>
+<text x="38" y="151" font-size="12" class="g-t-m" text-anchor="middle">odpada</text>
+<rect x="67" y="112" width="72" height="48" rx="8" class="g-box" stroke-width="1.6"/>
+<text x="103" y="134" font-size="15" class="g-t g-t-b" text-anchor="middle">C-dur</text>
+<text x="103" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">a-moll</text>
+<rect x="144" y="112" width="72" height="48" rx="8" class="g-box" stroke-width="1.6"/>
+<text x="180" y="134" font-size="15" class="g-t g-t-b" text-anchor="middle">G-dur</text>
+<text x="180" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">e-moll</text>
+<rect x="221" y="112" width="72" height="48" rx="8" class="g-box" stroke-width="1.6"/>
+<text x="257" y="134" font-size="15" class="g-t g-t-b" text-anchor="middle">D-dur</text>
+<text x="257" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">h-moll</text>
+<rect x="298" y="112" width="48" height="48" rx="8" class="g-box-2"/>
+<text x="322" y="134" font-size="15" class="g-t-m g-t-b" text-anchor="middle">A</text>
+<text x="322" y="151" font-size="12" class="g-t-m" text-anchor="middle">odpada</text>
+<text x="8" y="176" font-size="12.5" class="g-t-m">brakuje w melodii:</text>
+<g class="r-neutral"><circle cx="88" cy="200" r="13" class="g-dot"/><text x="88" y="204.7" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text></g>
+<g class="k-3"><circle cx="118" cy="200" r="13" class="g-dot"/><text x="118" y="204.7" font-size="13" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="k-5"><circle cx="165" cy="200" r="13" class="g-dot"/><text x="165" y="204.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text></g>
+<g class="k-5"><circle cx="195" cy="200" r="13" class="g-dot"/><text x="195" y="204.3" font-size="12" class="g-dot-t" text-anchor="middle">F♯</text></g>
+<g class="k-5"><path d="M158 220 V226 H202 V220" class="g-line-r" stroke-width="1.6"/></g>
+<g class="r-neutral"><circle cx="242" cy="200" r="13" class="g-dot"/><text x="242" y="204.3" font-size="12" class="g-t g-t-b" text-anchor="middle">F♯</text></g>
+<g class="k-3"><circle cx="272" cy="200" r="13" class="g-dot"/><text x="272" y="204.3" font-size="12" class="g-dot-t" text-anchor="middle">C♯</text></g>
+<text x="180" y="258" font-size="13" class="g-t-m" text-anchor="middle">F-dur ma B♭ zamiast B, A-dur ma G♯ zamiast G.</text>
+<text x="180" y="278" font-size="12.5" class="g-t-m" text-anchor="middle">Sąsiedzi na kole kwintowym różnią się jednym dźwiękiem.</text>
+<g class="k-3"><circle cx="17.9" cy="303.5" r="6" class="g-dot"/></g>
+<text x="29.9" y="308" font-size="13" class="g-t">sam wskazuje gamę</text>
+<g class="k-5"><circle cx="180.7" cy="303.5" r="6" class="g-dot"/></g>
+<text x="192.7" y="308" font-size="13" class="g-t">wskazują dopiero razem</text>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 365">
+<text x="8" y="22" font-size="14" class="g-t g-t-b">Szybki riff (zwykły puls)</text>
+<text x="117.2" y="42" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="151.8" y="42" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="186.2" y="42" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="220.8" y="42" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="255.2" y="42" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="289.8" y="42" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="324.2" y="42" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="358.8" y="42" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="92" y="67.5" font-size="13" class="g-t" text-anchor="end">gitary i bas</text>
+<rect x="100" y="50" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="134.5" y="50" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="169" y="50" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="203.5" y="50" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="238" y="50" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="272.5" y="50" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="307" y="50" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="341.5" y="50" width="34.5" height="26" rx="0" class="g-box"/>
+<g class="k-8"><rect x="103.5" y="53.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-8"><rect x="138" y="53.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-8"><rect x="172.5" y="53.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-8"><rect x="207" y="53.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-8"><rect x="241.5" y="53.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-8"><rect x="276" y="53.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-8"><rect x="310.5" y="53.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-8"><rect x="345" y="53.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<text x="92" y="93.5" font-size="13" class="g-t" text-anchor="end">stopa</text>
+<rect x="100" y="76" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="134.5" y="76" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="169" y="76" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="203.5" y="76" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="238" y="76" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="272.5" y="76" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="307" y="76" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="341.5" y="76" width="34.5" height="26" rx="0" class="g-box"/>
+<g class="k-1"><rect x="103.5" y="79.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-1"><rect x="241.5" y="79.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<text x="92" y="119.5" font-size="13" class="g-t" text-anchor="end">werbel</text>
+<rect x="100" y="102" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="134.5" y="102" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="169" y="102" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="203.5" y="102" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="238" y="102" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="272.5" y="102" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="307" y="102" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="341.5" y="102" width="34.5" height="26" rx="0" class="g-box"/>
+<g class="k-6"><rect x="172.5" y="105.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-6"><rect x="310.5" y="105.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<line x1="100" y1="48" x2="100" y2="130" class="g-line-ink" stroke-width="2"/>
+<line x1="238" y1="48" x2="238" y2="130" class="g-line-ink" stroke-width="1.6"/>
+<line x1="376" y1="48" x2="376" y2="130" class="g-line-ink" stroke-width="2"/>
+<path d="M391 98 L398 58 L412 58 L419 98 Z" class="g-line-ink" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="391" y1="88" x2="419" y2="88" class="g-line-ink" stroke-width="1.4"/>
+<line x1="405" y1="88" x2="414" y2="62" class="g-line-ink" stroke-width="2"/>
+<circle cx="411" cy="71" r="2.8" class="g-fill-ink"/>
+<text x="405" y="115" font-size="12" class="g-t-m" text-anchor="middle">tempo</text>
+<text x="405" y="129" font-size="12" class="g-t-m" text-anchor="middle">bez zmian</text>
+<text x="8" y="168" font-size="14" class="g-t g-t-b">Breakdown (half-time), to samo tempo</text>
+<text x="117.2" y="188" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="151.8" y="188" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="186.2" y="188" font-size="13" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="220.8" y="188" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="255.2" y="188" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="289.8" y="188" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="324.2" y="188" font-size="13" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="358.8" y="188" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="92" y="213.5" font-size="13" class="g-t" text-anchor="end">gitary i bas</text>
+<rect x="100" y="196" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="134.5" y="196" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="169" y="196" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="203.5" y="196" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="238" y="196" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="272.5" y="196" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="307" y="196" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="341.5" y="196" width="34.5" height="26" rx="0" class="g-box"/>
+<g class="k-8"><rect x="103.5" y="199.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<text x="148.8" y="216" font-size="18" class="g-t-m g-t-music">𝄾</text>
+<text x="183.2" y="216" font-size="18" class="g-t-m g-t-music">𝄾</text>
+<g class="k-8"><rect x="207" y="199.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-8"><rect x="241.5" y="199.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<text x="286.8" y="216" font-size="18" class="g-t-m g-t-music">𝄾</text>
+<g class="r-charakterystyczny"><rect x="310.5" y="199.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<text x="355.8" y="216" font-size="18" class="g-t-m g-t-music">𝄾</text>
+<text x="92" y="239.5" font-size="13" class="g-t" text-anchor="end">stopa</text>
+<rect x="100" y="222" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="134.5" y="222" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="169" y="222" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="203.5" y="222" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="238" y="222" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="272.5" y="222" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="307" y="222" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="341.5" y="222" width="34.5" height="26" rx="0" class="g-box"/>
+<g class="k-1"><rect x="103.5" y="225.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-1"><rect x="207" y="225.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-1"><rect x="241.5" y="225.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<g class="k-1"><rect x="310.5" y="225.5" width="27.5" height="19" rx="3" class="g-box-r"/></g>
+<text x="92" y="265.5" font-size="13" class="g-t" text-anchor="end">werbel</text>
+<rect x="100" y="248" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="134.5" y="248" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="169" y="248" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="203.5" y="248" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="238" y="248" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="272.5" y="248" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="307" y="248" width="34.5" height="26" rx="0" class="g-box"/>
+<rect x="341.5" y="248" width="34.5" height="26" rx="0" class="g-box"/>
+<g class="k-6"><rect x="239.5" y="249.5" width="31.5" height="23" rx="3" class="g-box-r"/></g>
+<rect x="239" y="249" width="32.5" height="24" rx="3" class="g-line-ink" stroke-width="2"/>
+<line x1="100" y1="194" x2="100" y2="276" class="g-line-ink" stroke-width="2"/>
+<line x1="238" y1="194" x2="238" y2="276" class="g-line-ink" stroke-width="1.6"/>
+<line x1="376" y1="194" x2="376" y2="276" class="g-line-ink" stroke-width="2"/>
+<path d="M391 244 L398 204 L412 204 L419 244 Z" class="g-line-ink" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="391" y1="234" x2="419" y2="234" class="g-line-ink" stroke-width="1.4"/>
+<line x1="405" y1="234" x2="414" y2="208" class="g-line-ink" stroke-width="2"/>
+<circle cx="411" cy="217" r="2.8" class="g-fill-ink"/>
+<text x="405" y="261" font-size="12" class="g-t-m" text-anchor="middle">tempo</text>
+<text x="405" y="275" font-size="12" class="g-t-m" text-anchor="middle">bez zmian</text>
+<g class="r-charakterystyczny"><text x="324.2" y="292" font-size="13" class="g-t-r g-t-b" text-anchor="middle">F5 = b2</text></g>
+<text x="8" y="316" font-size="13.5" class="g-t g-t-i">mniej uderzeń, wszystkie razem, werbel raz w takcie</text>
+<g class="k-8"><rect x="8" y="335.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="24" y="346" font-size="13" class="g-t">gitary i bas</text>
+<g class="k-1"><rect x="114.8" y="335.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="130.8" y="346" font-size="13" class="g-t">stopa</text>
+<g class="k-6"><rect x="184.5" y="335.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="200.5" y="346" font-size="13" class="g-t">werbel</text>
+<g class="r-charakterystyczny"><rect x="262.1" y="335.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="278.1" y="346" font-size="13" class="g-t">F5: akord na b2</text>
+</svg>

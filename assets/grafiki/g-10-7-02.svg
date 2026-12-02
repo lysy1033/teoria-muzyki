@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 419">
+<text x="12" y="16" font-size="12.5" class="g-t-m">st.</text>
+<text x="56" y="16" font-size="12.5" class="g-t g-t-b">A frygijska dominanta</text>
+<text x="196" y="16" font-size="12.5" class="g-t g-t-b">A frygijski</text>
+<text x="312" y="16" font-size="12.5" class="g-t-m">rola w domu A</text>
+<line x1="12" y1="23" x2="428" y2="23" class="g-line-s" stroke-width="1"/>
+<text x="12" y="49" font-size="14" class="g-t g-t-b">I</text>
+<text x="56" y="42" font-size="14.5" class="g-t g-t-b">A7</text>
+<text x="56" y="59" font-size="13" class="g-t">A <tspan class="r-tercja g-t-r g-t-b">C♯</tspan> E G</text>
+<rect x="190" y="27" width="112" height="38" rx="5" class="g-box-2"/>
+<text x="196" y="42" font-size="14.5" class="g-t g-t-b">Am7</text>
+<text x="235.4" y="42" font-size="12.5" class="g-t-m">i</text>
+<text x="196" y="59" font-size="13" class="g-t">A <tspan class="k-2 g-t-r g-t-b">C</tspan> E G</text>
+<text x="312" y="42" font-size="12.5" class="g-t">dom</text>
+<text x="312" y="58" font-size="12.5" class="g-t">(i dominanta d-moll)</text>
+<line x1="12" y1="69" x2="428" y2="69" class="g-line" stroke-width="1"/>
+<text x="12" y="95" font-size="14" class="g-t g-t-b">♭II</text>
+<text x="56" y="88" font-size="14.5" class="g-t g-t-b">B♭maj7</text>
+<text x="56" y="105" font-size="13" class="g-t"><tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> D F A</text>
+<text x="196" y="95" font-size="12.5" class="g-t-m g-t-i">ten sam akord</text>
+<text x="312" y="88" font-size="12.5" class="g-t">wizytówka <tspan class="r-tonika g-t-r g-t-b">→ I</tspan></text>
+<line x1="12" y1="115" x2="428" y2="115" class="g-line" stroke-width="1"/>
+<text x="12" y="141" font-size="14" class="g-t g-t-b">iii°</text>
+<text x="56" y="134" font-size="14.5" class="g-t g-t-b">C♯dim7</text>
+<text x="56" y="151" font-size="13" class="g-t"><tspan class="r-tercja g-t-r g-t-b">C♯</tspan> E G <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan></text>
+<rect x="190" y="119" width="112" height="38" rx="5" class="g-box-2"/>
+<text x="196" y="134" font-size="14.5" class="g-t g-t-b">C7</text>
+<text x="222.3" y="134" font-size="12.5" class="g-t-m">♭III</text>
+<text x="196" y="151" font-size="13" class="g-t"><tspan class="k-2 g-t-r g-t-b">C</tspan> E G <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan></text>
+<text x="312" y="134" font-size="12.5" class="g-t">A7(♭9) bez prymy</text>
+<line x1="12" y1="161" x2="428" y2="161" class="g-line" stroke-width="1"/>
+<text x="12" y="187" font-size="14" class="g-t g-t-b">iv</text>
+<text x="56" y="180" font-size="14.5" class="g-t g-t-b">Dm(maj7)</text>
+<text x="56" y="197" font-size="13" class="g-t">D F A <tspan class="r-tercja g-t-r g-t-b">C♯</tspan></text>
+<rect x="190" y="165" width="112" height="38" rx="5" class="g-box-2"/>
+<text x="196" y="180" font-size="14.5" class="g-t g-t-b">Dm7</text>
+<text x="235.4" y="180" font-size="12.5" class="g-t-m">iv</text>
+<text x="196" y="197" font-size="13" class="g-t">D F A <tspan class="k-2 g-t-r g-t-b">C</tspan></text>
+<text x="312" y="180" font-size="12.5" class="g-t">droga do domu <tspan class="r-tonika g-t-r g-t-b">→ I</tspan></text>
+<text x="312" y="196" font-size="12.5" class="g-t-m g-t-i">po A7 → Dm: zdrajca</text>
+<line x1="12" y1="207" x2="428" y2="207" class="g-line" stroke-width="1"/>
+<text x="12" y="233" font-size="14" class="g-t g-t-b">v°</text>
+<text x="56" y="226" font-size="14.5" class="g-t g-t-b">Eø7</text>
+<text x="56" y="243" font-size="13" class="g-t">E G <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> D</text>
+<text x="196" y="233" font-size="12.5" class="g-t-m g-t-i">ten sam akord</text>
+<text x="312" y="226" font-size="12.5" class="g-t">rzadki</text>
+<line x1="12" y1="253" x2="428" y2="253" class="g-line" stroke-width="1"/>
+<text x="12" y="279" font-size="14" class="g-t g-t-b">♭VI+</text>
+<text x="56" y="272" font-size="14.5" class="g-t g-t-b">Fmaj7♯5</text>
+<text x="56" y="289" font-size="13" class="g-t">F A <tspan class="r-tercja g-t-r g-t-b">C♯</tspan> E</text>
+<rect x="190" y="257" width="112" height="38" rx="5" class="g-box-2"/>
+<text x="196" y="272" font-size="14.5" class="g-t g-t-b">Fmaj7</text>
+<text x="252.3" y="272" font-size="12.5" class="g-t-m">♭VI</text>
+<text x="196" y="289" font-size="13" class="g-t">F A <tspan class="k-2 g-t-r g-t-b">C</tspan> E</text>
+<text x="312" y="272" font-size="12.5" class="g-t">kolor</text>
+<line x1="12" y1="299" x2="428" y2="299" class="g-line" stroke-width="1"/>
+<text x="12" y="325" font-size="14" class="g-t g-t-b">♭vii</text>
+<text x="56" y="318" font-size="14.5" class="g-t g-t-b">Gm7</text>
+<text x="56" y="335" font-size="13" class="g-t">G <tspan class="r-charakterystyczny g-t-r g-t-b">B♭</tspan> D F</text>
+<text x="196" y="325" font-size="12.5" class="g-t-m g-t-i">ten sam akord</text>
+<text x="312" y="318" font-size="12.5" class="g-t">droga do domu <tspan class="r-tonika g-t-r g-t-b">→ I</tspan></text>
+<line x1="12" y1="345" x2="428" y2="345" class="g-line" stroke-width="1"/>
+<g class="r-tercja"><text x="12" y="369" font-size="13" class="g-t-r g-t-b">C♯</text></g>
+<text x="34.7" y="369" font-size="13" class="g-t">tercja domu A</text>
+<g class="r-charakterystyczny"><text x="148.5" y="369" font-size="13" class="g-t-r g-t-b">B♭</text></g>
+<text x="171.1" y="369" font-size="13" class="g-t">♭2, dźwięk charakterystyczny</text>
+<g class="k-2"><text x="12" y="389" font-size="13" class="g-t-r g-t-b">C</text></g>
+<text x="27.1" y="389" font-size="13" class="g-t">zamiast C♯: A frygijski (szare pola)</text>
+<g class="r-tonika"><text x="12" y="409" font-size="13" class="g-t-r g-t-sb">→ I</text></g>
+<text x="42" y="409" font-size="13" class="g-t">kadencja domowa do A</text>
+</svg>

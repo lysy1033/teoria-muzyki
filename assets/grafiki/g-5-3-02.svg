@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356">
+<circle cx="40" cy="53" r="7" class="g-fill-ink"/>
+<text x="80" y="34" font-size="16" class="g-t g-t-b">doskonała (autentyczna)</text>
+<text x="80" y="58" font-size="15" class="g-t g-t-b">G7 → C</text>
+<text x="141.8" y="58" font-size="14" class="g-t-m">V7 → I</text>
+<g class="k-3"><rect x="194.5" y="42" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-3"><text x="206.5" y="58" font-size="14" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<text x="224.5" y="58" font-size="14" class="g-t-m">→</text>
+<g class="k-7"><rect x="242.5" y="42" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-7"><text x="254.5" y="58" font-size="14" class="g-t-on g-t-b" text-anchor="middle">T</text></g>
+<text x="80" y="80" font-size="14" class="g-t-m">definitywny koniec: 7→1 i 4→3 naraz</text>
+<line x1="10" y1="94" x2="390" y2="94" class="g-line" stroke-width="1"/>
+<text x="40" y="144" font-size="18" class="g-t g-t-b g-t-i" text-anchor="middle">amen</text>
+<text x="80" y="120" font-size="16" class="g-t g-t-b">plagalna</text>
+<text x="80" y="144" font-size="15" class="g-t g-t-b">F → C</text>
+<text x="131.3" y="144" font-size="14" class="g-t-m">IV → I</text>
+<g class="k-2"><rect x="179" y="128" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-2"><text x="191" y="144" font-size="14" class="g-t-on g-t-b" text-anchor="middle">S</text></g>
+<text x="209" y="144" font-size="14" class="g-t-m">→</text>
+<g class="k-7"><rect x="227" y="128" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-7"><text x="239" y="144" font-size="14" class="g-t-on g-t-b" text-anchor="middle">T</text></g>
+<text x="80" y="166" font-size="14" class="g-t-m">łagodnie: 4→3 i 6→5, tonika wspólna</text>
+<line x1="10" y1="180" x2="390" y2="180" class="g-line" stroke-width="1"/>
+<text x="40" y="235" font-size="34" class="g-t g-t-b" text-anchor="middle">?</text>
+<text x="80" y="206" font-size="16" class="g-t g-t-b">półkadencja</text>
+<text x="80" y="230" font-size="15" class="g-t g-t-b">… → G</text>
+<text x="129.5" y="230" font-size="14" class="g-t-m">… → V</text>
+<text x="178.6" y="230" font-size="14" class="g-t-m">…</text>
+<text x="192.6" y="230" font-size="14" class="g-t-m">→</text>
+<g class="k-3"><rect x="210.6" y="214" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-3"><text x="222.6" y="230" font-size="14" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<text x="80" y="252" font-size="14" class="g-t-m">stop na dźwiękach ciążących 7 i 2</text>
+<line x1="10" y1="266" x2="390" y2="266" class="g-line" stroke-width="1"/>
+<text x="40" y="321" font-size="34" class="g-t g-t-b" text-anchor="middle">!?</text>
+<text x="80" y="292" font-size="16" class="g-t g-t-b">zwodnicza</text>
+<text x="80" y="316" font-size="15" class="g-t g-t-b">G7 → Am</text>
+<text x="155.3" y="316" font-size="14" class="g-t-m">V7 → vi</text>
+<g class="k-3"><rect x="215.8" y="300" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-3"><text x="227.8" y="316" font-size="14" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<text x="245.8" y="316" font-size="14" class="g-t-m">→</text>
+<g class="k-7"><rect x="263.8" y="300" width="24" height="22" rx="5" class="g-box-r"/></g>
+<g class="k-7"><text x="275.8" y="316" font-size="14" class="g-t-on g-t-b" text-anchor="middle">T</text></g>
+<text x="293.8" y="316" font-size="13" class="g-t-m">zastępca</text>
+<text x="80" y="338" font-size="14" class="g-t-m">7→1 i 4→3 tak, ale bas idzie na 6</text>
+</svg>

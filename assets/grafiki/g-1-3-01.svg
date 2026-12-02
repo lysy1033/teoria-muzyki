@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 392">
+<circle cx="190" cy="196" r="132" class="g-line" stroke-width="1.5" fill="none"/>
+<circle cx="190" cy="64" r="24" class="g-key-w" stroke-width="1.6"/>
+<text x="190" y="70.5" font-size="18" class="g-key-t" text-anchor="middle">C</text>
+<circle cx="256" cy="81.7" r="26" class="g-key-b"/>
+<circle cx="256" cy="81.7" r="26" class="g-line-s" stroke-width="1.4"/>
+<text x="256" y="79.7" font-size="14" class="g-key-bt" text-anchor="middle">C♯</text>
+<text x="256" y="95.7" font-size="14" class="g-key-bt" text-anchor="middle">D♭</text>
+<circle cx="304.3" cy="130" r="24" class="g-key-w" stroke-width="1.6"/>
+<text x="304.3" y="136.5" font-size="18" class="g-key-t" text-anchor="middle">D</text>
+<circle cx="322" cy="196" r="26" class="g-key-b"/>
+<circle cx="322" cy="196" r="26" class="g-line-s" stroke-width="1.4"/>
+<text x="322" y="194" font-size="14" class="g-key-bt" text-anchor="middle">D♯</text>
+<text x="322" y="210" font-size="14" class="g-key-bt" text-anchor="middle">E♭</text>
+<circle cx="304.3" cy="262" r="24" class="g-key-w" stroke-width="1.6"/>
+<text x="304.3" y="268.5" font-size="18" class="g-key-t" text-anchor="middle">E</text>
+<circle cx="256" cy="310.3" r="24" class="g-key-w" stroke-width="1.6"/>
+<text x="256" y="316.8" font-size="18" class="g-key-t" text-anchor="middle">F</text>
+<circle cx="190" cy="328" r="26" class="g-key-b"/>
+<circle cx="190" cy="328" r="26" class="g-line-s" stroke-width="1.4"/>
+<text x="190" y="326" font-size="14" class="g-key-bt" text-anchor="middle">F♯</text>
+<text x="190" y="342" font-size="14" class="g-key-bt" text-anchor="middle">G♭</text>
+<circle cx="124" cy="310.3" r="24" class="g-key-w" stroke-width="1.6"/>
+<text x="124" y="316.8" font-size="18" class="g-key-t" text-anchor="middle">G</text>
+<circle cx="75.7" cy="262" r="26" class="g-key-b"/>
+<circle cx="75.7" cy="262" r="26" class="g-line-s" stroke-width="1.4"/>
+<text x="75.7" y="260" font-size="14" class="g-key-bt" text-anchor="middle">G♯</text>
+<text x="75.7" y="276" font-size="14" class="g-key-bt" text-anchor="middle">A♭</text>
+<circle cx="58" cy="196" r="24" class="g-key-w" stroke-width="1.6"/>
+<text x="58" y="202.5" font-size="18" class="g-key-t" text-anchor="middle">A</text>
+<circle cx="75.7" cy="130" r="26" class="g-key-b"/>
+<circle cx="75.7" cy="130" r="26" class="g-line-s" stroke-width="1.4"/>
+<text x="75.7" y="128" font-size="14" class="g-key-bt" text-anchor="middle">A♯</text>
+<text x="75.7" y="144" font-size="14" class="g-key-bt" text-anchor="middle">B♭</text>
+<circle cx="124" cy="81.7" r="24" class="g-key-w" stroke-width="1.6"/>
+<text x="124" y="88.2" font-size="18" class="g-key-t" text-anchor="middle">B</text>
+<text x="190" y="194" font-size="17" class="g-t g-t-b" text-anchor="middle">12 dźwięków</text>
+<text x="190" y="216" font-size="14" class="g-t-m" text-anchor="middle">= oktawa</text>
+<polyline points="227.5,28.1 234.2,29.8 240.8,31.7 247.4,33.8 253.8,36.3 260.1,38.9 266.4,41.9 272.5,45.1 278.4,48.5 284.3,52.1 289.9,56 295.5,60.1 300.8,64.4 306,69 311,73.7" class="g-line-ink" stroke-width="2" fill="none"/>
+<polygon points="311,73.7 302.4,70.9 307.4,65.5" class="g-fill-ink"/>
+<text x="372" y="20" font-size="13" class="g-t g-t-b" text-anchor="end">1 krok = półton w górę</text>
+<circle cx="36" cy="378" r="8" class="g-key-w" stroke-width="1.6"/>
+<text x="36" y="383.4" font-size="15" class="g-key-t" text-anchor="middle"></text>
+<text x="50" y="383" font-size="13" class="g-t">dźwięk naturalny</text>
+<rect x="181.5" y="368" width="14" height="20" rx="4" class="g-key-b"/>
+<rect x="181.5" y="368" width="14" height="20" rx="4" class="g-line-s" stroke-width="1.2"/>
+<text x="202.5" y="383" font-size="13" class="g-t">z krzyżykiem lub bemolem</text>
+</svg>

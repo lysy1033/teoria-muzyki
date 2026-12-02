@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 502">
+<path d="M8,46 L90.0,6 L172,46 Z" class="g-box-2" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="90" y="38" font-size="13" class="g-t g-t-b" text-anchor="middle">kamienica G-dur</text>
+<rect x="8" y="46" width="164" height="392" class="g-box" stroke-width="1.2"/>
+<rect x="18" y="54" width="26" height="32" rx="3" class="g-box-2" stroke-width="1"/>
+<text x="31" y="75" font-size="14" class="g-t-m g-t-b" text-anchor="middle">7</text>
+<text x="54" y="75" font-size="15" class="g-t-m g-t-b">F♯</text>
+<text x="78" y="75" font-size="13" class="g-t-m">lokrycki</text>
+<line x1="8" y1="92" x2="172" y2="92" class="g-line" stroke-width="1"/>
+<g class="r-tonika"><rect x="18" y="100" width="26" height="32" rx="3" class="g-box-r"/><text x="31" y="121" font-size="14" class="g-t-on g-t-b" text-anchor="middle">6</text></g>
+<text x="54" y="121" font-size="15" class="g-t g-t-b">E</text>
+<text x="78" y="121" font-size="13" class="g-t">eolski</text>
+<path d="M188,110 L178,116.0 L188,122" class="g-box" stroke-width="1.2"/>
+<rect x="188" y="99" width="164" height="34" rx="9" class="g-box" stroke-width="1.2"/>
+<rect x="187" y="109" width="3" height="14" class="g-paper"/>
+<g class="r-tonika"><text x="208.5" y="122" font-size="15" class="g-t-r g-t-b" text-anchor="middle">Em</text></g>
+<text x="229" y="121" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<g class="r-charakterystyczny"><text x="249.5" y="122" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<text x="270" y="121" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<text x="290.5" y="122" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="311" y="121" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<g class="r-tonika"><text x="331.5" y="122" font-size="15" class="g-t-r g-t-b" text-anchor="middle">Em</text></g>
+<line x1="8" y1="138" x2="172" y2="138" class="g-line" stroke-width="1"/>
+<g class="r-tonika"><rect x="18" y="146" width="26" height="32" rx="3" class="g-box-r"/><text x="31" y="167" font-size="14" class="g-t-on g-t-b" text-anchor="middle">5</text></g>
+<text x="54" y="167" font-size="15" class="g-t g-t-b">D</text>
+<text x="78" y="167" font-size="13" class="g-t">miksolidyjski</text>
+<path d="M188,156 L178,162.0 L188,168" class="g-box" stroke-width="1.2"/>
+<rect x="188" y="145" width="164" height="34" rx="9" class="g-box" stroke-width="1.2"/>
+<rect x="187" y="155" width="3" height="14" class="g-paper"/>
+<g class="r-tonika"><text x="208.5" y="168" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<text x="229" y="167" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<g class="r-charakterystyczny"><text x="249.5" y="168" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<text x="270" y="167" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<text x="290.5" y="168" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="311" y="167" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<g class="r-tonika"><text x="331.5" y="168" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<line x1="8" y1="184" x2="172" y2="184" class="g-line" stroke-width="1"/>
+<rect x="18" y="192" width="26" height="32" rx="3" class="g-box-2" stroke-width="1"/>
+<text x="31" y="213" font-size="14" class="g-t-m g-t-b" text-anchor="middle">4</text>
+<text x="54" y="213" font-size="15" class="g-t-m g-t-b">C</text>
+<text x="78" y="213" font-size="13" class="g-t-m">lidyjski</text>
+<line x1="8" y1="230" x2="172" y2="230" class="g-line" stroke-width="1"/>
+<rect x="18" y="238" width="26" height="32" rx="3" class="g-box-2" stroke-width="1"/>
+<text x="31" y="259" font-size="14" class="g-t-m g-t-b" text-anchor="middle">3</text>
+<text x="54" y="259" font-size="15" class="g-t-m g-t-b">B</text>
+<text x="78" y="259" font-size="13" class="g-t-m">frygijski</text>
+<line x1="8" y1="276" x2="172" y2="276" class="g-line" stroke-width="1"/>
+<g class="r-tonika"><rect x="18" y="284" width="26" height="32" rx="3" class="g-box-r"/><text x="31" y="305" font-size="14" class="g-t-on g-t-b" text-anchor="middle">2</text></g>
+<text x="54" y="305" font-size="15" class="g-t g-t-b">A</text>
+<text x="78" y="305" font-size="13" class="g-t">dorycki</text>
+<path d="M188,294 L178,300.0 L188,306" class="g-box" stroke-width="1.2"/>
+<rect x="188" y="283" width="164" height="34" rx="9" class="g-box" stroke-width="1.2"/>
+<rect x="187" y="293" width="3" height="14" class="g-paper"/>
+<g class="r-tonika"><text x="208.5" y="306" font-size="15" class="g-t-r g-t-b" text-anchor="middle">Am</text></g>
+<text x="229" y="305" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<g class="r-charakterystyczny"><text x="249.5" y="306" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<text x="270" y="305" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<g class="r-tonika"><text x="290.5" y="306" font-size="15" class="g-t-r g-t-b" text-anchor="middle">Am</text></g>
+<text x="311" y="305" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<g class="r-charakterystyczny"><text x="331.5" y="306" font-size="15" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<line x1="8" y1="322" x2="172" y2="322" class="g-line" stroke-width="1"/>
+<g class="r-tonika"><rect x="18" y="330" width="26" height="32" rx="3" class="g-box-r"/><text x="31" y="351" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1</text></g>
+<text x="54" y="351" font-size="15" class="g-t g-t-b">G</text>
+<text x="78" y="351" font-size="13" class="g-t">joński</text>
+<path d="M188,340 L178,346.0 L188,352" class="g-box" stroke-width="1.2"/>
+<rect x="188" y="329" width="164" height="34" rx="9" class="g-box" stroke-width="1.2"/>
+<rect x="187" y="339" width="3" height="14" class="g-paper"/>
+<g class="r-tonika"><text x="208.5" y="352" font-size="15" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<text x="229" y="351" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<text x="249.5" y="352" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="270" y="351" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<text x="290.5" y="352" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="311" y="351" font-size="13" class="g-t-m" text-anchor="middle">-</text>
+<g class="r-tonika"><text x="331.5" y="352" font-size="15" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<rect x="18" y="378" width="144" height="50" rx="6" class="g-box-2" stroke-width="1"/>
+<text x="90" y="398" font-size="13" class="g-t g-t-b" text-anchor="middle">G-dur (1♯):</text>
+<text x="90" y="417" font-size="13" class="g-t g-t-mono" text-anchor="middle">G A B C D E F♯</text>
+<line x1="2" y1="438" x2="178" y2="438" class="g-line-ink" stroke-width="2"/>
+<text x="188" y="382" font-size="13" class="g-t-m">w dymkach:</text>
+<g class="r-tonika"><rect x="188" y="389" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="208" y="400" font-size="13" class="g-t">akord domu</text>
+<g class="r-charakterystyczny"><rect x="188" y="408" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="208" y="419" font-size="13" class="g-t">akord</text>
+<text x="208" y="438" font-size="13" class="g-t">charakterystyczny</text>
+<g class="r-tonika"><rect x="8" y="455" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="28" y="466" font-size="13" class="g-t">drzwi na czerwono: tu jest dom progresji</text>
+<text x="180" y="494" font-size="13" class="g-t-m g-t-i" text-anchor="middle">Ten sam adres. Inny numer mieszkania. Inny tryb.</text>
+</svg>

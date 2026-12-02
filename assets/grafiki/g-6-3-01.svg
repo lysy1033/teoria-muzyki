@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 460">
+<g class="r-tonika">
+<rect x="128" y="370" width="84" height="34" rx="6" class="g-box-r"/>
+<text x="156" y="393" font-size="17" class="g-t-on g-t-b" text-anchor="middle">C</text>
+<text x="188" y="393" font-size="14" class="g-t-on" text-anchor="middle">1</text>
+</g>
+<text x="170" y="364" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-tercja">
+<rect x="128" y="314" width="84" height="34" rx="6" class="g-box-r"/>
+<text x="156" y="337" font-size="17" class="g-t-on g-t-b" text-anchor="middle">E</text>
+<text x="188" y="337" font-size="14" class="g-t-on" text-anchor="middle">3</text>
+</g>
+<text x="170" y="308" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-kwinta">
+<rect x="128" y="258" width="84" height="34" rx="6" class="g-box-r"/>
+<text x="156" y="281" font-size="17" class="g-t-on g-t-b" text-anchor="middle">G</text>
+<text x="188" y="281" font-size="14" class="g-t-on" text-anchor="middle">5</text>
+</g>
+<text x="170" y="252" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-septyma">
+<rect x="128" y="202" width="84" height="34" rx="6" class="g-box-r"/>
+<text x="156" y="225" font-size="17" class="g-t-on g-t-b" text-anchor="middle">B♭</text>
+<text x="188" y="225" font-size="14" class="g-t-on" text-anchor="middle">♭7</text>
+</g>
+<text x="170" y="196" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-dodany">
+<rect x="128" y="146" width="84" height="34" rx="6" class="g-box-r"/>
+<text x="156" y="169" font-size="17" class="g-t-on g-t-b" text-anchor="middle">D</text>
+<text x="188" y="169" font-size="14" class="g-t-on" text-anchor="middle">9</text>
+</g>
+<text x="118" y="168" font-size="12.5" class="g-t-m" text-anchor="end">= 2 o oktawę wyżej</text>
+<text x="170" y="140" font-size="13" class="g-t g-t-b" text-anchor="middle">3m</text>
+<g class="r-dodany">
+<rect x="128" y="90" width="84" height="34" rx="6" class="g-box-r"/>
+<text x="156" y="113" font-size="17" class="g-t-on g-t-b" text-anchor="middle">F</text>
+<text x="188" y="113" font-size="14" class="g-t-on" text-anchor="middle">11*</text>
+</g>
+<text x="118" y="112" font-size="12.5" class="g-t-m" text-anchor="end">= 4 o oktawę wyżej</text>
+<text x="170" y="84" font-size="13" class="g-t g-t-b" text-anchor="middle">3W</text>
+<g class="r-dodany">
+<rect x="128" y="34" width="84" height="34" rx="6" class="g-box-r"/>
+<text x="156" y="57" font-size="17" class="g-t-on g-t-b" text-anchor="middle">A</text>
+<text x="188" y="57" font-size="14" class="g-t-on" text-anchor="middle">13</text>
+</g>
+<text x="118" y="56" font-size="12.5" class="g-t-m" text-anchor="end">= 6 o oktawę wyżej</text>
+<path d="M224 258 L230 258 L230 404 L224 404" class="g-line-ink" stroke-width="1.8" fill="none"/>
+<text x="230" y="250" font-size="13.5" class="g-t g-t-b" text-anchor="middle">C</text>
+<path d="M250 202 L256 202 L256 404 L250 404" class="g-line-ink" stroke-width="1.8" fill="none"/>
+<text x="256" y="194" font-size="13.5" class="g-t g-t-b" text-anchor="middle">C7</text>
+<path d="M276 146 L282 146 L282 404 L276 404" class="g-line-ink" stroke-width="1.8" fill="none"/>
+<text x="282" y="138" font-size="13.5" class="g-t g-t-b" text-anchor="middle">C9</text>
+<path d="M302 90 L308 90 L308 404 L302 404" class="g-line-ink" stroke-width="1.8" fill="none"/>
+<text x="308" y="82" font-size="13.5" class="g-t g-t-b" text-anchor="middle">C11</text>
+<path d="M328 34 L334 34 L334 404 L328 404" class="g-line-ink" stroke-width="1.8" fill="none"/>
+<text x="334" y="26" font-size="13.5" class="g-t g-t-b" text-anchor="middle">C13</text>
+<text x="4" y="432" font-size="13" class="g-t">* F leży półton nad E (3): w akordach</text>
+<text x="4" y="450" font-size="13" class="g-t">durowych zwykle się go pomija.</text>
+</svg>

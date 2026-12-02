@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 808">
+<g transform="translate(6 0)">
+<rect x="2" y="4" width="356" height="404" rx="8" class="g-box"/>
+<text x="12" y="24" font-size="14" class="g-t g-t-b">Karta piosenki: przód</text>
+<line x1="12" y1="34" x2="348" y2="34" class="g-line" stroke-width="1"/>
+<text x="12" y="51" font-size="12.5" class="g-t-m g-t-b">Tytuł roboczy</text>
+<g class="k-5">
+<text x="104" y="51" font-size="12.5" class="g-t-r">Ostatni tramwaj</text>
+</g>
+<line x1="12" y1="64" x2="348" y2="64" class="g-line" stroke-width="1"/>
+<text x="12" y="81" font-size="12.5" class="g-t-m g-t-b">Zalążek</text>
+<g class="k-5">
+<text x="104" y="81" font-size="12.5" class="g-t-r">akordy Am - F - C - G (brief A)</text>
+</g>
+<line x1="12" y1="94" x2="348" y2="94" class="g-line" stroke-width="1"/>
+<text x="12" y="111" font-size="12.5" class="g-t-m g-t-b">Tonacja</text>
+<g class="k-4">
+<text x="104" y="111" font-size="12.5" class="g-t-r">C-dur, centrum C; zwrotka w półcieniu</text>
+</g>
+<g class="k-4">
+<text x="104" y="127" font-size="12.5" class="g-t-r">a-moll</text>
+</g>
+<line x1="12" y1="140" x2="348" y2="140" class="g-line" stroke-width="1"/>
+<text x="12" y="157" font-size="12.5" class="g-t-m g-t-b">Akordy</text>
+<g class="k-5">
+<text x="104" y="157" font-size="12.5" class="g-t-r">zwrotka: Am Am G G Am Am F G;</text>
+</g>
+<g class="k-5">
+<text x="104" y="173" font-size="12.5" class="g-t-r">refren: C Am F G C Am F·G C</text>
+</g>
+<line x1="12" y1="186" x2="348" y2="186" class="g-line" stroke-width="1"/>
+<text x="12" y="203" font-size="12.5" class="g-t-m g-t-b">Cyfry</text>
+<g class="k-5">
+<text x="104" y="203" font-size="12.5" class="g-t-r">vi vi V V vi vi IV V | I vi IV V I vi IV·V I</text>
+</g>
+<line x1="12" y1="216" x2="348" y2="216" class="g-line" stroke-width="1"/>
+<text x="12" y="233" font-size="12.5" class="g-t-m g-t-b">Funkcje</text>
+<g class="k-4">
+<text x="104" y="233" font-size="12.5" class="g-t-r">zwrotka bez I; refren T T S D T T S·D T</text>
+</g>
+<line x1="12" y1="246" x2="348" y2="246" class="g-line" stroke-width="1"/>
+<text x="12" y="263" font-size="12.5" class="g-t-m g-t-b">Kadencje</text>
+<g class="k-4">
+<text x="104" y="263" font-size="12.5" class="g-t-r">zwrotki: półkadencja; refren 1:</text>
+</g>
+<g class="k-4">
+<text x="104" y="279" font-size="12.5" class="g-t-r">zwodnicza; refreny 2 i 3: doskonała;</text>
+</g>
+<g class="k-4">
+<text x="104" y="295" font-size="12.5" class="g-t-r">outro: plagalna</text>
+</g>
+<line x1="12" y1="308" x2="348" y2="308" class="g-line" stroke-width="1"/>
+<text x="12" y="325" font-size="12.5" class="g-t-m g-t-b">Rytm</text>
+<g class="k-5">
+<text x="104" y="325" font-size="12.5" class="g-t-r">4/4, 92 BPM; kciuk, arpeggio, bicie D,</text>
+</g>
+<g class="k-5">
+<text x="104" y="341" font-size="12.5" class="g-t-r">DU, UDU</text>
+</g>
+<line x1="12" y1="354" x2="348" y2="354" class="g-line" stroke-width="1"/>
+<text x="12" y="371" font-size="12.5" class="g-t-m g-t-b">Rytm harm.</text>
+<g class="k-5">
+<text x="104" y="371" font-size="12.5" class="g-t-r">zwrotka co 2 takty, refren co takt,</text>
+</g>
+<g class="k-5">
+<text x="104" y="387" font-size="12.5" class="g-t-r">przed kadencją co pół</text>
+</g>
+<rect x="2" y="420" width="356" height="302" rx="8" class="g-box"/>
+<text x="12" y="440" font-size="14" class="g-t g-t-b">Karta piosenki: tył</text>
+<line x1="12" y1="450" x2="348" y2="450" class="g-line" stroke-width="1"/>
+<text x="12" y="467" font-size="12.5" class="g-t-m g-t-b">Budowa</text>
+<g class="k-4">
+<rect x="105" y="506" width="18.3" height="18" rx="3" class="g-box-soft"/>
+</g>
+<text x="114.2" y="519.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">I</text>
+<g class="k-4">
+<rect x="125.3" y="506" width="38.7" height="18" rx="3" class="g-box-soft"/>
+</g>
+<text x="144.7" y="519.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">Z</text>
+<g class="k-4">
+<rect x="166" y="506" width="38.7" height="18" rx="3" class="g-box-soft"/>
+</g>
+<text x="185.3" y="519.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">R</text>
+<g class="k-4">
+<rect x="206.7" y="506" width="38.7" height="18" rx="3" class="g-box-soft"/>
+</g>
+<text x="226" y="519.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">Z</text>
+<g class="k-4">
+<rect x="247.3" y="506" width="38.7" height="18" rx="3" class="g-box-soft"/>
+</g>
+<text x="266.7" y="519.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">R</text>
+<g class="k-4">
+<rect x="288" y="506" width="38.7" height="18" rx="3" class="g-box-soft"/>
+</g>
+<text x="307.3" y="519.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">R</text>
+<g class="k-4">
+<rect x="328.7" y="506" width="18.3" height="18" rx="3" class="g-box-soft"/>
+</g>
+<text x="337.8" y="519.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">O</text>
+<g class="k-4">
+<polyline points="114.2,497.2 144.7,494.8 185.3,485.2 226,492.4 266.7,482.8 307.3,480.4 337.8,494.8" class="g-line-r" stroke-width="2" fill="none"/>
+</g>
+<g class="k-4">
+<text x="104" y="467" font-size="12.5" class="g-t-r">48 taktów; szczyt w ostatnim R</text>
+</g>
+<line x1="12" y1="530" x2="348" y2="530" class="g-line" stroke-width="1"/>
+<text x="12" y="547" font-size="12.5" class="g-t-m g-t-b">Melodia</text>
+<g class="k-4">
+<text x="104" y="547" font-size="12.5" class="g-t-r">motyw C D E C; cele zwrotki = tercje;</text>
+</g>
+<g class="k-4">
+<text x="104" y="563" font-size="12.5" class="g-t-r">najwyższe A w refrenie</text>
+</g>
+<line x1="12" y1="576" x2="348" y2="576" class="g-line" stroke-width="1"/>
+<text x="12" y="593" font-size="12.5" class="g-t-m g-t-b">Detektyw</text>
+<g class="k-4">
+<text x="104" y="593" font-size="12.5" class="g-t-r">bez znaków; odcisk F-G (IV-V); C-dur /</text>
+</g>
+<g class="k-4">
+<text x="104" y="609" font-size="12.5" class="g-t-r">a-moll; dom C: refreny, kadencje,</text>
+</g>
+<g class="k-4">
+<text x="104" y="625" font-size="12.5" class="g-t-r">koniec</text>
+</g>
+<line x1="12" y1="638" x2="348" y2="638" class="g-line" stroke-width="1"/>
+<text x="12" y="655" font-size="12.5" class="g-t-m g-t-b">Uzasadnienie</text>
+<g class="k-4">
+<text x="104" y="655" font-size="12.5" class="g-t-r">11 zdań, każda decyzja z powodem</text>
+</g>
+<line x1="12" y1="668" x2="348" y2="668" class="g-line" stroke-width="1"/>
+<text x="12" y="685" font-size="12.5" class="g-t-m g-t-b">Nagrania</text>
+<g class="k-5">
+<text x="104" y="685" font-size="12.5" class="g-t-r">ostatni-tramwaj-akordy-forma,</text>
+</g>
+<g class="k-5">
+<text x="104" y="701" font-size="12.5" class="g-t-r">-demo-1, -demo-2</text>
+</g>
+<polyline points="12,740 17,745 26,734" class="g-line-ink" stroke-width="2.2" fill="none"/>
+<text x="34" y="746" font-size="13" class="g-t g-t-i">notatka z 0.2: „refren jaśniejszy?” zrobione</text>
+<g class="k-5">
+<rect x="12" y="763" width="22" height="14" rx="3" class="g-box-soft"/>
+</g>
+<text x="42" y="774" font-size="13" class="g-t">pola z lekcji 0.2 i modułów 1-4</text>
+<g class="k-4">
+<rect x="12" y="787" width="22" height="14" rx="3" class="g-box-soft"/>
+</g>
+<text x="42" y="798" font-size="13" class="g-t">pola, które dochodzą w module 5</text>
+</g>
+</svg>

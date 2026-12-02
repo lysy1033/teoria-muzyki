@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 270">
+<text x="14" y="20" font-size="12" class="g-t-m">kratka</text>
+<text x="37.5" y="40" font-size="14" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="84.5" y="40" font-size="14" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="131.5" y="40" font-size="14" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="178.5" y="40" font-size="14" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="225.5" y="40" font-size="14" class="g-t g-t-b" text-anchor="middle">5</text>
+<text x="272.5" y="40" font-size="14" class="g-t g-t-b" text-anchor="middle">6</text>
+<text x="319.5" y="40" font-size="14" class="g-t g-t-b" text-anchor="middle">7</text>
+<text x="366.5" y="40" font-size="14" class="g-t g-t-b" text-anchor="middle">8</text>
+<text x="14" y="62" font-size="13" class="g-t-m g-t-sb">Głos 1 (odcinek 2)</text>
+<text x="14" y="230" font-size="13" class="g-t-m g-t-sb">Głos 2 (odcinek 1)</text>
+<line x1="14" y1="70" x2="14" y2="210" class="g-line" stroke-width="1"/>
+<line x1="61" y1="70" x2="61" y2="104" class="g-line g-dash" stroke-width="1"/>
+<line x1="61" y1="176" x2="61" y2="210" class="g-line g-dash" stroke-width="1"/>
+<line x1="108" y1="70" x2="108" y2="210" class="g-line g-dash" stroke-width="1"/>
+<line x1="155" y1="70" x2="155" y2="104" class="g-line g-dash" stroke-width="1"/>
+<line x1="155" y1="176" x2="155" y2="210" class="g-line g-dash" stroke-width="1"/>
+<line x1="202" y1="70" x2="202" y2="210" class="g-line g-dash" stroke-width="1"/>
+<line x1="249" y1="70" x2="249" y2="104" class="g-line g-dash" stroke-width="1"/>
+<line x1="249" y1="176" x2="249" y2="210" class="g-line g-dash" stroke-width="1"/>
+<line x1="296" y1="70" x2="296" y2="210" class="g-line g-dash" stroke-width="1"/>
+<line x1="343" y1="70" x2="343" y2="104" class="g-line g-dash" stroke-width="1"/>
+<line x1="343" y1="176" x2="343" y2="210" class="g-line g-dash" stroke-width="1"/>
+<line x1="390" y1="70" x2="390" y2="210" class="g-line" stroke-width="1"/>
+<rect x="16" y="70" width="90" height="34" rx="6" class="g-box-2" stroke-width="1"/>
+<text x="26" y="92.5" font-size="15" class="g-t g-t-b">E</text>
+<rect x="110" y="70" width="90" height="34" rx="6" class="g-box-2" stroke-width="1"/>
+<text x="120" y="92.5" font-size="15" class="g-t g-t-b">F</text>
+<rect x="204" y="70" width="184" height="34" rx="6" class="g-box-2" stroke-width="1"/>
+<text x="214" y="92.5" font-size="15" class="g-t g-t-b">G</text>
+<rect x="16" y="176" width="90" height="34" rx="6" class="g-box-2" stroke-width="1"/>
+<text x="26" y="198.5" font-size="15" class="g-t g-t-b">C</text>
+<rect x="110" y="176" width="90" height="34" rx="6" class="g-box-2" stroke-width="1"/>
+<text x="120" y="198.5" font-size="15" class="g-t g-t-b">D</text>
+<rect x="204" y="176" width="90" height="34" rx="6" class="g-box-2" stroke-width="1"/>
+<text x="214" y="198.5" font-size="15" class="g-t g-t-b">E</text>
+<rect x="298" y="176" width="90" height="34" rx="6" class="g-box-2" stroke-width="1"/>
+<text x="308" y="198.5" font-size="15" class="g-t g-t-b">C</text>
+<line x1="61" y1="104" x2="61" y2="119" class="g-line-s" stroke-width="1.4"/>
+<line x1="61" y1="167" x2="61" y2="176" class="g-line-s" stroke-width="1.4"/>
+<g class="k-7"><rect x="38" y="119" width="46" height="26" rx="13" class="g-box-soft" stroke-width="1.6"/><text x="61" y="137.2" font-size="14.5" class="g-t-r g-t-b" text-anchor="middle">3W</text></g>
+<text x="61" y="160" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C-E</text>
+<line x1="155" y1="104" x2="155" y2="119" class="g-line-s" stroke-width="1.4"/>
+<line x1="155" y1="167" x2="155" y2="176" class="g-line-s" stroke-width="1.4"/>
+<g class="k-7"><rect x="132" y="119" width="46" height="26" rx="13" class="g-box-soft" stroke-width="1.6"/><text x="155" y="137.2" font-size="14.5" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<text x="155" y="160" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">D-F</text>
+<line x1="249" y1="104" x2="249" y2="119" class="g-line-s" stroke-width="1.4"/>
+<line x1="249" y1="167" x2="249" y2="176" class="g-line-s" stroke-width="1.4"/>
+<g class="k-7"><rect x="226" y="119" width="46" height="26" rx="13" class="g-box-soft" stroke-width="1.6"/><text x="249" y="137.2" font-size="14.5" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<text x="249" y="160" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">E-G</text>
+<line x1="343" y1="104" x2="343" y2="119" class="g-line-s" stroke-width="1.4"/>
+<line x1="343" y1="167" x2="343" y2="176" class="g-line-s" stroke-width="1.4"/>
+<g class="k-7"><rect x="320" y="119" width="46" height="26" rx="13" class="g-box-r"/><text x="343" y="137.2" font-size="14.5" class="g-t-on g-t-b" text-anchor="middle">5cz</text></g>
+<text x="343" y="160" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C-G</text>
+<g class="k-7"><rect x="31.9" y="249.3" width="13" height="13" rx="2" class="g-box-r"/></g>
+<text x="50.9" y="260" font-size="13" class="g-t">konsonans najpełniejszy</text>
+<g class="k-7"><rect x="226.9" y="249.3" width="13" height="13" rx="2" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="245.9" y="260" font-size="13" class="g-t">konsonans „ciepły”</text>
+</svg>

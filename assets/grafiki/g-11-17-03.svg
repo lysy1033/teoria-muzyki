@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 455">
+<text x="98" y="18" font-size="13" class="g-t-m g-t-sb">energia</text>
+<text x="245" y="18" font-size="13" class="g-t-m g-t-sb">faktura i akordy (G-dur)</text>
+<text x="98" y="34" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<text x="165.5" y="34" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">5</text>
+<text x="233" y="34" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">10</text>
+<line x1="8" y1="42" x2="432" y2="42" class="g-line" stroke-width="1"/>
+<g class="k-1"><text x="8" y="66" font-size="14" class="g-t-r g-t-b">Zwrotka 1</text></g>
+<text x="8" y="82" font-size="12" class="g-t-m">8 taktów</text>
+<g class="k-1"><rect x="98" y="47" width="27" height="42" rx="3" class="g-box-r"/></g>
+<text x="245" y="62.5" font-size="12.5" class="g-t-m">arpeggio, czyste brzmienie</text>
+<text x="245" y="79.5" font-size="13.5" class="g-t g-t-b">Em - C - G - D</text>
+<line x1="8" y1="94" x2="432" y2="94" class="g-line" stroke-width="1"/>
+<g class="k-6"><text x="8" y="118" font-size="14" class="g-t-r g-t-b">Refren 1</text></g>
+<text x="8" y="134" font-size="12" class="g-t-m">8 taktów</text>
+<g class="k-6"><rect x="98" y="99" width="54" height="42" rx="3" class="g-box-r"/></g>
+<text x="245" y="114.5" font-size="12.5" class="g-t-m">lekki strumming</text>
+<text x="245" y="131.5" font-size="13.5" class="g-t g-t-b">G - D - Em - C</text>
+<line x1="8" y1="146" x2="432" y2="146" class="g-line" stroke-width="1"/>
+<g class="k-1"><text x="8" y="170" font-size="14" class="g-t-r g-t-b">Zwrotka 2</text></g>
+<text x="8" y="186" font-size="12" class="g-t-m">8 taktów</text>
+<g class="k-1"><rect x="98" y="151" width="67.5" height="42" rx="3" class="g-box-r"/></g>
+<text x="245" y="159" font-size="12.5" class="g-t-m">tłumione power chordy,</text>
+<text x="245" y="174" font-size="12.5" class="g-t-m">wchodzi perkusja</text>
+<text x="245" y="191" font-size="13.5" class="g-t g-t-b">E5 - C5 - G5 - D5</text>
+<line x1="8" y1="198" x2="432" y2="198" class="g-line" stroke-width="1"/>
+<g class="k-6"><text x="8" y="222" font-size="14" class="g-t-r g-t-b">Refren 2</text></g>
+<text x="8" y="238" font-size="12" class="g-t-m">8 taktów</text>
+<g class="k-6"><rect x="98" y="203" width="94.5" height="42" rx="3" class="g-box-r"/></g>
+<text x="245" y="211" font-size="12.5" class="g-t-m">przester, pełne akordy,</text>
+<text x="245" y="226" font-size="12.5" class="g-t-m">pompujące ósemki w basie</text>
+<text x="245" y="243" font-size="13.5" class="g-t g-t-b">G - D - Em - C</text>
+<line x1="8" y1="250" x2="432" y2="250" class="g-line" stroke-width="1"/>
+<g class="k-3"><text x="8" y="274" font-size="14" class="g-t-r g-t-b">Solo</text></g>
+<text x="8" y="290" font-size="12" class="g-t-m">8 taktów</text>
+<g class="k-3"><rect x="98" y="255" width="108" height="42" rx="3" class="g-box-r"/></g>
+<text x="245" y="270.5" font-size="12.5" class="g-t-m">solo na akordach refrenu</text>
+<text x="245" y="287.5" font-size="13.5" class="g-t g-t-b">G - D - Em - C</text>
+<line x1="8" y1="302" x2="432" y2="302" class="g-line" stroke-width="1"/>
+<g class="k-8"><text x="8" y="316" font-size="14" class="g-t-r g-t-b">Pauza + E</text></g>
+<text x="8" y="332" font-size="12" class="g-t-m">1 takt</text>
+<g class="k-8"><rect x="98" y="307" width="13.5" height="22" rx="3" class="g-box-r"/></g>
+<g class="k-8"><text x="245" y="312.5" font-size="12.5" class="g-t-r g-t-b">↑ E = V nowej tonacji</text></g>
+<text x="245" y="329.5" font-size="13.5" class="g-t g-t-b">E</text>
+<line x1="8" y1="334" x2="432" y2="334" class="g-line" stroke-width="1"/>
+<g class="k-6"><text x="8" y="367" font-size="14" class="g-t-r g-t-b">Refren 3</text></g>
+<text x="8" y="383" font-size="12" class="g-t-m">8 + 8 taktów</text>
+<g class="k-6"><rect x="98" y="339" width="135" height="60" rx="3" class="g-box-r"/></g>
+<rect x="96.5" y="337.5" width="138" height="63" rx="4" class="g-line-ink" stroke-width="2.4"/>
+<g class="k-6"><text x="165.5" y="374" font-size="14" class="g-t-on g-t-b" text-anchor="middle">A-dur</text></g>
+<text x="245" y="356" font-size="12.5" class="g-t-m">chór; A-dur: wszystko dwa</text>
+<text x="245" y="371" font-size="12.5" class="g-t-m">progi wyżej</text>
+<text x="245" y="388" font-size="13.5" class="g-t g-t-b">A - E - F#m - D</text>
+<line x1="8" y1="404" x2="432" y2="404" class="g-line" stroke-width="1"/>
+<line x1="165.5" y1="42" x2="165.5" y2="404" class="g-line g-dash" stroke-width="1"/>
+<line x1="233" y1="42" x2="233" y2="404" class="g-line g-dash" stroke-width="1"/>
+<g class="k-1"><rect x="8" y="419.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="24" y="430" font-size="13" class="g-t">zwrotka</text>
+<g class="k-6"><rect x="95.9" y="419.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="111.9" y="430" font-size="13" class="g-t">refren</text>
+<g class="k-3"><rect x="172.8" y="419.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="188.8" y="430" font-size="13" class="g-t">solo</text>
+<g class="k-8"><rect x="232.2" y="419.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<text x="248.2" y="430" font-size="13" class="g-t">takt przejściowy</text>
+<g class="k-6"><rect x="8" y="435" width="13" height="13" rx="2" class="g-box-r"/></g>
+<rect x="7" y="434" width="15" height="15" rx="3" class="g-line-ink" stroke-width="2"/>
+<text x="28" y="447" font-size="13" class="g-t">ostatni refren: A-dur, o cały ton wyżej</text>
+</svg>

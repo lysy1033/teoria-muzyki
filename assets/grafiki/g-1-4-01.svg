@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 308">
+<rect x="18" y="48" width="48" height="130" rx="3" class="g-key-w"/>
+<text x="42" y="198" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="k-1"><text x="42" y="217" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">c</text></g>
+<rect x="66" y="48" width="48" height="130" rx="3" class="g-key-w"/>
+<text x="90" y="198" font-size="16" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-1"><text x="90" y="217" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">d</text></g>
+<rect x="114" y="48" width="48" height="130" rx="3" class="g-key-w"/>
+<text x="138" y="198" font-size="16" class="g-t g-t-b" text-anchor="middle">E</text>
+<g class="k-1"><text x="138" y="217" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">e</text></g>
+<rect x="162" y="48" width="48" height="130" rx="3" class="g-key-w"/>
+<text x="186" y="198" font-size="16" class="g-t g-t-b" text-anchor="middle">F</text>
+<g class="k-1"><text x="186" y="217" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">f</text></g>
+<rect x="210" y="48" width="48" height="130" rx="3" class="g-key-w"/>
+<text x="234" y="198" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-1"><text x="234" y="217" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">g</text></g>
+<rect x="258" y="48" width="48" height="130" rx="3" class="g-key-w"/>
+<text x="282" y="198" font-size="16" class="g-t g-t-b" text-anchor="middle">A</text>
+<g class="k-1"><text x="282" y="217" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">a</text></g>
+<g class="k-3">
+<rect x="306" y="48" width="48" height="130" rx="3" class="g-key-w"/>
+<rect x="310" y="136" width="40" height="36" rx="3" class="g-box-r"/>
+</g>
+<text x="330" y="198" font-size="16" class="g-t g-t-b" text-anchor="middle">B</text>
+<g class="k-1"><text x="330" y="217" font-size="15" class="g-t-r g-t-b" text-anchor="middle">h</text></g>
+<rect x="354" y="48" width="48" height="130" rx="3" class="g-key-w"/>
+<text x="378" y="198" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="k-1"><text x="378" y="217" font-size="15" class="g-t-r g-t-sb" text-anchor="middle">c</text></g>
+<rect x="51" y="48" width="30" height="82" rx="3" class="g-key-b"/>
+<text x="66" y="18" font-size="13" class="g-t g-t-b" text-anchor="middle">C♯/D♭</text>
+<g class="k-1"><text x="66" y="35" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">cis/des</text></g>
+<rect x="99" y="48" width="30" height="82" rx="3" class="g-key-b"/>
+<text x="114" y="18" font-size="13" class="g-t g-t-b" text-anchor="middle">D♯/E♭</text>
+<g class="k-1"><text x="114" y="35" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">dis/es</text></g>
+<rect x="195" y="48" width="30" height="82" rx="3" class="g-key-b"/>
+<text x="210" y="18" font-size="13" class="g-t g-t-b" text-anchor="middle">F♯/G♭</text>
+<g class="k-1"><text x="210" y="35" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">fis/ges</text></g>
+<rect x="243" y="48" width="30" height="82" rx="3" class="g-key-b"/>
+<text x="258" y="18" font-size="13" class="g-t g-t-b" text-anchor="middle">G♯/A♭</text>
+<g class="k-1"><text x="258" y="35" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">gis/as</text></g>
+<g class="k-3">
+<rect x="291" y="48" width="30" height="82" rx="3" class="g-box-r"/>
+</g>
+<text x="306" y="18" font-size="13" class="g-t g-t-b" text-anchor="middle">A♯/B♭</text>
+<g class="k-1"><text x="306" y="35" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">ais/b</text></g>
+<text x="18" y="250" font-size="15" class="g-t g-t-b">C</text>
+<text x="34" y="250" font-size="13" class="g-t">międzynarodowo</text>
+<g class="k-1"><text x="166.6" y="250" font-size="15" class="g-t-r g-t-b">c</text></g>
+<text x="180.6" y="250" font-size="13" class="g-t">po polsku</text>
+<g class="k-3">
+<rect x="18" y="268" width="14" height="14" rx="3" class="g-box-r"/>
+</g>
+<text x="40" y="280" font-size="13" class="g-t g-t-sb">pułapka: międzynarodowe B = polskie h,</text>
+<text x="40" y="298" font-size="13" class="g-t g-t-sb">międzynarodowe B♭ = polskie b</text>
+</svg>

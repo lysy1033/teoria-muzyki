@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 180">
+<rect x="46" y="30" width="384" height="58" rx="3" class="g-wood"/>
+<circle cx="126" cy="83" r="3.2" class="g-inlay"/>
+<circle cx="190" cy="83" r="3.2" class="g-inlay"/>
+<circle cx="254" cy="83" r="3.2" class="g-inlay"/>
+<circle cx="318" cy="83" r="3.2" class="g-inlay"/>
+<circle cx="408" cy="83" r="3.2" class="g-inlay"/>
+<circle cx="420" cy="83" r="3.2" class="g-inlay"/>
+<rect x="41" y="30" width="6" height="58" rx="1.5" class="g-nut"/>
+<line x1="78" y1="30" x2="78" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="110" y1="30" x2="110" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="142" y1="30" x2="142" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="174" y1="30" x2="174" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="206" y1="30" x2="206" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="238" y1="30" x2="238" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="270" y1="30" x2="270" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="302" y1="30" x2="302" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="334" y1="30" x2="334" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="366" y1="30" x2="366" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="398" y1="30" x2="398" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="430" y1="30" x2="430" y2="88" class="g-fret" stroke-width="2"/>
+<line x1="12" y1="59" x2="430" y2="59" class="g-string" stroke-width="2.4"/>
+<text x="30" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<text x="62" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="94" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="126" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="158" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<text x="190" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">5</text>
+<text x="222" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">6</text>
+<text x="254" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">7</text>
+<text x="286" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">8</text>
+<text x="318" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">9</text>
+<text x="350" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">10</text>
+<text x="382" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">11</text>
+<text x="414" y="20" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">12</text>
+<circle cx="30" cy="59" r="14" class="g-key-w" stroke-width="1.6"/>
+<text x="30" y="64.4" font-size="15" class="g-key-t" text-anchor="middle">A</text>
+<rect x="47" y="36" width="30" height="46" rx="8" class="g-key-b"/>
+<rect x="47" y="36" width="30" height="46" rx="8" class="g-line-s" stroke-width="1.3"/>
+<text x="62" y="56" font-size="13" class="g-key-bt" text-anchor="middle">A♯</text>
+<text x="62" y="73" font-size="13" class="g-key-bt" text-anchor="middle">B♭</text>
+<circle cx="94" cy="59" r="14" class="g-key-w" stroke-width="1.6"/>
+<text x="94" y="64.4" font-size="15" class="g-key-t" text-anchor="middle">B</text>
+<circle cx="126" cy="59" r="14" class="g-key-w" stroke-width="1.6"/>
+<text x="126" y="64.4" font-size="15" class="g-key-t" text-anchor="middle">C</text>
+<rect x="143" y="36" width="30" height="46" rx="8" class="g-key-b"/>
+<rect x="143" y="36" width="30" height="46" rx="8" class="g-line-s" stroke-width="1.3"/>
+<text x="158" y="56" font-size="13" class="g-key-bt" text-anchor="middle">C♯</text>
+<text x="158" y="73" font-size="13" class="g-key-bt" text-anchor="middle">D♭</text>
+<circle cx="190" cy="59" r="14" class="g-key-w" stroke-width="1.6"/>
+<text x="190" y="64.4" font-size="15" class="g-key-t" text-anchor="middle">D</text>
+<rect x="207" y="36" width="30" height="46" rx="8" class="g-key-b"/>
+<rect x="207" y="36" width="30" height="46" rx="8" class="g-line-s" stroke-width="1.3"/>
+<text x="222" y="56" font-size="13" class="g-key-bt" text-anchor="middle">D♯</text>
+<text x="222" y="73" font-size="13" class="g-key-bt" text-anchor="middle">E♭</text>
+<circle cx="254" cy="59" r="14" class="g-key-w" stroke-width="1.6"/>
+<text x="254" y="64.4" font-size="15" class="g-key-t" text-anchor="middle">E</text>
+<circle cx="286" cy="59" r="14" class="g-key-w" stroke-width="1.6"/>
+<text x="286" y="64.4" font-size="15" class="g-key-t" text-anchor="middle">F</text>
+<rect x="303" y="36" width="30" height="46" rx="8" class="g-key-b"/>
+<rect x="303" y="36" width="30" height="46" rx="8" class="g-line-s" stroke-width="1.3"/>
+<text x="318" y="56" font-size="13" class="g-key-bt" text-anchor="middle">F♯</text>
+<text x="318" y="73" font-size="13" class="g-key-bt" text-anchor="middle">G♭</text>
+<circle cx="350" cy="59" r="14" class="g-key-w" stroke-width="1.6"/>
+<text x="350" y="64.4" font-size="15" class="g-key-t" text-anchor="middle">G</text>
+<rect x="367" y="36" width="30" height="46" rx="8" class="g-key-b"/>
+<rect x="367" y="36" width="30" height="46" rx="8" class="g-line-s" stroke-width="1.3"/>
+<text x="382" y="56" font-size="13" class="g-key-bt" text-anchor="middle">G♯</text>
+<text x="382" y="73" font-size="13" class="g-key-bt" text-anchor="middle">A♭</text>
+<circle cx="414" cy="59" r="14" class="g-key-w" stroke-width="1.6"/>
+<text x="414" y="64.4" font-size="15" class="g-key-t" text-anchor="middle">A</text>
+<g class="k-6">
+<path d="M33 98 Q46 114 59 98" class="g-line-r" stroke-width="2"/>
+<path d="M65 98 Q78 114 91 98" class="g-line-r" stroke-width="2"/>
+<path d="M97 98 Q110 114 123 98" class="g-line-r" stroke-width="2"/>
+<path d="M129 98 Q142 114 155 98" class="g-line-r" stroke-width="2"/>
+<path d="M161 98 Q174 114 187 98" class="g-line-r" stroke-width="2"/>
+<path d="M193 98 Q206 114 219 98" class="g-line-r" stroke-width="2"/>
+<path d="M225 98 Q238 114 251 98" class="g-line-r" stroke-width="2"/>
+<path d="M257 98 Q270 114 283 98" class="g-line-r" stroke-width="2"/>
+<path d="M289 98 Q302 114 315 98" class="g-line-r" stroke-width="2"/>
+<path d="M321 98 Q334 114 347 98" class="g-line-r" stroke-width="2"/>
+<path d="M353 98 Q366 114 379 98" class="g-line-r" stroke-width="2"/>
+<path d="M385 98 Q398 114 411 98" class="g-line-r" stroke-width="2"/>
+</g>
+<text x="220.0" y="136" font-size="15" class="g-t g-t-b" text-anchor="middle">12 × <tspan class="k-6 g-t-r">P</tspan> (półton) = 12 progów = oktawa</text>
+<circle cx="70" cy="166" r="8" class="g-key-w" stroke-width="1.6"/>
+<text x="70" y="171.4" font-size="15" class="g-key-t" text-anchor="middle"></text>
+<text x="84" y="171" font-size="13" class="g-t">dźwięk naturalny</text>
+<rect x="215.5" y="156" width="14" height="20" rx="4" class="g-key-b"/>
+<rect x="215.5" y="156" width="14" height="20" rx="4" class="g-line-s" stroke-width="1.2"/>
+<text x="236.5" y="171" font-size="13" class="g-t">z krzyżykiem lub bemolem</text>
+</svg>

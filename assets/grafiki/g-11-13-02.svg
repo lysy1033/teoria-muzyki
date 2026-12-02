@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 380">
+<text x="8" y="20" font-size="15" class="g-t g-t-b">Przed</text>
+<rect x="8" y="30" width="170" height="26" rx="7" class="g-box-2"/>
+<text x="93" y="48" font-size="14" class="g-t g-t-b" text-anchor="middle">G (V)</text>
+<rect x="182" y="30" width="170" height="26" rx="7" class="g-box-2"/>
+<text x="267" y="48" font-size="14" class="g-t g-t-b" text-anchor="middle">C (I)</text>
+<rect x="8" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="29.5" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="51" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="72.5" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="94" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="115.5" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="137" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="158.5" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="180" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="201.5" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="223" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="244.5" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="266" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="287.5" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="309" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="330.5" y="62" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="9" y="63" width="19.5" height="32" rx="0" class="g-line-ink" stroke-width="2"/>
+<rect x="181" y="63" width="19.5" height="32" rx="0" class="g-line-ink" stroke-width="2"/>
+<rect x="95" y="63" width="19.5" height="32" rx="0" class="g-line-ink" stroke-width="2"/>
+<rect x="267" y="63" width="19.5" height="32" rx="0" class="g-line-ink" stroke-width="2"/>
+<line x1="180" y1="58" x2="180" y2="100" class="g-line-ink" stroke-width="3"/>
+<g class="r-kwinta"><rect x="10" y="68" width="17.5" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="18.8" y="83.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-kwinta"><rect x="53" y="68" width="17.5" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="61.8" y="83.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-kwinta"><rect x="96" y="68" width="17.5" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="104.8" y="83.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-kwinta"><rect x="139" y="68" width="17.5" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="147.8" y="83.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-tercja"><rect x="182" y="68" width="82" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="223" y="83.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<text x="18.8" y="113" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="40.2" y="113" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="61.8" y="113" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="83.2" y="113" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="104.8" y="113" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="126.2" y="113" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="147.8" y="113" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="169.2" y="113" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="190.8" y="113" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="212.2" y="113" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="233.8" y="113" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="255.2" y="113" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="276.8" y="113" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="298.2" y="113" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="319.8" y="113" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="341.2" y="113" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="8" y="149" font-size="15" class="g-t g-t-b">Po (push)</text>
+<rect x="8" y="159" width="170" height="26" rx="7" class="g-box-2"/>
+<text x="93" y="177" font-size="14" class="g-t g-t-b" text-anchor="middle">G (V)</text>
+<rect x="182" y="159" width="170" height="26" rx="7" class="g-box-2"/>
+<text x="267" y="177" font-size="14" class="g-t g-t-b" text-anchor="middle">C (I)</text>
+<rect x="8" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="29.5" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="51" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="72.5" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="94" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="115.5" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="137" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="158.5" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="180" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="201.5" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="223" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="244.5" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="266" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="287.5" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="309" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="330.5" y="191" width="21.5" height="34" rx="0" class="g-box"/>
+<rect x="9" y="192" width="19.5" height="32" rx="0" class="g-line-ink" stroke-width="2"/>
+<rect x="181" y="192" width="19.5" height="32" rx="0" class="g-line-ink" stroke-width="2"/>
+<rect x="95" y="192" width="19.5" height="32" rx="0" class="g-line-ink" stroke-width="2"/>
+<rect x="267" y="192" width="19.5" height="32" rx="0" class="g-line-ink" stroke-width="2"/>
+<line x1="180" y1="187" x2="180" y2="229" class="g-line-ink" stroke-width="3"/>
+<g class="r-kwinta"><rect x="10" y="197" width="17.5" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="18.8" y="212.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-kwinta"><rect x="53" y="197" width="17.5" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="61.8" y="212.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-kwinta"><rect x="96" y="197" width="17.5" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="104.8" y="212.7" font-size="13" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-dodany"><rect x="160.5" y="197" width="19.5" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-dodany"><text x="169.2" y="212.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tercja"><rect x="182" y="197" width="82" height="22" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="223" y="212.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<text x="18.8" y="242" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="40.2" y="242" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="61.8" y="242" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="83.2" y="242" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="104.8" y="242" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="126.2" y="242" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="147.8" y="242" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="169.2" y="242" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="190.8" y="242" font-size="13" class="g-t g-t-b" text-anchor="middle">1</text>
+<text x="212.2" y="242" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="233.8" y="242" font-size="13" class="g-t-m" text-anchor="middle">2</text>
+<text x="255.2" y="242" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="276.8" y="242" font-size="13" class="g-t g-t-b" text-anchor="middle">3</text>
+<text x="298.2" y="242" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<text x="319.8" y="242" font-size="13" class="g-t-m" text-anchor="middle">4</text>
+<text x="341.2" y="242" font-size="13" class="g-t-m" text-anchor="middle">i</text>
+<line x1="180" y1="264" x2="165.1" y2="264" class="g-line-ink" stroke-width="2"/><polygon points="159.5,264 166.8,260.7 166.8,267.3" class="g-fill-ink"/>
+<text x="186" y="269" font-size="14" class="g-t g-t-b">ósemkę wcześniej</text>
+<g class="r-kwinta"><rect x="4" y="286.4" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="298" font-size="14" class="g-t">D nad G: kwinta</text>
+<g class="r-dodany"><rect x="4" y="310.4" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="322" font-size="14" class="g-t">E nad G: 13, napięcie (tylko ósemka)</text>
+<g class="r-tercja"><rect x="4" y="334.4" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="346" font-size="14" class="g-t">E nad C: tercja</text>
+<rect x="4" y="357" width="14" height="14" rx="0" class="g-line-ink" stroke-width="2"/>
+<text x="24" y="370" font-size="14" class="g-t">mocne części taktu: 1 i 3</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 514">
+<text x="12" y="18" font-size="15" class="g-t g-t-b">pytanie 1: jaki zbiór dźwięków?</text>
+<rect x="12" y="28" width="376" height="52" rx="8" class="g-box"/>
+<circle cx="34" cy="50" r="13" class="g-fill-ink"/>
+<text x="34" y="55.5" font-size="15" class="g-t-bg g-t-b" text-anchor="middle">1</text>
+<text x="56" y="55" font-size="16" class="g-t g-t-b">Zbierz dźwięki</text>
+<text x="56" y="75" font-size="14" class="g-t-m">rozpisz akordy, policz krzyżyki lub bemole</text>
+<line x1="200" y1="82" x2="200" y2="91.6" class="g-line-ink" stroke-width="1.8"/><polygon points="200,98 196.7,90.7 203.3,90.7" class="g-fill-ink"/>
+<rect x="12" y="100" width="376" height="70" rx="8" class="g-box"/>
+<circle cx="34" cy="122" r="13" class="g-fill-ink"/>
+<text x="34" y="127.5" font-size="15" class="g-t-bg g-t-b" text-anchor="middle">2</text>
+<text x="56" y="127" font-size="16" class="g-t g-t-b">Szukaj odcisku palca</text>
+<text x="56" y="147" font-size="14" class="g-t-m">para durowych o cały ton (IV-V),</text>
+<text x="56" y="165" font-size="14" class="g-t-m">akord zmniejszony, jedyny akord 7</text>
+<line x1="200" y1="172" x2="200" y2="181.6" class="g-line-ink" stroke-width="1.8"/><polygon points="200,188 196.7,180.7 203.3,180.7" class="g-fill-ink"/>
+<rect x="12" y="190" width="376" height="70" rx="8" class="g-box"/>
+<circle cx="34" cy="212" r="13" class="g-fill-ink"/>
+<text x="34" y="217.5" font-size="15" class="g-t-bg g-t-b" text-anchor="middle">3</text>
+<text x="56" y="217" font-size="16" class="g-t g-t-b">Dopasuj tonację</text>
+<text x="56" y="237" font-size="14" class="g-t-m">która mieści najwięcej akordów?</text>
+<text x="56" y="255" font-size="14" class="g-t-m">resztę odłóż jako podejrzane</text>
+<line x1="200" y1="262" x2="200" y2="271.6" class="g-line-ink" stroke-width="1.8"/><polygon points="200,278 196.7,270.7 203.3,270.7" class="g-fill-ink"/>
+<rect x="52" y="280" width="296" height="34" rx="17" class="g-box-2"/>
+<text x="200" y="302" font-size="15" class="g-t g-t-b" text-anchor="middle">zbiór, np. G-dur / e-moll</text>
+<text x="12" y="344" font-size="15" class="g-t g-t-b">pytanie 2: gdzie jest dom?</text>
+<rect x="12" y="354" width="376" height="70" rx="8" class="g-box"/>
+<circle cx="34" cy="376" r="13" class="g-fill-ink"/>
+<text x="34" y="381.5" font-size="15" class="g-t-bg g-t-b" text-anchor="middle">4</text>
+<text x="56" y="381" font-size="16" class="g-t g-t-b">Znajdź centrum</text>
+<text x="56" y="401" font-size="14" class="g-t-m">kadencje, początek i koniec fragmentów,</text>
+<text x="56" y="419" font-size="14" class="g-t-m">najdłuższy akord, bas, zanuć dom</text>
+<line x1="200" y1="426" x2="200" y2="435.6" class="g-line-ink" stroke-width="1.8"/><polygon points="200,442 196.7,434.7 203.3,434.7" class="g-fill-ink"/>
+<g class="r-tonika"><rect x="52" y="444" width="296" height="34" rx="17" class="g-box-line-r" stroke-width="2.2"/></g>
+<g class="r-tonika"><text x="200" y="466" font-size="15" class="g-t-r g-t-b" text-anchor="middle">tonacja, np. e-moll</text></g>
+<text x="12" y="504" font-size="13" class="g-t-m">kroki 5-6 (podejrzani, sprawdzenie): lekcje 7.1-7.6</text>
+</svg>

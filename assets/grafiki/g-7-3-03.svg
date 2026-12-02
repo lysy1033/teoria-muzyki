@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 378">
+<text x="4" y="20" font-size="14" class="g-t g-t-b">C-dur</text>
+<text x="4" y="178" font-size="14" class="g-t g-t-b">G-dur</text>
+<g class="k-4">
+<rect x="6" y="30" width="47" height="44" rx="6" class="g-box-soft"/>
+</g>
+<text x="29.5" y="50" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="29.5" y="67" font-size="12.5" class="g-t-m" text-anchor="middle">I</text>
+<rect x="56" y="30" width="47" height="44" rx="6" class="g-box"/>
+<text x="79.5" y="50" font-size="14" class="g-t g-t-b" text-anchor="middle">Dm</text>
+<text x="79.5" y="67" font-size="12.5" class="g-t-m" text-anchor="middle">ii</text>
+<g class="k-4">
+<rect x="106" y="30" width="47" height="44" rx="6" class="g-box-soft"/>
+</g>
+<text x="129.5" y="50" font-size="14" class="g-t g-t-b" text-anchor="middle">Em</text>
+<text x="129.5" y="67" font-size="12.5" class="g-t-m" text-anchor="middle">iii</text>
+<rect x="156" y="30" width="47" height="44" rx="6" class="g-box"/>
+<text x="179.5" y="50" font-size="14" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="179.5" y="67" font-size="12.5" class="g-t-m" text-anchor="middle">IV</text>
+<g class="k-4">
+<rect x="206" y="30" width="47" height="44" rx="6" class="g-box-soft"/>
+</g>
+<text x="229.5" y="50" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="229.5" y="67" font-size="12.5" class="g-t-m" text-anchor="middle">V</text>
+<g class="k-4">
+<rect x="256" y="30" width="47" height="44" rx="6" class="g-box-soft"/>
+</g>
+<text x="279.5" y="50" font-size="14" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="279.5" y="67" font-size="12.5" class="g-t-m" text-anchor="middle">vi</text>
+<rect x="306" y="30" width="47" height="44" rx="6" class="g-box"/>
+<text x="329.5" y="50" font-size="14" class="g-t g-t-b" text-anchor="middle">Bdim</text>
+<text x="329.5" y="67" font-size="12.5" class="g-t-m" text-anchor="middle">vii°</text>
+<g class="k-4">
+<rect x="6" y="114" width="47" height="44" rx="6" class="g-box-soft"/>
+</g>
+<text x="29.5" y="134" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="29.5" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">IV</text>
+<rect x="56" y="114" width="47" height="44" rx="6" class="g-box"/>
+<text x="79.5" y="134" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="79.5" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">V</text>
+<g class="k-4">
+<rect x="106" y="114" width="47" height="44" rx="6" class="g-box-soft"/>
+</g>
+<text x="129.5" y="134" font-size="14" class="g-t g-t-b" text-anchor="middle">Em</text>
+<text x="129.5" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">vi</text>
+<rect x="156" y="114" width="47" height="44" rx="6" class="g-box"/>
+<text x="179.5" y="134" font-size="12.5" class="g-t g-t-b" text-anchor="middle">F#dim</text>
+<text x="179.5" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">vii°</text>
+<g class="k-4">
+<rect x="206" y="114" width="47" height="44" rx="6" class="g-box-soft"/>
+</g>
+<text x="229.5" y="134" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="229.5" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">I</text>
+<g class="k-4">
+<rect x="256" y="114" width="47" height="44" rx="6" class="g-box-soft"/>
+</g>
+<text x="279.5" y="134" font-size="14" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="279.5" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">ii</text>
+<rect x="306" y="114" width="47" height="44" rx="6" class="g-box"/>
+<text x="329.5" y="134" font-size="14" class="g-t g-t-b" text-anchor="middle">Bm</text>
+<text x="329.5" y="151" font-size="12.5" class="g-t-m" text-anchor="middle">iii</text>
+<g class="k-4">
+<line x1="29.5" y1="74" x2="29.5" y2="114" class="g-line-r" stroke-width="2.4"/>
+</g>
+<g class="k-4">
+<line x1="129.5" y1="74" x2="129.5" y2="114" class="g-line-r" stroke-width="2.4"/>
+</g>
+<g class="k-4">
+<line x1="229.5" y1="74" x2="229.5" y2="114" class="g-line-r" stroke-width="2.4"/>
+</g>
+<g class="k-4">
+<line x1="279.5" y1="74" x2="279.5" y2="114" class="g-line-r" stroke-width="2.4"/>
+</g>
+<text x="4" y="210" font-size="13.5" class="g-t g-t-b">Progresja w czasie:</text>
+<rect x="6" y="240" width="56" height="36" rx="6" class="g-box"/>
+<text x="34" y="263" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<line x1="64" y1="258" x2="70.4" y2="258" class="g-line-s" stroke-width="1.4"/>
+<polygon points="74,258 68.5,260.4 68.5,255.6" class="g-fill-muted"/>
+<rect x="76" y="240" width="56" height="36" rx="6" class="g-box"/>
+<text x="104" y="263" font-size="15" class="g-t g-t-b" text-anchor="middle">F</text>
+<line x1="134" y1="258" x2="140.4" y2="258" class="g-line-s" stroke-width="1.4"/>
+<polygon points="144,258 138.5,260.4 138.5,255.6" class="g-fill-muted"/>
+<g class="k-4">
+<rect x="146" y="240" width="56" height="36" rx="6" class="g-box-soft"/>
+</g>
+<text x="174" y="263" font-size="15" class="g-t g-t-b" text-anchor="middle">Am</text>
+<line x1="204" y1="258" x2="210.4" y2="258" class="g-line-s" stroke-width="1.4"/>
+<polygon points="214,258 208.5,260.4 208.5,255.6" class="g-fill-muted"/>
+<rect x="216" y="240" width="56" height="36" rx="6" class="g-box-2 g-line-ink" stroke-width="1.8"/>
+<text x="244" y="263" font-size="15" class="g-t g-t-b" text-anchor="middle">D7</text>
+<line x1="274" y1="258" x2="280.4" y2="258" class="g-line-s" stroke-width="1.4"/>
+<polygon points="284,258 278.5,260.4 278.5,255.6" class="g-fill-muted"/>
+<rect x="286" y="240" width="56" height="36" rx="6" class="g-box-2 g-line-ink" stroke-width="1.8"/>
+<text x="314" y="263" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-3">
+<circle cx="268" cy="238" r="11" class="g-dot"/>
+<text x="268" y="242.3" font-size="12" class="g-dot-t" text-anchor="middle">F#</text>
+</g>
+<text x="69" y="296" font-size="12.5" class="g-t-m" text-anchor="middle">C-dur</text>
+<g class="k-4">
+<text x="174" y="296" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">akord wspólny</text>
+</g>
+<text x="279" y="296" font-size="12.5" class="g-t g-t-b" text-anchor="middle">kadencja w G-dur</text>
+<text x="174" y="314" font-size="12.5" class="g-t-m" text-anchor="middle">vi w C = ii w G</text>
+<g class="k-4">
+<rect x="4" y="332" width="18" height="14" rx="3" class="g-box-soft"/>
+</g>
+<text x="28" y="344" font-size="13" class="g-t">akordy wspólne obu tonacji</text>
+<g class="k-3">
+<circle cx="13" cy="363.5" r="10" class="g-dot"/>
+<text x="13" y="367.8" font-size="12" class="g-dot-t" text-anchor="middle">F#</text>
+</g>
+<text x="30" y="368" font-size="13" class="g-t">nowy dźwięk, zostaje na stałe</text>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 478">
+<g class="r-burdon"><circle cx="12" cy="13" r="7" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><text x="26" y="18" font-size="15" class="g-t-r g-t-b">ten sam dach: puste struny B i e</text></g>
+<text x="102.5" y="54" font-size="17" class="g-t" text-anchor="middle"><tspan class="g-t-b">E5</tspan><tspan>  (I)</tspan></text>
+<line x1="40" y1="98" x2="165" y2="98" class="g-fret" stroke-width="1.6"/>
+<text x="30" y="118" font-size="13" class="g-t-m g-t-b" text-anchor="end">7</text>
+<line x1="40" y1="128" x2="165" y2="128" class="g-fret" stroke-width="1.6"/>
+<line x1="40" y1="158" x2="165" y2="158" class="g-fret" stroke-width="1.6"/>
+<line x1="40" y1="188" x2="165" y2="188" class="g-fret" stroke-width="1.6"/>
+<line x1="40" y1="98" x2="40" y2="188" class="g-string" stroke-width="2.2"/>
+<line x1="65" y1="98" x2="65" y2="188" class="g-string" stroke-width="2"/>
+<line x1="90" y1="98" x2="90" y2="188" class="g-string" stroke-width="1.7"/>
+<line x1="115" y1="98" x2="115" y2="188" class="g-string" stroke-width="1.5"/>
+<line x1="140" y1="98" x2="140" y2="188" class="g-string" stroke-width="1.2"/>
+<line x1="165" y1="98" x2="165" y2="188" class="g-string" stroke-width="1"/>
+<text x="40" y="85" font-size="16" class="g-t-m g-t-b" text-anchor="middle">×</text>
+<g class="r-tonika"><circle cx="65" cy="113" r="12" class="g-dot"/><text x="65" y="117.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-kwinta"><circle cx="90" cy="173" r="12" class="g-dot"/><text x="90" y="177.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-tonika"><circle cx="115" cy="173" r="12" class="g-dot"/><text x="115" y="177.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-burdon"><circle cx="140" cy="80" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><circle cx="165" cy="80" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><text x="102.5" y="212" font-size="15" class="g-t-r g-t-b" text-anchor="middle">B = 5,  E = 1</text></g>
+<text x="282.5" y="54" font-size="17" class="g-t" text-anchor="middle"><tspan class="g-t-b">C#m7</tspan><tspan>  (vi)</tspan></text>
+<line x1="220" y1="98" x2="345" y2="98" class="g-fret" stroke-width="1.6"/>
+<text x="210" y="118" font-size="13" class="g-t-m g-t-b" text-anchor="end">4</text>
+<line x1="220" y1="128" x2="345" y2="128" class="g-fret" stroke-width="1.6"/>
+<line x1="220" y1="158" x2="345" y2="158" class="g-fret" stroke-width="1.6"/>
+<line x1="220" y1="188" x2="345" y2="188" class="g-fret" stroke-width="1.6"/>
+<line x1="220" y1="98" x2="220" y2="188" class="g-string" stroke-width="2.2"/>
+<line x1="245" y1="98" x2="245" y2="188" class="g-string" stroke-width="2"/>
+<line x1="270" y1="98" x2="270" y2="188" class="g-string" stroke-width="1.7"/>
+<line x1="295" y1="98" x2="295" y2="188" class="g-string" stroke-width="1.5"/>
+<line x1="320" y1="98" x2="320" y2="188" class="g-string" stroke-width="1.2"/>
+<line x1="345" y1="98" x2="345" y2="188" class="g-string" stroke-width="1"/>
+<text x="220" y="85" font-size="16" class="g-t-m g-t-b" text-anchor="middle">×</text>
+<g class="r-tonika"><circle cx="245" cy="113" r="12" class="g-dot"/><text x="245" y="117.7" font-size="13" class="g-dot-t" text-anchor="middle">C#</text></g>
+<g class="r-kwinta"><circle cx="270" cy="173" r="12" class="g-dot"/><text x="270" y="177.7" font-size="13" class="g-dot-t" text-anchor="middle">G#</text></g>
+<g class="r-tonika"><circle cx="295" cy="173" r="12" class="g-dot"/><text x="295" y="177.7" font-size="13" class="g-dot-t" text-anchor="middle">C#</text></g>
+<g class="r-burdon"><circle cx="320" cy="80" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><circle cx="345" cy="80" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><text x="282.5" y="212" font-size="15" class="g-t-r g-t-b" text-anchor="middle">B = b7,  E = b3</text></g>
+<text x="102.5" y="272" font-size="17" class="g-t" text-anchor="middle"><tspan class="g-t-b">Asus2</tspan><tspan>  (IV)</tspan></text>
+<rect x="38.5" y="311" width="128" height="6" rx="1.5" class="g-nut"/>
+<line x1="40" y1="346" x2="165" y2="346" class="g-fret" stroke-width="1.6"/>
+<line x1="40" y1="376" x2="165" y2="376" class="g-fret" stroke-width="1.6"/>
+<line x1="40" y1="406" x2="165" y2="406" class="g-fret" stroke-width="1.6"/>
+<line x1="40" y1="316" x2="40" y2="406" class="g-string" stroke-width="2.2"/>
+<line x1="65" y1="316" x2="65" y2="406" class="g-string" stroke-width="2"/>
+<line x1="90" y1="316" x2="90" y2="406" class="g-string" stroke-width="1.7"/>
+<line x1="115" y1="316" x2="115" y2="406" class="g-string" stroke-width="1.5"/>
+<line x1="140" y1="316" x2="140" y2="406" class="g-string" stroke-width="1.2"/>
+<line x1="165" y1="316" x2="165" y2="406" class="g-string" stroke-width="1"/>
+<text x="40" y="303" font-size="16" class="g-t-m g-t-b" text-anchor="middle">×</text>
+<g class="r-tonika"><circle cx="65" cy="298" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-kwinta"><circle cx="90" cy="361" r="12" class="g-dot"/><text x="90" y="365.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="r-tonika"><circle cx="115" cy="361" r="12" class="g-dot"/><text x="115" y="365.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="r-burdon"><circle cx="140" cy="298" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><circle cx="165" cy="298" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><text x="102.5" y="430" font-size="15" class="g-t-r g-t-b" text-anchor="middle">B = 9,  E = 5</text></g>
+<text x="282.5" y="272" font-size="17" class="g-t" text-anchor="middle"><tspan class="g-t-b">Bsus4</tspan><tspan>  (V)</tspan></text>
+<line x1="220" y1="316" x2="345" y2="316" class="g-fret" stroke-width="1.6"/>
+<text x="210" y="336" font-size="13" class="g-t-m g-t-b" text-anchor="end">2</text>
+<line x1="220" y1="346" x2="345" y2="346" class="g-fret" stroke-width="1.6"/>
+<line x1="220" y1="376" x2="345" y2="376" class="g-fret" stroke-width="1.6"/>
+<line x1="220" y1="406" x2="345" y2="406" class="g-fret" stroke-width="1.6"/>
+<line x1="220" y1="316" x2="220" y2="406" class="g-string" stroke-width="2.2"/>
+<line x1="245" y1="316" x2="245" y2="406" class="g-string" stroke-width="2"/>
+<line x1="270" y1="316" x2="270" y2="406" class="g-string" stroke-width="1.7"/>
+<line x1="295" y1="316" x2="295" y2="406" class="g-string" stroke-width="1.5"/>
+<line x1="320" y1="316" x2="320" y2="406" class="g-string" stroke-width="1.2"/>
+<line x1="345" y1="316" x2="345" y2="406" class="g-string" stroke-width="1"/>
+<text x="220" y="303" font-size="16" class="g-t-m g-t-b" text-anchor="middle">×</text>
+<g class="r-tonika"><circle cx="245" cy="331" r="12" class="g-dot"/><text x="245" y="335.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-kwinta"><circle cx="270" cy="391" r="12" class="g-dot"/><text x="270" y="395.7" font-size="13" class="g-dot-t" text-anchor="middle">F#</text></g>
+<g class="r-tonika"><circle cx="295" cy="391" r="12" class="g-dot"/><text x="295" y="395.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text></g>
+<g class="r-burdon"><circle cx="320" cy="298" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><circle cx="345" cy="298" r="9" class="g-line-r" stroke-width="2.2"/></g>
+<g class="r-burdon"><text x="282.5" y="430" font-size="15" class="g-t-r g-t-b" text-anchor="middle">B = 1,  E = 4</text></g>
+<g class="r-tonika"><circle cx="11" cy="463.4" r="7" class="g-fill-r"/></g>
+<text x="24" y="468" font-size="14" class="g-t">pryma</text>
+<g class="r-kwinta"><circle cx="89.7" cy="463.4" r="7" class="g-fill-r"/></g>
+<text x="102.7" y="468" font-size="14" class="g-t">kwinta</text>
+<g class="r-burdon"><circle cx="172.6" cy="463.4" r="6.5" class="g-dot-ring"/></g>
+<text x="185.6" y="468" font-size="14" class="g-t">pusta struna (burdon)</text>
+</svg>

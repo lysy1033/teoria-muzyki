@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 654.4">
+<text x="4" y="16" font-size="13" class="g-t-m">część (takty)</text>
+<text x="118" y="16" font-size="13" class="g-t-m">energia</text>
+<text x="238" y="16" font-size="13" class="g-t-m">patent</text>
+<line x1="118" y1="24" x2="118" y2="34" class="g-line-s" stroke-width="1"/>
+<g class="k-6"><text x="4" y="44.2" font-size="14" class="g-t-r g-t-b">Refren</text></g>
+<text x="59.6" y="44.2" font-size="13" class="g-t-m">(4)</text>
+<g class="k-6"><polygon points="118,25.5 184,25.5 184,52.9 118,52.9" class="g-box-r"/></g>
+<text x="238" y="44.2" font-size="14" class="g-t g-t-sb">start od refrenu</text>
+<g class="k-1"><text x="4" y="79.8" font-size="14" class="g-t-r g-t-b">Zwrotka 1</text></g>
+<text x="81.1" y="79.8" font-size="13" class="g-t-m">(8)</text>
+<g class="k-1"><polygon points="118,55.9 151,55.9 162,93.7 118,93.7" class="g-box-r"/></g>
+<g class="k-7"><text x="4" y="115.4" font-size="14" class="g-t-r g-t-b">Przedrefren</text></g>
+<text x="100.4" y="115.4" font-size="13" class="g-t-m">(4)</text>
+<g class="k-7"><polygon points="118,96.7 162,96.7 195,124.1 118,124.1" class="g-box-r"/></g>
+<text x="238" y="115.4" font-size="14" class="g-t g-t-sb">przyspieszenie</text>
+<line x1="118" y1="131.6" x2="228" y2="131.6" class="g-line-s g-dash" stroke-width="1.4"/>
+<text x="238" y="136.1" font-size="13" class="g-t-m g-t-b">stop</text>
+<g class="k-6"><text x="4" y="163" font-size="14" class="g-t-r g-t-b">Refren 1</text></g>
+<text x="68.5" y="163" font-size="13" class="g-t-m">(8)</text>
+<g class="k-6"><polygon points="118,139.1 206,139.1 206,176.9 118,176.9" class="g-box-r"/></g>
+<g class="k-6"><text x="4" y="198.6" font-size="14" class="g-t-r g-t-b">Post-chorus</text></g>
+<text x="100.4" y="198.6" font-size="13" class="g-t-m">(4)</text>
+<g class="k-6"><polygon points="118,179.9 206,179.9 206,207.3 118,207.3" class="g-box-soft"/></g>
+<text x="238" y="198.6" font-size="14" class="g-t g-t-sb">post-chorus</text>
+<g class="k-1"><text x="4" y="234.2" font-size="14" class="g-t-r g-t-b">Zwrotka 2</text></g>
+<text x="86.5" y="234.2" font-size="13" class="g-t-m">(8)</text>
+<g class="k-1"><polygon points="118,210.3 173,210.3 173,248.1 118,248.1" class="g-box-r"/></g>
+<text x="238" y="234.2" font-size="14" class="g-t g-t-sb">budowanie</text>
+<line x1="355" y1="223.2" x2="355" y2="308.7" class="g-line-ink" stroke-width="1.6"/><polygon points="355,313.6 352.1,307.2 357.9,307.2" class="g-fill-ink"/>
+<g class="k-7"><text x="4" y="269.8" font-size="14" class="g-t-r g-t-b">Przedrefren</text></g>
+<text x="100.4" y="269.8" font-size="13" class="g-t-m">(4)</text>
+<g class="k-7"><polygon points="118,251.1 173,251.1 206,278.5 118,278.5" class="g-box-r"/></g>
+<text x="238" y="269.8" font-size="14" class="g-t g-t-sb">przyspieszenie</text>
+<line x1="118" y1="286" x2="228" y2="286" class="g-line-s g-dash" stroke-width="1.4"/>
+<text x="238" y="290.5" font-size="13" class="g-t-m g-t-b">stop</text>
+<g class="k-6"><text x="4" y="317.4" font-size="14" class="g-t-r g-t-b">Refren 2</text></g>
+<text x="73.9" y="317.4" font-size="13" class="g-t-m">(8)</text>
+<g class="k-6"><polygon points="118,293.5 217,293.5 217,331.3 118,331.3" class="g-box-r"/></g>
+<g class="k-6"><text x="4" y="353" font-size="14" class="g-t-r g-t-b">Post-chorus</text></g>
+<text x="100.4" y="353" font-size="13" class="g-t-m">(4)</text>
+<g class="k-6"><polygon points="118,334.3 217,334.3 217,361.7 118,361.7" class="g-box-soft"/></g>
+<text x="238" y="353" font-size="14" class="g-t g-t-sb">post-chorus</text>
+<g class="k-3"><text x="4" y="380.6" font-size="14" class="g-t-r g-t-b">Bridge</text></g>
+<text x="55.9" y="380.6" font-size="13" class="g-t-m">(8)</text>
+<g class="k-3"><polygon points="118,364.7 184,364.7 184,402.5 118,402.5" class="g-box-r"/></g>
+<text x="238" y="380.6" font-size="14" class="g-t g-t-sb">half-time</text>
+<text x="4" y="396.6" font-size="12" class="g-t-m">w half-time</text>
+<polygon points="187,394 197,399 187,404" class="g-fill-ink"/>
+<text x="238" y="397.6" font-size="13" class="g-t g-t-sb">▸ takt 2/4</text>
+<g class="k-8"><text x="4" y="424.2" font-size="14" class="g-t-r g-t-b">Breakdown</text></g>
+<text x="88.5" y="424.2" font-size="13" class="g-t-m">(4)</text>
+<g class="k-8"><polygon points="118,405.5 151,405.5 151,432.9 118,432.9" class="g-box-r"/></g>
+<text x="238" y="424.2" font-size="14" class="g-t g-t-sb">breakdown</text>
+<g class="k-6"><text x="4" y="459.8" font-size="14" class="g-t-r g-t-b">Refren 3</text></g>
+<text x="73.9" y="459.8" font-size="13" class="g-t-m">(8)</text>
+<g class="k-6"><polygon points="118,435.9 228,435.9 228,473.7 118,473.7" class="g-box-r"/></g>
+<text x="238" y="459.8" font-size="14" class="g-t g-t-sb">podwójny refren</text>
+<g class="k-6"><text x="4" y="500.6" font-size="14" class="g-t-r g-t-b">Refren 3 bis</text></g>
+<text x="99.1" y="500.6" font-size="13" class="g-t-m">(8)</text>
+<g class="k-6"><polygon points="118,476.7 228,476.7 228,514.5 118,514.5" class="g-box-r"/></g>
+<text x="238" y="500.6" font-size="14" class="g-t g-t-sb">+ półton w górę</text>
+<g class="k-2"><text x="4" y="536.2" font-size="14" class="g-t-r g-t-b">Tag</text></g>
+<text x="35.1" y="536.2" font-size="13" class="g-t-m">(4)</text>
+<g class="k-2"><polygon points="118,517.5 195,517.5 140,544.9 118,544.9" class="g-box-r"/></g>
+<text x="238" y="536.2" font-size="14" class="g-t g-t-sb">tag</text>
+<line x1="118" y1="24" x2="118" y2="546.4" class="g-line-s" stroke-width="1.2"/>
+<line x1="118" y1="550.4" x2="228" y2="550.4" class="g-line-s" stroke-width="1.2"/>
+<line x1="118" y1="550.4" x2="118" y2="555.4" class="g-line-s" stroke-width="1.2"/>
+<text x="118" y="570.4" font-size="12" class="g-t-m" text-anchor="middle">0</text>
+<line x1="173" y1="550.4" x2="173" y2="555.4" class="g-line-s" stroke-width="1.2"/>
+<text x="173" y="570.4" font-size="12" class="g-t-m" text-anchor="middle">5</text>
+<line x1="228" y1="550.4" x2="228" y2="555.4" class="g-line-s" stroke-width="1.2"/>
+<text x="228" y="570.4" font-size="12" class="g-t-m" text-anchor="middle">10</text>
+<g class="k-1"><rect x="4" y="584.8" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="596.4" font-size="14" class="g-t">zwrotka</text>
+<g class="k-7"><rect x="98.1" y="584.8" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="118.1" y="596.4" font-size="14" class="g-t">przedrefren</text>
+<g class="k-6"><rect x="218.8" y="584.8" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="238.8" y="596.4" font-size="14" class="g-t">refren</text>
+<g class="k-6"><rect x="4" y="608.8" width="14" height="14" rx="3" class="g-box-soft"/></g>
+<text x="24" y="620.4" font-size="14" class="g-t">post-chorus</text>
+<g class="k-3"><rect x="124.7" y="608.8" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="144.7" y="620.4" font-size="14" class="g-t">bridge</text>
+<g class="k-8"><rect x="203.4" y="608.8" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="223.4" y="620.4" font-size="14" class="g-t">breakdown</text>
+<g class="k-2"><rect x="4" y="632.8" width="14" height="14" rx="3" class="g-box-r"/></g>
+<text x="24" y="644.4" font-size="14" class="g-t">tag</text>
+<line x1="63.1" y1="639.4" x2="81.1" y2="639.4" class="g-line-s g-dash" stroke-width="1.6"/>
+<text x="87.1" y="644.4" font-size="14" class="g-t">stop (cisza)</text>
+</svg>

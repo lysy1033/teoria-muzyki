@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 432">
+<path d="M156.5 99.7 A168 168 0 0 1 243.5 99.7 L223.3 175.1 A90 90 0 0 0 176.7 175.1 Z" class="g-box" stroke-width="1.2"/>
+<text x="200" y="135" font-size="23" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="200" y="154" font-size="14" class="g-t-m g-t-sb" text-anchor="middle">0</text>
+<g class="k-1"><path d="M243.5 99.7 A168 168 0 0 1 318.8 143.2 L263.6 198.4 A90 90 0 0 0 223.3 175.1 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="264.5" y="152.3" font-size="23" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-1"><text x="264.5" y="171.3" font-size="14" class="g-t-r g-t-sb" text-anchor="middle">1<tspan class="g-t-music" font-size="13.3" dx="0.5" dy="-4.2">♯</tspan></text></g>
+<g class="k-1"><path d="M318.8 143.2 A168 168 0 0 1 362.3 218.5 L286.9 238.7 A90 90 0 0 0 263.6 198.4 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="311.7" y="199.5" font-size="23" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-1"><text x="311.7" y="218.5" font-size="14" class="g-t-r g-t-sb" text-anchor="middle">2<tspan class="g-t-music" font-size="13.3" dx="0.5" dy="-4.2">♯</tspan></text></g>
+<g class="k-1"><path d="M362.3 218.5 A168 168 0 0 1 362.3 305.5 L286.9 285.3 A90 90 0 0 0 286.9 238.7 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="329" y="264" font-size="23" class="g-t g-t-b" text-anchor="middle">A</text>
+<g class="k-1"><text x="329" y="283" font-size="14" class="g-t-r g-t-sb" text-anchor="middle">3<tspan class="g-t-music" font-size="13.3" dx="0.5" dy="-4.2">♯</tspan></text></g>
+<g class="k-1"><path d="M362.3 305.5 A168 168 0 0 1 318.8 380.8 L263.6 325.6 A90 90 0 0 0 286.9 285.3 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="311.7" y="328.5" font-size="23" class="g-t g-t-b" text-anchor="middle">E</text>
+<g class="k-1"><text x="311.7" y="347.5" font-size="14" class="g-t-r g-t-sb" text-anchor="middle">4<tspan class="g-t-music" font-size="13.3" dx="0.5" dy="-4.2">♯</tspan></text></g>
+<g class="k-1"><path d="M318.8 380.8 A168 168 0 0 1 243.5 424.3 L233.4 386.6 A129 129 0 0 0 291.2 353.2 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<g class="k-4"><path d="M291.2 353.2 A129 129 0 0 1 233.4 386.6 L223.3 348.9 A90 90 0 0 0 263.6 325.6 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="257.9" y="396.6" font-size="17" class="g-t g-t-b">B</text>
+<g class="k-1"><text x="274.8" y="396.6" font-size="13" class="g-t-r g-t-sb">5<tspan class="g-t-music" font-size="12.3" dx="0.5" dy="-3.9">♯</tspan></text></g>
+<text x="233.8" y="362.8" font-size="17" class="g-t g-t-b">C<tspan class="g-t-music" font-size="16.1" dx="0.5" dy="-5.1">♭</tspan></text>
+<g class="k-4"><text x="260" y="362.8" font-size="13" class="g-t-r g-t-sb">7<tspan class="g-t-music" font-size="12.3" dx="0.5" dy="-3.9">♭</tspan></text></g>
+<g class="k-1"><path d="M243.5 424.3 A168 168 0 0 1 156.5 424.3 L166.6 386.6 A129 129 0 0 0 233.4 386.6 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<g class="k-4"><path d="M233.4 386.6 A129 129 0 0 1 166.6 386.6 L176.7 348.9 A90 90 0 0 0 223.3 348.9 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="179" y="416.5" font-size="17" class="g-t g-t-b">F<tspan class="g-t-music" font-size="16.1" dx="0.5" dy="-5.1">♯</tspan></text>
+<g class="k-1"><text x="205.3" y="416.5" font-size="13" class="g-t-r g-t-sb">6<tspan class="g-t-music" font-size="12.3" dx="0.5" dy="-3.9">♯</tspan></text></g>
+<text x="179" y="377.5" font-size="17" class="g-t g-t-b">G<tspan class="g-t-music" font-size="16.1" dx="0.5" dy="-5.1">♭</tspan></text>
+<g class="k-4"><text x="205.3" y="377.5" font-size="13" class="g-t-r g-t-sb">6<tspan class="g-t-music" font-size="12.3" dx="0.5" dy="-3.9">♭</tspan></text></g>
+<g class="k-1"><path d="M156.5 424.3 A168 168 0 0 1 81.2 380.8 L108.8 353.2 A129 129 0 0 0 166.6 386.6 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<g class="k-4"><path d="M166.6 386.6 A129 129 0 0 1 108.8 353.2 L136.4 325.6 A90 90 0 0 0 176.7 348.9 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="104.8" y="396.6" font-size="17" class="g-t g-t-b">C<tspan class="g-t-music" font-size="16.1" dx="0.5" dy="-5.1">♯</tspan></text>
+<g class="k-1"><text x="131" y="396.6" font-size="13" class="g-t-r g-t-sb">7<tspan class="g-t-music" font-size="12.3" dx="0.5" dy="-3.9">♯</tspan></text></g>
+<text x="124.3" y="362.8" font-size="17" class="g-t g-t-b">D<tspan class="g-t-music" font-size="16.1" dx="0.5" dy="-5.1">♭</tspan></text>
+<g class="k-4"><text x="150.5" y="362.8" font-size="13" class="g-t-r g-t-sb">5<tspan class="g-t-music" font-size="12.3" dx="0.5" dy="-3.9">♭</tspan></text></g>
+<g class="k-4"><path d="M81.2 380.8 A168 168 0 0 1 37.7 305.5 L113.1 285.3 A90 90 0 0 0 136.4 325.6 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="88.3" y="328.5" font-size="23" class="g-t g-t-b" text-anchor="middle">A<tspan class="g-t-music" font-size="21.8" dx="0.5" dy="-6.9">♭</tspan></text>
+<g class="k-4"><text x="88.3" y="347.5" font-size="14" class="g-t-r g-t-sb" text-anchor="middle">4<tspan class="g-t-music" font-size="13.3" dx="0.5" dy="-4.2">♭</tspan></text></g>
+<g class="k-4"><path d="M37.7 305.5 A168 168 0 0 1 37.7 218.5 L113.1 238.7 A90 90 0 0 0 113.1 285.3 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="71" y="264" font-size="23" class="g-t g-t-b" text-anchor="middle">E<tspan class="g-t-music" font-size="21.8" dx="0.5" dy="-6.9">♭</tspan></text>
+<g class="k-4"><text x="71" y="283" font-size="14" class="g-t-r g-t-sb" text-anchor="middle">3<tspan class="g-t-music" font-size="13.3" dx="0.5" dy="-4.2">♭</tspan></text></g>
+<g class="k-4"><path d="M37.7 218.5 A168 168 0 0 1 81.2 143.2 L136.4 198.4 A90 90 0 0 0 113.1 238.7 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="88.3" y="199.5" font-size="23" class="g-t g-t-b" text-anchor="middle">B<tspan class="g-t-music" font-size="21.8" dx="0.5" dy="-6.9">♭</tspan></text>
+<g class="k-4"><text x="88.3" y="218.5" font-size="14" class="g-t-r g-t-sb" text-anchor="middle">2<tspan class="g-t-music" font-size="13.3" dx="0.5" dy="-4.2">♭</tspan></text></g>
+<g class="k-4"><path d="M81.2 143.2 A168 168 0 0 1 156.5 99.7 L176.7 175.1 A90 90 0 0 0 136.4 198.4 Z" class="g-box-soft" stroke-width="1.2"/></g>
+<text x="135.5" y="152.3" font-size="23" class="g-t g-t-b" text-anchor="middle">F</text>
+<g class="k-4"><text x="135.5" y="171.3" font-size="14" class="g-t-r g-t-sb" text-anchor="middle">1<tspan class="g-t-music" font-size="13.3" dx="0.5" dy="-4.2">♭</tspan></text></g>
+<g class="k-1"><path d="M252.6 89.9 A180 180 0 0 1 341.8 151.2" class="g-line-r" stroke-width="2.2"/></g>
+<g class="k-1"><polygon points="347.4,158.8 338.7,154 345.1,149" class="g-fill-ri"/></g>
+<g class="k-4"><path d="M147.4 89.9 A180 180 0 0 0 58.2 151.2" class="g-line-r" stroke-width="2.2"/></g>
+<g class="k-4"><polygon points="52.6,158.8 54.9,149 61.3,154" class="g-fill-ri"/></g>
+<g class="k-1"><text x="392" y="22" font-size="14" class="g-t-r g-t-b" text-anchor="end">w prawo: kwinta w górę</text></g>
+<g class="k-1"><text x="392" y="41" font-size="14" class="g-t-r g-t-b" text-anchor="end">+1 krzyżyk</text></g>
+<g class="k-4"><text x="8" y="22" font-size="14" class="g-t-r g-t-b">w lewo: kwinta w dół</text></g>
+<g class="k-4"><text x="8" y="41" font-size="13" class="g-t-r">(kwarta w górę)</text></g>
+<g class="k-4"><text x="8" y="59" font-size="14" class="g-t-r g-t-b">+1 bemol</text></g>
+</svg>

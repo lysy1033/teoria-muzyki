@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 514">
+<text x="94" y="22" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">gama macierzysta</text>
+<text x="212" y="22" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">tryb od C</text>
+<text x="276" y="22" font-size="12.5" class="g-t-m g-t-sb">najważniejsze pożyczki</text>
+<rect x="40" y="34" width="108" height="58" rx="0" class="g-box-2" stroke-width="1"/>
+<text x="94" y="59" font-size="14" class="g-t g-t-b" text-anchor="middle">G-dur / G</text>
+<text x="94" y="77" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">1 krzyżyk</text>
+<g>
+<line x1="150" y1="63" x2="151.2" y2="63" class="g-line-s" stroke-width="1.4"/>
+<polygon points="156,63 150.5,65.4 150.5,60.6" class="g-fill-muted"/>
+</g>
+<g class="k-3"><rect x="158" y="40" width="108" height="46" rx="6" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="212" y="68" font-size="13" class="g-t g-t-b" text-anchor="middle">C lidyjski</text>
+<g class="k-4"><rect x="276" y="52" width="49.2" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="300.6" y="67.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">D (II)</text>
+<rect x="40" y="92" width="108" height="58" rx="0" class="g-box-2" stroke-width="1"/>
+<text x="94" y="117" font-size="14" class="g-t g-t-b" text-anchor="middle">C-dur / C</text>
+<text x="94" y="135" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">bez znaków</text>
+<g>
+<line x1="150" y1="121" x2="151.2" y2="121" class="g-line-s" stroke-width="1.4"/>
+<polygon points="156,121 150.5,123.4 150.5,118.6" class="g-fill-muted"/>
+</g>
+<rect x="158" y="98" width="108" height="46" rx="6" class="g-paper"/>
+<g class="r-tonika"><rect x="158" y="98" width="108" height="46" rx="6" class="g-line-r" stroke-width="2.6"/></g>
+<text x="212" y="118" font-size="13.5" class="g-t g-t-b" text-anchor="middle">C joński</text>
+<g class="r-tonika"><text x="212" y="134" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">(dom)</text></g>
+<rect x="40" y="150" width="108" height="58" rx="0" class="g-box-2" stroke-width="1"/>
+<text x="94" y="175" font-size="14" class="g-t g-t-b" text-anchor="middle">F-dur / F</text>
+<text x="94" y="193" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">1 bemol</text>
+<g>
+<line x1="150" y1="179" x2="151.2" y2="179" class="g-line-s" stroke-width="1.4"/>
+<polygon points="156,179 150.5,181.4 150.5,176.6" class="g-fill-muted"/>
+</g>
+<g class="k-3"><rect x="158" y="156" width="108" height="46" rx="6" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="212" y="184" font-size="13" class="g-t g-t-b" text-anchor="middle">C miksolidyjski</text>
+<g class="k-4"><rect x="276" y="168" width="72.6" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="312.3" y="183.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">B♭ (♭VII)</text>
+<g class="k-4"><rect x="354.6" y="168" width="59.8" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="384.5" y="183.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">Gm (v)</text>
+<rect x="40" y="208" width="108" height="58" rx="0" class="g-box-2" stroke-width="1"/>
+<text x="94" y="233" font-size="14" class="g-t g-t-b" text-anchor="middle">B-dur / B♭</text>
+<text x="94" y="251" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">2 bemole</text>
+<g>
+<line x1="150" y1="237" x2="151.2" y2="237" class="g-line-s" stroke-width="1.4"/>
+<polygon points="156,237 150.5,239.4 150.5,234.6" class="g-fill-muted"/>
+</g>
+<g class="k-5"><rect x="158" y="214" width="108" height="46" rx="6" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="212" y="242" font-size="13" class="g-t g-t-b" text-anchor="middle">C dorycki</text>
+<g class="k-4"><rect x="276" y="212.5" width="67.8" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="309.9" y="228" font-size="12.5" class="g-t g-t-b" text-anchor="middle">E♭ (♭III)</text>
+<g class="k-4"><rect x="349.8" y="212.5" width="72.6" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="386.1" y="228" font-size="12.5" class="g-t g-t-b" text-anchor="middle">B♭ (♭VII)</text>
+<g class="k-4"><rect x="276" y="239.5" width="100.5" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="326.3" y="255" font-size="12.5" class="g-t g-t-b" text-anchor="middle">do Cm: F (IV)</text>
+<rect x="40" y="266" width="108" height="58" rx="0" class="g-box-2" stroke-width="1"/>
+<text x="94" y="291" font-size="14" class="g-t g-t-b" text-anchor="middle">Es-dur / E♭</text>
+<text x="94" y="309" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">3 bemole</text>
+<g>
+<line x1="150" y1="295" x2="151.2" y2="295" class="g-line-s" stroke-width="1.4"/>
+<polygon points="156,295 150.5,297.4 150.5,292.6" class="g-fill-muted"/>
+</g>
+<g class="k-5"><rect x="158" y="272" width="108" height="46" rx="6" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="212" y="300" font-size="13" class="g-t g-t-b" text-anchor="middle">C eolski</text>
+<g class="k-4"><rect x="276" y="270.5" width="63.8" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="307.9" y="286" font-size="12.5" class="g-t g-t-b" text-anchor="middle">Fm (iv)</text>
+<g class="k-4"><rect x="345.8" y="270.5" width="68.6" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="380.1" y="286" font-size="12.5" class="g-t g-t-b" text-anchor="middle">A♭ (♭VI)</text>
+<g class="k-4"><rect x="276" y="297.5" width="72.6" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="312.3" y="313" font-size="12.5" class="g-t g-t-b" text-anchor="middle">B♭ (♭VII)</text>
+<g class="k-4"><rect x="354.6" y="297.5" width="67.8" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="388.5" y="313" font-size="12.5" class="g-t g-t-b" text-anchor="middle">E♭ (♭III)</text>
+<rect x="40" y="324" width="108" height="58" rx="0" class="g-box-2" stroke-width="1"/>
+<text x="94" y="349" font-size="14" class="g-t g-t-b" text-anchor="middle">As-dur / A♭</text>
+<text x="94" y="367" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">4 bemole</text>
+<g>
+<line x1="150" y1="353" x2="151.2" y2="353" class="g-line-s" stroke-width="1.4"/>
+<polygon points="156,353 150.5,355.4 150.5,350.6" class="g-fill-muted"/>
+</g>
+<g class="k-5"><rect x="158" y="330" width="108" height="46" rx="6" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="212" y="358" font-size="13" class="g-t g-t-b" text-anchor="middle">C frygijski</text>
+<g class="k-4"><rect x="276" y="342" width="63.8" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="307.9" y="357.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">D♭ (♭II)</text>
+<rect x="40" y="382" width="108" height="58" rx="0" class="g-box-2" stroke-width="1"/>
+<text x="94" y="407" font-size="14" class="g-t g-t-b" text-anchor="middle">Des-dur / D♭</text>
+<text x="94" y="425" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">5 bemoli</text>
+<g>
+<line x1="150" y1="411" x2="151.2" y2="411" class="g-line-s" stroke-width="1.4"/>
+<polygon points="156,411 150.5,413.4 150.5,408.6" class="g-fill-muted"/>
+</g>
+<g class="k-8"><rect x="158" y="388" width="108" height="46" rx="6" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="212" y="416" font-size="13" class="g-t g-t-b" text-anchor="middle">C lokrycki</text>
+<g class="k-4"><rect x="276" y="400" width="64.6" height="22" rx="5" class="g-box-line-r" stroke-width="2"/></g>
+<text x="308.3" y="415.5" font-size="12.5" class="g-t g-t-b" text-anchor="middle">G♭ (♭V)</text>
+<text x="348.6" y="415.5" font-size="12.5" class="g-t-m g-t-i">rzadko</text>
+<g>
+<line x1="20" y1="44" x2="20" y2="428.8" class="g-line-s" stroke-width="2.2"/>
+<polygon points="20,436 16.3,427.8 23.7,427.8" class="g-fill-muted"/>
+</g>
+<text x="10" y="456" font-size="13" class="g-t-m g-t-sb">ciemniej: każdy krok w dół to jeden bemol więcej</text>
+<g class="k-3"><rect x="12" y="468" width="26" height="16" rx="4" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="45" y="481" font-size="13" class="g-t">tryby durowe</text>
+<g class="k-5"><rect x="190" y="468" width="26" height="16" rx="4" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="223" y="481" font-size="13" class="g-t">tryby molowe</text>
+<g class="k-8"><rect x="12" y="490" width="26" height="16" rx="4" class="g-box-soft" stroke-width="1.6"/></g>
+<text x="45" y="503" font-size="13" class="g-t">lokrycki (osobno)</text>
+<g class="k-4"><rect x="190" y="490" width="26" height="16" rx="4" class="g-box-line-r" stroke-width="2"/></g>
+<text x="223" y="503" font-size="13" class="g-t">pożyczka</text>
+</svg>

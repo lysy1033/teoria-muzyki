@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 374">
+<rect x="8" y="8" width="52" height="304" rx="26" class="g-box-2"/>
+<g class="k-7"><circle cx="34" cy="56" r="18" class="g-fill-r"/></g>
+<g class="k-7"><text x="74" y="30" font-size="16" class="g-t-r g-t-b">pasuje</text></g>
+<text x="74" y="50" font-size="15" class="g-t g-t-sb">dźwięk akordu (1, 3, 5, 7)</text>
+<text x="74" y="72" font-size="14" class="g-t g-t-b">F nad Bb:</text>
+<text x="145.6" y="72" font-size="14" class="g-t">F to kwinta</text>
+<line x1="74" y1="100" x2="352" y2="100" class="g-line" stroke-width="1"/>
+<g class="k-3"><circle cx="34" cy="160" r="18" class="g-fill-r"/></g>
+<g class="k-3"><text x="74" y="134" font-size="16" class="g-t-r g-t-b">sprawdź uchem</text></g>
+<text x="74" y="154" font-size="15" class="g-t g-t-sb">rozszerzenie (nona, seksta)</text>
+<text x="74" y="176" font-size="14" class="g-t g-t-b">D nad C:</text>
+<text x="137.4" y="176" font-size="14" class="g-t">D to nona</text>
+<line x1="74" y1="204" x2="352" y2="204" class="g-line" stroke-width="1"/>
+<g class="k-6"><circle cx="34" cy="264" r="18" class="g-fill-r"/></g>
+<g class="k-6"><text x="74" y="238" font-size="16" class="g-t-r g-t-b">zgrzyt</text></g>
+<text x="74" y="258" font-size="15" class="g-t g-t-sb">akord ma dźwięk o półton obok</text>
+<text x="74" y="280" font-size="14" class="g-t g-t-b">F nad D7:</text>
+<text x="147.2" y="280" font-size="14" class="g-t">w akordzie jest F#</text>
+<text x="74" y="300" font-size="14" class="g-t g-t-b">C nad Cmaj7:</text>
+<text x="176.2" y="300" font-size="14" class="g-t">w akordzie jest B</text>
+<rect x="8" y="320" width="344" height="46" rx="8" class="g-box"/>
+<text x="180" y="340" font-size="14" class="g-t g-t-b" text-anchor="middle">sprawdzaj dźwięki na „raz”</text>
+<text x="180" y="358" font-size="14" class="g-t g-t-b" text-anchor="middle">i dźwięki długie</text>
+</svg>

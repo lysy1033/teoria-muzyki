@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 266">
+<rect x="66" y="62" width="304" height="116" rx="3" class="g-wood"/>
+<rect x="61" y="62" width="6" height="116" rx="1.5" class="g-nut"/>
+<line x1="104" y1="62" x2="104" y2="178" class="g-fret" stroke-width="2"/>
+<line x1="142" y1="62" x2="142" y2="178" class="g-fret" stroke-width="2"/>
+<line x1="180" y1="62" x2="180" y2="178" class="g-fret" stroke-width="2"/>
+<line x1="218" y1="62" x2="218" y2="178" class="g-fret" stroke-width="2"/>
+<line x1="256" y1="62" x2="256" y2="178" class="g-fret" stroke-width="2"/>
+<line x1="294" y1="62" x2="294" y2="178" class="g-fret" stroke-width="2"/>
+<line x1="332" y1="62" x2="332" y2="178" class="g-fret" stroke-width="2"/>
+<line x1="370" y1="62" x2="370" y2="178" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="74" x2="370" y2="74" class="g-string" stroke-width="1.9"/>
+<text x="20" y="78.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">D</text>
+<line x1="32" y1="120" x2="370" y2="120" class="g-string" stroke-width="2.2"/>
+<text x="20" y="124.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">A</text>
+<line x1="32" y1="166" x2="370" y2="166" class="g-string" stroke-width="2.5"/>
+<text x="20" y="170.5" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">E</text>
+<text x="2" y="18" font-size="12" class="g-t-m">próg</text>
+<text x="46" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">0</text>
+<text x="85" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="123" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="161" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="199" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<text x="237" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">5</text>
+<text x="275" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">6</text>
+<text x="313" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">7</text>
+<text x="351" y="18" font-size="12" class="g-t-m g-t-mono" text-anchor="middle">8</text>
+<g class="k-1"><circle cx="46" cy="74" r="12.5" class="g-dot"/><text x="46" y="78.5" font-size="12.5" class="g-dot-t" text-anchor="middle">D</text></g>
+<g class="k-1"><text x="46" y="52" font-size="13" class="g-t-r g-t-b" text-anchor="middle">4cz</text></g>
+<g class="k-1"><circle cx="85" cy="74" r="12.5" class="g-dot"/><text x="85" y="78.3" font-size="12" class="g-dot-t" text-anchor="middle">E♭</text></g>
+<g class="k-1"><text x="85" y="52" font-size="13" class="g-t-r g-t-b" text-anchor="middle">tryton</text></g>
+<g class="k-1"><circle cx="123" cy="74" r="12.5" class="g-dot"/><text x="123" y="78.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="k-1"><text x="123" y="52" font-size="13" class="g-t-r g-t-b" text-anchor="middle">5cz</text></g>
+<g class="k-1"><circle cx="161" cy="74" r="12.5" class="g-dot"/><text x="161" y="78.5" font-size="12.5" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="k-1"><text x="161" y="52" font-size="13" class="g-t-r g-t-b" text-anchor="middle">6m</text></g>
+<g class="k-1"><circle cx="199" cy="74" r="12.5" class="g-dot"/><text x="199" y="78.3" font-size="12" class="g-dot-t" text-anchor="middle">F♯</text></g>
+<g class="k-1"><text x="199" y="52" font-size="13" class="g-t-r g-t-b" text-anchor="middle">6W</text></g>
+<g class="k-1"><circle cx="237" cy="74" r="12.5" class="g-dot"/><text x="237" y="78.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="k-1"><text x="237" y="52" font-size="13" class="g-t-r g-t-b" text-anchor="middle">7m</text></g>
+<g class="k-1"><circle cx="275" cy="74" r="12.5" class="g-dot"/><text x="275" y="78.3" font-size="12" class="g-dot-t" text-anchor="middle">G♯</text></g>
+<g class="k-1"><text x="275" y="52" font-size="13" class="g-t-r g-t-b" text-anchor="middle">7W</text></g>
+<g class="k-1"><circle cx="313" cy="74" r="12.5" class="g-dot"/><text x="313" y="78.5" font-size="12.5" class="g-dot-t" text-anchor="middle">A</text></g>
+<g class="k-1"><text x="313" y="52" font-size="13" class="g-t-r g-t-b" text-anchor="middle">8cz</text></g>
+<g class="k-3"><circle cx="46" cy="166" r="12.5" class="g-dot"/><text x="46" y="170.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text></g>
+<g class="k-3"><text x="46" y="197" font-size="13" class="g-t-r g-t-b" text-anchor="middle">4cz</text></g>
+<g class="k-3"><circle cx="85" cy="166" r="12.5" class="g-dot"/><text x="85" y="170.5" font-size="12.5" class="g-dot-t" text-anchor="middle">F</text></g>
+<g class="k-3"><text x="85" y="197" font-size="13" class="g-t-r g-t-b" text-anchor="middle">3W</text></g>
+<g class="k-3"><circle cx="123" cy="166" r="12.5" class="g-dot"/><text x="123" y="170.3" font-size="12" class="g-dot-t" text-anchor="middle">F♯</text></g>
+<g class="k-3"><text x="123" y="197" font-size="13" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<g class="k-3"><circle cx="161" cy="166" r="12.5" class="g-dot"/><text x="161" y="170.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text></g>
+<g class="k-3"><text x="161" y="197" font-size="13" class="g-t-r g-t-b" text-anchor="middle">2W</text></g>
+<g class="k-3"><circle cx="199" cy="166" r="12.5" class="g-dot"/><text x="199" y="170.3" font-size="12" class="g-dot-t" text-anchor="middle">G♯</text></g>
+<g class="k-3"><text x="199" y="197" font-size="13" class="g-t-r g-t-b" text-anchor="middle">2m</text></g>
+<g class="r-wyrozniony"><circle cx="46" cy="120" r="12.5" class="g-dot"/><circle cx="46" cy="120" r="15.5" class="g-dot-ring"/><text x="46" y="124.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text></g>
+<rect x="68" y="109" width="200.9" height="22" rx="4" class="g-paper"/>
+<text x="74" y="124.5" font-size="13" class="g-t g-t-b">punkt stały: pusta struna A</text>
+<g class="k-1"><circle cx="14" cy="225.5" r="6.5" class="g-fill-ri"/></g>
+<text x="28" y="230" font-size="14" class="g-t">struna D: A na dole, drugi dźwięk wyżej</text>
+<g class="k-3"><circle cx="14" cy="250.5" r="6.5" class="g-fill-ri"/></g>
+<text x="28" y="255" font-size="14" class="g-t">struna E: A na górze, drugi dźwięk niżej</text>
+</svg>

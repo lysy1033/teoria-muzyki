@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 298">
+<text x="131" y="26" font-size="20" class="g-t g-t-b" text-anchor="middle">I</text>
+<text x="215" y="26" font-size="20" class="g-t g-t-b" text-anchor="middle">V</text>
+<text x="299" y="26" font-size="20" class="g-t g-t-b" text-anchor="middle">vi</text>
+<text x="383" y="26" font-size="20" class="g-t g-t-b" text-anchor="middle">IV</text>
+<text x="14" y="67" font-size="15" class="g-t g-t-b">C-dur</text>
+<g class="k-3"><rect x="92" y="40" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="131" y="68" font-size="17" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="k-3"><rect x="176" y="40" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="215" y="68" font-size="17" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="260" y="40" width="78" height="44" rx="6" class="g-box-2"/>
+<text x="299" y="68" font-size="17" class="g-t g-t-b" text-anchor="middle">Am</text>
+<g class="k-3"><rect x="344" y="40" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="383" y="68" font-size="17" class="g-t g-t-b" text-anchor="middle">F</text>
+<line x1="131" y1="88" x2="131" y2="104.4" class="g-line-s" stroke-width="1.8"/><polygon points="131,110 128.1,103.6 133.9,103.6" class="g-fill-muted"/>
+<line x1="215" y1="88" x2="215" y2="104.4" class="g-line-s" stroke-width="1.8"/><polygon points="215,110 212.1,103.6 217.9,103.6" class="g-fill-muted"/>
+<line x1="299" y1="88" x2="299" y2="104.4" class="g-line-s" stroke-width="1.8"/><polygon points="299,110 296.1,103.6 301.9,103.6" class="g-fill-muted"/>
+<line x1="383" y1="88" x2="383" y2="104.4" class="g-line-s" stroke-width="1.8"/><polygon points="383,110 380.1,103.6 385.9,103.6" class="g-fill-muted"/>
+<text x="14" y="141" font-size="15" class="g-t g-t-b">G-dur</text>
+<g class="k-3"><rect x="92" y="114" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="131" y="142" font-size="17" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-3"><rect x="176" y="114" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="215" y="142" font-size="17" class="g-t g-t-b" text-anchor="middle">D</text>
+<rect x="260" y="114" width="78" height="44" rx="6" class="g-box-2"/>
+<text x="299" y="142" font-size="17" class="g-t g-t-b" text-anchor="middle">Em</text>
+<g class="k-3"><rect x="344" y="114" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="383" y="142" font-size="17" class="g-t g-t-b" text-anchor="middle">C</text>
+<line x1="131" y1="162" x2="131" y2="178.4" class="g-line-s" stroke-width="1.8"/><polygon points="131,184 128.1,177.6 133.9,177.6" class="g-fill-muted"/>
+<line x1="215" y1="162" x2="215" y2="178.4" class="g-line-s" stroke-width="1.8"/><polygon points="215,184 212.1,177.6 217.9,177.6" class="g-fill-muted"/>
+<line x1="299" y1="162" x2="299" y2="178.4" class="g-line-s" stroke-width="1.8"/><polygon points="299,184 296.1,177.6 301.9,177.6" class="g-fill-muted"/>
+<line x1="383" y1="162" x2="383" y2="178.4" class="g-line-s" stroke-width="1.8"/><polygon points="383,184 380.1,177.6 385.9,177.6" class="g-fill-muted"/>
+<text x="14" y="215" font-size="15" class="g-t g-t-b">D-dur</text>
+<g class="k-3"><rect x="92" y="188" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="131" y="216" font-size="17" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-3"><rect x="176" y="188" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="215" y="216" font-size="17" class="g-t g-t-b" text-anchor="middle">A</text>
+<rect x="260" y="188" width="78" height="44" rx="6" class="g-box-2"/>
+<text x="299" y="216" font-size="17" class="g-t g-t-b" text-anchor="middle">Bm</text>
+<g class="k-3"><rect x="344" y="188" width="78" height="44" rx="6" class="g-box-soft"/></g>
+<text x="383" y="216" font-size="17" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="220" y="258" font-size="14" class="g-t g-t-sb" text-anchor="middle">transpozycja: litery się zmieniają, cyfry zostają</text>
+<g class="k-3"><rect x="119" y="275.4" width="14" height="12" rx="3" class="g-box-soft"/></g>
+<text x="136" y="286" font-size="13" class="g-t">akord durowy</text>
+<rect x="243.4" y="275.4" width="14" height="12" rx="3" class="g-box-2"/>
+<text x="260.4" y="286" font-size="13" class="g-t">akord molowy</text>
+</svg>

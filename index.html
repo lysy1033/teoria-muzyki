@@ -1,0 +1,3480 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gryfologika: Teoria Muzyki dla Gitarzystów Songwriterów | Twórz Piosenki na Gryfie</title>
+  <meta name="description"
+    content="Komponuj piosenki, pisz chwytliwe melodie i twórz barwne progresje akordów na gitarze. Wizualna teoria muzyki dla autorów piosenek bez akademickiego żargonu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Noto+Music&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('gryfologika-theme') || localStorage.getItem('gryfologia-theme') || 'system';
+        document.documentElement.setAttribute('data-theme', saved);
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body>
+
+  <!-- Pasek nawigacji górnej -->
+  <header class="site-nav-wrapper">
+    <div class="container">
+      <nav class="site-nav" aria-label="Nawigacja główna">
+        <a href="#hero" class="brand-block">
+          <span class="brand-title">Gryfologika</span>
+          <span class="brand-desc">songwriting & harmonia na gryfie</span>
+        </a>
+
+        <!-- Główne linki nawigacji (Desktop) -->
+        <ul id="main-nav-links" class="nav-links">
+          <li><a href="#hero" class="nav-link">Start</a></li>
+          <li><a href="#podstawy" class="nav-link">Podstawy</a></li>
+          <li><a href="#teoria" class="nav-link">Teoria &amp; Gryf</a></li>
+          <li><a href="#harmonia" class="nav-link">Harmonia</a></li>
+          <li><a href="#songwriting" class="nav-link">Songwriting</a></li>
+          <li><a href="#sciagi" class="nav-link">Ściągi</a></li>
+          <li><a href="#narzedzia" class="nav-link">Gryf Lab</a></li>
+        </ul>
+
+        <!-- Akcje nawigacji: Pojedyncza ikonka motywu + CTA wsparcia + Przycisk menu mobilnego -->
+        <div class="nav-actions">
+          <!-- Pojedynczy przełącznik motywu (ikonka słońce / księżyc) -->
+          <button type="button" id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Przełącz motyw dzień / noc"
+            title="Przełącz motyw dzień / noc">
+            <svg class="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg class="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+          </button>
+
+          <!-- Przycisk wsparcia / CTA desktop -->
+          <a href="#wsparcie" class="nav-donate-pill nav-donate-desktop-pill">Postaw kostkę (5 zł)</a>
+
+          <!-- Przycisk otwierania menu mobilnego -->
+          <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Otwórz menu nawigacji"
+            aria-expanded="false" aria-controls="mobile-nav-drawer">
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Mobilne rozwijane menu (Drawer) -->
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <div class="mobile-nav-section-title">Nawigacja kursu</div>
+        <ul class="mobile-nav-links">
+          <li>
+            <a href="#hero" class="mobile-nav-link">
+              <span class="mobile-nav-bullet">01</span>
+              <span class="mobile-nav-text">Start (Strona główna)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#podstawy" class="mobile-nav-link">
+              <span class="mobile-nav-bullet">02</span>
+              <span class="mobile-nav-text">Podstawy &amp; Warsztat</span>
+            </a>
+          </li>
+          <li>
+            <a href="#teoria" class="mobile-nav-link">
+              <span class="mobile-nav-bullet">03</span>
+              <span class="mobile-nav-text">Teoria &amp; Gryf (Moduły 1-5)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#harmonia" class="mobile-nav-link">
+              <span class="mobile-nav-bullet">04</span>
+              <span class="mobile-nav-text">Harmonia &amp; Modalność (Moduły 6-10)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#songwriting" class="mobile-nav-link">
+              <span class="mobile-nav-bullet">05</span>
+              <span class="mobile-nav-text">Songwriting &amp; Patenty (Moduł 11)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#sciagi" class="mobile-nav-link">
+              <span class="mobile-nav-bullet">06</span>
+              <span class="mobile-nav-text">Ściągi &amp; Kompendium (Z1-Z8)</span>
+            </a>
+          </li>
+          <li>
+            <a href="#narzedzia" class="mobile-nav-link">
+              <span class="mobile-nav-bullet">07</span>
+              <span class="mobile-nav-text">Narzędzia &amp; Gryf Lab</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="mobile-nav-divider"></div>
+
+        <div class="mobile-nav-cta">
+          <a href="#wsparcie" class="nav-donate-pill mobile-donate-btn">Postaw kostkę (5 zł)</a>
+        </div>
+      </div>
+    </div>
+    <div id="mobile-nav-backdrop" class="mobile-nav-backdrop" aria-hidden="true"></div>
+  </header>
+
+  <!-- Dedykowany widok pełnego czytnika modułów -->
+  <div id="course-reader-view">
+    <div class="reader-nav-header">
+      <div class="container">
+        <div class="reader-nav-inner">
+          <div class="reader-nav-left-group">
+            <button type="button" id="reader-toc-toggle-btn" class="reader-toc-toggle-btn" aria-label="Spis treści"
+              aria-expanded="false">
+              <svg class="audio-svg-icon" width="15" height="15" viewBox="0 0 16 16" fill="currentColor"
+                aria-hidden="true">
+                <path d="M2 3.5h12v1.5H2zm0 4h12v1.5H2zm0 4h8v1.5H2z" />
+              </svg>
+              <span>Spis treści</span>
+            </button>
+            <button type="button" id="reader-back-btn" class="reader-back-link">
+              <svg class="audio-svg-icon" width="13" height="13" viewBox="0 0 16 16" fill="currentColor"
+                aria-hidden="true">
+                <path d="M10.5 3.5L6 8l4.5 4.5L9.5 14l-6-6 6-6z" />
+              </svg>
+              <span>Strona główna</span>
+            </button>
+          </div>
+          <span id="reader-current-module-title" class="reader-title-indicator"></span>
+          <div class="reader-pager-group">
+            <button type="button" id="reader-prev-btn" class="reader-pager-btn" style="display:none;">Poprzedni</button>
+            <button type="button" id="reader-next-btn" class="reader-pager-btn" style="display:none;">Następny</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container reader-layout-wrapper">
+      <!-- Panel spisu treści (Sidebar) -->
+      <aside class="reader-sidebar" id="reader-sidebar" aria-label="Spis treści kursu">
+        <div class="reader-sidebar-head">
+          <h2 class="reader-sidebar-heading">Spis treści</h2>
+          <button type="button" id="reader-sidebar-close-btn" class="reader-sidebar-close-btn"
+            aria-label="Zamknij spis treści">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <path
+                d="M3.72 3.72a.75.75 0 011.06 0L8 6.94l3.22-3.22a.75.75 0 111.06 1.06L9.06 8l3.22 3.22a.75.75 0 11-1.06 1.06L8 9.06l-3.22 3.22a.75.75 0 01-1.06-1.06L6.94 8 3.72 4.78a.75.75 0 010-1.06z" />
+            </svg>
+          </button>
+        </div>
+        <nav class="reader-sidebar-nav" id="reader-sidebar-nav" aria-label="Spis modułów w czytniku"></nav>
+      </aside>
+      <div class="reader-sidebar-backdrop" id="reader-sidebar-backdrop"></div>
+
+      <!-- Główny artykuł modułu -->
+      <main class="reader-main-column">
+        <article class="reader-article-body" id="reader-content-target"></article>
+      </main>
+    </div>
+  </div>
+
+  <!-- Główna zawartość portalu -->
+  <div id="main-course-content">
+    <main>
+      <!-- Sekcja Hero (Strona główna / Start) -->
+      <section id="hero" class="hero-section page-view active-view"
+        data-page-title="Start: Teoria Muzyki dla Gitarzystów Songwriterów">
+        <div class="container">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1>Przestań pisać piosenki z tych samych czterech chwytów.</h1>
+              <p class="hero-sentence">
+                Wizualna teoria muzyki i harmonia piosenkowa na gryfie: twórz emocjonalne progresje akordów, pisz
+                chwytliwe melodie wokalu i aranżuj utwory bez wkuwania akademickich reguł.
+              </p>
+              <div id="hero-user-progress" style="display: none;"></div>
+              <div class="hero-actions">
+                <a href="#teoria" class="btn-primary">Przeglądaj program kursów</a>
+                <a href="#narzedzia" class="btn-secondary">Wypróbuj Gryf Lab &amp; Narzędzia</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Filozofia Gryfologiki na stronie głównej -->
+          <div class="home-philosophy-block" id="filozofia">
+            <div class="section-head-block">
+              <h2>Dlaczego tradycyjna teoria gubi songwriterów?</h2>
+              <p class="lead">
+                Klasyczne podręczniki uczą zasad kontrapunktu i czytania nut z fortepianu, zamiast odpowiadać na pytania
+                twórcy: jak zbudować napięcie w refrenie, jak dobrać barwę akordu pod słowa piosenki i jak pisać
+                melodie, które zostają w pamięci słuchacza.
+              </p>
+            </div>
+            <div class="philosophy-grid">
+              <div class="comparison-box">
+                <h3>Podejście klasyczne: akademickie reguły i nuty</h3>
+                <ul>
+                  <li>Uczy teorii z perspektywy klawiszy, ignorując unikalną geometrię strun i progów.</li>
+                  <li>Analizuje utwory Bacha zamiast mechanizmów radiowych hitów, zwrotek i refrenów.</li>
+                  <li>Wymaga mozolnego przeliczania znaków przykluczowych zamiast natychmiastowego tworzenia nastroju.
+                  </li>
+                  <li>Zniechęca songwriterów suchą terminologią, blokując intuicję i naturalną wenę.</li>
+                </ul>
+              </div>
+              <div class="comparison-box highlight">
+                <h3>Podejście Gryfologiki: harmonia użytkowa dla twórców piosenek</h3>
+                <ul>
+                  <li>Gryf jako paleta emocji: akordy dobierasz pod treść tekstu i dynamikę utworu.</li>
+                  <li>Supermoc ruchomych kształtów: natychmiastowa zmiana tonacji pod optymalny rejestr wokalu.</li>
+                  <li>Emocjonalne kolory: wtrącenia sus, add9, maj7 i molowy IV dodające natychmiastowych ciar.</li>
+                  <li>Chwytliwe hooki: pentatonika i stopnie gamy jako niezawodny bank melodii wokalnych.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kafelki nawigacji po podstronach portalu -->
+          <div class="subpage-hub-block">
+            <div class="subpage-hub-header">
+              <h2 class="subpage-hub-title">Kompletny program edukacyjny w 5 ścieżkach</h2>
+              <p class="subpage-hub-desc">Wybierz etap nauki lub przejdź do narzędzi kompozytora:</p>
+            </div>
+            <div class="subpage-hub-grid">
+              <a href="#podstawy" class="subpage-hub-card">
+                <h3 class="subpage-hub-name">01. Podstawy &amp; Warsztat (5 modułów)</h3>
+                <p class="subpage-hub-text">Co już umiesz, czego ci brakuje i twoja piosenka z szuflady. Opcjonalnie: tabulatury, diagramy akordów i nuty.</p>
+                <span class="subpage-hub-arrow">Zacznij tutaj →</span>
+              </a>
+              <a href="#teoria" class="subpage-hub-card">
+                <h3 class="subpage-hub-name">02. Teoria &amp; Gryf (Moduły 1-5)</h3>
+                <p class="subpage-hub-text">Dźwięki na gryfie, akordy od środka, tonacja i rytm, a na koniec pierwsza świadomie napisana piosenka.</p>
+                <span class="subpage-hub-arrow">Fundamenty harmonii →</span>
+              </a>
+              <a href="#harmonia" class="subpage-hub-card">
+                <h3 class="subpage-hub-name">03. Harmonia &amp; Modalność (Moduły 6-10)</h3>
+                <p class="subpage-hub-text">Akordy na całym gryfie, dominanty wtrącone i modulacja, melodia, 7 trybów i harmonia modalna.</p>
+                <span class="subpage-hub-arrow">Opanuj tonacje →</span>
+              </a>
+              <a href="#songwriting" class="subpage-hub-card">
+                <h3 class="subpage-hub-name">04. Songwriting &amp; Patenty (Moduł 11)</h3>
+                <p class="subpage-hub-text">Architektura utworu, melodie, prozodia oraz 13 lekcji z ponad 50 patentami
+                  kompozytora.</p>
+                <span class="subpage-hub-arrow">Twórz własne piosenki →</span>
+              </a>
+              <a href="#sciagi" class="subpage-hub-card">
+                <h3 class="subpage-hub-name">05. Kompendium &amp; Ściągi (Z1-Z8)</h3>
+                <p class="subpage-hub-text">8 podręcznych ściąg: koło kwintowe, interwały, formuły akordów, tryby i
+                  słowniczek PL-EN.</p>
+                <span class="subpage-hub-arrow">Zobacz ściągi →</span>
+              </a>
+              <a href="#narzedzia" class="subpage-hub-card">
+                <h3 class="subpage-hub-name">06. Narzędzia &amp; Gryf Lab</h3>
+                <p class="subpage-hub-text">Interaktywny symulator gryfu, koło kwintowe, bezbłędny metronom, stroik i
+                  patentownik.</p>
+                <span class="subpage-hub-arrow">Uruchom narzędzia →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Sekcja 1: Podstawy Gitarzysty & Warsztat Praktyka -->
+      <section id="podstawy" class="syllabus-section page-view"
+        data-page-title="Podstawy i warsztat: co już umiesz, twoja piosenka z szuflady, taby i nuty">
+        <div class="container">
+          <nav class="subpage-breadcrumb" aria-label="Nawigacja podstrony">
+            <a href="#hero" class="subpage-breadcrumb-link">← Strona główna</a>
+            <span class="subpage-breadcrumb-separator">/</span>
+            <span class="subpage-breadcrumb-current">Ścieżka I: Podstawy &amp; Warsztat (5 modułów)</span>
+          </nav>
+          <div class="section-head-block">
+            <h2>Ścieżka I: Podstawy &amp; Warsztat Praktyka</h2>
+            <p class="lead">
+              Punkt wyjścia dla gitarzysty, który już gra: co umiesz, czego ci brakuje i twoja piosenka z szuflady, którą dokończysz w trakcie kursu. Obok opcjonalne kursy poboczne: czytanie tabulatur, kratek akordowych i nut oraz organizacja domowego warsztatu ćwiczeń.
+            </p>
+          </div>
+
+          <div class="module-tree">
+
+    <article class="module-row" data-stage="modul-0">
+      <div class="module-top">
+        <span class="module-number">Moduł 0</span>
+        <h3 class="module-headline">Start: co już umiesz i czego ci brakuje</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">2 lekcje</span>
+          <span class="badge">Fundamenty</span>
+        </div>
+      </div>
+      <p>Ustalić, co uczeń już umie i czego mu brakuje, pokazać drogę do świadomego komponowania i założyć projekt "piosenka z szuflady".</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="0.1">
+            <span class="lesson-index">0.1</span>
+            <span class="lesson-link-title">Co już umiesz, czego ci brakuje</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="0.2">
+            <span class="lesson-index">0.2</span>
+            <span class="lesson-link-title">Twoja piosenka z szuflady</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-0" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 0)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="kurs-a">
+      <div class="module-top">
+        <span class="module-number">Kurs A</span>
+        <h3 class="module-headline">Czytanie tabulatury</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">3 lekcje</span>
+          <span class="badge">Tabulatura</span>
+        </div>
+      </div>
+      <p>Opcjonalnie, jeśli nie czytasz tabów: zapis gitarowy od pierwszych kresek po techniki artykulacji.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="A1">
+            <span class="lesson-index">A1</span>
+            <span class="lesson-link-title">Tabulatura: podstawy</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="A2">
+            <span class="lesson-index">A2</span>
+            <span class="lesson-link-title">Symbole technik w tabulaturze</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="A3">
+            <span class="lesson-index">A3</span>
+            <span class="lesson-link-title">Rytm w tabulaturze i programy (Guitar Pro, Songsterr)</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="kurs-a" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Kurs A)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="kurs-b">
+      <div class="module-top">
+        <span class="module-number">Kurs B</span>
+        <h3 class="module-headline">Diagramy akordowe i zapisy akordów</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">2 lekcje</span>
+          <span class="badge">Diagramy</span>
+        </div>
+      </div>
+      <p>Opcjonalnie: kratki akordowe, zapisy śpiewnikowe i rozpiski akordów.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="B1">
+            <span class="lesson-index">B1</span>
+            <span class="lesson-link-title">Jak czytać diagram akordowy</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="B2">
+            <span class="lesson-index">B2</span>
+            <span class="lesson-link-title">Śpiewniki i rozpiski akordów</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="kurs-b" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Kurs B)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="kurs-c">
+      <div class="module-top">
+        <span class="module-number">Kurs C</span>
+        <h3 class="module-headline">Czytanie nut dla gitarzystów</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">5 lekcji</span>
+          <span class="badge">Nuty</span>
+        </div>
+      </div>
+      <p>Nieobowiązkowy kurs czytania pięciolinii stworzony specjalnie pod specyfikę gryfu gitary.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="C1">
+            <span class="lesson-index">C1</span>
+            <span class="lesson-link-title">Pięciolinia, klucz wiolinowy i nuty naturalne</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="C2">
+            <span class="lesson-index">C2</span>
+            <span class="lesson-link-title">Gitara w nutach: gdzie leży każda nuta</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="C3">
+            <span class="lesson-index">C3</span>
+            <span class="lesson-link-title">Rytm na pięciolinii</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="C4">
+            <span class="lesson-index">C4</span>
+            <span class="lesson-link-title">Znaki przykluczowe, chromatyczne i oznaczenia wykonawcze</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="C5">
+            <span class="lesson-index">C5</span>
+            <span class="lesson-link-title">Czytanie a vista: metoda ćwiczeń</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="kurs-c" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Kurs C)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="kurs-e">
+      <div class="module-top">
+        <span class="module-number">Kurs E</span>
+        <h3 class="module-headline">Warsztat praktyka</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">3 lekcje</span>
+          <span class="badge">Warsztat</span>
+        </div>
+      </div>
+      <p>Narzędzia pracy, organizacja sesji ćwiczeń, backing tracki i rejestracja pomysłów.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="E1">
+            <span class="lesson-index">E1</span>
+            <span class="lesson-link-title">Jak ćwiczyć teorię na gitarze</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="E2">
+            <span class="lesson-index">E2</span>
+            <span class="lesson-link-title">Narzędzia: stroik, metronom, burdon, backing tracki, looper</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="E3">
+            <span class="lesson-index">E3</span>
+            <span class="lesson-link-title">Nagrywanie pomysłów i pierwsze kroki w DAW</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="kurs-e" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Kurs E)
+        </button>
+      </div>
+    </article>
+    
+          </div>
+
+          <div class="course-next-card">
+            <div class="course-next-info">
+              <h4>Gotowy na kolejny krok?</h4>
+              <p>Opanowałeś czytanie zapisu i orientację na gryfie? Przejdź do Ścieżki II i dowiedz się, z czego
+                zbudowane są dźwięki, interwały i akordy.</p>
+            </div>
+            <a href="#teoria" class="btn-secondary"
+              style="padding: 10px 20px; font-weight: 700; text-decoration: none;">Przejdź do Ścieżki II: Teoria &amp;
+              Gryf</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sekcja 2: Teoria Muzyki & Gryf (Moduły 1-5) -->
+      <section id="teoria" class="syllabus-section page-view"
+        data-page-title="Od akordów do pierwszej piosenki: dźwięki, akordy od środka, tonacja i rytm">
+        <div class="container">
+          <nav class="subpage-breadcrumb" aria-label="Nawigacja podstrony">
+            <a href="#hero" class="subpage-breadcrumb-link">← Strona główna</a>
+            <span class="subpage-breadcrumb-separator">/</span>
+            <span class="subpage-breadcrumb-current">Ścieżka II: Od akordów do piosenki (Moduły 1-5)</span>
+          </nav>
+          <div class="section-head-block">
+            <h2>Ścieżka II: Od akordów, które grasz, do pierwszej piosenki</h2>
+            <p class="lead">
+              Zaczynasz od chwytów, które już znasz: nazywasz dźwięki na gryfie, rozkładasz akordy na interwały, odkrywasz, dlaczego pasują do siebie w tonacji, nazywasz to, co grasz rytmicznie na wyczucie, a na koniec świadomie piszesz pierwszą piosenkę.
+            </p>
+          </div>
+
+          <div class="module-tree">
+
+    <article class="module-row" data-stage="modul-1">
+      <div class="module-top">
+        <span class="module-number">Moduł 1</span>
+        <h3 class="module-headline">Dźwięki i gryf</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">7 lekcji</span>
+          <span class="badge">Teoria Gryfu</span>
+        </div>
+      </div>
+      <p>Nazwać każdy dźwięk na gryfie, zaczynając od prym akordów, które uczeń już gra.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="1.1">
+            <span class="lesson-index">1.1</span>
+            <span class="lesson-link-title">Siedem liter: alfabet muzyczny i oktawa</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="1.2">
+            <span class="lesson-index">1.2</span>
+            <span class="lesson-link-title">Półton i cały ton: kroki w muzyce</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="1.3">
+            <span class="lesson-index">1.3</span>
+            <span class="lesson-link-title">Krzyżyki, bemole i 12 dźwięków</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="1.4">
+            <span class="lesson-index">1.4</span>
+            <span class="lesson-link-title">Polski zapis: H, B, cis i es</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="1.5">
+            <span class="lesson-index">1.5</span>
+            <span class="lesson-link-title">Struny E i A: nazwij swój akord barré</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="1.6">
+            <span class="lesson-index">1.6</span>
+            <span class="lesson-link-title">Oktawy na gryfie</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item lesson-more-item">
+          <button type="button" class="lesson-more-btn" data-module-id="modul-1">
+            Wszystkie 7 lekcji w module
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-1" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 1)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="modul-2">
+      <div class="module-top">
+        <span class="module-number">Moduł 2</span>
+        <h3 class="module-headline">Akordy, które znasz, od środka</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">10 lekcji</span>
+          <span class="badge">Teoria Gryfu</span>
+        </div>
+      </div>
+      <p>Rozłożyć znane chwyty na składniki: interwały, trójdźwięki, septymy, sus i add; zrozumieć, dlaczego kształty barré są przesuwalne.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="2.1">
+            <span class="lesson-index">2.1</span>
+            <span class="lesson-link-title">Power chord: kwinta, pierwszy interwał</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="2.2">
+            <span class="lesson-index">2.2</span>
+            <span class="lesson-link-title">E kontra Em: tercja wielka i mała, trójdźwięk</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="2.3">
+            <span class="lesson-index">2.3</span>
+            <span class="lesson-link-title">Interwały: pełna lista i jakości</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="2.4">
+            <span class="lesson-index">2.4</span>
+            <span class="lesson-link-title">Interwały na gryfie: kształty pod palcami</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="2.5">
+            <span class="lesson-index">2.5</span>
+            <span class="lesson-link-title">Twoje akordy otwarte od środka</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="2.6">
+            <span class="lesson-index">2.6</span>
+            <span class="lesson-link-title">Barré: jeden chwyt, dwanaście akordów</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item lesson-more-item">
+          <button type="button" class="lesson-more-btn" data-module-id="modul-2">
+            Wszystkie 10 lekcji w module
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-2" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 2)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="modul-3">
+      <div class="module-top">
+        <span class="module-number">Moduł 3</span>
+        <h3 class="module-headline">Tonacja: dlaczego te akordy do siebie pasują</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">9 lekcji</span>
+          <span class="badge">Teoria Gryfu</span>
+        </div>
+      </div>
+      <p>Odpowiedzieć na pytanie "dlaczego te akordy do siebie pasują": gama, tonacja, koło kwintowe, moll, pięć pozycji i akordy tonacji z cyframi rzymskimi.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="3.1">
+            <span class="lesson-index">3.1</span>
+            <span class="lesson-link-title">Od piosenki do siedmiu dźwięków: gama durowa</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="3.2">
+            <span class="lesson-index">3.2</span>
+            <span class="lesson-link-title">Gama durowa na gryfie i transpozycja</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="3.3">
+            <span class="lesson-index">3.3</span>
+            <span class="lesson-link-title">Tonacja: rodzina dźwięków z jednym domem</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="3.4">
+            <span class="lesson-index">3.4</span>
+            <span class="lesson-link-title">Koło kwintowe i kapodaster</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="3.5">
+            <span class="lesson-index">3.5</span>
+            <span class="lesson-link-title">Skala molowa naturalna i tonacje równoległe</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="3.6">
+            <span class="lesson-index">3.6</span>
+            <span class="lesson-link-title">Tonacja na całym gryfie: pięć pozycji gamy</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item lesson-more-item">
+          <button type="button" class="lesson-more-btn" data-module-id="modul-3">
+            Wszystkie 9 lekcji w module
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-3" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 3)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="modul-4">
+      <div class="module-top">
+        <span class="module-number">Moduł 4</span>
+        <h3 class="module-headline">Rytm i groove: to, co grasz na wyczucie</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">6 lekcji</span>
+          <span class="badge">Teoria Gryfu</span>
+        </div>
+      </div>
+      <p>Nazwać i świadomie zmieniać to, co uczeń gra rytmicznie na wyczucie: metrum, wartości, groove, wzorce bicia i rytm harmoniczny.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="4.1">
+            <span class="lesson-index">4.1</span>
+            <span class="lesson-link-title">Puls, tempo i metrum</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="4.2">
+            <span class="lesson-index">4.2</span>
+            <span class="lesson-link-title">Wartości rytmiczne, kropka i łuk</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="4.3">
+            <span class="lesson-index">4.3</span>
+            <span class="lesson-link-title">Triola, swing, shuffle i metrum 6/8</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="4.4">
+            <span class="lesson-index">4.4</span>
+            <span class="lesson-link-title">Synkopa, groove i wzorce bicia</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="4.5">
+            <span class="lesson-index">4.5</span>
+            <span class="lesson-link-title">Rytm harmoniczny</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="4.6">
+            <span class="lesson-index">4.6</span>
+            <span class="lesson-link-title">Laboratorium 4: rytm pod lupą</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-4" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 4)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="modul-5">
+      <div class="module-top">
+        <span class="module-number">Moduł 5</span>
+        <h3 class="module-headline">Pierwsza świadoma piosenka</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">9 lekcji</span>
+          <span class="badge">Teoria Gryfu</span>
+        </div>
+      </div>
+      <p>Zrozumieć funkcje dźwięków i akordów, kadencje, progresje, formę i melodię do akordów, a potem świadomie napisać pierwszą piosenkę.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="5.1">
+            <span class="lesson-index">5.1</span>
+            <span class="lesson-link-title">Funkcje dźwięków: stopnie stabilne i ciążące</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="5.2">
+            <span class="lesson-index">5.2</span>
+            <span class="lesson-link-title">Funkcje akordów: tonika, subdominanta, dominanta</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="5.3">
+            <span class="lesson-index">5.3</span>
+            <span class="lesson-link-title">Kadencje: interpunkcja muzyki</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="5.4">
+            <span class="lesson-index">5.4</span>
+            <span class="lesson-link-title">Progresje, które napisały tysiące piosenek</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="5.5">
+            <span class="lesson-index">5.5</span>
+            <span class="lesson-link-title">Detektyw tonacji: tonacja i centrum z akordów</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="5.6">
+            <span class="lesson-index">5.6</span>
+            <span class="lesson-link-title">Dźwięki akordowe, nieakordowe i docelowe</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item lesson-more-item">
+          <button type="button" class="lesson-more-btn" data-module-id="modul-5">
+            Wszystkie 9 lekcji w module
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-5" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 5)
+        </button>
+      </div>
+    </article>
+    
+          </div>
+
+          <div class="course-next-card">
+            <div class="course-next-info">
+              <h4>Fundamenty opanowane? Czas na tonacje!</h4>
+              <p>Wiesz już, jak zbudowany jest każdy akord. Przejdź do Ścieżki III, aby dowiedzieć się, dlaczego jedne
+                akordy pasują do siebie, a inne tworzą napięcie.</p>
+            </div>
+            <a href="#harmonia" class="btn-secondary"
+              style="padding: 10px 20px; font-weight: 700; text-decoration: none;">Przejdź do Ścieżki III: Harmonia
+              &amp; Modalność</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sekcja 3: Gryf, Harmonia & Modalność (Moduły 6-10) -->
+      <section id="harmonia" class="syllabus-section page-view"
+        data-page-title="Gryf, harmonia i tryby: akordy na całym gryfie, harmonia poza tonacją i skale modalne">
+        <div class="container">
+          <nav class="subpage-breadcrumb" aria-label="Nawigacja podstrony">
+            <a href="#hero" class="subpage-breadcrumb-link">← Strona główna</a>
+            <span class="subpage-breadcrumb-separator">/</span>
+            <span class="subpage-breadcrumb-current">Ścieżka III: Harmonia &amp; Modalność (Moduły 6-10)</span>
+          </nav>
+          <div class="section-head-block">
+            <h2>Ścieżka III: Gryf, Harmonia, Melodia &amp; Modalność</h2>
+            <p class="lead">
+              Akordy na całym gryfie (przewroty, CAGED, rozszerzenia), harmonia poza tonacją (moll, dominanty wtrącone, modulacja, akordy zapożyczone), melodia i improwizacja nad zmianami akordów oraz 7 barw skal modalnych i harmonia modalna.
+            </p>
+          </div>
+
+          <div class="module-tree">
+
+    <article class="module-row" data-stage="modul-6">
+      <div class="module-top">
+        <span class="module-number">Moduł 6</span>
+        <h3 class="module-headline">Akordy na całym gryfie</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">4 lekcje</span>
+          <span class="badge">Harmonia</span>
+        </div>
+      </div>
+      <p>Grać i aranżować akordy na całym gryfie: przewroty, akordy z basem, CAGED i rozszerzenia.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="6.1">
+            <span class="lesson-index">6.1</span>
+            <span class="lesson-link-title">Przewroty akordów i akordy z basem</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="6.2">
+            <span class="lesson-index">6.2</span>
+            <span class="lesson-link-title">System CAGED: jeden akord, pięć miejsc</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="6.3">
+            <span class="lesson-index">6.3</span>
+            <span class="lesson-link-title">Rozszerzenia 9, 11, 13 i czytanie dowolnego symbolu</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="6.4">
+            <span class="lesson-index">6.4</span>
+            <span class="lesson-link-title">Laboratorium 6: akordy na całym gryfie</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-6" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 6)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="modul-7">
+      <div class="module-top">
+        <span class="module-number">Moduł 7</span>
+        <h3 class="module-headline">Poza tonację</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">7 lekcji</span>
+          <span class="badge">Harmonia</span>
+        </div>
+      </div>
+      <p>Wyjść poza tonację: harmonia molowa, dominanty wtrącone, modulacja, prowadzenie głosów, akordy zapożyczone i pełna analiza utworu.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="7.1">
+            <span class="lesson-index">7.1</span>
+            <span class="lesson-link-title">Harmonia w tonacji molowej i skala harmoniczna</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="7.2">
+            <span class="lesson-index">7.2</span>
+            <span class="lesson-link-title">Dominanty wtrącone: chwilowe domy</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="7.3">
+            <span class="lesson-index">7.3</span>
+            <span class="lesson-link-title">Modulacja: przeprowadzka do nowej tonacji</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="7.4">
+            <span class="lesson-index">7.4</span>
+            <span class="lesson-link-title">Prowadzenie głosów: płynne przejścia między akordami</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="7.5">
+            <span class="lesson-index">7.5</span>
+            <span class="lesson-link-title">Akordy zapożyczone: pożyczka z tonacji jednoimiennej</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="7.6">
+            <span class="lesson-index">7.6</span>
+            <span class="lesson-link-title">Analiza harmoniczna utworu: pełny algorytm detektywa</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item lesson-more-item">
+          <button type="button" class="lesson-more-btn" data-module-id="modul-7">
+            Wszystkie 7 lekcji w module
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-7" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 7)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="modul-8">
+      <div class="module-top">
+        <span class="module-number">Moduł 8</span>
+        <h3 class="module-headline">Melodia i improwizacja</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">4 lekcje</span>
+          <span class="badge">Harmonia</span>
+        </div>
+      </div>
+      <p>Budować melodie i improwizować pod zmiany akordów: pentatonika jako szkielet, kontur, kulminacja, granie zmian.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="8.1">
+            <span class="lesson-index">8.1</span>
+            <span class="lesson-link-title">Pentatonika i skala bluesowa: szkielet gamy</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="8.2">
+            <span class="lesson-index">8.2</span>
+            <span class="lesson-link-title">Kontur, kulminacja i pytanie-odpowiedź</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="8.3">
+            <span class="lesson-index">8.3</span>
+            <span class="lesson-link-title">Improwizacja nad akordami: jedna tonacja, zmieniające się cele</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="8.4">
+            <span class="lesson-index">8.4</span>
+            <span class="lesson-link-title">Laboratorium 8: melodia na mapie tonacji</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-8" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 8)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="modul-9">
+      <div class="module-top">
+        <span class="module-number">Moduł 9</span>
+        <h3 class="module-headline">Skale modalne (tryby)</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">11 lekcji</span>
+          <span class="badge">Harmonia</span>
+        </div>
+      </div>
+      <p>Rozumieć tryby jako perspektywy jednej tonacji (tryb nad każdym akordem), znać napięcia i dźwięki unikane, słyszeć i grać siedem trybów jako barwy.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="9.1">
+            <span class="lesson-index">9.1</span>
+            <span class="lesson-link-title">Czym są tryby? Ta sama rodzina, inny dom</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="9.2">
+            <span class="lesson-index">9.2</span>
+            <span class="lesson-link-title">Tryb nad każdym akordem: akord-skala</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="9.3">
+            <span class="lesson-index">9.3</span>
+            <span class="lesson-link-title">Napięcia i dźwięki unikane: co grać nad akordem</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="9.4">
+            <span class="lesson-index">9.4</span>
+            <span class="lesson-link-title">Tryby od jednego dźwięku: jasność i dźwięk charakterystyczny</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="9.5">
+            <span class="lesson-index">9.5</span>
+            <span class="lesson-link-title">Tryb dorycki: mol z jasną sekstą</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="9.6">
+            <span class="lesson-index">9.6</span>
+            <span class="lesson-link-title">Tryb miksolidyjski: dur z rockowym pazurem</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item lesson-more-item">
+          <button type="button" class="lesson-more-btn" data-module-id="modul-9">
+            Wszystkie 11 lekcji w module
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-9" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 9)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="modul-10">
+      <div class="module-top">
+        <span class="module-number">Moduł 10</span>
+        <h3 class="module-headline">Harmonia modalna i wielka synteza</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">9 lekcji</span>
+          <span class="badge">Harmonia</span>
+        </div>
+      </div>
+      <p>Budować progresje, które utrzymują tryb; odróżniać tonację od trybu; dobierać skale nad akordami spoza tonacji; połączyć wszystko w jedną mapę tonacji.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="10.1">
+            <span class="lesson-index">10.1</span>
+            <span class="lesson-link-title">Harmonia modalna vs funkcyjna: dwa sposoby używania trybów</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="10.2">
+            <span class="lesson-index">10.2</span>
+            <span class="lesson-link-title">Akordy charakterystyczne każdego trybu</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="10.3">
+            <span class="lesson-index">10.3</span>
+            <span class="lesson-link-title">Detektyw tonacji II: tonacja czy tryb?</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="10.4">
+            <span class="lesson-index">10.4</span>
+            <span class="lesson-link-title">Pisanie progresji modalnych: przepisy</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="10.5">
+            <span class="lesson-index">10.5</span>
+            <span class="lesson-link-title">Mieszanie trybów (modal interchange)</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="10.6">
+            <span class="lesson-index">10.6</span>
+            <span class="lesson-link-title">Skale nad akordami spoza tonacji</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item lesson-more-item">
+          <button type="button" class="lesson-more-btn" data-module-id="modul-10">
+            Wszystkie 9 lekcji w module
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-10" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 10)
+        </button>
+      </div>
+    </article>
+    
+          </div>
+
+          <div class="course-next-card">
+            <div class="course-next-info">
+              <h4>Czas napisać własny utwór!</h4>
+              <p>Rozumiesz mechanikę harmonii funkcyjnej i modalnej. Przejdź do Ścieżki IV, by wykorzystać tę wiedzę w
+                praktyce kompozytorskiej i songwriterskiej.</p>
+            </div>
+            <a href="#songwriting" class="btn-secondary"
+              style="padding: 10px 20px; font-weight: 700; text-decoration: none;">Przejdź do Ścieżki IV: Songwriting
+              &amp; Patenty</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sekcja 4: Songwriting, Kompozycja & Patenty (Moduł 11) -->
+      <section id="songwriting" class="syllabus-section page-view"
+        data-page-title="Kurs songwritingu i kompozycji: forma piosenki, prozodia i 50+ patentów">
+        <div class="container">
+          <nav class="subpage-breadcrumb" aria-label="Nawigacja podstrony">
+            <a href="#hero" class="subpage-breadcrumb-link">← Strona główna</a>
+            <span class="subpage-breadcrumb-separator">/</span>
+            <span class="subpage-breadcrumb-current">Ścieżka IV: Songwriting &amp; Patenty (Moduł 11)</span>
+          </nav>
+          <div class="section-head-block">
+            <h2>Ścieżka IV: Songwriting, Kompozycja &amp; Patentownik</h2>
+            <p class="lead">
+              Zamień teorię w gotowe utwory: architektura zwrotki i refrenu, budowanie kontrastu, prozodia tekstu po
+              polsku, reharmonizacja oraz 13 dedykowanych lekcji z katalogiem ponad 50 patentów kompozytorskich.
+            </p>
+          </div>
+
+          <div class="module-tree">
+
+    <article class="module-row" data-stage="modul-11">
+      <div class="module-top">
+        <span class="module-number">Moduł 11</span>
+        <h3 class="module-headline">Songwriting i kompozycja</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">22 lekcje</span>
+          <span class="badge">Kompozycja</span>
+        </div>
+      </div>
+      <p>Używać całej teorii jako narzędzi do pisania piosenek i utworów instrumentalnych.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="11.1">
+            <span class="lesson-index">11.1</span>
+            <span class="lesson-link-title">Warsztat kompozytora: od pierwszej piosenki do własnej metody</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="11.2">
+            <span class="lesson-index">11.2</span>
+            <span class="lesson-link-title">Harmonia dla emocji: paleta nastrojów</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="11.3">
+            <span class="lesson-index">11.3</span>
+            <span class="lesson-link-title">Melodia do akordów i akordy do melodii</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="11.4">
+            <span class="lesson-index">11.4</span>
+            <span class="lesson-link-title">Tekst i melodia: prozodia po polsku</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="11.5">
+            <span class="lesson-index">11.5</span>
+            <span class="lesson-link-title">Reharmonizacja: nowe akordy pod starą melodię</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="11.6">
+            <span class="lesson-index">11.6</span>
+            <span class="lesson-link-title">Aranżacja na gitarę: faktura, kapodaster i stroje</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item lesson-more-item">
+          <button type="button" class="lesson-more-btn" data-module-id="modul-11">
+            Wszystkie 22 lekcje w module
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="modul-11" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Moduł 11)
+        </button>
+      </div>
+    </article>
+    
+
+    <article class="module-row" data-stage="kurs-d">
+      <div class="module-top">
+        <span class="module-number">Kurs D</span>
+        <h3 class="module-headline">Kształcenie słuchu</h3>
+        <div class="module-badge-group">
+          <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">6 lekcji</span>
+          <span class="badge">Słuch</span>
+        </div>
+      </div>
+      <p>Trening słuchu muzycznego, rozpoznawanie interwałów, akordów i spisywanie utworów.</p>
+      <ul class="lessons-list">
+    
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="D1">
+            <span class="lesson-index">D1</span>
+            <span class="lesson-link-title">Aktywne słuchanie i śpiew - nawet jeśli 'nie umiesz śpiewać'</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="D2">
+            <span class="lesson-index">D2</span>
+            <span class="lesson-link-title">Interwały ze słuchu</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="D3">
+            <span class="lesson-index">D3</span>
+            <span class="lesson-link-title">Akordy ze słuchu</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="D4">
+            <span class="lesson-index">D4</span>
+            <span class="lesson-link-title">Stopnie skali i progresje ze słuchu</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="D5">
+            <span class="lesson-index">D5</span>
+            <span class="lesson-link-title">Transkrypcja: zrzucanie piosenek ze słuchu</span>
+          </button>
+        </li>
+        
+        <li class="lesson-item">
+          <button type="button" class="lesson-link-btn" data-lesson-id="D6">
+            <span class="lesson-index">D6</span>
+            <span class="lesson-link-title">Tryby ze słuchu</span>
+          </button>
+        </li>
+        
+      </ul>
+      <div class="module-visual-summary">
+        <span>Przejdź do nauki:</span>
+        <button class="open-module-btn btn-secondary" data-module-id="kurs-d" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+          Otwórz moduł (Kurs D)
+        </button>
+      </div>
+    </article>
+    
+          </div>
+
+          <div class="course-next-card">
+            <div class="course-next-info">
+              <h4>Szukasz szybkiej ściągi w trakcie grania?</h4>
+              <p>Skorzystaj z Kompendium Ściąg: interwały, koło kwintowe, formuły akordów i tryby modalne w podręcznym
+                formacie tabeli.</p>
+            </div>
+            <a href="#sciagi" class="btn-secondary"
+              style="padding: 10px 20px; font-weight: 700; text-decoration: none;">Przejdź do Kompendium Ściąg
+              (Z1-Z8)</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sekcja 5: Kompendium & Ściągi (Z1-Z8) -->
+      <section id="sciagi" class="syllabus-section page-view"
+        data-page-title="Kompendium i ściągi: interwały, koło kwintowe, formuły akordów i tryby">
+        <div class="container">
+          <nav class="subpage-breadcrumb" aria-label="Nawigacja podstrony">
+            <a href="#hero" class="subpage-breadcrumb-link">← Strona główna</a>
+            <span class="subpage-breadcrumb-separator">/</span>
+            <span class="subpage-breadcrumb-current">Ścieżka V: Kompendium &amp; Ściągi (8 plansz)</span>
+          </nav>
+          <div class="section-head-block">
+            <h2>Kompendium Wiedzy &amp; Podręczne Ściągi</h2>
+            <p class="lead">
+              Błyskawiczne źródło wiedzy pod ręką: 8 skondensowanych plansz referencyjnych, tabele wzorów, koło
+              kwintowe, przepisy na nastroje oraz słowniczek pojęć PL-EN z bezpośrednimi linkami do lekcji.
+            </p>
+          </div>
+
+          <div class="module-tree">
+
+        <article class="module-row" data-stage="dodatki">
+          <div class="module-top">
+            <h3 class="module-headline">Z1. Ściąga: Interwały</h3>
+            <div class="module-badge-group">
+              <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">Ściąga</span>
+              <span class="badge">Kompendium</span>
+            </div>
+          </div>
+          <p>Wszystkie 13 interwałów, odległości w półtonach, nazwy i kształty pod palcami na gryfie.</p>
+          <div class="module-visual-summary">
+            <span>Plansza referencyjna:</span>
+            <button class="open-module-btn btn-secondary" data-lesson-id="Z1" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+              Otwórz ściągę (Z1)
+            </button>
+          </div>
+        </article>
+        
+
+        <article class="module-row" data-stage="dodatki">
+          <div class="module-top">
+            <h3 class="module-headline">Z2. Ściąga: Koło kwintowe i znaki</h3>
+            <div class="module-badge-group">
+              <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">Ściąga</span>
+              <span class="badge">Kompendium</span>
+            </div>
+          </div>
+          <p>Wszystkie tonacje durowe i molowe, kolejność krzyżyków i bemoli oraz techniki zapamiętywania.</p>
+          <div class="module-visual-summary">
+            <span>Plansza referencyjna:</span>
+            <button class="open-module-btn btn-secondary" data-lesson-id="Z2" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+              Otwórz ściągę (Z2)
+            </button>
+          </div>
+        </article>
+        
+
+        <article class="module-row" data-stage="dodatki">
+          <div class="module-top">
+            <h3 class="module-headline">Z3. Ściąga: Formuły akordów</h3>
+            <div class="module-badge-group">
+              <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">Ściąga</span>
+              <span class="badge">Kompendium</span>
+            </div>
+          </div>
+          <p>Formuły matematyczne i interwałowe od trójdźwięków po rozszerzenia 9, 11 i 13.</p>
+          <div class="module-visual-summary">
+            <span>Plansza referencyjna:</span>
+            <button class="open-module-btn btn-secondary" data-lesson-id="Z3" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+              Otwórz ściągę (Z3)
+            </button>
+          </div>
+        </article>
+        
+
+        <article class="module-row" data-stage="dodatki">
+          <div class="module-top">
+            <h3 class="module-headline">Z4. Ściąga: Tryby modalne</h3>
+            <div class="module-badge-group">
+              <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">Ściąga</span>
+              <span class="badge">Kompendium</span>
+            </div>
+          </div>
+          <p>Wzory siedmiu skal modalnych, dźwięki charakterystyczne oraz akordy modalne.</p>
+          <div class="module-visual-summary">
+            <span>Plansza referencyjna:</span>
+            <button class="open-module-btn btn-secondary" data-lesson-id="Z4" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+              Otwórz ściągę (Z4)
+            </button>
+          </div>
+        </article>
+        
+
+        <article class="module-row" data-stage="dodatki">
+          <div class="module-top">
+            <h3 class="module-headline">Z5. Ściąga: Progresje i nastroje</h3>
+            <div class="module-badge-group">
+              <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">Ściąga</span>
+              <span class="badge">Kompendium</span>
+            </div>
+          </div>
+          <p>Gotowe schematy harmoniczne wywołujące konkretne emocje: nostalgie, triumf, mrok i tajemniczość.</p>
+          <div class="module-visual-summary">
+            <span>Plansza referencyjna:</span>
+            <button class="open-module-btn btn-secondary" data-lesson-id="Z5" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+              Otwórz ściągę (Z5)
+            </button>
+          </div>
+        </article>
+        
+
+        <article class="module-row" data-stage="dodatki">
+          <div class="module-top">
+            <h3 class="module-headline">Z6. Słowniczek pojęć PL-EN</h3>
+            <div class="module-badge-group">
+              <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">Ściąga</span>
+              <span class="badge">Kompendium</span>
+            </div>
+          </div>
+          <p>Alfabetyczny słownik pojęć muzycznych z odnośnikami do konkretnych lekcji kursu.</p>
+          <div class="module-visual-summary">
+            <span>Plansza referencyjna:</span>
+            <button class="open-module-btn btn-secondary" data-lesson-id="Z6" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+              Otwórz ściągę (Z6)
+            </button>
+          </div>
+        </article>
+        
+
+        <article class="module-row" data-stage="dodatki">
+          <div class="module-top">
+            <h3 class="module-headline">Z7. Plakat: Wielka mapa tonacji</h3>
+            <div class="module-badge-group">
+              <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">Ściąga</span>
+              <span class="badge">Kompendium</span>
+            </div>
+          </div>
+          <p>Wielka synteza tonacji w jednym miejscu: dźwięki, stopnie, akordy i skale.</p>
+          <div class="module-visual-summary">
+            <span>Plansza referencyjna:</span>
+            <button class="open-module-btn btn-secondary" data-lesson-id="Z7" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+              Otwórz ściągę (Z7)
+            </button>
+          </div>
+        </article>
+        
+
+        <article class="module-row" data-stage="dodatki">
+          <div class="module-top">
+            <h3 class="module-headline">Z8. Ściąga: Patenty songwriterskie</h3>
+            <div class="module-badge-group">
+              <span class="badge" style="background-color: var(--color-accent); color: var(--color-accent-ink);">Ściąga</span>
+              <span class="badge">Kompendium</span>
+            </div>
+          </div>
+          <p>Katalog 50+ patentów kompozytorskich posortowanych według części utworu i gatunku.</p>
+          <div class="module-visual-summary">
+            <span>Plansza referencyjna:</span>
+            <button class="open-module-btn btn-secondary" data-lesson-id="Z8" style="padding: 6px 16px; font-size: 0.88rem; cursor: pointer;">
+              Otwórz ściągę (Z8)
+            </button>
+          </div>
+        </article>
+        
+          </div>
+        </div>
+      </section>
+
+      <!-- Sekcja Narzędzia Songwritera & Gryf Lab -->
+      <section id="narzedzia" class="tools-section page-view"
+        data-page-title="Narzędzia songwritera & Gryf Lab: symulator gryfu, koło kwintowe, metronom, tuner i patentownik">
+        <div class="container">
+          <nav class="subpage-breadcrumb" aria-label="Nawigacja podstrony">
+            <a href="#hero" class="subpage-breadcrumb-link">← Strona główna</a>
+            <span class="subpage-breadcrumb-separator">/</span>
+            <span class="subpage-breadcrumb-current">Narzędzia & Gryf Lab</span>
+          </nav>
+          <h2>Interaktywne narzędzia gryfu, kompozycji i rytmu</h2>
+          <p class="section-lead">
+            Praktyczny zestaw narzędzi stworzony specjalnie dla autorów piosenek i gitarzystów: testuj skale i akordy na
+            gryfie, dobieraj harmonie w kole kwintowym, ćwicz z metronomem, nastrój gitarę oraz czerp z 24 patentów
+            kompozycyjnych.
+          </p>
+
+          <!-- Pasek wyboru narzędzia -->
+          <div class="tools-tab-bar" role="tablist" aria-label="Wybór narzędzia dla gitarzysty">
+            <button type="button" class="tools-tab-btn active" role="tab" id="tab-btn-fretboard" aria-selected="true"
+              aria-controls="tool-panel-fretboard" data-tool="fretboard">
+              <svg class="tool-tab-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <line x1="3" y1="12" x2="21" y2="12" />
+                <line x1="3" y1="18" x2="21" y2="18" />
+                <line x1="8" y1="4" x2="8" y2="20" />
+                <line x1="14" y1="4" x2="14" y2="20" />
+                <line x1="19" y1="4" x2="19" y2="20" />
+              </svg>
+              <span>Gryf Lab (symulator)</span>
+            </button>
+            <button type="button" class="tools-tab-btn" role="tab" id="tab-btn-circle" aria-selected="false"
+              aria-controls="tool-panel-circle" data-tool="circle">
+              <svg class="tool-tab-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <circle cx="12" cy="12" r="4" />
+                <line x1="12" y1="2" x2="12" y2="8" />
+                <line x1="12" y1="16" x2="12" y2="22" />
+              </svg>
+              <span>Koło kwintowe</span>
+            </button>
+            <button type="button" class="tools-tab-btn" role="tab" id="tab-btn-metronome" aria-selected="false"
+              aria-controls="tool-panel-metronome" data-tool="metronome">
+              <svg class="tool-tab-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2l-6 18h12l-6-18z" />
+                <line x1="12" y1="13" x2="16" y2="7" />
+              </svg>
+              <span>Metronom & Tap Tempo</span>
+            </button>
+            <button type="button" class="tools-tab-btn" role="tab" id="tab-btn-tuner" aria-selected="false"
+              aria-controls="tool-panel-tuner" data-tool="tuner">
+              <svg class="tool-tab-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v18" />
+                <circle cx="12" cy="8" r="4" />
+                <path d="M7 21h10" />
+              </svg>
+              <span>Stroik gitarowy</span>
+            </button>
+            <button type="button" class="tools-tab-btn" role="tab" id="tab-btn-patents" aria-selected="false"
+              aria-controls="tool-panel-patents" data-tool="patents">
+              <svg class="tool-tab-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path
+                  d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7z" />
+                <path d="M9 21h6" />
+              </svg>
+              <span>Patentownik Songwritera</span>
+            </button>
+          </div>
+
+          <!-- 1. Panel: Gryf Lab (Interaktywny symulator gryfu) -->
+          <div id="tool-panel-fretboard" class="tool-panel active" role="tabpanel" aria-labelledby="tab-btn-fretboard">
+            <div class="fretboard-intro-box">
+              <div class="harmony-card-header">
+                <div>
+                  <span class="well-caption">Laboratorium Gryfu</span>
+                  <h3 class="harmony-card-heading">Interaktywny symulator: 26 skal, trybów modalnych i akordów</h3>
+                </div>
+                <span class="badge">Odsłuch na żywo</span>
+              </div>
+              <p class="lead" id="fretboard-subtitle">
+                Wybierz tonację bazową i szablon, aby zobaczyć, jak nuty, melodie i emocjonalne interwały układają się
+                na gryfie pod Twoją piosenkę.
+              </p>
+            </div>
+
+            <!-- Kontroler interaktywny -->
+            <div class="fretboard-controller">
+              <div class="ctrl-group">
+                <label for="ctrl-root-select" class="ctrl-label">Dźwięk bazowy (Root):</label>
+                <select id="ctrl-root-select" class="ctrl-select">
+                  <option value="A" selected>A</option>
+                  <option value="A#">A# / Bb</option>
+                  <option value="B">B / H</option>
+                  <option value="C">C</option>
+                  <option value="C#">C# / Db</option>
+                  <option value="D">D</option>
+                  <option value="D#">D# / Eb</option>
+                  <option value="E">E</option>
+                  <option value="F">F</option>
+                  <option value="F#">F# / Gb</option>
+                  <option value="G">G</option>
+                  <option value="G#">G# / Ab</option>
+                </select>
+              </div>
+
+              <div class="ctrl-group">
+                <label for="ctrl-preset-select" class="ctrl-label">Szablon dźwiękowy:</label>
+                <select id="ctrl-preset-select" class="ctrl-select">
+                  <optgroup label="Siedem trybów modalnych (Diatonika)">
+                    <option value="scale_major">Tryb joński / Gama durowa (Czysty optymizm i hymn)</option>
+                    <option value="mode_dorian" selected>Tryb dorycki (Szlachetna melancholia, Pink Floyd, Santana)
+                    </option>
+                    <option value="mode_phrygian">Tryb frygijski (Mroczne napięcie, flamenco, metal)</option>
+                    <option value="mode_lydian">Tryb lidyjski (Filmowa magia, przestrzeń i unoszenie się w chmurach)
+                    </option>
+                    <option value="mode_mixolydian">Tryb miksolidyjski (Rockowy luz, wiatr we włosach, AC/DC)</option>
+                    <option value="mode_aeolian">Tryb eolski / Moll naturalny (Klasyczny ból ballad rockowych)</option>
+                    <option value="mode_locrian">Tryb lokrycki (Niestabilny mrok, tryton i filmowy dysonans)</option>
+                  </optgroup>
+                  <optgroup label="Pentatoniki i Skale Bluesowe">
+                    <option value="pentatonic_minor">Pentatonika molowa (Niezawodny szkielet solowy)</option>
+                    <option value="pentatonic_major">Pentatonika durowa (Ciepły southern rock, soul, country)</option>
+                    <option value="blues_minor">Skala bluesowa molowa (Brudny blues z blue note b5)</option>
+                    <option value="blues_major">Skala bluesowa durowa (Słodki blues B.B. Kinga z tercją)</option>
+                  </optgroup>
+                  <optgroup label="Skale zaawansowane i egzotyczne">
+                    <option value="harmonic_minor">Moll harmoniczny (Neoklasyka, orient i dramatyczne finały)</option>
+                    <option value="melodic_minor">Moll melodyczny (Nowoczesny jazz, fusion i elegancja)</option>
+                    <option value="phrygian_dominant">Frygijska dominanta (Hiszpański ogień i andaluzyjski kadens)
+                    </option>
+                    <option value="whole_tone">Skala całotonowa (Senna tajemnica i filmowy trans bez grawitacji)
+                    </option>
+                    <option value="diminished_hw">Skala symetryczna zmniejszona Pół-Cały (Napięcie 7b9)</option>
+                  </optgroup>
+                  <optgroup label="Akordy i arpeggia (Fundament harmonii)">
+                    <option value="triad_major">Trójdźwięk durowy (1 - 3 - 5: Baza nadziei)</option>
+                    <option value="triad_minor">Trójdźwięk molowy (1 - b3 - 5: Baza tęsknoty)</option>
+                    <option value="chord_dom7">Akord dominantowy 7 (1 - 3 - 5 - b7: Blues, rock, funk)</option>
+                    <option value="chord_maj7">Akord durowy Maj7 (1 - 3 - 5 - 7: Bossa nova, dream pop)</option>
+                    <option value="chord_m7">Akord molowy m7 (1 - b3 - 5 - b7: Soul, R&B, ciepła ballada)</option>
+                    <option value="chord_add9">Akord Add9 (1 - 3 - 5 - 9: Akustyczny blask, The Police)</option>
+                    <option value="chord_sus4">Akord zawieszony Sus4 (1 - 4 - 5: Wyczekiwanie i uniesienie)</option>
+                    <option value="chord_sus2">Akord zawieszony Sus2 (1 - 2 - 5: Przestrzeń, folk, Radiohead)</option>
+                    <option value="chords_sixth">Akord z sekstą 6 (1 - 3 - 5 - 6: Vintage swing, soul i groove)</option>
+                    <option value="chord_dim7">Akord zmniejszony Dim7 (1 - b3 - b5 - bb7: Napięcie i mostki)</option>
+                  </optgroup>
+                </select>
+              </div>
+
+              <div class="ctrl-group">
+                <label for="ctrl-mode-select" class="ctrl-label">Etykiety na progach:</label>
+                <select id="ctrl-mode-select" class="ctrl-select">
+                  <option value="intervals" selected>Interwały (1, 3, 5, b7)</option>
+                  <option value="notes">Nazwy dźwięków (A, C, D, E)</option>
+                </select>
+              </div>
+
+              <div class="ctrl-group ctrl-group-action"
+                style="align-self: flex-end; display: flex; gap: var(--space-2); flex-wrap: wrap;">
+                <button type="button" id="ctrl-play-preset-btn" class="btn-primary"
+                  style="padding: 10px 18px; font-size: 0.88rem; display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer;"
+                  aria-label="Odegraj wybrany układ dźwięków na gryfie">
+                  <svg class="audio-svg-icon" width="13" height="13" viewBox="0 0 16 16" fill="currentColor"
+                    aria-hidden="true">
+                    <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                  </svg>
+                  <span>Odegraj układ dźwięków</span>
+                </button>
+                <a href="#lekcja-9.5" id="ctrl-lesson-link-btn" class="btn-secondary" data-lesson-id="9.5"
+                  style="padding: 10px 18px; font-size: 0.88rem; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none;">
+                  <span>Lekcja 9.5: Tryb dorycki</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Render gryfu SVG -->
+            <div class="fretboard-board-wrapper" tabindex="0" role="region" aria-label="Interaktywny gryf gitary">
+              <div id="interactive-fretboard-target"></div>
+            </div>
+            <div class="fretboard-scroll-cue">
+              <span>Przesuń palcem w bok, aby zobaczyć progi 1-12</span>
+            </div>
+
+            <p style="font-size: 0.85rem; color: var(--color-muted); margin-top: 16px;">
+              Układ tabulatury: cienka struna e na samej górze, gruba struna E na dole. Niebieskie punkty: dźwięk bazowy
+              (Root). Bursztynowe punkty: składniki akordu lub skali. Liczby na dole oznaczają progi gitary (1-12).
+              <strong>Kliknij dowolny punkt na gryfie, aby usłyszeć dźwięk na żywo!</strong>
+            </p>
+          </div>
+
+          <!-- 2. Panel: Koło Kwintowe -->
+          <div id="tool-panel-circle" class="tool-panel" role="tabpanel" aria-labelledby="tab-btn-circle"
+            aria-hidden="true">
+            <div class="circle-workspace-grid">
+              <div class="circle-visual-column">
+                <div class="circle-svg-box">
+                  <svg id="circle-svg-element" viewBox="0 0 400 400" class="circle-svg" role="img"
+                    aria-label="Interaktywne koło kwintowe"></svg>
+                </div>
+                <div class="circle-quick-select-bar">
+                  <label for="circle-key-select" class="ctrl-label">Wybierz tonację z listy:</label>
+                  <select id="circle-key-select" class="ctrl-select" aria-label="Wybierz tonację koła kwintowego">
+                    <option value="C" selected>C-dur (0 znaków / relatywny A-moll)</option>
+                    <option value="G">G-dur (1 # / relatywny E-moll)</option>
+                    <option value="D">D-dur (2 # / relatywny B-moll)</option>
+                    <option value="A">A-dur (3 # / relatywny F#-moll)</option>
+                    <option value="E">E-dur (4 # / relatywny C#-moll)</option>
+                    <option value="B">B-dur / H-dur (5 # / relatywny G#-moll)</option>
+                    <option value="F#">F#-dur / Gb-dur (6 # / relatywny D#-moll)</option>
+                    <option value="Db">Db-dur (5 b / relatywny Bb-moll)</option>
+                    <option value="Ab">Ab-dur (4 b / relatywny F-moll)</option>
+                    <option value="Eb">Eb-dur (3 b / relatywny C-moll)</option>
+                    <option value="Bb">Bb-dur (2 b / relatywny G-moll)</option>
+                    <option value="F">F-dur (1 b / relatywny D-moll)</option>
+                  </select>
+                </div>
+                <p class="circle-instruction-hint">
+                  Wskazówka: Kliknij bezpośrednio dowolny wycinek koła (zewnętrzny = Dur, wewnętrzny = Moll).
+                </p>
+              </div>
+
+              <div class="circle-card-column">
+                <div class="circle-harmony-card">
+                  <div class="harmony-card-header">
+                    <div>
+                      <span class="well-caption">Matryca Songwritera</span>
+                      <h3 id="circle-card-title" class="harmony-card-heading">C-dur (Relatywny A-moll)</h3>
+                    </div>
+                    <span id="circle-card-acc" class="badge">0 znaków</span>
+                  </div>
+
+                  <p id="circle-card-mood" class="harmony-card-mood">
+                    Czysty, neutralny, uniwersalny fundament kompozycji
+                  </p>
+
+                  <div class="harmony-trio-block">
+                    <span class="harmony-group-label">Główne trio piosenkowe (Harmonia podstawowa):</span>
+                    <div class="harmony-pills-row">
+                      <div class="chord-role-pill is-tonic">
+                        <span class="role-badge">Tonika (Dom)</span>
+                        <strong id="circle-chord-tonic">I: C-dur</strong>
+                      </div>
+                      <div class="chord-role-pill">
+                        <span class="role-badge">Subdominanta (Oddech)</span>
+                        <strong id="circle-chord-sub">IV: F-dur</strong>
+                      </div>
+                      <div class="chord-role-pill">
+                        <span class="role-badge">Dominanta (Napięcie)</span>
+                        <strong id="circle-chord-dom">V: G-dur</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="harmony-secondary-block">
+                    <span class="harmony-group-label">Akordy emocjonalne i cienie nastroju (Mollowe):</span>
+                    <div class="harmony-pills-row">
+                      <div class="chord-role-pill is-minor">
+                        <span class="role-badge">Cień toniki</span>
+                        <strong id="circle-chord-rel">vi: A-moll</strong>
+                      </div>
+                      <div class="chord-role-pill is-minor">
+                        <span class="role-badge">Mostek</span>
+                        <strong id="circle-chord-ii">ii: D-moll</strong>
+                      </div>
+                      <div class="chord-role-pill is-minor">
+                        <span class="role-badge">Refleksja</span>
+                        <strong id="circle-chord-iii">iii: E-moll</strong>
+                      </div>
+                      <div class="chord-role-pill is-dim">
+                        <span class="role-badge">Dźwięk prow.</span>
+                        <strong id="circle-chord-vii">vii°: B dim</strong>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="harmony-progression-box">
+                    <span class="harmony-group-label">Popularna progresja piosenkowa w tej tonacji:</span>
+                    <div id="circle-prog-desc" class="progression-desc-text">
+                      C -> F -> G -> Am (Klasyczny hymn piosenkowy)
+                    </div>
+                  </div>
+
+                  <div class="harmony-actions-row">
+                    <button type="button" id="circle-play-tonic-btn" class="audio-play-btn">
+                      <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                        aria-hidden="true">
+                        <path d="M4 3l9 5-9 5V3z" />
+                      </svg>
+                      <span>Posłuchaj akordu toniki</span>
+                    </button>
+                    <button type="button" id="circle-play-prog-btn" class="audio-play-btn audio-play-highlight">
+                      <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                        aria-hidden="true">
+                        <path d="M4 3l9 5-9 5V3z" />
+                      </svg>
+                      <span>Zagraj progresję (I - IV - V - vi)</span>
+                    </button>
+                    <button type="button" id="circle-view-in-lab-btn" class="btn-secondary circle-to-fretboard-btn">
+                      <span>Pokaż skalę w Gryfie</span>
+                    </button>
+                    <a href="#lekcja-3.4" class="btn-secondary circle-to-lesson-btn" data-lesson-id="3.4"
+                      style="text-decoration: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; font-size: 0.85rem;">
+                      <span>Lekcja 3.4: Koło kwintowe i kapodaster</span>
+                    </a>
+                    <a href="#sciaga-Z2" class="btn-secondary circle-to-lesson-btn" data-lesson-id="Z2"
+                      style="text-decoration: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; font-size: 0.85rem;">
+                      <span>Ściąga Z2: Koło kwintowe</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Panel: Metronom & Tap Tempo -->
+          <div id="tool-panel-metronome" class="tool-panel" role="tabpanel" aria-labelledby="tab-btn-metronome"
+            aria-hidden="true">
+            <div class="metronome-card">
+              <div class="metronome-header-display">
+                <div class="metronome-bpm-hero">
+                  <span id="metronome-bpm-val" class="metronome-bpm-number">120</span>
+                  <span class="metronome-bpm-unit">BPM</span>
+                </div>
+                <div id="metronome-tempo-name" class="metronome-tempo-desc">
+                  Moderato (Światowy standard piosenki pop / rock)
+                </div>
+                <div id="metronome-beats-row" class="metronome-beats-row" aria-label="Wizualizacja uderzeń metronomu">
+                </div>
+              </div>
+
+              <!-- Suwak BPM i mikrokorekty -->
+              <div class="metronome-controls-row">
+                <button type="button" class="metronome-step-btn" data-bpm-step="-5"
+                  aria-label="Zmniejsz o 5 BPM">-5</button>
+                <button type="button" class="metronome-step-btn" data-bpm-step="-1"
+                  aria-label="Zmniejsz o 1 BPM">-1</button>
+                <div class="metronome-slider-wrap">
+                  <input type="range" id="metronome-bpm-slider" min="40" max="240" value="120" step="1"
+                    class="metronome-range-input" aria-label="Tempo w BPM">
+                </div>
+                <button type="button" class="metronome-step-btn" data-bpm-step="1"
+                  aria-label="Zwiększ o 1 BPM">+1</button>
+                <button type="button" class="metronome-step-btn" data-bpm-step="5"
+                  aria-label="Zwiększ o 5 BPM">+5</button>
+              </div>
+
+              <!-- Metrum piosenki -->
+              <div class="metronome-meter-row">
+                <span class="ctrl-label">Metrum piosenki:</span>
+                <div class="metronome-meter-buttons">
+                  <button type="button" class="meter-btn active" data-meter="4">4/4 (Standard)</button>
+                  <button type="button" class="meter-btn" data-meter="3">3/4 (Walc / Folk)</button>
+                  <button type="button" class="meter-btn" data-meter="6">6/8 (Soul / Blues)</button>
+                  <button type="button" class="meter-btn" data-meter="2">2/4 (Marsz / Polka)</button>
+                </div>
+              </div>
+
+              <!-- Szybkie presety tempa -->
+              <div class="metronome-presets-row">
+                <span class="ctrl-label">Typowe tempa piosenek:</span>
+                <div class="bpm-presets-list">
+                  <button type="button" class="bpm-preset-pill" data-bpm-preset="60">60 Ballada</button>
+                  <button type="button" class="bpm-preset-pill" data-bpm-preset="85">85 Groove / Lofi</button>
+                  <button type="button" class="bpm-preset-pill" data-bpm-preset="105">105 Modern Pop</button>
+                  <button type="button" class="bpm-preset-pill" data-bpm-preset="120">120 Pop / Rock</button>
+                  <button type="button" class="bpm-preset-pill" data-bpm-preset="140">140 Szybki Rock</button>
+                  <button type="button" class="bpm-preset-pill" data-bpm-preset="170">170 Acoustic Folk</button>
+                </div>
+              </div>
+
+              <!-- Główne przyciski akcji -->
+              <div class="metronome-actions-bar">
+                <button type="button" id="metronome-toggle-btn" class="metronome-main-toggle-btn">
+                  <svg class="audio-svg-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor"
+                    aria-hidden="true">
+                    <path d="M4 3l9 5-9 5V3z" />
+                  </svg>
+                  <span class="btn-text">Włącz metronom</span>
+                </button>
+                <button type="button" id="metronome-tap-btn" class="metronome-tap-btn"
+                  aria-label="Wystukaj tempo piosenki">
+                  <svg class="audio-svg-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path d="M12 2v20M2 12h20" />
+                  </svg>
+                  <span>TAP TEMPO (Stukaj w rytm)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Panel: Stroik Gitarowy -->
+          <div id="tool-panel-tuner" class="tool-panel" role="tabpanel" aria-labelledby="tab-btn-tuner"
+            aria-hidden="true">
+            <div class="tuner-card">
+              <!-- Przełącznik trybu: Generator ze słuchu vs Mikrofon na żywo -->
+              <div class="tuner-mode-switcher-bar">
+                <button type="button" class="tuner-submode-btn active" data-tuner-mode="ref">
+                  <svg class="tool-tab-svg" width="14" height="14" viewBox="0 0 16 16" fill="currentColor"
+                    aria-hidden="true">
+                    <path d="M8 2a6 6 0 100 12A6 6 0 008 2zm0 1.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9z" />
+                  </svg>
+                  <span>Generator dźwięków strun (Ze słuchu)</span>
+                </button>
+                <button type="button" class="tuner-submode-btn" data-tuner-mode="live">
+                  <svg class="tool-tab-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 2a3 3 0 00-3 3v7a3 3 0 006 0V5a3 3 0 00-3-3z" />
+                    <path d="M19 10v2a7 7 0 01-14 0v-2" />
+                    <line x1="12" y1="19" x2="12" y2="23" />
+                    <line x1="8" y1="23" x2="16" y2="23" />
+                  </svg>
+                  <span>Stroik mikrofonowy (Na żywo)</span>
+                </button>
+              </div>
+
+              <!-- Podtryb A: Generator ze słuchu -->
+              <div id="tuner-ref-box" class="tuner-submode-content">
+                <div class="tuner-tuning-selector-row">
+                  <label for="tuner-preset-select" class="ctrl-label">Wybierz strój gitary:</label>
+                  <select id="tuner-preset-select" class="ctrl-select" aria-label="Wybór stroju gitary">
+                    <option value="standard" selected>Standard (E-A-D-G-B-E)</option>
+                    <option value="drop_d">Drop D (D-A-D-G-B-E)</option>
+                    <option value="dadgad">DADGAD (Celtycki / Akustyczny)</option>
+                    <option value="open_d">Open D (D-A-F#-D-A-D)</option>
+                    <option value="half_step_down">Pół tonu w dół (Eb-Ab-Db-Gb-Bb-Eb)</option>
+                  </select>
+                </div>
+
+                <p id="tuner-preset-desc" class="tuner-preset-desc-text">
+                  Podstawowy strój gitary. Najbardziej uniwersalny.
+                </p>
+
+                <div id="tuner-strings-grid" class="tuner-strings-grid" aria-label="Dźwięki strun gitary"></div>
+
+                <div class="tuner-aux-controls-row">
+                  <label class="tuner-checkbox-label">
+                    <input type="checkbox" id="tuner-loop-toggle" class="tuner-checkbox-input">
+                    <span>Powtarzaj dźwięk w pętli co 3 sekundy (Uwolnij ręce do kluczy gitary)</span>
+                  </label>
+                  <button type="button" id="tuner-auto-tune-btn" class="btn-secondary tuner-auto-seq-btn">
+                    <span>Strojenie po kolei (Od 6. do 1.)</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Podtryb B: Mikrofon na żywo -->
+              <div id="tuner-live-box" class="tuner-submode-content" style="display: none;">
+                <div class="tuner-live-container">
+                  <div id="tuner-gauge-wrapper" class="tuner-gauge-box">
+                    <div class="gauge-arc-track">
+                      <div class="gauge-mark-point gauge-mark-minus">-50c</div>
+                      <div class="gauge-mark-point gauge-mark-center">0c (W punkt)</div>
+                      <div class="gauge-mark-point gauge-mark-plus">+50c</div>
+                      <div id="tuner-gauge-needle" class="gauge-needle"></div>
+                    </div>
+
+                    <div class="gauge-readout-center">
+                      <div id="tuner-detected-note" class="tuner-detected-note-text">--</div>
+                      <div id="tuner-detected-freq" class="tuner-detected-freq-text">Oczekiwanie na mikrofon…</div>
+                      <div id="tuner-detected-hint" class="tuner-detected-hint-text">
+                        Kliknij poniższy przycisk, aby włączyć nasłuchiwanie strun
+                      </div>
+                    </div>
+                  </div>
+
+                  <div id="tuner-mic-error" class="tuner-mic-error-box" style="display: none;"></div>
+
+                  <div class="tuner-mic-actions">
+                    <button type="button" id="tuner-mic-start-btn" class="btn-primary tuner-mic-toggle-btn">
+                      <svg class="audio-svg-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        aria-hidden="true">
+                        <path d="M12 2a3 3 0 00-3 3v7a3 3 0 006 0V5a3 3 0 00-3-3z" />
+                        <path d="M19 10v2a7 7 0 01-14 0v-2" />
+                      </svg>
+                      <span>Włącz mikrofon do strojenia</span>
+                    </button>
+                  </div>
+                  <p class="tuner-privacy-notice">
+                    Dźwięk z mikrofonu jest przetwarzany w 100% lokalnie w Twojej przeglądarce za pomocą Web Audio API i
+                    nigdy nie opuszcza Twojego urządzenia.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Panel: Patentownik Songwritera -->
+          <div id="tool-panel-patents" class="tool-panel" role="tabpanel" aria-labelledby="tab-btn-patents">
+            <div class="patents-tool-wrapper">
+              <div class="patents-intro-box">
+                <div class="patents-intro-header">
+                  <h3 class="patents-main-title">24 Złote Patenty na Gitarę dla Songwritera</h3>
+                  <div class="patents-counter-pill">24 sprawdzone triki</div>
+                </div>
+                <p class="patents-intro-text">
+                  Gdy czujesz, że Twoje piosenki brzmią monotonnie, utknąłeś w tych samych chwytach lub wokal nie klei
+                  się z gitarą - sięgnij po jeden z poniższych patentów. Każdy trik rozwiązuje konkretny problem
+                  kompozytorski, zawiera gotowy schemat na gryfie i odsłuch audio.
+                </p>
+                <div class="patents-filters-bar" role="toolbar" aria-label="Filtruj patenty według kategorii">
+                  <span class="patents-filter-label">Filtruj:</span>
+                  <button type="button" class="patent-filter-btn active" data-category="all">Wszystkie (24)</button>
+                  <button type="button" class="patent-filter-btn" data-category="chords">Akordy i Napięcie</button>
+                  <button type="button" class="patent-filter-btn" data-category="riffs">Riffy i Hooki</button>
+                  <button type="button" class="patent-filter-btn" data-category="emotions">Emocje i Przejścia</button>
+                  <button type="button" class="patent-filter-btn" data-category="arrangement">Aranżacja i Wokal</button>
+                  <button type="button" class="patent-filter-btn" data-category="scales">Skale i Barwy</button>
+                </div>
+              </div>
+
+              <!-- Siatka 12 patentów -->
+              <div class="patents-grid" id="patents-grid-container">
+
+                <!-- Patent 1 -->
+                <article class="patent-card" data-category="chords">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Dron na dwóch zablokowanych strunach (Kotwica akustyczna)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #1</span>
+                      <span class="patent-category-tag">Akordy i Napięcie</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Piosenka brzmi chaotycznie, chwyty rozpadają się i brakuje
+                      spoiwa pod wokal.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zablokuj mały i serdeczny palec na 3. progu strun B i E. Nie
+                      ruszaj ich wcale! Lewa ręka zmienia tylko palec wskazujący i środkowy między basami G, Cadd9, Em7
+                      i Dsus4. Dwie najwyższe struny dzwonią jak dzwoneczki przez cały utwór.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   G-dur          Cadd9          Em7            Dsus4
+e|---3---|     e|---3---|     e|---3---|     e|---3---|
+B|---3---|     B|---3---|     B|---3---|     B|---3---|
+G|---0---|     G|---0---|     G|---0---|     G|---2---|
+D|---0---|     D|---2---|     D|---2---|     D|---0---|
+A|---2---|     A|---3---|     A|---2---|     A|-------|
+E|---3---|     E|-------|     E|---0---|     E|-------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-drone"
+                        aria-label="Posłuchaj patentu 1: Dron na dwóch zablokowanych strunach">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Oasis - Wonderwall, Ed Sheeran - Photograph, Green Day - Good
+                      Riddance
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.16" class="patent-lesson-btn" data-lesson-id="11.16">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.16: Patenty gitarowe</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 2 -->
+                <article class="patent-card" data-category="emotions">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Płaczliwy minor iv (Tajemna broń Beatlesów)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #2</span>
+                      <span class="patent-category-tag">Emocje i Przejścia</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Refren jest poprawny, ale brakuje mu kulminacyjnego momentu
+                      wyciskającego łzy u słuchacza.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Będąc w tonacji durowej (np. C-dur), po akordzie IV (F-dur) nie
+                      wracaj od razu do bazy, lecz zagraj ten sam akord w wersji molowej: F-moll (Fm) -> C-dur! Nuta
+                      tercji opada o półton (A -> Ab -> G), dając uczucie łamiącego się serca.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   F-dur (Tercja A)    Fm (Tercja Ab!)     C-dur (Lądowanie G)
+e|---1---|             e|---1---|          e|---0---|
+B|---1---|             B|---1---|          B|---1---|
+G|---2---|      ->     G|---1---|   ->     G|---0---|
+D|---3---|             D|---3---|          D|---2---|
+A|-------|             A|-------|          A|---3---|
+E|-------|             E|-------|          E|-------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-minor-iv"
+                        aria-label="Posłuchaj patentu 2: Minor iv">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> The Beatles - In My Life, Radiohead - Creep, Lorde - Green Light,
+                      Billie Eilish
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.9" class="patent-lesson-btn" data-lesson-id="11.9">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.9: Pożyczki z ciemnej strony</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 3 -->
+                <article class="patent-card" data-category="chords">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Kroczący bas zstępujący (Line Cliché / Slash Chords)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #3</span>
+                      <span class="patent-category-tag">Akordy i Napięcie</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Zwykłe przejście C -> Am brzmi banalnie, skokowo i brakuje mu
+                      płynności filmowej.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zagraj akord przejściowy z basem na 2. progu: C -> C/B -> Am ->
+                      Am/G -> F. Linia basu schodzi łagodnie o półtony i tony (C -> B -> A -> G -> F), hipnotyzując ucho
+                      słuchacza i prowadząc narrację tekstu.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   C-dur       C/B         Am          Am/G        F-dur
+e|---0---|  e|---0---|  e|---0---|  e|---0---|  e|---1---|
+B|---1---|  B|---1---|  B|---1---|  B|---1---|  B|---1---|
+G|---0---|  G|---0---|  G|---2---|  G|---2---|  G|---2---|
+D|---2---|  D|---0---|  D|---2---|  D|---2---|  D|---3---|
+A|---3---|->A|---2---|->A|---0---|->A|-------|->A|-------|
+E|-------|  E|-------|  E|-------|  E|---3---|  E|---1---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-cliche"
+                        aria-label="Posłuchaj patentu 3: Line cliche">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Bob Dylan - Knockin on Heaven Door, Led Zeppelin - Stairway to
+                      Heaven, Procol Harum
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.10" class="patent-lesson-btn" data-lesson-id="11.10">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.10: Bas, który schodzi</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 4 -->
+                <article class="patent-card" data-category="riffs">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Zawieszenie Sus2 -> Dur -> Sus4 (Filmowy znak zapytania)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #4</span>
+                      <span class="patent-category-tag">Riffy i Hooki</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Statyczny akord w zwrotce (np. D-dur) nudzi słuchacza po dwóch
+                      taktach.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Rytmicznie unoś i dostawiaj palce na strunie wiolinowej E: Dsus2
+                      (próg 0) -> D-dur (próg 2) -> Dsus4 (próg 3) -> D-dur (próg 2). Tworzysz chwytliwą miniaturową
+                      melodię bez ruszania pozycji całej dłoni.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Dsus2         D-dur         Dsus4         D-dur
+e|---0---|    e|---2---|    e|---3---|    e|---2---|
+B|---3---|    B|---3---|    B|---3---|    B|---3---|
+G|---2---|    G|---2---|    G|---2---|    G|---2---|
+D|---0---|    D|---0---|    D|---0---|    D|---0---|
+A|-------|    A|-------|    A|-------|    A|-------|
+E|-------|    E|-------|    E|-------|    E|-------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-sus-hook"
+                        aria-label="Posłuchaj patentu 4: Sus hook">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Tom Petty - Free Fallin, The Police - Message in a Bottle,
+                      Coldplay - Yellow
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.16" class="patent-lesson-btn" data-lesson-id="11.16">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.16: Ozdobniki w chwycie</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 5 -->
+                <article class="patent-card" data-category="scales">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Seksta Dorycka na tle molowego riffu (Klimat Santany i Pink Floyd)
+                    </h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #5</span>
+                      <span class="patent-category-tag">Skale i Barwy</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Solówka lub riff molowy brzmi jak powtarzalny, posępny
+                      blues-rock bez iskry.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zamiast grać samą pentatonikę A-moll, celowo wyląduj i zatrzymaj
+                      się na nutę F# (struna B, próg 7). Wielka seksta zamienia deszczowy moll w szlachetne, soulowe
+                      słońce jazz-rocka.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">Nuty: A -> C -> D -> E -> F# (Seksta Dorycka!) na tle Am7
+e|----------------------------------|
+B|---5---8---5-------7(Nuta Santany!)|
+G|---------------7------------------|
+D|----------------------------------|
+A|----------------------------------|
+E|----------------------------------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-dorian-six"
+                        aria-label="Posłuchaj patentu 5: Dorycka seksta">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Santana - Oye Como Va, Pink Floyd - Breathe, The Doors - Riders on
+                      the Storm
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-9.5" class="patent-lesson-btn" data-lesson-id="9.5">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 9.5: Tryb dorycki</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 6 -->
+                <article class="patent-card" data-category="emotions">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Winda dominantowa: modulacja o ton w górę (Finałowy zastrzyk energii)
+                    </h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #6</span>
+                      <span class="patent-category-tag">Emocje i Przejścia</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Trzeci refren piosenki nie ma już czym zaskoczyć i zaczyna
+                      nużyć.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Podnieś tonację o cały ton (z C-dur do D-dur)! Wstaw na końcu
+                      mostka 1 takt akordu A7 (dominantę nowej tonacji) i uderz refren w D-dur. Wokalista śpiewa wyżej,
+                      zespół brzmi potężniej.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">Mostek w C:       Akord łączący:     Nowy Refren w D:
+C -> G -> Am      A7 (V w D-dur)     D -> A -> Bm -> G</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-modulation"
+                        aria-label="Posłuchaj patentu 6: Modulacja">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Bon Jovi - Livin on a Prayer, Michael Jackson - Man in the Mirror,
+                      Whitney Houston
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.12" class="patent-lesson-btn" data-lesson-id="11.12">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.12: Patenty modulacyjne</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 7 -->
+                <article class="patent-card" data-category="arrangement">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Odchudzenie akordów do triad na wiolinach (Miejsce dla wokalu)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #7</span>
+                      <span class="patent-category-tag">Aranżacja i Wokal</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Gitara zagłusza wokalistę w miksie, a w dole pasma powstaje
+                      dudniące błoto z basistą.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zdejmij palce ze strun 6, 5 i 4! Graj chwyty wyłącznie na
+                      strunach G, B i wiolinowej E (małe triady na progach 7-10). Gitara brzmi jak dzwoneczki, a środek
+                      pasma zostaje w 100% czysty dla głosu.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Triada C (próg 8-9)      Triada G (próg 7-8)
+e|---8---|               e|---7---|
+B|---8---|               B|---8---|
+G|---9---|               G|---7---|
+D|-------| (Pomiń bas!)  D|-------| (Pomiń bas!)
+A|-------|               A|-------|
+E|-------|               E|-------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-triads"
+                        aria-label="Posłuchaj patentu 7: Triady">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> U2 - Where the Streets Have No Name, Chic - Le Freak, Red Hot
+                      Chili Peppers
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.16" class="patent-lesson-btn" data-lesson-id="11.16">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.16: Trójdźwięki na górnych strunach</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 8 -->
+                <article class="patent-card" data-category="riffs">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Pedałowanie pustą struną basową (Hipnotyzujący riff rockowy i folk)
+                    </h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #8</span>
+                      <span class="patent-category-tag">Riffy i Hooki</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Pojedyncza gitara brzmi pusto i chudo podczas grania zwrotki
+                      bez drugiego instrumentu.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Uderzaj rytmicznie pustą basową strunę E, a w tym samym czasie
+                      przesuwaj dwudźwięki na strunach D i G. Pusta struna działa jak stała kotwica (dron), dając
+                      wrażenie dwóch gitar grających naraz.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Interwały G i D z pulsującym basem pustej struny E:
+e|-----------------------------------|
+B|-----------------------------------|
+G|---9---9---11---11---12---12---14--|
+D|---9---9---11---11---12---12---14--|
+A|-----------------------------------|
+E|---0---0----0----0----0----0----0--|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-pedal"
+                        aria-label="Posłuchaj patentu 8: Pedalowanie basem">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Foo Fighters - Everlong, Fleetwood Mac - The Chain, AC/DC -
+                      Thunderstruck
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.10" class="patent-lesson-btn" data-lesson-id="11.10">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.10: Bas, który stoi</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 9 -->
+                <article class="patent-card" data-category="arrangement">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Odwrócenie ról akordów (Zwrotka vi -> Refren I)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #9</span>
+                      <span class="patent-category-tag">Aranżacja i Wokal</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Masz ulubione 4 chwyty i cała piosenka brzmi monotonnie od
+                      początku do końca.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zwrotkę oprzyj na pętli zaczynającej się od smutnego kuzyna Am
+                      (klimat intymny i niepewny). Gdy wchodzi refren, odwróć kolejność i zacznij od triumfalnego szefa
+                      C-dur! Dokładnie te same akordy budują dwa różne światy.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">Zwrotka (intymny smutek):    Am -> F -> C -> G
+Refren (wybuch słońca):      C -> G -> Am -> F</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-inversion"
+                        aria-label="Posłuchaj patentu 9: Odwrocenie rol">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> The Cranberries - Zombie, Taylor Swift, Avicii - Wake Me Up
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-5.8" class="patent-lesson-btn" data-lesson-id="5.8">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 5.8: Forma piosenki i kontrast</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 10 -->
+                <article class="patent-card" data-category="scales">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Akord Lidyjski z kwartą zwiększoną (Magia kina sci-fi i baśni)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #10</span>
+                      <span class="patent-category-tag">Skale i Barwy</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Zwykły akord C-dur brzmi zbyt banalnie i przewidywalnie w
+                      poetyckiej balladzie.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Do chwytu C-dur lub Cmaj7 dodaj nutę F# (struna wiolinowa E, próg
+                      2). Powstaje akord Cmaj7(#11). Dźwięk kwarty zwiększonej natychmiast przenosi słuchacza w baśniową
+                      przestrzeń kina science-fiction.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Cmaj7(#11) - Lidyjski akord (nuta F# = #11)
+e|---2---| (Nuta F# = kwarta #11)
+B|---0---| (Pusta struna B = maj7)
+G|---0---|
+D|---4---| (Nuta F# w oktawie)
+A|---3---| (Bas C)
+E|-------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-lydian-sharp4"
+                        aria-label="Posłuchaj patentu 10: Lidyjski akord">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> David Bowie - Space Oddity, John Williams - E.T. Theme,
+                      Soundgarden
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-9.7" class="patent-lesson-btn" data-lesson-id="9.7">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 9.7: Tryb lidyjski</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 11 -->
+                <article class="patent-card" data-category="chords">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Shell Voicings: akordy bez kwinty (Elegancja i lekkość neo-soul)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #11</span>
+                      <span class="patent-category-tag">Akordy i Napięcie</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Chwyty z poprzeczką barre męczą dłoń i brzmią zbyt ciężko i
+                      ociężale pod intymny tekst.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Wyrzuć z akordu niepotrzebną kwintę! Zostaw tylko 3 nuty: Prymę
+                      (bas), Tercję (nastrój) i Septymę (kolor). Palce układają się lekko, a brzmienie jest aksamitne,
+                      jazzowe i ciepłe.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Cmaj7 (Shell)       Am7 (Shell)         Dm7 (Shell)
+e|-------|             e|-------|          e|-------|
+B|-------|             B|-------|          B|-------|
+G|---4---| (Tercja)    G|---5---| (Septyma)G|---5---| (Septyma)
+D|---2---| (Septyma)   D|---5---| (Tercja) D|---3---| (Tercja)
+A|---3---| (Bas C)     A|-------|          A|---5---| (Bas D)
+E|-------|             E|---5---| (Bas A)  E|-------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-shell"
+                        aria-label="Posłuchaj patentu 11: Shell voicings">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Tom Misch, D’Angelo, Mac DeMarco, John Mayer
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-6.3" class="patent-lesson-btn" data-lesson-id="6.3">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 6.3: Pomijanie składników</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 12 -->
+                <article class="patent-card" data-category="arrangement">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Kapodaster na 7. progu: Brzmienie mandoliny / Nashville tuning</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #12</span>
+                      <span class="patent-category-tag">Aranżacja i Wokal</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Dwie gitary akustyczne grające te same chwyty na dole pasma
+                      zlewają się w nieczytelną ścianę.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Druga gitara zakłada kapodaster na 7. próg i gra kształty C, G i
+                      Em. Gitara brzmi o kwintę wyżej, imitując mandolinę lub gitarę 12-strunową. W miksie obie partie
+                      idealnie się dopełniają.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">Kapo na 7. progu:
+Grasz kształt D  -> Brzmi jak jasny akord A-dur
+Grasz kształt G  -> Brzmi jak wysoki akord D-dur
+Grasz kształt Em -> Brzmi jak dzwoniący B-moll</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-capo-high"
+                        aria-label="Posłuchaj patentu 12: Kapo 7">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> The Beatles - Here Comes the Sun, Simon & Garfunkel - Sound of
+                      Silence
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.16" class="patent-lesson-btn" data-lesson-id="11.16">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.16: Dwie gitary, dwa kapodastry</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 13 -->
+                <article class="patent-card" data-category="arrangement">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Kciukowy bas Hendrixa z ozdobnikami (Uwolnij mały palec)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #13</span>
+                      <span class="patent-category-tag">Aranżacja i Wokal</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Sztywny chwyt poprzeczkowy (barre) męczy dłoń i uniemożliwia
+                      granie śpiewnych ozdobników pod wokal.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Złap bas na 6. strunie kciukiem od góry gryfu. Dłoń zyskuje luz,
+                      a mały palec jest w 100% wolny, by dorzucać ozdobniki hammer-on i pull-off na strunach B i G.
+                      Gitara zaczyna dosłownie śpiewać w przerwach między frazami wokalu.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   G (Kciuk)     Ozdobnik G->A    C (Kciuk)     Ozdobnik D->E
+e|---3---|        e|-------|      e|---0---|        e|-------|
+B|---0---|        B|---1---| (h)  B|---1---|        B|-------|
+G|---0---|   ->   G|---2---| (h)  G|---0---|   ->   G|-------|
+D|---0---|        D|-------|      D|---2---|        D|---2---| (h)
+A|-------|        A|-------|      A|---3---|        A|-------|
+E|---3---| (Kciuk)E|-------|      E|-------|        E|-------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-hendrix-thumb"
+                        aria-label="Posłuchaj patentu 13: Kciukowy bas Hendrixa">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Jimi Hendrix - Little Wing, Red Hot Chili Peppers - Under the
+                      Bridge, John Mayer - Gravity
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.16" class="patent-lesson-btn" data-lesson-id="11.16">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.16: Patenty gitarowe</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 14 -->
+                <article class="patent-card" data-category="emotions">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Hiszpański krok frygijski (Andaluzyjskie zejście Am → G → F → E)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #14</span>
+                      <span class="patent-category-tag">Emocje i Przejścia</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Piosenka w tonacji molowej brzmi zbyt łagodnie, brakuje jej
+                      dumnego dramatyzmu i filmowego napięcia.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zastosuj andaluzyjski kadens zstępujący o stopnie: i → VII → VI →
+                      V (Am → G → F → E). Krok z F-dur na wielkie, niespodziewanie durowe E-dur (z tercją G#) tworzy
+                      nieodparte napięcie modalne, które hipnotyzuje ucho słuchacza.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Am            G-dur         F-dur         E-dur (Dominanta)
+e|---0---|    e|---3---|    e|---1---|    e|---0---|
+B|---1---|    B|---0---|    B|---1---|    B|---0---|
+G|---2---|    G|---0---|    G|---2---|    G|---1---| (Tercja G#!)
+D|---2---|    D|---0---|    D|---3---|    D|---2---|
+A|---0---| -> A|---2---| -> A|---3---| -> A|---2---|
+E|-------|    E|---3---|    E|---1---|    E|---0---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-flamenco-phrygian"
+                        aria-label="Posłuchaj patentu 14: Krok frygijski">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Dire Straits - Sultans of Swing, Ray Charles - Hit the Road Jack,
+                      Muse - Knights of Cydonia
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-7.1" class="patent-lesson-btn" data-lesson-id="7.1">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 7.1: Harmonia w tonacji molowej</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 15 -->
+                <article class="patent-card" data-category="chords">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Dzwon Akustyczny Dadd9/11 (Przesunięty chwyt C na 5. próg)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #15</span>
+                      <span class="patent-category-tag">Akordy i Napięcie</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Standardowy chwyt D-dur na pierwszych 3 progach brzmi sucho,
+                      płasko i nie wypełnia miksu pod akustyczny wokal.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Weź otwarty chwyt C-dur i przesuń go w całości o 2 progi w górę
+                      (palce na 5. i 4. progu), zostawiając puste struny G oraz wiolinowe E otwarte! Powstaje akord
+                      Dadd9/add11 o potężnej, lśniącej przestrzeni niczym gitara 12-strunowa.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Cadd9 (próg 3)    Dadd9/11 (próg 5)    Em7 (próg 0/2)
+e|---0---|           e|---0---|           e|---3---|
+B|---3---|           B|---3---|           B|---3---|
+G|---0---|    ->     G|---0---|    ->     G|---0---|
+D|---2---|           D|---4---|           D|---2---|
+A|---3---|           A|---5---|           A|---2---|
+E|---x---|           E|---x---|           E|---0---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-open-d-voicing"
+                        aria-label="Posłuchaj patentu 15: D-dur dzwon akustyczny">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Goo Goo Dolls - Name, Dave Matthews Band - Crash Into Me, Foo
+                      Fighters - Times Like These
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.16" class="patent-lesson-btn" data-lesson-id="11.16">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.16: Kształt nad pustymi strunami</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 16 -->
+                <article class="patent-card" data-category="scales">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Rockowy bVII Miksolidyjski (Zamiast nudnej dominanty: D → C → G)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #16</span>
+                      <span class="patent-category-tag">Skale i Barwy</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Standardowe kadencje z klasyczną dominantą durową brzmią zbyt
+                      marszowo, ugrzecznienie i brakuje im rockowego pazura.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zamiast dominanty A-dur w tonacji D-dur, użyj obniżonego VII
+                      stopnia (akordu C-dur)! Sekwencja D → C → G → D oparta na skali miksolidyjskiej to fundament
+                      brzmienia stadionowego rocka lat 70., southern rocka i współczesnego indie.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   D-dur (Tonic)       C-dur (bVII Flat-7)   G-dur (IV Subdom)
+e|---2---|             e|---0---|            e|---3---|
+B|---3---|             B|---1---|            B|---0---|
+G|---2---|      ->     G|---0---|     ->     G|---0---|
+D|---0---|             D|---2---|            D|---0---|
+A|---x---|             A|---3---|            A|---2---|
+E|---x---|             E|---x---|            E|---3---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-modal-mixolydian"
+                        aria-label="Posłuchaj patentu 16: Rockowy miksolidyjski bVII">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> AC/DC - Highway to Hell, Guns N’ Roses - Sweet Child O’ Mine,
+                      Lynyrd Skynyrd - Sweet Home Alabama
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.17" class="patent-lesson-btn" data-lesson-id="11.17">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.17: Rockowy pazur: bVII</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 17 -->
+                <article class="patent-card" data-category="arrangement">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Hipnotyczny wamp dwuakordowy (Zasada Fleetwood Mac: Fmaj7 ↔ Em7)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #17</span>
+                      <span class="patent-category-tag">Aranżacja i Wokal</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Zbyt gęsta sekwencja akordów rozprasza słuchacza, zagłusza
+                      intymny wokal i nie pozwala piosence swobodnie oddychać.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zbuduj całą zwrotkę na kołysaniu między dwoma akordami: Fmaj7 i
+                      Em7. To hipnotyzuje słuchacza, tworzy intymną przestrzeń pod melodię głosu, a gdy w refrenie
+                      wreszcie uderzysz trzeci akord, piosenka eksploduje emocjonalnie.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Fmaj7        Em7          Fmaj7        Em7
+e|---0---|   e|---0---|   e|---0---|   e|---0---|
+B|---1---|   B|---0---|   B|---1---|   B|---0---|
+G|---2---|-> G|---0---|-> G|---2---|-> G|---0---|
+D|---3---|   D|---2---|   D|---3---|   D|---2---|
+A|---x---|   A|---2---|   A|---x---|   A|---2---|
+E|---x---|   E|---0---|   E|---x---|   E|---0---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-two-chord-groove"
+                        aria-label="Posłuchaj patentu 17: Wamp dwuakordowy">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Fleetwood Mac - Dreams, Chris Isaak - Wicked Game, America - A
+                      Horse with No Name
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-10.4" class="patent-lesson-btn" data-lesson-id="10.4">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 10.4: Pisanie progresji modalnych</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 18 -->
+                <article class="patent-card" data-category="riffs">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Wędrujące seksty na dwóch strunach (Soulowo-folkowy motyw Croppera)
+                    </h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #18</span>
+                      <span class="patent-category-tag">Riffy i Hooki</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Solówki jednogłosowe brzmią zbyt cienko, a pełne akordy są za
+                      głośne i zagłuszają zwrotkę.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zagraj dwudźwięki w interwale seksty na 3. strunie (G) i 1.
+                      strunie (E), tłumiąc 2. strunę B spodem palca wskazującego. Przesuwając te dwa palce wzdłuż gryfu,
+                      tworzysz natychmiast rozpoznawalny, ciepły motyw pod wokal.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Poz. I (G)   Poz. II (Am) Poz. III (Bm) Poz. IV (C)
+e|---3---|   e|---5---|   e|---7---|   e|---8---|
+B|---x---|   B|---x---|   B|---x---|   B|---x---|
+G|---0---|-> G|---2---|-> G|---4---|-> G|---5---|
+D|---x---|   D|---x---|   D|---x---|   D|---x---|
+A|---x---|   A|---x---|   A|---x---|   A|---x---|
+E|---x---|   E|---x---|   E|---x---|   E|---x---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-sixth-interval-slide"
+                        aria-label="Posłuchaj patentu 18: Wędrujące seksty">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> The Beatles - Blackbird, Otis Redding - (Sittin’ On) The Dock of
+                      the Bay, Van Morrison - Brown Eyed Girl
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.16" class="patent-lesson-btn" data-lesson-id="11.16">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.16: Dwudźwięki w akompaniamencie</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 19 -->
+                <article class="patent-card" data-category="emotions">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Dominanta wtrącona V/vi (Zastrzyk energii E7 przed Am)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #19</span>
+                      <span class="patent-category-tag">Emocje i Przejścia</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Przejście ze zwrotki C-dur do akordu Am jest nudne,
+                      przewidywalne i nie wywołuje dreszczy.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Wstaw akord E7 (lub E-dur) na jedno uderzenie tuż przed wejściem
+                      na Am! Dźwięk G# (obcy dla tonacji C) działa jak emocjonalny magnes, który gwałtownie przyciąga
+                      ucho i z potężną siłą rozwiązuje się na akord molowy.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   C-dur         G-dur         E7 (Wtrącenie!)   Am (Rozwiązanie)
+e|---0---|    e|---3---|    e|---0---|        e|---0---|
+B|---1---|    B|---0---|    B|---0---|        B|---1---|
+G|---0---| -> G|---0---| -> G|---1---|   ->   G|---2---|
+D|---2---|    D|---0---|    D|---0---|        D|---2---|
+A|---3---|    A|---2---|    A|---2---|        A|---0---|
+E|-------|    E|---3---|    E|---0---|        E|---x---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-secondary-dominant"
+                        aria-label="Posłuchaj patentu 19: Dominanta wtrącona">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> The Beatles - Yesterday, John Lennon - Imagine, Oasis - Don’t Look
+                      Back in Anger
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-7.2" class="patent-lesson-btn" data-lesson-id="7.2">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 7.2: Dominanty wtrącone</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 20 -->
+                <article class="patent-card" data-category="chords">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Przestrzeń stadionowa Coldplay (Puste struny B i E wędrujące w górę)
+                    </h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #20</span>
+                      <span class="patent-category-tag">Akordy i Napięcie</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Granie akordów F#m i G#m wymaga trudnych chwytów barowych,
+                      które na gitarze akustycznej brzmią sucho i ciemno.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Złap chwyt E-dur lub F#m, ale zostaw struny 1. (E) i 2. (B)
+                      ZAWSZE puste! Przesuwaj palce na basach i środkowych strunach: E (progi 0/2), F#add11 (progi 2/4),
+                      G#m(b6) (progi 4/6), Aadd9 (progi 5/7). Dwie najwyższe struny dodają nieskończonego pogłosu i
+                      przestrzeni.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   E-dur         F#add11       G#m(b6)       Aadd9 (Puste B i E)
+e|---0---|    e|---0---|    e|---0---|    e|---0---|
+B|---0---|    B|---0---|    B|---0---|    B|---0---|
+G|---1---| -> G|---3---| -> G|---4---| -> G|---6---|
+D|---2---|    D|---4---|    D|---6---|    D|---7---|
+A|---2---|    A|---4---|    A|---6---|    A|---0---|
+E|---0---|    E|---2---|    E|---4---|    E|-------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-open-e-tuning-vibe"
+                        aria-label="Posłuchaj patentu 20: Przestrzeń stadionowa">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Coldplay - Yellow, Foo Fighters - Best of You, U2 - I Still
+                      Haven’t Found What I’m Looking For
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.16" class="patent-lesson-btn" data-lesson-id="11.16">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.16: Kształt nad pustymi strunami</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 21 -->
+                <article class="patent-card" data-category="riffs">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Oktawowe hooki melodyczne (Mocny motyw przewodni bez fałszu)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #21</span>
+                      <span class="patent-category-tag">Riffy i Hooki</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Pojedyncza nuta riffu brzmi za chudo, a pełny akord jest zbyt
+                      skomplikowany i koliduje z wokalem.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zagraj melodię w oktawach na 5. i 3. strunie, tłumiąc środkową
+                      strunę D spodem palca wskazującego. Brzmi tłusto, potężnie i nowocześnie, idealnie wybijając się w
+                      gęstym miksie ponad perkusję i gitarę basową.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Nuta D (5/7) Nuta F (8/10) Nuta G (10/12) Nuta D (5/7)
+e|---x---|   e|---x---|    e|---x---|     e|---x---|
+B|---x---|   B|---x---|    B|---x---|     B|---x---|
+G|---7---|-> G|--10---| -> G|--12---|  -> G|---7---|
+D|---x---|   D|---x---|    D|---x---|     D|---x---|
+A|---5---|   A|---8---|    A|--10---|     A|---5---|
+E|---x---|   E|---x---|    E|---x---|     E|---x---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-octave-lead"
+                        aria-label="Posłuchaj patentu 21: Oktawowe hooki">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Foo Fighters - Everlong, Jimi Hendrix - Fire, Royal Blood - Figure
+                      It Out
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-1.6" class="patent-lesson-btn" data-lesson-id="1.6">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 1.6: Oktawy na gryfie</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 22 -->
+                <article class="patent-card" data-category="emotions">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Tercja pikardyjska (Promień słońca na koniec mrocznej piosenki)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #22</span>
+                      <span class="patent-category-tag">Emocje i Przejścia</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Mroczna piosenka w tonacji molowej kończy się przygnębiająco,
+                      brakuje poczucia nadziei i katharsis.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Cały utwór gra w mrocznej tonacji molowej (np. Em → C → D), ale
+                      OSTATNI akord piosenki zamieniasz na wielki, czysty akord DUROWY (E-dur z dźwiękiem G#)! Ten
+                      mistrzowski trik wywołuje u słuchacza natychmiastową gęsią skórkę.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">   Em (Mrok)   C-dur       D-dur       E-dur (Słońce!)
+e|---0---|  e|---0---|  e|---2---|  e|---0---|
+B|---0---|  B|---1---|  B|---3---|  B|---0---|
+G|---0---|->G|---0---|->G|---2---|->G|---1---| (Tercja G#!)
+D|---2---|  D|---2---|  D|---0---|  D|---2---|
+A|---2---|  A|---3---|  A|---x---|  A|---2---|
+E|---0---|  E|---x---|  E|---x---|  E|---0---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-picardy-third"
+                        aria-label="Posłuchaj patentu 22: Tercja pikardyjska">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> The Beatles - I’ll Be Back, The Animals - House of the Rising Sun,
+                      Hans Zimmer
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.9" class="patent-lesson-btn" data-lesson-id="11.9">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.9: Tercja pikardyjska</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 23 -->
+                <article class="patent-card" data-category="arrangement">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Potęga stroju Drop D (Głęboki bas rockowy w 2 sekundy)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #23</span>
+                      <span class="patent-category-tag">Aranżacja i Wokal</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Gitara w standardowym stroju brzmi zbyt grzecznie, a utwór
+                      rockowy lub grunge potrzebuje ciężkiego basu.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Obniż 6. strunę E o cały ton w dół do D (dopasuj jej dźwięk do 4.
+                      pustej struny D). Teraz możesz grać pełne akordy power chord jednym palcem poprzeczką na progach
+                      0, 3 i 5, zyskując potężny, mięsisty dół pasma.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">Strój Drop D (D-A-D-G-B-E):
+   D5 (Pusty)    F5 (Próg 3)   G5 (Próg 5)   D5 (Rozwiązanie)
+e|---x---|    e|---x---|    e|---x---|    e|---x---|
+B|---x---|    B|---x---|    B|---x---|    B|---x---|
+G|---2---| -> G|---5---| -> G|---7---| -> G|---2---|
+D|---0---|    D|---3---|    D|---5---|    D|---0---|
+A|---0---|    A|---3---|    A|---5---|    A|---0---|
+D|---0---|    D|---3---|    D|---5---|    D|---0---|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-drop-d-power"
+                        aria-label="Posłuchaj patentu 23: Potęga Drop D">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Nirvana - Heart-Shaped Box, Soundgarden - Black Hole Sun, Foo
+                      Fighters - Everlong
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.6" class="patent-lesson-btn" data-lesson-id="11.6">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.6: Aranżacja, kapodaster i stroje</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Patent 24 -->
+                <article class="patent-card" data-category="riffs">
+                  <div class="patent-card-top">
+                    <h4 class="patent-card-title">Płynny Travis Picking (Samonapędzający się akompaniament folkowy)</h4>
+                    <div class="patent-meta-row">
+                      <span class="patent-badge">Patent #24</span>
+                      <span class="patent-category-tag">Riffy i Hooki</span>
+                    </div>
+                  </div>
+                  <div class="patent-card-body">
+                    <div class="patent-problem-box">
+                      <strong>Problem w utworze:</strong> Jednostajne bicie akordów z góry na dół po 2 minutach staje
+                      się monotonne i nużące dla ucha.
+                    </div>
+                    <div class="patent-solution-box">
+                      <strong>Trik na gryfie:</strong> Zastosuj schemat naprzemiennego basu kciuka: kciuk uderza miarowo
+                      basy na strunach 5 i 4, a palce wskazujący i środkowy wplatają synkopy na wiolinach. Gitara brzmi
+                      jak kompletna, samonapędzająca się orkiestra akustyczna.
+                    </div>
+                    <div class="patent-tab-box">
+                      <pre class="patent-tab-code">Schemat Travis Picking (Akord C-dur):
+   Kciuk  Śr.    Kciuk  Wsk.   Kciuk  Śr.    Kciuk  Wsk.
+e|-----------------------0-------------------------|
+B|---------1---------------------------1-----------|
+G|----------------0---------------------------0----|
+D|-----------------------2-------------------------|
+A|---3---------------------------3-----------------|
+E|-------------------------------------------------|</pre>
+                    </div>
+                    <div class="patent-audio-row">
+                      <button type="button" class="patent-audio-btn" data-patent-audio="patent-arpeggio-travis"
+                        aria-label="Posłuchaj patentu 24: Travis picking">
+                        <svg class="audio-svg-icon" width="12" height="12" viewBox="0 0 16 16" fill="currentColor"
+                          aria-hidden="true">
+                          <path d="M4 2.5v11l9-5.5L4 2.5z" />
+                        </svg>
+                        <span>Odsłuchaj brzmienie patentu</span>
+                      </button>
+                    </div>
+                    <div class="patent-songs-box">
+                      <strong>Słynne utwory:</strong> Kansas - Dust in the Wind, Fleetwood Mac - Landslide, Simon &
+                      Garfunkel - The Boxer
+                    </div>
+                    <div class="patent-actions-row">
+                      <a href="#lekcja-11.20" class="patent-lesson-btn" data-lesson-id="11.20">
+                        <span>Otwórz pełną lekcję w kursie</span>
+                        <span class="patent-lesson-badge">Lekcja 11.20: Singer-songwriter i folk</span>
+                      </a>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Sekcja Wsparcie / Donate -->
+      <section id="wsparcie" class="donate-section page-view" data-page-title="Wsparcie: Postaw kostkę dla Gryfologiki">
+        <div class="container">
+          <nav class="subpage-breadcrumb" aria-label="Nawigacja podstrony">
+            <a href="#hero" class="subpage-breadcrumb-link">← Strona główna</a>
+            <span class="subpage-breadcrumb-separator">/</span>
+            <span class="subpage-breadcrumb-current">Wsparcie projektu</span>
+          </nav>
+          <h2>Piszesz lepsze piosenki dzięki Gryfologice? Postaw wirtualną kostkę.</h2>
+          <p class="lead">
+            Gryfologika jest i na zawsze pozostanie projektem otwartym: bez irytujących reklam, bez paywalla i bez
+            blokowania dostępu do wiedzy. Jeśli dzięki tym wizualizacjom napisałeś nową zwrotkę, chwytliwy refren lub
+            wreszcie zrozumiałeś harmonię na gryfie, możesz postawić drobną kawę lub kostkę na rozwój serwisu.
+          </p>
+
+          <!-- Kafelki wsparcia -->
+          <div class="donate-deck">
+            <div class="donate-card" data-amount="5" data-title="Kostka gitarowa (Dunlop Tortex 0.88)">
+              <div>
+                <span class="badge">Mikro-gest</span>
+                <div class="donate-price">5 zł</div>
+                <h3 class="donate-role">Kostka Dunlop</h3>
+                <p style="font-size: 0.95rem;">
+                  Bo kostki gitarowe zawsze w niewyjaśniony sposób teleportują się pod dywan lub do innej
+                  czasoprzestrzeni.
+                </p>
+              </div>
+              <a href="#wsparcie" class="donate-btn">Wybierz 5 zł</a>
+            </div>
+
+            <div class="donate-card" data-amount="12" data-title="Kawa na nocną sesję pisania utworów">
+              <div>
+                <span class="badge">Najchętniej wybierane</span>
+                <div class="donate-price">12 zł</div>
+                <h3 class="donate-role">Kawa przed próbą</h3>
+                <p style="font-size: 0.95rem;">
+                  Kubek mocnej czarnej kawy i motywacja do rozrysowywania kolejnych interaktywnych narzędzi dla
+                  songwriterów.
+                </p>
+              </div>
+              <a href="#wsparcie" class="donate-btn">Wybierz 12 zł</a>
+            </div>
+
+            <div class="donate-card" data-amount="29" data-title="Komplet świeżych strun">
+              <div>
+                <span class="badge">Mecenat</span>
+                <div class="donate-price">29 zł</div>
+                <h3 class="donate-role">Komplet strun</h3>
+                <p style="font-size: 0.95rem;">
+                  Świeże, dzwoniące brzmienie pod nagrania wokalu i pokrycie miesięcznych kosztów hostingu kursu.
+                </p>
+              </div>
+              <a href="#wsparcie" class="donate-btn">Wybierz 29 zł</a>
+            </div>
+          </div>
+
+          <!-- Własna kwota i integracja -->
+          <div class="custom-donate-box">
+            <div>
+              <h3 style="font-size: 1.15rem; margin-bottom: 4px;">Chcesz dorzucić inną kwotę?</h3>
+              <p style="margin-bottom: 0; font-size: 0.9rem;">Możesz wpisać dowolną sumę lub skorzystać z bezpośredniego
+                BLIKa.</p>
+            </div>
+            <div style="display: flex; gap: 8px; align-items: center;">
+              <input type="number" id="custom-donate-amount" class="custom-donate-input" value="15" min="1" step="1"
+                aria-label="Kwota darowizny w złotych">
+              <span style="font-family: var(--font-mono); font-weight: 600;">zł</span>
+              <button id="btn-custom-donate" class="btn-primary"
+                style="padding: 10px 18px; font-size: 0.9rem; cursor: pointer;">Wspieram</button>
+            </div>
+          </div>
+
+          <!-- Okno potwierdzenia wyboru darowizny -->
+          <div id="donate-status-msg"
+            style="display: none; margin-top: 24px; padding: 20px; background-color: var(--color-paper); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card);">
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Stopka serwisu -->
+    <footer class="site-footer">
+      <div class="container">
+        <nav class="footer-nav" aria-label="Nawigacja w stopce">
+          <a href="#hero" class="footer-nav-link">Start</a>
+          <a href="#podstawy" class="footer-nav-link">Podstawy</a>
+          <a href="#teoria" class="footer-nav-link">Teoria &amp; Gryf</a>
+          <a href="#harmonia" class="footer-nav-link">Harmonia</a>
+          <a href="#songwriting" class="footer-nav-link">Songwriting</a>
+          <a href="#sciagi" class="footer-nav-link">Ściągi</a>
+          <a href="#narzedzia" class="footer-nav-link">Gryf Lab</a>
+          <a href="#wsparcie" class="footer-nav-link">Wsparcie</a>
+        </nav>
+        <div class="footer-content">
+          <div>
+            <div class="footer-brand">Gryfologika</div>
+            <div class="footer-note">Praktyczna teoria muzyki na gryfie dla autorów piosenek, hobbystów i kompozytorów.
+            </div>
+          </div>
+          <div class="footer-note">
+            Projekt niezależny, wolny od reklam, zbudowany dla muzyków
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Pływający przycisk spisu treści na stronie głównej -->
+    <button type="button" id="global-toc-toggle-btn" class="floating-toc-btn" aria-label="Otwórz spis treści kursu">
+      <svg class="audio-svg-icon" width="15" height="15" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M2 3.5h12v1.5H2zm0 4h12v1.5H2zm0 4h8v1.5H2z" />
+      </svg>
+      <span>Spis treści</span>
+    </button>
+
+    <!-- Globalny drawer spisu treści dla strony głównej -->
+    <aside class="site-toc-drawer" id="site-toc-drawer" aria-label="Spis treści portalu" aria-hidden="true">
+      <div class="site-toc-drawer-head">
+        <h2 class="site-toc-drawer-heading">Spis treści</h2>
+        <button type="button" id="site-toc-drawer-close" class="reader-sidebar-close-btn"
+          aria-label="Zamknij spis treści">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <path
+              d="M3.72 3.72a.75.75 0 011.06 0L8 6.94l3.22-3.22a.75.75 0 111.06 1.06L9.06 8l3.22 3.22a.75.75 0 11-1.06 1.06L8 9.06l-3.22 3.22a.75.75 0 01-1.06-1.06L6.94 8 3.72 4.78a.75.75 0 010-1.06z" />
+          </svg>
+        </button>
+      </div>
+      <nav class="site-toc-drawer-nav" id="site-toc-drawer-nav" aria-label="Spis modułów kursu"></nav>
+    </aside>
+    <div class="site-toc-backdrop" id="site-toc-backdrop"></div>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/fretboard.js"></script>
+  <script src="js/course-data.js"></script>
+  <script src="js/reader.js"></script>
+  <script src="js/tools.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

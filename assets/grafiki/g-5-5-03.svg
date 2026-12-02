@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 362">
+<text x="100" y="22" font-size="15" class="g-t g-t-b" text-anchor="middle">pętla A: dom C</text>
+<path d="M131 64.3 Q153.5 64.5 153.6 80.6" class="g-line-s" stroke-width="1.5"/><polygon points="153.7,87 150.4,79.7 156.9,79.7" class="g-fill-muted"/>
+<path d="M153.7 149 Q153.5 171.5 137.4 171.6" class="g-line-s" stroke-width="1.5"/><polygon points="131,171.7 138.3,168.4 138.3,174.9" class="g-fill-muted"/>
+<path d="M69 171.7 Q46.5 171.5 46.4 155.4" class="g-line-s" stroke-width="1.5"/><polygon points="46.3,149 49.6,156.3 43.1,156.3" class="g-fill-muted"/>
+<path d="M46.3 87 Q46.5 64.5 59.4 64.4" class="g-line-ink" stroke-width="3.2"/><polygon points="69,64.3 58.1,69.3 58,59.5" class="g-fill-ink"/>
+<g class="r-tonika"><rect x="73" y="40" width="54" height="32" rx="7" class="g-box-soft" stroke-width="2.2"/></g>
+<g class="r-tonika"><text x="100" y="62" font-size="17" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<rect x="135" y="102" width="54" height="32" rx="7" class="g-box-2"/>
+<text x="162" y="124" font-size="17" class="g-t g-t-b" text-anchor="middle">Am</text>
+<rect x="73" y="164" width="54" height="32" rx="7" class="g-box-2"/>
+<text x="100" y="186" font-size="17" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="11" y="102" width="54" height="32" rx="7" class="g-box-2"/>
+<text x="38" y="124" font-size="17" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="100" y="226" font-size="14" class="g-t g-t-sb" text-anchor="middle">G → C to V → I:</text>
+<text x="100" y="243" font-size="14" class="g-t-m" text-anchor="middle">kadencja doskonała</text>
+<text x="300" y="22" font-size="15" class="g-t g-t-b" text-anchor="middle">pętla B: dom Am</text>
+<path d="M331 64.3 Q353.5 64.5 353.6 80.6" class="g-line-s" stroke-width="1.5"/><polygon points="353.7,87 350.4,79.7 356.9,79.7" class="g-fill-muted"/>
+<path d="M353.7 149 Q353.5 171.5 337.4 171.6" class="g-line-s" stroke-width="1.5"/><polygon points="331,171.7 338.3,168.4 338.3,174.9" class="g-fill-muted"/>
+<path d="M269 171.7 Q246.5 171.5 246.4 155.4" class="g-line-s" stroke-width="1.5"/><polygon points="246.3,149 249.6,156.3 243.1,156.3" class="g-fill-muted"/>
+<path d="M246.3 87 Q246.5 64.5 259.4 64.4" class="g-line-ink" stroke-width="3.2"/><polygon points="269,64.3 258.1,69.3 258,59.5" class="g-fill-ink"/>
+<g class="r-tonika"><rect x="273" y="40" width="54" height="32" rx="7" class="g-box-soft" stroke-width="2.2"/></g>
+<g class="r-tonika"><text x="300" y="62" font-size="17" class="g-t-r g-t-b" text-anchor="middle">Am</text></g>
+<rect x="335" y="102" width="54" height="32" rx="7" class="g-box-2"/>
+<text x="362" y="124" font-size="17" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="273" y="164" width="54" height="32" rx="7" class="g-box-2"/>
+<text x="300" y="186" font-size="17" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="211" y="102" width="54" height="32" rx="7" class="g-box-2"/>
+<text x="238" y="124" font-size="17" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="300" y="226" font-size="14" class="g-t g-t-sb" text-anchor="middle">G → Am zamiast G → C:</text>
+<text x="300" y="243" font-size="14" class="g-t-m" text-anchor="middle">C nie dostaje kropki</text>
+<line x1="200" y1="40" x2="200" y2="246" class="g-line" stroke-width="1"/>
+<text x="200" y="280" font-size="14" class="g-t g-t-sb" text-anchor="middle">ten sam zbiór dźwięków</text>
+<rect x="28" y="290" width="44" height="30" rx="5" class="g-box-2"/>
+<text x="50" y="310.5" font-size="16" class="g-t g-t-b" text-anchor="middle">C</text>
+<rect x="78" y="290" width="44" height="30" rx="5" class="g-box-2"/>
+<text x="100" y="310.5" font-size="16" class="g-t g-t-b" text-anchor="middle">D</text>
+<rect x="128" y="290" width="44" height="30" rx="5" class="g-box-2"/>
+<text x="150" y="310.5" font-size="16" class="g-t g-t-b" text-anchor="middle">E</text>
+<rect x="178" y="290" width="44" height="30" rx="5" class="g-box-2"/>
+<text x="200" y="310.5" font-size="16" class="g-t g-t-b" text-anchor="middle">F</text>
+<rect x="228" y="290" width="44" height="30" rx="5" class="g-box-2"/>
+<text x="250" y="310.5" font-size="16" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="278" y="290" width="44" height="30" rx="5" class="g-box-2"/>
+<text x="300" y="310.5" font-size="16" class="g-t g-t-b" text-anchor="middle">A</text>
+<rect x="328" y="290" width="44" height="30" rx="5" class="g-box-2"/>
+<text x="350" y="310.5" font-size="16" class="g-t g-t-b" text-anchor="middle">B</text>
+<g class="r-tonika"><rect x="12" y="338" width="26" height="18" rx="5" class="g-box-soft" stroke-width="2"/></g>
+<text x="46" y="352" font-size="14" class="g-t">dom (centrum)</text>
+<line x1="170" y1="347" x2="200" y2="347" class="g-line-ink" stroke-width="3.2"/>
+<text x="208" y="352" font-size="14" class="g-t">powrót na początek pętli</text>
+</svg>

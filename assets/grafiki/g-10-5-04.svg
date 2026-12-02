@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 516">
+<g class="r-tonika"><text x="220" y="22" font-size="15" class="g-t-r g-t-b" text-anchor="middle">ta sama tonika D</text></g>
+<g class="k-1"><rect x="14" y="38" width="412" height="222" rx="10" class="g-box-soft-n"/></g>
+<text x="28" y="64" font-size="15" class="g-t g-t-b">zwrotka: D miksolidyjski</text>
+<rect x="34" y="82" width="78" height="44" rx="6" class="g-paper"/>
+<g class="r-tonika"><rect x="34" y="82" width="78" height="44" rx="6" class="g-line-r" stroke-width="2.6"/></g>
+<text x="73" y="110.5" font-size="18" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="73" y="146" font-size="14" class="g-t g-t-sb" text-anchor="middle">I</text>
+<rect x="132" y="82" width="78" height="44" rx="6" class="g-paper"/>
+<g class="r-charakterystyczny"><rect x="132" y="82" width="78" height="44" rx="6" class="g-line-r" stroke-width="2.6"/></g>
+<text x="171" y="110.5" font-size="18" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="171" y="146" font-size="14" class="g-t g-t-sb" text-anchor="middle">bVII</text>
+<rect x="230" y="82" width="78" height="44" rx="6" class="g-paper"/>
+<rect x="230" y="82" width="78" height="44" rx="6" class="g-line-s" stroke-width="1.2"/>
+<text x="269" y="110.5" font-size="18" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="269" y="146" font-size="14" class="g-t g-t-sb" text-anchor="middle">IV</text>
+<rect x="328" y="82" width="78" height="44" rx="6" class="g-paper"/>
+<g class="r-tonika"><rect x="328" y="82" width="78" height="44" rx="6" class="g-line-r" stroke-width="2.6"/></g>
+<text x="367" y="110.5" font-size="18" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="367" y="146" font-size="14" class="g-t g-t-sb" text-anchor="middle">I</text>
+<g class="r-charakterystyczny"><text x="171" y="168" font-size="13" class="g-t-r g-t-b" text-anchor="middle">C = ♭7, brak dźwięku prowadzącego</text></g>
+<text x="28" y="203" font-size="13" class="g-t-m g-t-sb">skala:</text>
+<text x="76" y="203" font-size="13" class="g-t g-t-b">D miksolidyjski</text>
+<rect x="196" y="186" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="196" y="186" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="210" y="203" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text>
+<rect x="228" y="186" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="228" y="186" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="242" y="203" font-size="13" class="g-t g-t-b" text-anchor="middle">E</text>
+<rect x="260" y="186" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="260" y="186" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="274" y="203" font-size="13" class="g-t g-t-b" text-anchor="middle">F♯</text>
+<rect x="292" y="186" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="292" y="186" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="306" y="203" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="324" y="186" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="324" y="186" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="338" y="203" font-size="13" class="g-t g-t-b" text-anchor="middle">A</text>
+<rect x="356" y="186" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="356" y="186" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="370" y="203" font-size="13" class="g-t g-t-b" text-anchor="middle">B</text>
+<g class="r-charakterystyczny"><rect x="388" y="186" width="28" height="24" rx="5" class="g-box-r"/></g>
+<g class="r-charakterystyczny"><text x="402" y="203" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<text x="220" y="246" font-size="13.5" class="g-t g-t-i" text-anchor="middle">vamp, centrum bez dominanty</text>
+<g>
+<line x1="220" y1="264" x2="220" y2="279.6" class="g-line-s" stroke-width="2"/>
+<polygon points="220,286 216.7,278.7 223.3,278.7" class="g-fill-muted"/>
+</g>
+<g class="k-6"><rect x="14" y="290" width="412" height="222" rx="10" class="g-box-soft-n"/></g>
+<text x="28" y="316" font-size="15" class="g-t g-t-b">refren: D-dur funkcyjny</text>
+<rect x="34" y="350" width="78" height="44" rx="6" class="g-paper"/>
+<rect x="34" y="350" width="78" height="44" rx="6" class="g-line-s" stroke-width="1.2"/>
+<text x="73" y="378.5" font-size="18" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="73" y="414" font-size="14" class="g-t g-t-sb" text-anchor="middle">IV</text>
+<rect x="132" y="350" width="78" height="44" rx="6" class="g-paper"/>
+<g class="r-prowadzacy"><rect x="132" y="350" width="78" height="44" rx="6" class="g-line-r" stroke-width="2.6"/></g>
+<text x="171" y="378.5" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<text x="171" y="414" font-size="14" class="g-t g-t-sb" text-anchor="middle">V7</text>
+<rect x="230" y="350" width="78" height="44" rx="6" class="g-paper"/>
+<g class="r-tonika"><rect x="230" y="350" width="78" height="44" rx="6" class="g-line-r" stroke-width="2.6"/></g>
+<text x="269" y="378.5" font-size="18" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="269" y="414" font-size="14" class="g-t g-t-sb" text-anchor="middle">I</text>
+<rect x="328" y="350" width="78" height="44" rx="6" class="g-paper"/>
+<g class="r-tonika"><rect x="328" y="350" width="78" height="44" rx="6" class="g-line-r" stroke-width="2.6"/></g>
+<text x="367" y="378.5" font-size="18" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="367" y="414" font-size="14" class="g-t g-t-sb" text-anchor="middle">I</text>
+<g class="r-prowadzacy">
+<path d="M177 346 Q220 332 257.7 344.3" class="g-line-r" stroke-width="2"/>
+<polygon points="263,346 256,346.7 257.8,341.3" class="g-fill-ri"/>
+</g>
+<g class="r-prowadzacy"><text x="171" y="436" font-size="13" class="g-t-r g-t-b" text-anchor="middle">C♯: dźwięk prowadzący do D</text></g>
+<text x="28" y="471" font-size="13" class="g-t-m g-t-sb">skala:</text>
+<text x="76" y="471" font-size="13" class="g-t g-t-b">D-dur</text>
+<rect x="196" y="454" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="196" y="454" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="210" y="471" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text>
+<rect x="228" y="454" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="228" y="454" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="242" y="471" font-size="13" class="g-t g-t-b" text-anchor="middle">E</text>
+<rect x="260" y="454" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="260" y="454" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="274" y="471" font-size="13" class="g-t g-t-b" text-anchor="middle">F♯</text>
+<rect x="292" y="454" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="292" y="454" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="306" y="471" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text>
+<rect x="324" y="454" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="324" y="454" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="338" y="471" font-size="13" class="g-t g-t-b" text-anchor="middle">A</text>
+<rect x="356" y="454" width="28" height="24" rx="5" class="g-paper"/>
+<rect x="356" y="454" width="28" height="24" rx="5" class="g-line-s" stroke-width="1"/>
+<text x="370" y="471" font-size="13" class="g-t g-t-b" text-anchor="middle">B</text>
+<g class="r-prowadzacy"><rect x="388" y="454" width="28" height="24" rx="5" class="g-box-r"/></g>
+<g class="r-prowadzacy"><text x="402" y="471" font-size="13" class="g-t-on g-t-b" text-anchor="middle">C♯</text></g>
+<text x="220" y="498" font-size="13.5" class="g-t g-t-i" text-anchor="middle">napięcie i rozwiązanie V7 → I</text>
+</svg>

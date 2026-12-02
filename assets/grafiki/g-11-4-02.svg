@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 480">
+<g class="k-5">
+<rect x="8" y="6" width="424" height="148" rx="8" class="g-box-line-r" stroke-width="1.6"/>
+<rect x="8" y="6" width="8" height="148" rx="4" class="g-box-r"/>
+<text x="30" y="32" font-size="16" class="g-t-r g-t-b">Rym męski</text>
+<circle cx="48" cy="64" r="12" class="g-fill-r"/>
+<text x="30" y="98" font-size="12.5" class="g-t-m">1 sylaba</text>
+<text x="30" y="113" font-size="12.5" class="g-t-m">akcentowana</text>
+<text x="180" y="56" font-size="15" class="g-t">n<tspan class="g-t-r g-t-b" text-decoration="underline">oc</tspan> / m<tspan class="g-t-r g-t-b" text-decoration="underline">oc</tspan></text>
+<text x="180" y="79" font-size="15" class="g-t">dz<tspan class="g-t-r g-t-b" text-decoration="underline">ień</tspan> / c<tspan class="g-t-r g-t-b" text-decoration="underline">ień</tspan></text>
+<text x="180" y="102" font-size="15" class="g-t">s<tspan class="g-t-r g-t-b" text-decoration="underline">am</tspan> / m<tspan class="g-t-r g-t-b" text-decoration="underline">am</tspan></text>
+</g>
+<line x1="30" y1="124" x2="418" y2="124" class="g-line" stroke-width="1"/>
+<text x="30" y="144" font-size="13" class="g-t g-t-i">w polszczyźnie rzadszy: potrzebne słowo jednosylabowe</text>
+<g class="k-6">
+<rect x="8" y="166" width="424" height="148" rx="8" class="g-box-line-r" stroke-width="1.6"/>
+<rect x="8" y="166" width="8" height="148" rx="4" class="g-box-r"/>
+<text x="30" y="192" font-size="16" class="g-t-r g-t-b">Rym żeński</text>
+<circle cx="48" cy="224" r="12" class="g-fill-r"/>
+<circle cx="78" cy="228" r="7" class="g-line-r" stroke-width="2"/>
+<text x="30" y="258" font-size="12.5" class="g-t-m">akcentowana +</text>
+<text x="30" y="273" font-size="12.5" class="g-t-m">nieakcentowana</text>
+<text x="180" y="216" font-size="15" class="g-t">dr<tspan class="g-t-r g-t-b" text-decoration="underline">oga</tspan> / trw<tspan class="g-t-r g-t-b" text-decoration="underline">oga</tspan></text>
+<text x="180" y="239" font-size="15" class="g-t">p<tspan class="g-t-r g-t-b" text-decoration="underline">okój</tspan> / sp<tspan class="g-t-r g-t-b" text-decoration="underline">okój</tspan></text>
+<text x="180" y="262" font-size="15" class="g-t">git<tspan class="g-t-r g-t-b" text-decoration="underline">ara</tspan> / st<tspan class="g-t-r g-t-b" text-decoration="underline">ara</tspan></text>
+</g>
+<line x1="30" y1="284" x2="418" y2="284" class="g-line" stroke-width="1"/>
+<text x="30" y="304" font-size="13" class="g-t g-t-i">w polszczyźnie najczęstszy: akcent na przedostatniej sylabie</text>
+<g class="k-3">
+<rect x="8" y="326" width="424" height="148" rx="8" class="g-box-line-r" stroke-width="1.6"/>
+<rect x="8" y="326" width="8" height="148" rx="4" class="g-box-r"/>
+<text x="30" y="352" font-size="16" class="g-t-r g-t-b">Rym niedokładny</text>
+<circle cx="48" cy="384" r="12" class="g-line-r g-dash" stroke-width="2.4"/>
+<circle cx="78" cy="388" r="7" class="g-line-r g-dash" stroke-width="2"/>
+<text x="30" y="418" font-size="12.5" class="g-t-m">podobnie, nie</text>
+<text x="30" y="433" font-size="12.5" class="g-t-m">identycznie</text>
+<text x="180" y="376" font-size="15" class="g-t">mi<tspan class="g-t-r g-t-b" text-decoration="underline">a</tspan>st<tspan class="g-t-r g-t-b" text-decoration="underline">o</tspan> / j<tspan class="g-t-r g-t-b" text-decoration="underline">a</tspan>sn<tspan class="g-t-r g-t-b" text-decoration="underline">o</tspan></text>
+<text x="180" y="399" font-size="15" class="g-t">dr<tspan class="g-t-r g-t-b" text-decoration="underline">o</tspan>g<tspan class="g-t-r g-t-b" text-decoration="underline">a</tspan> / sł<tspan class="g-t-r g-t-b" text-decoration="underline">o</tspan>w<tspan class="g-t-r g-t-b" text-decoration="underline">a</tspan></text>
+<text x="180" y="422" font-size="15" class="g-t">wi<tspan class="g-t-r g-t-b" text-decoration="underline">e</tspan>cz<tspan class="g-t-r g-t-b" text-decoration="underline">ó</tspan>r / prz<tspan class="g-t-r g-t-b" text-decoration="underline">e</tspan>cz<tspan class="g-t-r g-t-b" text-decoration="underline">u</tspan>ć</text>
+<text x="320" y="422" font-size="13" class="g-t-m">(ó = u)</text>
+</g>
+<line x1="30" y1="444" x2="418" y2="444" class="g-line" stroke-width="1"/>
+<text x="30" y="464" font-size="13" class="g-t g-t-i">większy wybór słów, naturalne brzmienie</text>
+</svg>

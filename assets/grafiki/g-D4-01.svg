@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 552">
+<text x="92" y="24" font-size="13" class="g-t-m g-t-sb" text-anchor="middle">ciążenie</text>
+<text x="192" y="24" font-size="13" class="g-t-m g-t-sb" text-anchor="middle">stopień</text>
+<text x="276" y="24" font-size="13" class="g-t-m g-t-sb" text-anchor="middle">C-dur</text>
+<line x1="140" y1="36" x2="140" y2="476" class="g-line-s" stroke-width="3"/>
+<line x1="244" y1="36" x2="244" y2="476" class="g-line-s" stroke-width="3"/>
+<g class="k-7"><rect x="134" y="441" width="116" height="26" rx="13" class="g-box-r"/><text x="192" y="459.5" font-size="16" class="g-t-on g-t-b" text-anchor="middle">1</text><text x="276" y="459.5" font-size="16" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<rect x="134" y="375" width="116" height="26" rx="13" class="g-box-2"/>
+<text x="192" y="393.5" font-size="16" class="g-t g-t-b" text-anchor="middle">2</text>
+<text x="276" y="393.5" font-size="16" class="g-t g-t-b" text-anchor="middle">D</text>
+<g class="k-7"><rect x="134" y="309" width="116" height="26" rx="13" class="g-box-r"/><text x="192" y="327.5" font-size="16" class="g-t-on g-t-b" text-anchor="middle">3</text><text x="276" y="327.5" font-size="16" class="g-t-r g-t-b" text-anchor="middle">E</text></g>
+<g class="k-2"><rect x="134" y="276" width="116" height="26" rx="13" class="g-box-r"/><text x="192" y="294.5" font-size="16" class="g-t-on g-t-b" text-anchor="middle">4</text><text x="276" y="294.5" font-size="16" class="g-t-r g-t-b" text-anchor="middle">F</text></g>
+<g class="k-7"><rect x="134" y="210" width="116" height="26" rx="13" class="g-box-r"/><text x="192" y="228.5" font-size="16" class="g-t-on g-t-b" text-anchor="middle">5</text><text x="276" y="228.5" font-size="16" class="g-t-r g-t-b" text-anchor="middle">G</text></g>
+<rect x="134" y="144" width="116" height="26" rx="13" class="g-box-2"/>
+<text x="192" y="162.5" font-size="16" class="g-t g-t-b" text-anchor="middle">6</text>
+<text x="276" y="162.5" font-size="16" class="g-t g-t-b" text-anchor="middle">A</text>
+<g class="k-3"><rect x="134" y="78" width="116" height="26" rx="13" class="g-box-r"/><text x="192" y="96.5" font-size="16" class="g-t-on g-t-b" text-anchor="middle">7</text><text x="276" y="96.5" font-size="16" class="g-t-r g-t-b" text-anchor="middle">B</text></g>
+<g class="k-7"><rect x="134" y="45" width="116" height="26" rx="13" class="g-box-r"/><text x="192" y="63.5" font-size="16" class="g-t-on g-t-b" text-anchor="middle">8</text><text x="276" y="63.5" font-size="16" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<path d="M294 320 h6 V291 h-6" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="308" y="310.5" font-size="14" class="g-t g-t-b">P</text>
+<path d="M294 89 h6 V60 h-6" class="g-line-s g-none" stroke-width="1.4"/>
+<text x="308" y="79.5" font-size="14" class="g-t g-t-b">P</text>
+<path d="M129 388 Q77 421 122.2 449.4" class="g-line-s g-none" stroke-width="1.8"/><polygon points="129,454 121.1,452.6 124.8,447.2" class="g-fill-muted"/>
+<path d="M129 157 Q77 190 122.2 218.4" class="g-line-s g-none" stroke-width="1.8"/><polygon points="129,223 121.1,221.6 124.8,216.2" class="g-fill-muted"/>
+<g class="k-2"><path d="M129 289 Q85 305.5 123.3 319.7" class="g-line-r g-none" stroke-width="3.6"/><polygon points="129,322 119,322.4 122.1,314.8" class="g-fill-ri"/></g>
+<g class="k-3"><path d="M129 91 Q85 74.5 123.3 60.3" class="g-line-r g-none" stroke-width="3.6"/><polygon points="129,58 122.1,65.2 119,57.6" class="g-fill-ri"/></g>
+<g class="k-7"><rect x="18" y="497" width="22" height="12" rx="6" class="g-box-r"/></g>
+<text x="46" y="508" font-size="13" class="g-t">1, 3, 5: stabilne (T)</text>
+<g class="k-2"><rect x="186" y="497" width="22" height="12" rx="6" class="g-box-r"/></g>
+<text x="214" y="508" font-size="13" class="g-t">4: półton w dół (S)</text>
+<rect x="18" y="517" width="22" height="12" rx="6" class="g-box-2"/>
+<text x="46" y="528" font-size="13" class="g-t">2, 6: cały ton</text>
+<g class="k-3"><rect x="186" y="517" width="22" height="12" rx="6" class="g-box-r"/></g>
+<text x="214" y="528" font-size="13" class="g-t">7: półton w górę (D)</text>
+<text x="180" y="546" font-size="13" class="g-t-m" text-anchor="middle">grubsza strzałka = silniejsze ciążenie</text>
+</svg>

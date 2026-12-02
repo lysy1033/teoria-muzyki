@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 324">
+<g class="k-7"><path d="M62 60 Q82 32 102 60" class="g-line-r" stroke-width="2"/><text x="82" y="38" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-7"><path d="M108 60 Q128 32 148 60" class="g-line-r" stroke-width="2"/><text x="128" y="38" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-6"><path d="M154 60 Q174 32 194 60" class="g-line-r" stroke-width="3.2"/><text x="174" y="38" font-size="15" class="g-t-r g-t-b" text-anchor="middle">P</text></g>
+<g class="k-7"><path d="M200 60 Q220 32 240 60" class="g-line-r" stroke-width="2"/><text x="220" y="38" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-7"><path d="M246 60 Q266 32 286 60" class="g-line-r" stroke-width="2"/><text x="266" y="38" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-7"><path d="M292 60 Q312 32 332 60" class="g-line-r" stroke-width="2"/><text x="312" y="38" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<g class="k-6"><path d="M338 60 Q358 32 378 60" class="g-line-r" stroke-width="3.2"/><text x="358" y="38" font-size="15" class="g-t-r g-t-b" text-anchor="middle">P</text></g>
+<rect x="36" y="64" width="46" height="120" rx="3" class="g-key-w"/>
+<rect x="82" y="64" width="46" height="120" rx="3" class="g-key-w"/>
+<rect x="128" y="64" width="46" height="120" rx="3" class="g-key-w"/>
+<rect x="174" y="64" width="46" height="120" rx="3" class="g-key-w"/>
+<rect x="220" y="64" width="46" height="120" rx="3" class="g-key-w"/>
+<rect x="266" y="64" width="46" height="120" rx="3" class="g-key-w"/>
+<rect x="312" y="64" width="46" height="120" rx="3" class="g-key-w"/>
+<rect x="358" y="64" width="46" height="120" rx="3" class="g-key-w"/>
+<rect x="68" y="64" width="28" height="74" rx="2.5" class="g-key-b"/>
+<rect x="114" y="64" width="28" height="74" rx="2.5" class="g-key-b"/>
+<rect x="206" y="64" width="28" height="74" rx="2.5" class="g-key-b"/>
+<rect x="252" y="64" width="28" height="74" rx="2.5" class="g-key-b"/>
+<rect x="298" y="64" width="28" height="74" rx="2.5" class="g-key-b"/>
+<text x="59" y="202" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="105" y="202" font-size="14" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="151" y="202" font-size="14" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="197" y="202" font-size="14" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="243" y="202" font-size="14" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="289" y="202" font-size="14" class="g-t g-t-b" text-anchor="middle">A</text>
+<text x="335" y="202" font-size="14" class="g-t g-t-b" text-anchor="middle">B</text>
+<text x="381" y="202" font-size="14" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="k-6"><text x="266" y="244" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">brak czarnego klawisza = półton</text><line x1="174" y1="228" x2="174" y2="192" class="g-line-r" stroke-width="1.8"/><polygon points="174,187 177.3,194.3 170.7,194.3" class="g-fill-ri"/><line x1="358" y1="228" x2="358" y2="192" class="g-line-r" stroke-width="1.8"/><polygon points="358,187 361.3,194.3 354.7,194.3" class="g-fill-ri"/></g>
+<g class="k-7"><text x="118" y="280" font-size="16" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<line x1="130" y1="274.5" x2="140" y2="274.5" class="g-line-s" stroke-width="1.6"/>
+<g class="k-7"><text x="152" y="280" font-size="16" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<line x1="164" y1="274.5" x2="174" y2="274.5" class="g-line-s" stroke-width="1.6"/>
+<g class="k-6"><text x="186" y="280" font-size="16" class="g-t-r g-t-b" text-anchor="middle">P</text></g>
+<line x1="198" y1="274.5" x2="208" y2="274.5" class="g-line-s" stroke-width="1.6"/>
+<g class="k-7"><text x="220" y="280" font-size="16" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<line x1="232" y1="274.5" x2="242" y2="274.5" class="g-line-s" stroke-width="1.6"/>
+<g class="k-7"><text x="254" y="280" font-size="16" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<line x1="266" y1="274.5" x2="276" y2="274.5" class="g-line-s" stroke-width="1.6"/>
+<g class="k-7"><text x="288" y="280" font-size="16" class="g-t-r g-t-b" text-anchor="middle">C</text></g>
+<line x1="300" y1="274.5" x2="310" y2="274.5" class="g-line-s" stroke-width="1.6"/>
+<g class="k-6"><text x="322" y="280" font-size="16" class="g-t-r g-t-b" text-anchor="middle">P</text></g>
+<text x="96" y="280" font-size="13" class="g-t-m" text-anchor="end">wzór:</text>
+<g class="k-7"><line x1="70" y1="309.5" x2="90" y2="309.5" class="g-line-r" stroke-width="2.4"/><text x="96" y="314" font-size="13" class="g-t">C = cały ton (2 półtony)</text></g>
+<g class="k-6"><line x1="266" y1="309.5" x2="286" y2="309.5" class="g-line-r" stroke-width="3.4"/><text x="292" y="314" font-size="13" class="g-t">P = półton</text></g>
+</svg>

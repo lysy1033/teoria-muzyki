@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 462">
+<text x="14" y="22" font-size="15" class="g-t g-t-b">a-moll harmoniczna</text>
+<text x="175.1" y="22" font-size="13" class="g-t-m g-t-b">A B C D E F G♯</text>
+<g class="r-tonika"><rect x="18.4" y="116" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="43.4" y="131" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-tercja"><rect x="18.4" y="92" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="43.4" y="107" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-kwinta"><rect x="18.4" y="68" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="43.4" y="83" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-septyma"><rect x="18.4" y="44" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="16.9" y="42.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-septyma"><text x="43.4" y="59" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">G♯</text></g>
+<text x="43.4" y="156" font-size="12" class="g-t g-t-b" text-anchor="middle">Am(maj7)</text>
+<text x="43.4" y="172" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">i</text>
+<g class="r-tonika"><rect x="77.3" y="116" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="102.3" y="131" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<g class="r-tercja"><rect x="77.3" y="92" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="102.3" y="107" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-kwinta"><rect x="77.3" y="68" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="102.3" y="83" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="r-septyma"><rect x="77.3" y="44" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="102.3" y="59" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<text x="102.3" y="156" font-size="12" class="g-t g-t-b" text-anchor="middle">Bø7</text>
+<text x="102.3" y="172" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">ii°</text>
+<g class="k-3"><rect x="132.1" y="36" width="58" height="142" rx="6" class="g-box-soft-n"/></g>
+<g class="r-tonika"><rect x="136.1" y="116" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="161.1" y="131" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-tercja"><rect x="136.1" y="92" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="161.1" y="107" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-kwinta"><rect x="136.1" y="68" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="134.6" y="66.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-kwinta"><text x="161.1" y="83" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">G♯</text></g>
+<g class="r-septyma"><rect x="136.1" y="44" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="161.1" y="59" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<text x="161.1" y="156" font-size="12" class="g-t g-t-b" text-anchor="middle">Cmaj7♯5</text>
+<text x="161.1" y="172" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">III+</text>
+<g class="r-tonika"><rect x="195" y="116" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="220" y="131" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-tercja"><rect x="195" y="92" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="220" y="107" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="r-kwinta"><rect x="195" y="68" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="220" y="83" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-septyma"><rect x="195" y="44" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="220" y="59" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<text x="220" y="156" font-size="12" class="g-t g-t-b" text-anchor="middle">Dm7</text>
+<text x="220" y="172" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">iv</text>
+<g class="r-tonika"><rect x="253.9" y="116" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="278.9" y="131" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tercja"><rect x="253.9" y="92" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="252.4" y="90.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tercja"><text x="278.9" y="107" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">G♯</text></g>
+<g class="r-kwinta"><rect x="253.9" y="68" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="278.9" y="83" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<g class="r-septyma"><rect x="253.9" y="44" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="278.9" y="59" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<text x="278.9" y="156" font-size="12" class="g-t g-t-b" text-anchor="middle">E7</text>
+<text x="278.9" y="172" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">V</text>
+<g class="r-tonika"><rect x="312.7" y="116" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="337.7" y="131" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<g class="r-tercja"><rect x="312.7" y="92" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="337.7" y="107" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-kwinta"><rect x="312.7" y="68" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="337.7" y="83" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-septyma"><rect x="312.7" y="44" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="337.7" y="59" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<text x="337.7" y="156" font-size="12" class="g-t g-t-b" text-anchor="middle">Fmaj7</text>
+<text x="337.7" y="172" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">VI</text>
+<g class="r-tonika"><rect x="371.6" y="116" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="370.1" y="114.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tonika"><text x="396.6" y="131" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">G♯</text></g>
+<g class="r-tercja"><rect x="371.6" y="92" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="396.6" y="107" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<g class="r-kwinta"><rect x="371.6" y="68" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="396.6" y="83" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-septyma"><rect x="371.6" y="44" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="396.6" y="59" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F</text></g>
+<text x="396.6" y="156" font-size="12" class="g-t g-t-b" text-anchor="middle">G♯dim7</text>
+<text x="396.6" y="172" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">vii°</text>
+<text x="14" y="218" font-size="15" class="g-t g-t-b">a-moll melodyczna</text>
+<text x="166.3" y="218" font-size="13" class="g-t-m g-t-b">A B C D E F♯ G♯</text>
+<g class="r-tonika"><rect x="18.4" y="312" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="43.4" y="327" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-tercja"><rect x="18.4" y="288" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="43.4" y="303" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-kwinta"><rect x="18.4" y="264" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="43.4" y="279" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-septyma"><rect x="18.4" y="240" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="16.9" y="238.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-septyma"><text x="43.4" y="255" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">G♯</text></g>
+<text x="43.4" y="352" font-size="12" class="g-t g-t-b" text-anchor="middle">Am(maj7)</text>
+<text x="43.4" y="368" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">i</text>
+<g class="r-tonika"><rect x="77.3" y="312" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="102.3" y="327" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<g class="r-tercja"><rect x="77.3" y="288" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="102.3" y="303" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-kwinta"><rect x="77.3" y="264" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="75.8" y="262.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-kwinta"><text x="102.3" y="279" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F♯</text></g>
+<g class="r-septyma"><rect x="77.3" y="240" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="102.3" y="255" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<text x="102.3" y="352" font-size="12" class="g-t g-t-b" text-anchor="middle">Bm7</text>
+<text x="102.3" y="368" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">ii</text>
+<g class="k-3"><rect x="132.1" y="232" width="58" height="142" rx="6" class="g-box-soft-n"/></g>
+<g class="r-tonika"><rect x="136.1" y="312" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="161.1" y="327" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-tercja"><rect x="136.1" y="288" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="161.1" y="303" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-kwinta"><rect x="136.1" y="264" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="134.6" y="262.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-kwinta"><text x="161.1" y="279" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">G♯</text></g>
+<g class="r-septyma"><rect x="136.1" y="240" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="161.1" y="255" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<text x="161.1" y="352" font-size="12" class="g-t g-t-b" text-anchor="middle">Cmaj7♯5</text>
+<text x="161.1" y="368" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">III+</text>
+<g class="r-tonika"><rect x="195" y="312" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="220" y="327" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-tercja"><rect x="195" y="288" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="193.5" y="286.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tercja"><text x="220" y="303" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F♯</text></g>
+<g class="r-kwinta"><rect x="195" y="264" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="220" y="279" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-septyma"><rect x="195" y="240" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="220" y="255" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<text x="220" y="352" font-size="12" class="g-t g-t-b" text-anchor="middle">D7</text>
+<text x="220" y="368" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">IV</text>
+<g class="r-tonika"><rect x="253.9" y="312" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tonika"><text x="278.9" y="327" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<g class="r-tercja"><rect x="253.9" y="288" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="252.4" y="286.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tercja"><text x="278.9" y="303" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">G♯</text></g>
+<g class="r-kwinta"><rect x="253.9" y="264" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="278.9" y="279" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<g class="r-septyma"><rect x="253.9" y="240" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="278.9" y="255" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<text x="278.9" y="352" font-size="12" class="g-t g-t-b" text-anchor="middle">E7</text>
+<text x="278.9" y="368" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">V</text>
+<g class="r-tonika"><rect x="312.7" y="312" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="311.2" y="310.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tonika"><text x="337.7" y="327" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F♯</text></g>
+<g class="r-tercja"><rect x="312.7" y="288" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="337.7" y="303" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">A</text></g>
+<g class="r-kwinta"><rect x="312.7" y="264" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="337.7" y="279" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="r-septyma"><rect x="312.7" y="240" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-septyma"><text x="337.7" y="255" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">E</text></g>
+<text x="337.7" y="352" font-size="12" class="g-t g-t-b" text-anchor="middle">F♯ø7</text>
+<text x="337.7" y="368" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">vi°</text>
+<g class="r-tonika"><rect x="371.6" y="312" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="370.1" y="310.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-tonika"><text x="396.6" y="327" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">G♯</text></g>
+<g class="r-tercja"><rect x="371.6" y="288" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-tercja"><text x="396.6" y="303" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">B</text></g>
+<g class="r-kwinta"><rect x="371.6" y="264" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="r-kwinta"><text x="396.6" y="279" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">D</text></g>
+<g class="r-septyma"><rect x="371.6" y="240" width="50" height="21" rx="4" class="g-box-r"/></g>
+<g class="k-3"><rect x="370.1" y="238.5" width="53" height="24" rx="5" class="g-line-r" stroke-width="3"/></g>
+<g class="r-septyma"><text x="396.6" y="255" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">F♯</text></g>
+<text x="396.6" y="352" font-size="12" class="g-t g-t-b" text-anchor="middle">G♯ø7</text>
+<text x="396.6" y="368" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">vii°</text>
+<g class="r-tonika"><rect x="18" y="391" width="16" height="14" rx="3" class="g-box-r"/></g>
+<text x="40" y="402" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja"><rect x="97.7" y="391" width="16" height="14" rx="3" class="g-box-r"/></g>
+<text x="119.7" y="402" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta"><rect x="180.6" y="391" width="16" height="14" rx="3" class="g-box-r"/></g>
+<text x="202.6" y="402" font-size="13" class="g-t">kwinta</text>
+<g class="r-septyma"><rect x="264.1" y="391" width="16" height="14" rx="3" class="g-box-r"/></g>
+<text x="286.1" y="402" font-size="13" class="g-t">septyma</text>
+<g class="k-3"><rect x="18" y="415" width="16" height="14" rx="3" class="g-line-r" stroke-width="3"/></g>
+<text x="42" y="426" font-size="13" class="g-t">obwódka: dźwięk spoza a-moll naturalnej (G♯, F♯)</text>
+<g class="k-3"><rect x="18" y="438" width="16" height="16" rx="3" class="g-box-soft-n"/></g>
+<text x="42" y="450" font-size="13" class="g-t">jasne tło: nowy symbol maj7♯5</text>
+</svg>

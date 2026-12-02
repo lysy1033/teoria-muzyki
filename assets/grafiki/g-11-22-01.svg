@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 558">
+<g class="k-1">
+<text x="10" y="20" font-size="14" class="g-t-r g-t-b">Projekt 1:</text>
+<text x="10" y="38" font-size="14" class="g-t-r g-t-b">druga piosenka</text>
+</g>
+<g class="k-3">
+<rect x="6" y="208" width="200" height="192" rx="6" class="g-box-soft-n"/>
+<text x="42" y="225" font-size="12.5" class="g-t-r g-t-b">tu wstawiasz patenty</text>
+<text x="42" y="240" font-size="12.5" class="g-t-r g-t-b">(min. 3)</text>
+</g>
+<g class="k-1">
+<line x1="22" y1="126" x2="22" y2="448" class="g-line-r" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g class="k-1">
+<circle cx="22" cy="136" r="11" class="g-fill-r"/>
+<text x="22" y="140.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">1</text>
+</g>
+<text x="42" y="141" font-size="13.5" class="g-t">temat w jednym zdaniu</text>
+<g class="k-1">
+<circle cx="22" cy="166" r="11" class="g-fill-r"/>
+<text x="22" y="170.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">2</text>
+</g>
+<text x="42" y="171" font-size="13.5" class="g-t">tonacja i tempo</text>
+<g class="k-1">
+<circle cx="22" cy="196" r="11" class="g-fill-r"/>
+<text x="22" y="200.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">3</text>
+</g>
+<text x="42" y="201" font-size="13.5" class="g-t">szkielet akordów</text>
+<g class="k-1">
+<circle cx="22" cy="277" r="11" class="g-fill-r"/>
+<text x="22" y="281.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">4</text>
+</g>
+<text x="42" y="265" font-size="13.5" class="g-t">dwie przyprawy:</text>
+<text x="42" y="282" font-size="13.5" class="g-t">dominanta wtrącona +</text>
+<text x="42" y="299" font-size="13.5" class="g-t">akord zapożyczony</text>
+<g class="k-1">
+<circle cx="22" cy="324" r="11" class="g-fill-r"/>
+<text x="22" y="328.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">5</text>
+</g>
+<text x="42" y="329" font-size="13.5" class="g-t">melodia i hook</text>
+<g class="k-1">
+<circle cx="22" cy="354" r="11" class="g-fill-r"/>
+<text x="22" y="358.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">6</text>
+</g>
+<text x="42" y="359" font-size="13.5" class="g-t">tekst</text>
+<g class="k-1">
+<circle cx="22" cy="384" r="11" class="g-fill-r"/>
+<text x="22" y="388.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">7</text>
+</g>
+<text x="42" y="389" font-size="13.5" class="g-t">forma i aranżacja</text>
+<g class="k-1">
+<circle cx="22" cy="414" r="11" class="g-fill-r"/>
+<text x="22" y="418.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">8</text>
+</g>
+<text x="42" y="419" font-size="13.5" class="g-t">nagranie</text>
+<g class="k-7">
+<text x="218" y="20" font-size="14" class="g-t-r g-t-b">Projekt 2:</text>
+<text x="218" y="38" font-size="14" class="g-t-r g-t-b">utwór modalny</text>
+</g>
+<g class="k-3">
+<rect x="214" y="178" width="200" height="222" rx="6" class="g-box-soft-n"/>
+<text x="250" y="195" font-size="12.5" class="g-t-r g-t-b">tu wstawiasz patenty</text>
+<text x="250" y="210" font-size="12.5" class="g-t-r g-t-b">(min. 3)</text>
+</g>
+<g class="k-7">
+<line x1="230" y1="126" x2="230" y2="448" class="g-line-r" stroke-width="6" stroke-linecap="round"/>
+</g>
+<g class="k-7">
+<circle cx="230" cy="136" r="11" class="g-fill-r"/>
+<text x="230" y="140.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">1</text>
+</g>
+<text x="250" y="141" font-size="13.5" class="g-t">nastrój → tryb</text>
+<g class="k-7">
+<circle cx="230" cy="166" r="11" class="g-fill-r"/>
+<text x="230" y="170.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">2</text>
+</g>
+<text x="250" y="171" font-size="13.5" class="g-t">centrum i burdon</text>
+<g class="k-7">
+<circle cx="230" cy="238.5" r="11" class="g-fill-r"/>
+<text x="230" y="243.1" font-size="13" class="g-t-on g-t-b" text-anchor="middle">3</text>
+</g>
+<text x="250" y="235" font-size="13.5" class="g-t">vamp z akordem</text>
+<text x="250" y="252" font-size="13.5" class="g-t">charakterystycznym</text>
+<g class="k-7">
+<circle cx="230" cy="277" r="11" class="g-fill-r"/>
+<text x="230" y="281.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">4</text>
+</g>
+<text x="250" y="282" font-size="13.5" class="g-t">riff</text>
+<g class="k-7">
+<circle cx="230" cy="315.5" r="11" class="g-fill-r"/>
+<text x="230" y="320.1" font-size="13" class="g-t-on g-t-b" text-anchor="middle">5</text>
+</g>
+<text x="250" y="312" font-size="13.5" class="g-t">temat z dźwiękiem</text>
+<text x="250" y="329" font-size="13.5" class="g-t">charakterystycznym</text>
+<g class="k-7">
+<circle cx="230" cy="354" r="11" class="g-fill-r"/>
+<text x="230" y="358.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">6</text>
+</g>
+<text x="250" y="359" font-size="13.5" class="g-t">część B: kontrast</text>
+<g class="k-7">
+<circle cx="230" cy="384" r="11" class="g-fill-r"/>
+<text x="230" y="388.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">7</text>
+</g>
+<text x="250" y="389" font-size="13.5" class="g-t">forma i faktura</text>
+<g class="k-7">
+<circle cx="230" cy="414" r="11" class="g-fill-r"/>
+<text x="230" y="418.6" font-size="13" class="g-t-on g-t-b" text-anchor="middle">8</text>
+</g>
+<text x="250" y="419" font-size="13.5" class="g-t">nagranie</text>
+<line x1="22" y1="66" x2="22" y2="124" class="g-line-s g-dash" stroke-width="2"/>
+<circle cx="22" cy="66" r="11" class="g-dot-hollow"/>
+<text x="22" y="70.6" font-size="13" class="g-t-m g-t-b" text-anchor="middle">0</text>
+<text x="42" y="63" font-size="12.5" class="g-t-m">pierwsza piosenka (5.9):</text>
+<text x="42" y="79" font-size="12.5" class="g-t-m">co powtarzam, co poprawiam</text>
+<g class="k-1">
+<path d="M22 448 V466 Q22 478 62 484" class="g-line-r g-none" stroke-width="6"/>
+</g>
+<g class="k-7">
+<path d="M230 448 V466 Q230 478 190 484" class="g-line-r g-none" stroke-width="6"/>
+</g>
+<rect x="40" y="478" width="340" height="70" rx="35" class="g-box" stroke-width="2.2"/>
+<rect x="40" y="478" width="340" height="70" rx="35" class="g-none g-line-ink" stroke-width="2.2"/>
+<text x="210" y="503" font-size="14" class="g-t g-t-b" text-anchor="middle">analiza według mapy tonacji</text>
+<text x="210" y="522" font-size="13" class="g-t" text-anchor="middle">+ karta patentów</text>
+<text x="210" y="539" font-size="13" class="g-t" text-anchor="middle">+ checklista + samoocena</text>
+</svg>

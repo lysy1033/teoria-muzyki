@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380">
+<line x1="8" y1="74" x2="372" y2="74" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="87" x2="372" y2="87" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="100" x2="372" y2="100" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="113" x2="372" y2="113" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="126" x2="372" y2="126" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="182" x2="372" y2="182" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="195" x2="372" y2="195" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="208" x2="372" y2="208" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="221" x2="372" y2="221" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="234" x2="372" y2="234" class="g-staff" stroke-width="1.1"/>
+<line x1="8" y1="74" x2="8" y2="234" class="g-line-ink" stroke-width="1.4"/>
+<line x1="148.5" y1="74" x2="148.5" y2="234" class="g-line-ink" stroke-width="1.2"/>
+<line x1="223" y1="74" x2="223" y2="234" class="g-line-ink" stroke-width="1.2"/>
+<line x1="297.5" y1="74" x2="297.5" y2="234" class="g-line-ink" stroke-width="1.2"/>
+<line x1="372" y1="74" x2="372" y2="234" class="g-line-ink" stroke-width="1.4"/>
+<line x1="368" y1="74" x2="368" y2="234" class="g-line-ink" stroke-width="1.2"/>
+<rect x="370" y="74" width="3.5" height="160" rx="0" class="g-fill-ink"/>
+<text x="14" y="124" font-size="54" class="g-t g-t-music">𝄞</text>
+<text x="14" y="211" font-size="44" class="g-t g-t-music">𝄢</text>
+<text x="58" y="98" font-size="25" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="58" y="124" font-size="25" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="58" y="206" font-size="25" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="58" y="232" font-size="25" class="g-t g-t-b" text-anchor="middle">4</text>
+<text x="111.2" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">Am</text>
+<text x="111.2" y="42" font-size="13" class="g-t-m" text-anchor="middle">vi</text>
+<g class="k-1"><ellipse cx="111.2" cy="93.5" rx="8.6" ry="6.1" transform="rotate(-20 111.2 93.5)" class="g-head-o" stroke-width="2.2"/></g>
+<ellipse cx="111.2" cy="106.5" rx="8.6" ry="6.1" transform="rotate(-20 111.2 106.5)" class="g-head-o" stroke-width="2.2"/>
+<g class="k-3"><ellipse cx="111.2" cy="126" rx="8.6" ry="6.1" transform="rotate(-20 111.2 126)" class="g-head-o" stroke-width="2.2"/></g>
+<ellipse cx="111.2" cy="227.5" rx="8.6" ry="6.1" transform="rotate(-20 111.2 227.5)" class="g-head-o" stroke-width="2.2"/>
+<text x="111.2" y="262" font-size="15" class="g-t g-t-b" text-anchor="middle">A</text>
+<text x="185.8" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">D7</text>
+<text x="185.8" y="42" font-size="13" class="g-t-m" text-anchor="middle">V7/V</text>
+<g class="k-1"><ellipse cx="185.8" cy="93.5" rx="8.6" ry="6.1" transform="rotate(-20 185.8 93.5)" class="g-head-o" stroke-width="2.2"/></g>
+<ellipse cx="185.8" cy="106.5" rx="8.6" ry="6.1" transform="rotate(-20 185.8 106.5)" class="g-head-o" stroke-width="2.2"/>
+<g class="k-3"><ellipse cx="185.8" cy="119.5" rx="8.6" ry="6.1" transform="rotate(-20 185.8 119.5)" class="g-head-o" stroke-width="2.2"/></g>
+<g class="k-3"><text x="165.8" y="129.5" font-size="30" class="g-t-r g-t-music" text-anchor="middle">♯</text></g>
+<ellipse cx="185.8" cy="208" rx="8.6" ry="6.1" transform="rotate(-20 185.8 208)" class="g-head-o" stroke-width="2.2"/>
+<text x="185.8" y="262" font-size="15" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="260.2" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">G7</text>
+<text x="260.2" y="42" font-size="13" class="g-t-m" text-anchor="middle">V7</text>
+<g class="k-1"><ellipse cx="260.2" cy="100" rx="8.6" ry="6.1" transform="rotate(-20 260.2 100)" class="g-head-o" stroke-width="2.2"/></g>
+<ellipse cx="276.2" cy="113" rx="8.6" ry="6.1" transform="rotate(-20 276.2 113)" class="g-head-o" stroke-width="2.2"/>
+<g class="k-3"><ellipse cx="260.2" cy="119.5" rx="8.6" ry="6.1" transform="rotate(-20 260.2 119.5)" class="g-head-o" stroke-width="2.2"/></g>
+<ellipse cx="260.2" cy="234" rx="8.6" ry="6.1" transform="rotate(-20 260.2 234)" class="g-head-o" stroke-width="2.2"/>
+<text x="260.2" y="262" font-size="15" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="334.8" y="24" font-size="17" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="334.8" y="42" font-size="13" class="g-t-m" text-anchor="middle">I</text>
+<g class="k-1"><ellipse cx="334.8" cy="93.5" rx="8.6" ry="6.1" transform="rotate(-20 334.8 93.5)" class="g-head-o" stroke-width="2.2"/></g>
+<ellipse cx="334.8" cy="113" rx="8.6" ry="6.1" transform="rotate(-20 334.8 113)" class="g-head-o" stroke-width="2.2"/>
+<g class="k-3"><ellipse cx="334.8" cy="126" rx="8.6" ry="6.1" transform="rotate(-20 334.8 126)" class="g-head-o" stroke-width="2.2"/></g>
+<ellipse cx="334.8" cy="214.5" rx="8.6" ry="6.1" transform="rotate(-20 334.8 214.5)" class="g-head-o" stroke-width="2.2"/>
+<text x="334.8" y="262" font-size="15" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="8" y="262" font-size="13" class="g-t-m">bas:</text>
+<g class="k-3"><line x1="123.2" y1="126" x2="166.2" y2="120.2" class="g-line-r" stroke-width="2.2"/><polygon points="171.8,119.5 164.9,123.7 164.1,117.2" class="g-fill-ri"/></g>
+<g class="k-3"><line x1="197.8" y1="119.5" x2="240.7" y2="119.5" class="g-line-r" stroke-width="2.2"/><polygon points="246.2,119.5 238.9,122.8 238.9,116.2" class="g-fill-ri"/></g>
+<g class="k-3"><line x1="272.2" y1="119.5" x2="315.2" y2="125.3" class="g-line-r" stroke-width="2.2"/><polygon points="320.8,126 313.1,128.3 313.9,121.8" class="g-fill-ri"/></g>
+<g class="k-1"><line x1="197.8" y1="93.5" x2="240.7" y2="99.3" class="g-line-r" stroke-width="2.2"/><polygon points="246.2,100 238.6,102.3 239.4,95.8" class="g-fill-ri"/></g>
+<g class="k-1"><line x1="272.2" y1="100" x2="315.2" y2="94.2" class="g-line-r" stroke-width="2.2"/><polygon points="320.8,93.5 313.9,97.7 313.1,91.2" class="g-fill-ri"/></g>
+<g class="k-1"><line x1="123.2" y1="93.5" x2="166.2" y2="93.5" class="g-line-r" stroke-width="2.2"/><polygon points="171.8,93.5 164.4,96.8 164.4,90.2" class="g-fill-ri"/></g>
+<line x1="121.2" y1="227.5" x2="169.2" y2="209.7" class="g-line-s" stroke-width="1.6"/><polygon points="173.8,208 168.8,212.9 166.8,207.5" class="g-fill-muted"/>
+<line x1="195.8" y1="208" x2="243.9" y2="231.8" class="g-line-s" stroke-width="1.6"/><polygon points="248.2,234 241.3,233.7 243.8,228.6" class="g-fill-muted"/>
+<line x1="270.2" y1="234" x2="318.2" y2="216.2" class="g-line-s" stroke-width="1.6"/><polygon points="322.8,214.5 317.8,219.4 315.8,214" class="g-fill-muted"/>
+<g class="k-3"><line x1="8" y1="293" x2="28" y2="293" class="g-line-r" stroke-width="3"/></g>
+<text x="36" y="298" font-size="14" class="g-t"><tspan class="g-t-b">tenor: </tspan><tspan>E → F# → F → E (półtonami)</tspan></text>
+<g class="k-1"><line x1="8" y1="317" x2="28" y2="317" class="g-line-r" stroke-width="3"/></g>
+<text x="36" y="322" font-size="14" class="g-t"><tspan class="g-t-b">sopran: </tspan><tspan>C → C → B → C</tspan></text>
+<text x="36" y="346" font-size="13" class="g-t-m">septyma C w D7 schodzi do B, a B wraca do C</text>
+<line x1="8" y1="365" x2="28" y2="365" class="g-line-s" stroke-width="2"/>
+<text x="36" y="370" font-size="14" class="g-t"><tspan class="g-t-b">bas: </tspan><tspan>A → D → G → C</tspan></text>
+</svg>

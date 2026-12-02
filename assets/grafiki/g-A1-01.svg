@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 259">
+<text x="104" y="18" font-size="13.5" class="g-t g-t-b" text-anchor="middle">gitara na kolanach, z góry</text>
+<text x="326" y="18" font-size="13.5" class="g-t g-t-b" text-anchor="middle">tabulatura</text>
+<text x="104" y="44" font-size="12.5" class="g-t-m" text-anchor="middle">najdalej od ciebie</text>
+<text x="104" y="229" font-size="12.5" class="g-t-m" text-anchor="middle">najbliżej ciebie</text>
+<polygon points="8,63 30,73 30,205 8,215" class="g-wood"/>
+<rect x="34" y="73" width="166" height="132" rx="2" class="g-wood"/>
+<rect x="30" y="73" width="6" height="132" rx="1.5" class="g-nut"/>
+<line x1="77" y1="73" x2="77" y2="205" class="g-fret" stroke-width="2"/>
+<line x1="118" y1="73" x2="118" y2="205" class="g-fret" stroke-width="2"/>
+<line x1="159" y1="73" x2="159" y2="205" class="g-fret" stroke-width="2"/>
+<line x1="200" y1="73" x2="200" y2="205" class="g-fret" stroke-width="2"/>
+<circle cx="138.5" cy="139" r="4.5" class="g-inlay"/>
+<g class="k-6">
+<line x1="14" y1="84" x2="200" y2="84" class="g-line-r" stroke-width="1.6"/>
+</g>
+<line x1="14" y1="106" x2="200" y2="106" class="g-string" stroke-width="1.4"/>
+<line x1="14" y1="128" x2="200" y2="128" class="g-string" stroke-width="1.8"/>
+<line x1="14" y1="150" x2="200" y2="150" class="g-string" stroke-width="2.2"/>
+<line x1="14" y1="172" x2="200" y2="172" class="g-string" stroke-width="2.6"/>
+<line x1="14" y1="194" x2="200" y2="194" class="g-string" stroke-width="3"/>
+<g class="k-6">
+<line x1="260" y1="84" x2="392" y2="84" class="g-line-r" stroke-width="1.8"/>
+</g>
+<line x1="260" y1="106" x2="392" y2="106" class="g-line-s" stroke-width="1.2"/>
+<line x1="260" y1="128" x2="392" y2="128" class="g-line-s" stroke-width="1.2"/>
+<line x1="260" y1="150" x2="392" y2="150" class="g-line-s" stroke-width="1.2"/>
+<line x1="260" y1="172" x2="392" y2="172" class="g-line-s" stroke-width="1.2"/>
+<line x1="260" y1="194" x2="392" y2="194" class="g-line-s" stroke-width="1.2"/>
+<g class="k-6">
+<line x1="204" y1="84" x2="220" y2="84" class="g-line-r g-dash" stroke-width="1.4"/>
+<line x1="242" y1="84" x2="252" y2="84" class="g-line-r" stroke-width="1.4"/>
+<polygon points="258,84 252.5,86.4 252.5,81.6" class="g-fill-ri"/>
+<circle cx="231" cy="84" r="9.5" class="g-dot"/>
+<text x="231" y="88.4" font-size="12.5" class="g-dot-t" text-anchor="middle">1</text>
+</g>
+<line x1="204" y1="106" x2="220" y2="106" class="g-line-s g-dash" stroke-width="1.4"/>
+<line x1="242" y1="106" x2="252" y2="106" class="g-line-s" stroke-width="1.4"/>
+<polygon points="258,106 252.5,108.4 252.5,103.6" class="g-fill-muted"/>
+<circle cx="231" cy="106" r="9.5" class="g-dot-hollow"/>
+<text x="231" y="110.4" font-size="12.5" class="g-t g-t-b" text-anchor="middle">2</text>
+<line x1="204" y1="128" x2="220" y2="128" class="g-line-s g-dash" stroke-width="1.4"/>
+<line x1="242" y1="128" x2="252" y2="128" class="g-line-s" stroke-width="1.4"/>
+<polygon points="258,128 252.5,130.4 252.5,125.6" class="g-fill-muted"/>
+<circle cx="231" cy="128" r="9.5" class="g-dot-hollow"/>
+<text x="231" y="132.4" font-size="12.5" class="g-t g-t-b" text-anchor="middle">3</text>
+<line x1="204" y1="150" x2="220" y2="150" class="g-line-s g-dash" stroke-width="1.4"/>
+<line x1="242" y1="150" x2="252" y2="150" class="g-line-s" stroke-width="1.4"/>
+<polygon points="258,150 252.5,152.4 252.5,147.6" class="g-fill-muted"/>
+<circle cx="231" cy="150" r="9.5" class="g-dot-hollow"/>
+<text x="231" y="154.4" font-size="12.5" class="g-t g-t-b" text-anchor="middle">4</text>
+<line x1="204" y1="172" x2="220" y2="172" class="g-line-s g-dash" stroke-width="1.4"/>
+<line x1="242" y1="172" x2="252" y2="172" class="g-line-s" stroke-width="1.4"/>
+<polygon points="258,172 252.5,174.4 252.5,169.6" class="g-fill-muted"/>
+<circle cx="231" cy="172" r="9.5" class="g-dot-hollow"/>
+<text x="231" y="176.4" font-size="12.5" class="g-t g-t-b" text-anchor="middle">5</text>
+<line x1="204" y1="194" x2="220" y2="194" class="g-line-s g-dash" stroke-width="1.4"/>
+<line x1="242" y1="194" x2="252" y2="194" class="g-line-s" stroke-width="1.4"/>
+<polygon points="258,194 252.5,196.4 252.5,191.6" class="g-fill-muted"/>
+<circle cx="231" cy="194" r="9.5" class="g-dot-hollow"/>
+<text x="231" y="198.4" font-size="12.5" class="g-t g-t-b" text-anchor="middle">6</text>
+<g class="k-6">
+<text x="392" y="44" font-size="12.5" class="g-t-r g-t-b" text-anchor="end">struna 1.: najcieńsza,</text>
+<text x="392" y="60" font-size="12.5" class="g-t-r" text-anchor="end">brzmi najwyżej</text>
+</g>
+<text x="392" y="229" font-size="12.5" class="g-t g-t-b" text-anchor="end">struna 6.: najgrubsza,</text>
+<text x="392" y="245" font-size="12.5" class="g-t" text-anchor="end">brzmi najniżej</text>
+</svg>

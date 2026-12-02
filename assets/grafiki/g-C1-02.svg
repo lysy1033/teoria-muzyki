@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 223">
+<line x1="10" y1="118" x2="392" y2="118" class="g-staff"/>
+<line x1="10" y1="104" x2="392" y2="104" class="g-staff"/>
+<line x1="10" y1="90" x2="392" y2="90" class="g-staff"/>
+<line x1="10" y1="76" x2="392" y2="76" class="g-staff"/>
+<line x1="10" y1="62" x2="392" y2="62" class="g-staff"/>
+<text x="14" y="118" font-size="56" class="g-t g-t-music">𝄞</text>
+<text x="162" y="22" font-size="14" class="g-t g-t-b" text-anchor="middle">w dół od D4</text>
+<text x="328" y="22" font-size="14" class="g-t g-t-b" text-anchor="middle">w górę od G5</text>
+<line x1="260" y1="8" x2="260" y2="215" class="g-line g-dash" stroke-width="1.2"/>
+<path d="M74.8 125 A11.2 7 0 1 0 97.2 125 A11.2 7 0 1 0 74.8 125 Z M83.1 120.9 A5 3.8 55 1 0 88.9 129.1 A5 3.8 55 1 0 83.1 120.9 Z" class="g-head" fill-rule="evenodd"/>
+<text x="86" y="189" font-size="15" class="g-t g-t-b" text-anchor="middle">D4</text>
+<line x1="107.9" y1="132" x2="140.1" y2="132" class="g-staff" stroke-width="1.3"/>
+<g class="k-6"><path d="M112.8 132 A11.2 7 0 1 0 135.2 132 A11.2 7 0 1 0 112.8 132 Z M121.1 127.9 A5 3.8 55 1 0 126.9 136.1 A5 3.8 55 1 0 121.1 127.9 Z" class="g-head" fill-rule="evenodd"/></g>
+<g class="k-6"><text x="124" y="189" font-size="15" class="g-t-r g-t-b" text-anchor="middle">C4</text><text x="124" y="209" font-size="13" class="g-t-r g-t-b" text-anchor="middle">środkowe C</text></g>
+<line x1="145.9" y1="132" x2="178.1" y2="132" class="g-staff" stroke-width="1.3"/>
+<path d="M150.8 139 A11.2 7 0 1 0 173.2 139 A11.2 7 0 1 0 150.8 139 Z M159.1 134.9 A5 3.8 55 1 0 164.9 143.1 A5 3.8 55 1 0 159.1 134.9 Z" class="g-head" fill-rule="evenodd"/>
+<text x="162" y="189" font-size="15" class="g-t g-t-b" text-anchor="middle">B3</text>
+<line x1="183.9" y1="132" x2="216.1" y2="132" class="g-staff" stroke-width="1.3"/>
+<line x1="183.9" y1="146" x2="216.1" y2="146" class="g-staff" stroke-width="1.3"/>
+<path d="M188.8 146 A11.2 7 0 1 0 211.2 146 A11.2 7 0 1 0 188.8 146 Z M197.1 141.9 A5 3.8 55 1 0 202.9 150.1 A5 3.8 55 1 0 197.1 141.9 Z" class="g-head" fill-rule="evenodd"/>
+<text x="200" y="189" font-size="15" class="g-t g-t-b" text-anchor="middle">A3</text>
+<line x1="221.9" y1="132" x2="254.1" y2="132" class="g-staff" stroke-width="1.3"/>
+<line x1="221.9" y1="146" x2="254.1" y2="146" class="g-staff" stroke-width="1.3"/>
+<path d="M226.8 153 A11.2 7 0 1 0 249.2 153 A11.2 7 0 1 0 226.8 153 Z M235.1 148.9 A5 3.8 55 1 0 240.9 157.1 A5 3.8 55 1 0 235.1 148.9 Z" class="g-head" fill-rule="evenodd"/>
+<text x="238" y="189" font-size="15" class="g-t g-t-b" text-anchor="middle">G3</text>
+<path d="M270.8 55 A11.2 7 0 1 0 293.2 55 A11.2 7 0 1 0 270.8 55 Z M279.1 50.9 A5 3.8 55 1 0 284.9 59.1 A5 3.8 55 1 0 279.1 50.9 Z" class="g-head" fill-rule="evenodd"/>
+<text x="282" y="189" font-size="15" class="g-t g-t-b" text-anchor="middle">G5</text>
+<line x1="296.9" y1="48" x2="329.1" y2="48" class="g-staff" stroke-width="1.3"/>
+<path d="M301.8 48 A11.2 7 0 1 0 324.2 48 A11.2 7 0 1 0 301.8 48 Z M310.1 43.9 A5 3.8 55 1 0 315.9 52.1 A5 3.8 55 1 0 310.1 43.9 Z" class="g-head" fill-rule="evenodd"/>
+<text x="313" y="189" font-size="15" class="g-t g-t-b" text-anchor="middle">A5</text>
+<line x1="327.9" y1="48" x2="360.1" y2="48" class="g-staff" stroke-width="1.3"/>
+<path d="M332.8 41 A11.2 7 0 1 0 355.2 41 A11.2 7 0 1 0 332.8 41 Z M341.1 36.9 A5 3.8 55 1 0 346.9 45.1 A5 3.8 55 1 0 341.1 36.9 Z" class="g-head" fill-rule="evenodd"/>
+<text x="344" y="189" font-size="15" class="g-t g-t-b" text-anchor="middle">B5</text>
+<line x1="358.9" y1="48" x2="391.1" y2="48" class="g-staff" stroke-width="1.3"/>
+<line x1="358.9" y1="34" x2="391.1" y2="34" class="g-staff" stroke-width="1.3"/>
+<path d="M363.8 34 A11.2 7 0 1 0 386.2 34 A11.2 7 0 1 0 363.8 34 Z M372.1 29.9 A5 3.8 55 1 0 377.9 38.1 A5 3.8 55 1 0 372.1 29.9 Z" class="g-head" fill-rule="evenodd"/>
+<text x="375" y="189" font-size="15" class="g-t g-t-b" text-anchor="middle">C6</text>
+</svg>

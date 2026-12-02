@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 552">
+<rect x="32" y="76" width="130" height="390" rx="3" class="g-wood"/>
+<circle cx="97" cy="141" r="4.5" class="g-inlay"/>
+<circle cx="97" cy="193" r="4.5" class="g-inlay"/>
+<circle cx="97" cy="245" r="4.5" class="g-inlay"/>
+<circle cx="97" cy="297" r="4.5" class="g-inlay"/>
+<circle cx="97" cy="453" r="4.5" class="g-inlay"/>
+<circle cx="75" cy="375" r="4.5" class="g-inlay"/>
+<circle cx="119" cy="375" r="4.5" class="g-inlay"/>
+<rect x="32" y="73" width="130" height="6" rx="1.5" class="g-nut"/>
+<line x1="32" y1="102" x2="162" y2="102" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="128" x2="162" y2="128" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="154" x2="162" y2="154" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="180" x2="162" y2="180" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="206" x2="162" y2="206" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="232" x2="162" y2="232" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="258" x2="162" y2="258" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="284" x2="162" y2="284" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="310" x2="162" y2="310" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="336" x2="162" y2="336" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="362" x2="162" y2="362" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="388" x2="162" y2="388" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="414" x2="162" y2="414" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="440" x2="162" y2="440" class="g-fret" stroke-width="2"/>
+<line x1="32" y1="466" x2="162" y2="466" class="g-fret" stroke-width="2"/>
+<line x1="42" y1="62" x2="42" y2="466" class="g-string g-string-dim" stroke-width="2.4"/>
+<text x="42" y="40" font-size="13" class="g-t g-t-b g-t-mono g-string-dim" text-anchor="middle">E</text>
+<line x1="64" y1="62" x2="64" y2="466" class="g-string g-string-dim" stroke-width="2.1"/>
+<text x="64" y="40" font-size="13" class="g-t g-t-b g-t-mono g-string-dim" text-anchor="middle">A</text>
+<line x1="86" y1="62" x2="86" y2="466" class="g-string g-string-dim" stroke-width="1.8"/>
+<text x="86" y="40" font-size="13" class="g-t g-t-b g-t-mono g-string-dim" text-anchor="middle">D</text>
+<line x1="108" y1="62" x2="108" y2="466" class="g-string" stroke-width="1.6"/>
+<text x="108" y="40" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">G</text>
+<line x1="130" y1="62" x2="130" y2="466" class="g-string" stroke-width="1.3"/>
+<text x="130" y="40" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">B</text>
+<line x1="152" y1="62" x2="152" y2="466" class="g-string" stroke-width="1"/>
+<text x="152" y="40" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">e</text>
+<rect x="202" y="76" width="130" height="390" rx="3" class="g-wood"/>
+<circle cx="267" cy="141" r="4.5" class="g-inlay"/>
+<circle cx="267" cy="193" r="4.5" class="g-inlay"/>
+<circle cx="267" cy="245" r="4.5" class="g-inlay"/>
+<circle cx="267" cy="297" r="4.5" class="g-inlay"/>
+<circle cx="267" cy="453" r="4.5" class="g-inlay"/>
+<circle cx="245" cy="375" r="4.5" class="g-inlay"/>
+<circle cx="289" cy="375" r="4.5" class="g-inlay"/>
+<rect x="202" y="73" width="130" height="6" rx="1.5" class="g-nut"/>
+<line x1="202" y1="102" x2="332" y2="102" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="128" x2="332" y2="128" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="154" x2="332" y2="154" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="180" x2="332" y2="180" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="206" x2="332" y2="206" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="232" x2="332" y2="232" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="258" x2="332" y2="258" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="284" x2="332" y2="284" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="310" x2="332" y2="310" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="336" x2="332" y2="336" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="362" x2="332" y2="362" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="388" x2="332" y2="388" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="414" x2="332" y2="414" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="440" x2="332" y2="440" class="g-fret" stroke-width="2"/>
+<line x1="202" y1="466" x2="332" y2="466" class="g-fret" stroke-width="2"/>
+<line x1="212" y1="62" x2="212" y2="466" class="g-string g-string-dim" stroke-width="2.4"/>
+<text x="212" y="40" font-size="13" class="g-t g-t-b g-t-mono g-string-dim" text-anchor="middle">E</text>
+<line x1="234" y1="62" x2="234" y2="466" class="g-string g-string-dim" stroke-width="2.1"/>
+<text x="234" y="40" font-size="13" class="g-t g-t-b g-t-mono g-string-dim" text-anchor="middle">A</text>
+<line x1="256" y1="62" x2="256" y2="466" class="g-string" stroke-width="1.8"/>
+<text x="256" y="40" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">D</text>
+<line x1="278" y1="62" x2="278" y2="466" class="g-string" stroke-width="1.6"/>
+<text x="278" y="40" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">G</text>
+<line x1="300" y1="62" x2="300" y2="466" class="g-string" stroke-width="1.3"/>
+<text x="300" y="40" font-size="13" class="g-t g-t-b g-t-mono" text-anchor="middle">B</text>
+<line x1="322" y1="62" x2="322" y2="466" class="g-string g-string-dim" stroke-width="1"/>
+<text x="322" y="40" font-size="13" class="g-t g-t-b g-t-mono g-string-dim" text-anchor="middle">e</text>
+<text x="97" y="18" font-size="14.5" class="g-t g-t-b" text-anchor="middle">Struny 1-2-3</text>
+<text x="267" y="18" font-size="14.5" class="g-t g-t-b" text-anchor="middle">Struny 2-3-4</text>
+<text x="181" y="93.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">1</text>
+<text x="181" y="119.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">2</text>
+<text x="181" y="145.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">3</text>
+<text x="181" y="171.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">4</text>
+<text x="181" y="197.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">5</text>
+<text x="181" y="223.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">6</text>
+<text x="181" y="249.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">7</text>
+<text x="181" y="275.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">8</text>
+<text x="181" y="301.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">9</text>
+<text x="181" y="327.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">10</text>
+<text x="181" y="353.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">11</text>
+<text x="181" y="379.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">12</text>
+<text x="181" y="405.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">13</text>
+<text x="181" y="431.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">14</text>
+<text x="181" y="457.5" font-size="12.5" class="g-t-m g-t-mono" text-anchor="middle">15</text>
+<rect x="94" y="48" width="72" height="55" rx="7" class="g-none g-line-ink" stroke-width="1.4"/>
+<rect x="71.1" y="65.5" width="16.9" height="20" rx="4" class="g-paper"/>
+<text x="79.5" y="80.5" font-size="14" class="g-t g-t-b" text-anchor="middle">II</text>
+<g class="r-kwinta">
+<circle cx="108" cy="62" r="10" class="g-dot"/>
+<circle cx="108" cy="62" r="13.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="108" y="66.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<g class="r-tonika">
+<circle cx="130" cy="89" r="10" class="g-dot"/>
+<text x="130" y="93.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-tercja">
+<circle cx="152" cy="62" r="10" class="g-dot"/>
+<text x="152" y="66.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<rect x="94" y="127" width="72" height="80" rx="7" class="g-none g-line-ink" stroke-width="1.4"/>
+<rect x="60.4" y="157" width="27.6" height="20" rx="4" class="g-paper"/>
+<text x="74.2" y="172" font-size="14" class="g-t g-t-b" text-anchor="middle">PZ</text>
+<g class="r-tonika">
+<circle cx="108" cy="193" r="10" class="g-dot"/>
+<circle cx="108" cy="193" r="13.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="108" y="197.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-tercja">
+<circle cx="130" cy="193" r="10" class="g-dot"/>
+<text x="130" y="197.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-kwinta">
+<circle cx="152" cy="141" r="10" class="g-dot"/>
+<text x="152" y="145.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<rect x="94" y="257" width="72" height="54" rx="7" class="g-none g-line-ink" stroke-width="1.4"/>
+<rect x="75.5" y="274" width="12.5" height="20" rx="4" class="g-paper"/>
+<text x="81.8" y="289" font-size="14" class="g-t g-t-b" text-anchor="middle">I</text>
+<g class="r-tercja">
+<circle cx="108" cy="297" r="10" class="g-dot"/>
+<circle cx="108" cy="297" r="13.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="108" y="301.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-kwinta">
+<circle cx="130" cy="271" r="10" class="g-dot"/>
+<text x="130" y="275.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<g class="r-tonika">
+<circle cx="152" cy="271" r="10" class="g-dot"/>
+<text x="152" y="275.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<rect x="94" y="361" width="72" height="54" rx="7" class="g-none g-line-ink" stroke-width="1.4"/>
+<rect x="71.1" y="378" width="16.9" height="20" rx="4" class="g-paper"/>
+<text x="79.5" y="393" font-size="14" class="g-t g-t-b" text-anchor="middle">II</text>
+<g class="r-kwinta">
+<circle cx="108" cy="375" r="10" class="g-dot"/>
+<circle cx="108" cy="375" r="13.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="108" y="379.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<g class="r-tonika">
+<circle cx="130" cy="401" r="10" class="g-dot"/>
+<text x="130" y="405.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-tercja">
+<circle cx="152" cy="375" r="10" class="g-dot"/>
+<text x="152" y="379.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<rect x="242" y="48" width="72" height="81" rx="7" class="g-none g-line-ink" stroke-width="1.4"/>
+<text x="320" y="93.5" font-size="14" class="g-t g-t-b">I</text>
+<g class="r-tercja">
+<circle cx="256" cy="115" r="10" class="g-dot"/>
+<circle cx="256" cy="115" r="13.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="256" y="119.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-kwinta">
+<circle cx="278" cy="62" r="10" class="g-dot"/>
+<text x="278" y="66.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<g class="r-tonika">
+<circle cx="300" cy="89" r="10" class="g-dot"/>
+<text x="300" y="93.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<rect x="242" y="179" width="72" height="28" rx="7" class="g-none g-line-ink" stroke-width="1.4"/>
+<text x="320" y="198" font-size="14" class="g-t g-t-b">II</text>
+<g class="r-kwinta">
+<circle cx="256" cy="193" r="10" class="g-dot"/>
+<circle cx="256" cy="193" r="13.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="256" y="197.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<g class="r-tonika">
+<circle cx="278" cy="193" r="10" class="g-dot"/>
+<text x="278" y="197.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-tercja">
+<circle cx="300" cy="193" r="10" class="g-dot"/>
+<text x="300" y="197.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<rect x="242" y="257" width="72" height="80" rx="7" class="g-none g-line-ink" stroke-width="1.4"/>
+<text x="320" y="302" font-size="14" class="g-t g-t-b">PZ</text>
+<g class="r-tonika">
+<circle cx="256" cy="323" r="10" class="g-dot"/>
+<circle cx="256" cy="323" r="13.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="256" y="327.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-tercja">
+<circle cx="278" cy="297" r="10" class="g-dot"/>
+<text x="278" y="301.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-kwinta">
+<circle cx="300" cy="271" r="10" class="g-dot"/>
+<text x="300" y="275.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<rect x="242" y="361" width="72" height="80" rx="7" class="g-none g-line-ink" stroke-width="1.4"/>
+<text x="320" y="406" font-size="14" class="g-t g-t-b">I</text>
+<g class="r-tercja">
+<circle cx="256" cy="427" r="10" class="g-dot"/>
+<circle cx="256" cy="427" r="13.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="256" y="431.5" font-size="12.5" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-kwinta">
+<circle cx="278" cy="375" r="10" class="g-dot"/>
+<text x="278" y="379.5" font-size="12.5" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<g class="r-tonika">
+<circle cx="300" cy="401" r="10" class="g-dot"/>
+<text x="300" y="405.5" font-size="12.5" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<g class="r-tonika">
+<circle cx="11" cy="489.5" r="7" class="g-fill-r"/>
+</g>
+<text x="23" y="494" font-size="13" class="g-t">C = pryma</text>
+<g class="r-tercja">
+<circle cx="111.2" cy="489.5" r="7" class="g-fill-r"/>
+</g>
+<text x="123.2" y="494" font-size="13" class="g-t">E = tercja</text>
+<g class="r-kwinta">
+<circle cx="214.6" cy="489.5" r="7" class="g-fill-r"/>
+</g>
+<text x="226.6" y="494" font-size="13" class="g-t">G = kwinta</text>
+<circle cx="11" cy="513.5" r="7.5" class="g-line-ink" stroke-width="2.4" fill="none"/>
+<text x="27" y="518" font-size="13" class="g-t">obwódka = bas (najniższy dźwięk)</text>
+<text x="4" y="542" font-size="13" class="g-t">PZ = postać zasadnicza, I = I przewrót, II = II przewrót</text>
+</svg>

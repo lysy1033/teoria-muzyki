@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 438">
+<rect x="8" y="8" width="344" height="78" rx="8" class="g-box"/>
+<text x="20" y="33" font-size="16" class="g-t g-t-b">Stroik</text>
+<text x="20" y="55" font-size="13" class="g-t-m">pilnuje:</text>
+<text x="82" y="55" font-size="14" class="g-t g-t-sb">wysokości dźwięków</text>
+<text x="20" y="75" font-size="13" class="g-t-m">używaj:</text>
+<text x="82" y="75" font-size="14" class="g-t">na początku każdej sesji</text>
+<rect x="8" y="94" width="344" height="78" rx="8" class="g-box"/>
+<text x="20" y="119" font-size="16" class="g-t g-t-b">Metronom</text>
+<text x="20" y="141" font-size="13" class="g-t-m">pilnuje:</text>
+<text x="82" y="141" font-size="14" class="g-t g-t-sb">równego pulsu</text>
+<text x="20" y="161" font-size="13" class="g-t-m">używaj:</text>
+<text x="82" y="161" font-size="14" class="g-t">przy technice i rytmie</text>
+<rect x="8" y="180" width="344" height="78" rx="8" class="g-box"/>
+<text x="20" y="205" font-size="16" class="g-t g-t-b">Burdon</text>
+<text x="20" y="227" font-size="13" class="g-t-m">uczy:</text>
+<text x="82" y="227" font-size="14" class="g-t g-t-sb">słyszeć dźwięki względem domu</text>
+<text x="20" y="247" font-size="13" class="g-t-m">używaj:</text>
+<text x="82" y="247" font-size="14" class="g-t">przy skalach i melodiach</text>
+<rect x="8" y="266" width="344" height="78" rx="8" class="g-box"/>
+<text x="20" y="291" font-size="16" class="g-t g-t-b">Backing track</text>
+<text x="20" y="313" font-size="13" class="g-t-m">daje:</text>
+<text x="82" y="313" font-size="14" class="g-t g-t-sb">zespół do grania</text>
+<text x="20" y="333" font-size="13" class="g-t-m">używaj:</text>
+<text x="82" y="333" font-size="14" class="g-t">przy swobodnym graniu melodii</text>
+<rect x="8" y="352" width="344" height="78" rx="8" class="g-box"/>
+<text x="20" y="377" font-size="16" class="g-t g-t-b">Looper</text>
+<text x="20" y="399" font-size="13" class="g-t-m">daje:</text>
+<text x="82" y="399" font-size="14" class="g-t g-t-sb">własny akompaniament</text>
+<text x="20" y="419" font-size="13" class="g-t-m">używaj:</text>
+<text x="82" y="419" font-size="14" class="g-t">przy akordach i komponowaniu</text>
+</svg>

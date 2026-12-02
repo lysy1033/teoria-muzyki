@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 590">
+<text x="12" y="22" font-size="14.5" class="g-t g-t-b">wymiana (sus): tercja wychodzi</text>
+<text x="12" y="59" font-size="16" class="g-t g-t-b">C</text>
+<g class="r-tonika"><circle cx="106" cy="54" r="14" class="g-dot"/><circle cx="106" cy="54" r="17.2" class="g-dot-ring"/><text x="106" y="58.9" font-size="13.5" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="106" y="89" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C</text>
+<g class="r-tercja"><circle cx="182" cy="54" r="14" class="g-dot"/><text x="182" y="58.9" font-size="13.5" class="g-dot-t" text-anchor="middle">3</text></g>
+<text x="182" y="89" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">E</text>
+<g class="r-kwinta"><circle cx="258" cy="54" r="14" class="g-dot"/><text x="258" y="58.9" font-size="13.5" class="g-dot-t" text-anchor="middle">5</text></g>
+<text x="258" y="89" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<text x="12" y="115" font-size="16" class="g-t g-t-b">Csus2</text>
+<g class="r-inne"><circle cx="182" cy="110" r="13" class="g-dot-removed"/><text x="182" y="114.7" font-size="13" class="g-t-m g-t-b" text-anchor="middle">3</text></g>
+<g class="r-tonika"><circle cx="106" cy="110" r="14" class="g-dot"/><circle cx="106" cy="110" r="17.2" class="g-dot-ring"/><text x="106" y="114.9" font-size="13.5" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="106" y="145" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C</text>
+<g class="r-dodany"><circle cx="144" cy="110" r="14" class="g-dot"/><text x="144" y="114.9" font-size="13.5" class="g-dot-t" text-anchor="middle">2</text></g>
+<text x="144" y="145" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">D</text>
+<g class="r-kwinta"><circle cx="258" cy="110" r="14" class="g-dot"/><text x="258" y="114.9" font-size="13.5" class="g-dot-t" text-anchor="middle">5</text></g>
+<text x="258" y="145" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<text x="12" y="171" font-size="16" class="g-t g-t-b">Csus4</text>
+<g class="r-inne"><circle cx="182" cy="166" r="13" class="g-dot-removed"/><text x="182" y="170.7" font-size="13" class="g-t-m g-t-b" text-anchor="middle">3</text></g>
+<g class="r-tonika"><circle cx="106" cy="166" r="14" class="g-dot"/><circle cx="106" cy="166" r="17.2" class="g-dot-ring"/><text x="106" y="170.9" font-size="13.5" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="106" y="201" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C</text>
+<g class="r-dodany"><circle cx="220" cy="166" r="14" class="g-dot"/><text x="220" y="170.9" font-size="13.5" class="g-dot-t" text-anchor="middle">4</text></g>
+<text x="220" y="201" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">F</text>
+<g class="r-kwinta"><circle cx="258" cy="166" r="14" class="g-dot"/><text x="258" y="170.9" font-size="13.5" class="g-dot-t" text-anchor="middle">5</text></g>
+<text x="258" y="201" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<line x1="12" y1="210" x2="388" y2="210" class="g-line" stroke-width="1"/>
+<text x="12" y="234" font-size="14.5" class="g-t g-t-b">dokładka (add, 6): tercja zostaje</text>
+<text x="12" y="271" font-size="16" class="g-t g-t-b">Cadd9</text>
+<g class="r-tonika"><circle cx="106" cy="266" r="14" class="g-dot"/><circle cx="106" cy="266" r="17.2" class="g-dot-ring"/><text x="106" y="270.9" font-size="13.5" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="106" y="301" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C</text>
+<g class="r-tercja"><circle cx="182" cy="266" r="14" class="g-dot"/><text x="182" y="270.9" font-size="13.5" class="g-dot-t" text-anchor="middle">3</text></g>
+<text x="182" y="301" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">E</text>
+<g class="r-kwinta"><circle cx="258" cy="266" r="14" class="g-dot"/><text x="258" y="270.9" font-size="13.5" class="g-dot-t" text-anchor="middle">5</text></g>
+<text x="258" y="301" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<g class="r-dodany"><circle cx="372" cy="266" r="14" class="g-dot"/><text x="372" y="270.9" font-size="13.5" class="g-dot-t" text-anchor="middle">9</text></g>
+<text x="372" y="301" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">D</text>
+<text x="12" y="327" font-size="16" class="g-t g-t-b">C6</text>
+<g class="r-tonika"><circle cx="106" cy="322" r="14" class="g-dot"/><circle cx="106" cy="322" r="17.2" class="g-dot-ring"/><text x="106" y="326.9" font-size="13.5" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="106" y="357" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C</text>
+<g class="r-tercja"><circle cx="182" cy="322" r="14" class="g-dot"/><text x="182" y="326.9" font-size="13.5" class="g-dot-t" text-anchor="middle">3</text></g>
+<text x="182" y="357" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">E</text>
+<g class="r-kwinta"><circle cx="258" cy="322" r="14" class="g-dot"/><text x="258" y="326.9" font-size="13.5" class="g-dot-t" text-anchor="middle">5</text></g>
+<text x="258" y="357" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<g class="r-dodany"><circle cx="296" cy="322" r="14" class="g-dot"/><text x="296" y="326.9" font-size="13.5" class="g-dot-t" text-anchor="middle">6</text></g>
+<text x="296" y="357" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">A</text>
+<text x="12" y="383" font-size="16" class="g-t g-t-b">Cm6</text>
+<g class="r-dodany">
+<text x="316" y="376" font-size="12.5" class="g-t-r g-t-b">seksta</text><text x="316" y="391" font-size="12.5" class="g-t-r g-t-b">wielka!</text>
+</g>
+<g class="r-tonika"><circle cx="106" cy="378" r="14" class="g-dot"/><circle cx="106" cy="378" r="17.2" class="g-dot-ring"/><text x="106" y="382.9" font-size="13.5" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="106" y="413" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C</text>
+<g class="r-tercja"><circle cx="182" cy="378" r="14" class="g-dot"/><text x="182" y="382.9" font-size="13.5" class="g-dot-t" text-anchor="middle">b3</text></g>
+<text x="182" y="413" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">Eb</text>
+<g class="r-kwinta"><circle cx="258" cy="378" r="14" class="g-dot"/><text x="258" y="382.9" font-size="13.5" class="g-dot-t" text-anchor="middle">5</text></g>
+<text x="258" y="413" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<g class="r-dodany"><circle cx="296" cy="378" r="14" class="g-dot"/><text x="296" y="382.9" font-size="13.5" class="g-dot-t" text-anchor="middle">6</text></g>
+<text x="296" y="413" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">A</text>
+<rect x="6" y="432" width="388" height="98" rx="8" class="g-box" stroke-width="1"/>
+<text x="16" y="452" font-size="13" class="g-t-m g-t-sb">dla porównania: C9 ma też septymę (lekcja 6.3)</text>
+<text x="12" y="489" font-size="16" class="g-t g-t-b">C9</text>
+<g class="r-tonika"><circle cx="106" cy="484" r="14" class="g-dot"/><circle cx="106" cy="484" r="17.2" class="g-dot-ring"/><text x="106" y="488.9" font-size="13.5" class="g-dot-t" text-anchor="middle">1</text></g>
+<text x="106" y="519" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">C</text>
+<g class="r-tercja"><circle cx="182" cy="484" r="14" class="g-dot"/><text x="182" y="488.9" font-size="13.5" class="g-dot-t" text-anchor="middle">3</text></g>
+<text x="182" y="519" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">E</text>
+<g class="r-kwinta"><circle cx="258" cy="484" r="14" class="g-dot"/><text x="258" y="488.9" font-size="13.5" class="g-dot-t" text-anchor="middle">5</text></g>
+<text x="258" y="519" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">G</text>
+<g class="r-septyma"><circle cx="334" cy="484" r="14" class="g-dot"/><text x="334" y="488.9" font-size="13.5" class="g-dot-t" text-anchor="middle">b7</text></g>
+<text x="334" y="519" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">Bb</text>
+<g class="r-dodany"><circle cx="372" cy="484" r="14" class="g-dot"/><text x="372" y="488.9" font-size="13.5" class="g-dot-t" text-anchor="middle">9</text></g>
+<text x="372" y="519" font-size="12.5" class="g-t-m g-t-sb" text-anchor="middle">D</text>
+<g class="r-tonika"><circle cx="49.6" cy="551.8" r="6.5" class="g-fill-r"/></g>
+<text x="62.1" y="556" font-size="13" class="g-t">pryma</text>
+<g class="r-tercja"><circle cx="126.2" cy="551.8" r="6.5" class="g-fill-r"/></g>
+<text x="138.7" y="556" font-size="13" class="g-t">tercja</text>
+<g class="r-kwinta"><circle cx="206.1" cy="551.8" r="6.5" class="g-fill-r"/></g>
+<text x="218.6" y="556" font-size="13" class="g-t">kwinta</text>
+<g class="r-dodany"><circle cx="286.7" cy="551.8" r="6.5" class="g-fill-r"/></g>
+<text x="299.2" y="556" font-size="13" class="g-t">2, 4, 6, 9</text>
+<g class="r-septyma"><circle cx="77.7" cy="575.8" r="6.5" class="g-fill-r"/></g>
+<text x="90.2" y="580" font-size="13" class="g-t">septyma</text>
+<circle cx="168.7" cy="575.8" r="6.5" class="g-dot-removed"/>
+<text x="181.2" y="580" font-size="13" class="g-t">tercja, której brakuje</text>
+</svg>

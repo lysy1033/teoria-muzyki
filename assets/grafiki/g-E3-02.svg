@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 374">
+<rect x="8" y="8" width="162" height="50" rx="8" class="g-box"/>
+<text x="89" y="38" font-size="14" class="g-t g-t-b" text-anchor="middle">gitara elektryczna</text>
+<rect x="190" y="8" width="162" height="50" rx="8" class="g-box"/>
+<text x="271" y="30" font-size="14" class="g-t g-t-b" text-anchor="middle">mikrofon</text>
+<text x="271" y="48" font-size="12.5" class="g-t-m" text-anchor="middle">gitara akustyczna, głos</text>
+<line x1="89" y1="60" x2="89" y2="114.8" class="g-line-ink" stroke-width="1.8"/><polygon points="89,122 85.3,113.8 92.7,113.8" class="g-fill-ink"/>
+<rect x="95" y="78" width="76.9" height="20" rx="3" class="g-paper"/>
+<text x="99" y="93" font-size="13" class="g-t g-t-sb">kabel jack</text>
+<line x1="271" y1="60" x2="271" y2="114.8" class="g-line-ink" stroke-width="1.8"/><polygon points="271,122 267.3,113.8 274.7,113.8" class="g-fill-ink"/>
+<rect x="277" y="78" width="73.9" height="20" rx="3" class="g-paper"/>
+<text x="281" y="93" font-size="13" class="g-t g-t-sb">kabel XLR</text>
+<rect x="4" y="122" width="352" height="120" rx="10" class="g-box-2"/>
+<text x="180" y="236" font-size="15" class="g-t g-t-b" text-anchor="middle">interfejs audio</text>
+<rect x="12" y="130" width="154" height="84" rx="6" class="g-box"/>
+<text x="89" y="150" font-size="13" class="g-t g-t-b" text-anchor="middle">wejście INST / Hi-Z</text>
+<circle cx="30" cy="173" r="8" class="g-none g-line-ink" stroke-width="1.6"/>
+<line x1="30" y1="173" x2="35" y2="167" class="g-line-ink" stroke-width="1.6"/>
+<text x="44" y="178" font-size="13" class="g-t-m">czułość</text>
+<g class="k-7"><circle cx="28" cy="198" r="5.5" class="g-fill-r"/></g>
+<g class="k-7"><text x="38" y="203" font-size="13" class="g-t-r g-t-b">OK</text></g>
+<g class="k-6"><circle cx="72" cy="198" r="5.5" class="g-fill-r"/></g>
+<g class="k-6"><text x="82" y="203" font-size="13" class="g-t-r g-t-b">za głośno</text></g>
+<rect x="194" y="130" width="154" height="84" rx="6" class="g-box"/>
+<text x="271" y="150" font-size="13" class="g-t g-t-b" text-anchor="middle">wejście mikrofonowe</text>
+<circle cx="212" cy="173" r="8" class="g-none g-line-ink" stroke-width="1.6"/>
+<line x1="212" y1="173" x2="217" y2="167" class="g-line-ink" stroke-width="1.6"/>
+<text x="226" y="178" font-size="13" class="g-t-m">czułość</text>
+<g class="k-7"><circle cx="210" cy="198" r="5.5" class="g-fill-r"/></g>
+<g class="k-7"><text x="220" y="203" font-size="13" class="g-t-r g-t-b">OK</text></g>
+<g class="k-6"><circle cx="254" cy="198" r="5.5" class="g-fill-r"/></g>
+<g class="k-6"><text x="264" y="203" font-size="13" class="g-t-r g-t-b">za głośno</text></g>
+<text x="338" y="178" font-size="13" class="g-t g-t-sb" text-anchor="end">+ 48V</text>
+<line x1="89" y1="246" x2="89" y2="290.8" class="g-line-ink" stroke-width="1.8"/><polygon points="89,298 85.3,289.8 92.7,289.8" class="g-fill-ink"/>
+<line x1="271" y1="253.2" x2="271" y2="290.8" class="g-line-ink" stroke-width="1.8"/><polygon points="271,298 267.3,289.8 274.7,289.8" class="g-fill-ink"/><polygon points="271,246 274.7,254.2 267.3,254.2" class="g-fill-ink"/>
+<rect x="277" y="262" width="40" height="20" rx="3" class="g-paper"/>
+<text x="281" y="277" font-size="13" class="g-t g-t-sb">USB</text>
+<rect x="8" y="300" width="162" height="66" rx="8" class="g-box"/>
+<text x="89" y="322" font-size="14" class="g-t g-t-b" text-anchor="middle">słuchawki</text>
+<text x="89" y="340" font-size="12.5" class="g-t-m" text-anchor="middle">klik + to, co już</text>
+<text x="89" y="358" font-size="12.5" class="g-t-m" text-anchor="middle">nagrane</text>
+<rect x="190" y="300" width="162" height="66" rx="8" class="g-box"/>
+<text x="271" y="322" font-size="14" class="g-t g-t-b" text-anchor="middle">komputer</text>
+<text x="271" y="340" font-size="12.5" class="g-t-m" text-anchor="middle">z programem DAW</text>
+</svg>

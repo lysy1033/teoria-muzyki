@@ -1,0 +1,298 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 623">
+<text x="31.2" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">E</text>
+<text x="31.2" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">1</text>
+<text x="65.5" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">F</text>
+<text x="65.5" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">♭9</text>
+<text x="99.8" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">F♯</text>
+<text x="99.8" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">9</text>
+<text x="134.2" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">G</text>
+<text x="134.2" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">♯9</text>
+<text x="168.5" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">G♯</text>
+<text x="168.5" y="38" font-size="13" class="g-t g-t-b" text-anchor="middle">A♭</text>
+<text x="168.5" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">3</text>
+<text x="202.8" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">A</text>
+<text x="202.8" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">4</text>
+<text x="202.8" y="72" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">(11)</text>
+<text x="237.2" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">A♯</text>
+<text x="237.2" y="38" font-size="13" class="g-t g-t-b" text-anchor="middle">B♭</text>
+<text x="237.2" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">♯11</text>
+<text x="237.2" y="72" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">♭5</text>
+<text x="271.5" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">B</text>
+<text x="271.5" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">5</text>
+<text x="305.8" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">C</text>
+<text x="305.8" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">♯5</text>
+<text x="305.8" y="72" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">♭13</text>
+<text x="340.2" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">C♯</text>
+<text x="340.2" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">13</text>
+<text x="374.5" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text>
+<text x="374.5" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">♭7</text>
+<text x="408.8" y="24" font-size="13" class="g-t g-t-b" text-anchor="middle">D♯</text>
+<text x="408.8" y="58" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">7</text>
+<text x="14" y="90" font-size="12" class="g-t-m">funkcja względem E7</text>
+<line x1="14" y1="102" x2="426" y2="102" class="g-line-s" stroke-width="1"/>
+<text x="14" y="127" font-size="14.5" class="g-t g-t-b">E miksolidyjski</text>
+<text x="139.9" y="127" font-size="12.5" class="g-t-m">gama A-dur</text>
+<g class="r-tonika">
+<circle cx="31.2" cy="152" r="13" class="g-dot"/>
+<circle cx="31.2" cy="152" r="16" class="g-dot-ring"/>
+</g>
+<g class="r-tonika">
+<text x="31.2" y="156.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<circle cx="65.5" cy="152" r="3" class="g-fill-line"/>
+<g class="r-inne">
+<circle cx="99.8" cy="152" r="13" class="g-dot"/>
+</g>
+<g class="r-inne">
+<text x="99.8" y="156.7" font-size="13" class="g-dot-t" text-anchor="middle">F♯</text>
+</g>
+<circle cx="134.2" cy="152" r="3" class="g-fill-line"/>
+<g class="r-tercja">
+<circle cx="168.5" cy="152" r="13" class="g-dot"/>
+</g>
+<g class="r-tercja">
+<text x="168.5" y="156.7" font-size="13" class="g-dot-t" text-anchor="middle">G♯</text>
+</g>
+<g class="r-inne">
+<circle cx="202.8" cy="152" r="13" class="g-dot"/>
+</g>
+<g class="r-inne">
+<text x="202.8" y="156.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<circle cx="213.8" cy="140" r="6.5" class="g-paper"/>
+<g class="r-inne"><path d="M210.3 136.5 L217.3 143.5 M217.3 136.5 L210.3 143.5" class="g-line-r" stroke-width="2" stroke-linecap="round"/></g>
+<circle cx="237.2" cy="152" r="3" class="g-fill-line"/>
+<g class="r-kwinta">
+<circle cx="271.5" cy="152" r="13" class="g-dot"/>
+</g>
+<g class="r-kwinta">
+<text x="271.5" y="156.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<circle cx="305.8" cy="152" r="3" class="g-fill-line"/>
+<g class="r-inne">
+<circle cx="340.2" cy="152" r="13" class="g-dot"/>
+</g>
+<g class="r-inne">
+<text x="340.2" y="156.7" font-size="13" class="g-dot-t" text-anchor="middle">C♯</text>
+</g>
+<g class="r-septyma">
+<circle cx="374.5" cy="152" r="13" class="g-dot"/>
+</g>
+<g class="r-septyma">
+<text x="374.5" y="156.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<circle cx="408.8" cy="152" r="3" class="g-fill-line"/>
+<text x="14" y="184" font-size="12.5" class="g-t g-t-b">nad czym:</text>
+<text x="80" y="184" font-size="12.5" class="g-t">E7 → A albo statyczny E7</text>
+<line x1="14" y1="198" x2="426" y2="198" class="g-line" stroke-width="1"/>
+<text x="14" y="223" font-size="14.5" class="g-t g-t-b">E frygijska dominanta</text>
+<text x="194.5" y="223" font-size="12.5" class="g-t-m">5. tryb a-moll harmonicznej</text>
+<g class="r-tonika">
+<circle cx="31.2" cy="248" r="13" class="g-dot"/>
+<circle cx="31.2" cy="248" r="16" class="g-dot-ring"/>
+</g>
+<g class="r-tonika">
+<text x="31.2" y="252.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-charakterystyczny">
+<circle cx="65.5" cy="248" r="13" class="g-dot"/>
+</g>
+<g class="r-charakterystyczny">
+<text x="65.5" y="252.7" font-size="13" class="g-dot-t" text-anchor="middle">F</text>
+</g>
+<circle cx="99.8" cy="248" r="3" class="g-fill-line"/>
+<circle cx="134.2" cy="248" r="3" class="g-fill-line"/>
+<g class="r-tercja">
+<circle cx="168.5" cy="248" r="13" class="g-dot"/>
+</g>
+<g class="r-tercja">
+<text x="168.5" y="252.7" font-size="13" class="g-dot-t" text-anchor="middle">G♯</text>
+</g>
+<g class="r-inne">
+<circle cx="202.8" cy="248" r="13" class="g-dot"/>
+</g>
+<g class="r-inne">
+<text x="202.8" y="252.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<circle cx="213.8" cy="236" r="6.5" class="g-paper"/>
+<g class="r-inne"><path d="M210.3 232.5 L217.3 239.5 M217.3 232.5 L210.3 239.5" class="g-line-r" stroke-width="2" stroke-linecap="round"/></g>
+<circle cx="237.2" cy="248" r="3" class="g-fill-line"/>
+<g class="r-kwinta">
+<circle cx="271.5" cy="248" r="13" class="g-dot"/>
+</g>
+<g class="r-kwinta">
+<text x="271.5" y="252.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<g class="r-charakterystyczny">
+<circle cx="305.8" cy="248" r="13" class="g-dot"/>
+</g>
+<g class="r-charakterystyczny">
+<text x="305.8" y="252.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<circle cx="340.2" cy="248" r="3" class="g-fill-line"/>
+<g class="r-septyma">
+<circle cx="374.5" cy="248" r="13" class="g-dot"/>
+</g>
+<g class="r-septyma">
+<text x="374.5" y="252.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<circle cx="408.8" cy="248" r="3" class="g-fill-line"/>
+<text x="14" y="280" font-size="12.5" class="g-t g-t-b">nad czym:</text>
+<text x="80" y="280" font-size="12.5" class="g-t">E7, E7(♭9) → Am</text>
+<line x1="14" y1="294" x2="426" y2="294" class="g-line" stroke-width="1"/>
+<text x="14" y="319" font-size="14.5" class="g-t g-t-b">E lidyjska dominanta</text>
+<text x="182.2" y="319" font-size="12.5" class="g-t-m">4. tryb h-moll melodycznej</text>
+<g class="r-tonika">
+<circle cx="31.2" cy="344" r="13" class="g-dot"/>
+<circle cx="31.2" cy="344" r="16" class="g-dot-ring"/>
+</g>
+<g class="r-tonika">
+<text x="31.2" y="348.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<circle cx="65.5" cy="344" r="3" class="g-fill-line"/>
+<g class="r-inne">
+<circle cx="99.8" cy="344" r="13" class="g-dot"/>
+</g>
+<g class="r-inne">
+<text x="99.8" y="348.7" font-size="13" class="g-dot-t" text-anchor="middle">F♯</text>
+</g>
+<circle cx="134.2" cy="344" r="3" class="g-fill-line"/>
+<g class="r-tercja">
+<circle cx="168.5" cy="344" r="13" class="g-dot"/>
+</g>
+<g class="r-tercja">
+<text x="168.5" y="348.7" font-size="13" class="g-dot-t" text-anchor="middle">G♯</text>
+</g>
+<circle cx="202.8" cy="344" r="3" class="g-fill-line"/>
+<g class="r-charakterystyczny">
+<circle cx="237.2" cy="344" r="13" class="g-dot"/>
+</g>
+<g class="r-charakterystyczny">
+<text x="237.2" y="348.7" font-size="13" class="g-dot-t" text-anchor="middle">A♯</text>
+</g>
+<g class="r-kwinta">
+<circle cx="271.5" cy="344" r="13" class="g-dot"/>
+</g>
+<g class="r-kwinta">
+<text x="271.5" y="348.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<circle cx="305.8" cy="344" r="3" class="g-fill-line"/>
+<g class="r-inne">
+<circle cx="340.2" cy="344" r="13" class="g-dot"/>
+</g>
+<g class="r-inne">
+<text x="340.2" y="348.7" font-size="13" class="g-dot-t" text-anchor="middle">C♯</text>
+</g>
+<g class="r-septyma">
+<circle cx="374.5" cy="344" r="13" class="g-dot"/>
+</g>
+<g class="r-septyma">
+<text x="374.5" y="348.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<circle cx="408.8" cy="344" r="3" class="g-fill-line"/>
+<text x="14" y="376" font-size="12.5" class="g-t g-t-b">nad czym:</text>
+<text x="80" y="376" font-size="12.5" class="g-t">E7♯11; E7 → F♯ (♭VII7 → I)</text>
+<line x1="14" y1="390" x2="426" y2="390" class="g-line" stroke-width="1"/>
+<text x="14" y="415" font-size="14.5" class="g-t g-t-b">E alterowana</text>
+<text x="126.1" y="415" font-size="12.5" class="g-t-m">7. tryb f-moll melodycznej</text>
+<g class="r-tonika">
+<circle cx="31.2" cy="440" r="13" class="g-dot"/>
+<circle cx="31.2" cy="440" r="16" class="g-dot-ring"/>
+</g>
+<g class="r-tonika">
+<text x="31.2" y="444.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<g class="r-charakterystyczny">
+<circle cx="65.5" cy="440" r="13" class="g-dot"/>
+</g>
+<g class="r-charakterystyczny">
+<text x="65.5" y="444.7" font-size="13" class="g-dot-t" text-anchor="middle">F</text>
+</g>
+<circle cx="99.8" cy="440" r="3" class="g-fill-line"/>
+<g class="r-charakterystyczny">
+<circle cx="134.2" cy="440" r="13" class="g-dot"/>
+</g>
+<g class="r-charakterystyczny">
+<text x="134.2" y="444.7" font-size="13" class="g-dot-t" text-anchor="middle">G</text>
+</g>
+<g class="r-tercja">
+<circle cx="168.5" cy="440" r="13" class="g-dot"/>
+</g>
+<g class="r-tercja">
+<text x="168.5" y="444.7" font-size="13" class="g-dot-t" text-anchor="middle">A♭</text>
+</g>
+<circle cx="202.8" cy="440" r="3" class="g-fill-line"/>
+<g class="r-charakterystyczny">
+<circle cx="237.2" cy="440" r="13" class="g-dot"/>
+</g>
+<g class="r-charakterystyczny">
+<text x="237.2" y="444.7" font-size="13" class="g-dot-t" text-anchor="middle">B♭</text>
+</g>
+<circle cx="271.5" cy="440" r="3" class="g-fill-line"/>
+<g class="r-charakterystyczny">
+<circle cx="305.8" cy="440" r="13" class="g-dot"/>
+</g>
+<g class="r-charakterystyczny">
+<text x="305.8" y="444.7" font-size="13" class="g-dot-t" text-anchor="middle">C</text>
+</g>
+<circle cx="340.2" cy="440" r="3" class="g-fill-line"/>
+<g class="r-septyma">
+<circle cx="374.5" cy="440" r="13" class="g-dot"/>
+</g>
+<g class="r-septyma">
+<text x="374.5" y="444.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<circle cx="408.8" cy="440" r="3" class="g-fill-line"/>
+<g class="r-inne">
+<circle cx="271.5" cy="440" r="13" class="g-dot-removed"/>
+</g>
+<line x1="262.5" y1="449" x2="280.5" y2="431" class="g-line-s" stroke-width="1.6"/>
+<text x="271.5" y="470" font-size="12.5" class="g-t-m g-t-b" text-anchor="middle">brak kwinty czystej</text>
+<text x="14" y="490" font-size="12.5" class="g-t g-t-b">nad czym:</text>
+<text x="80" y="490" font-size="12.5" class="g-t">E7alt (np. E7♯9) tuż przed Am</text>
+<line x1="14" y1="504" x2="426" y2="504" class="g-line" stroke-width="1"/>
+<g class="r-tonika">
+<circle cx="28" cy="522" r="12" class="g-dot"/>
+</g>
+<g class="r-tonika">
+<text x="28" y="526.7" font-size="13" class="g-dot-t" text-anchor="middle">E</text>
+</g>
+<text x="48" y="526.6" font-size="13" class="g-t">E: pryma (1)</text>
+<g class="r-tercja">
+<circle cx="236" cy="522" r="12" class="g-dot"/>
+</g>
+<g class="r-tercja">
+<text x="236" y="526.7" font-size="13" class="g-dot-t" text-anchor="middle">G♯</text>
+</g>
+<text x="256" y="526.6" font-size="13" class="g-t">G♯ / A♭: tercja (3)</text>
+<g class="r-kwinta">
+<circle cx="28" cy="550" r="12" class="g-dot"/>
+</g>
+<g class="r-kwinta">
+<text x="28" y="554.7" font-size="13" class="g-dot-t" text-anchor="middle">B</text>
+</g>
+<text x="48" y="554.6" font-size="13" class="g-t">B: kwinta (5)</text>
+<g class="r-septyma">
+<circle cx="236" cy="550" r="12" class="g-dot"/>
+</g>
+<g class="r-septyma">
+<text x="236" y="554.7" font-size="13" class="g-dot-t" text-anchor="middle">D</text>
+</g>
+<text x="256" y="554.6" font-size="13" class="g-t">D: septyma (♭7)</text>
+<g class="r-charakterystyczny">
+<circle cx="28" cy="578" r="12" class="g-dot"/>
+</g>
+<g class="r-charakterystyczny">
+<text x="28" y="582.7" font-size="13" class="g-dot-t" text-anchor="middle">F</text>
+</g>
+<text x="48" y="582.6" font-size="13" class="g-t">dźwięk spoza E miksolidyjskiego</text>
+<g class="r-inne">
+<circle cx="28" cy="606" r="12" class="g-dot"/>
+</g>
+<g class="r-inne">
+<text x="28" y="610.7" font-size="13" class="g-dot-t" text-anchor="middle">A</text>
+</g>
+<circle cx="38" cy="596" r="6" class="g-paper"/>
+<g class="r-inne"><path d="M34.5 592.6 L41.5 599.6 M41.5 592.6 L34.5 599.6" class="g-line-r" stroke-width="2" stroke-linecap="round"/></g>
+<text x="48" y="610.6" font-size="13" class="g-t">pozostałe; krzyżyk: dźwięk unikany (11)</text>
+</svg>

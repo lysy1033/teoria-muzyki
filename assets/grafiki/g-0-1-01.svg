@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 356">
+<g class="k-1"><text x="14" y="25" font-size="16" class="g-t-r g-t-b">Melodia</text></g>
+<text x="85.9" y="25" font-size="13.5" class="g-t-m">śpiew: jeden dźwięk po drugim</text>
+<g class="k-1">
+<rect x="14" y="36" width="372" height="62" rx="8" class="g-box-soft-n"/>
+</g>
+<g class="k-4"><text x="14" y="129" font-size="16" class="g-t-r g-t-b">Harmonia</text></g>
+<text x="101.3" y="129" font-size="13.5" class="g-t-m">akordy: kilka dźwięków naraz</text>
+<g class="k-4">
+<rect x="14" y="140" width="372" height="62" rx="8" class="g-box-soft-n"/>
+</g>
+<g class="k-3"><text x="14" y="233" font-size="16" class="g-t-r g-t-b">Rytm</text></g>
+<text x="68.3" y="233" font-size="13.5" class="g-t-m">bicie: kiedy i jak długo</text>
+<g class="k-3">
+<rect x="14" y="244" width="372" height="62" rx="8" class="g-box-soft-n"/>
+</g>
+<line x1="40" y1="40" x2="40" y2="94" class="g-line g-dash" stroke-width="1"/>
+<line x1="84.3" y1="40" x2="84.3" y2="94" class="g-line g-dash" stroke-width="1"/>
+<line x1="128.6" y1="40" x2="128.6" y2="94" class="g-line g-dash" stroke-width="1"/>
+<line x1="172.9" y1="40" x2="172.9" y2="94" class="g-line g-dash" stroke-width="1"/>
+<line x1="217.2" y1="40" x2="217.2" y2="94" class="g-line g-dash" stroke-width="1"/>
+<line x1="261.5" y1="40" x2="261.5" y2="94" class="g-line g-dash" stroke-width="1"/>
+<line x1="305.8" y1="40" x2="305.8" y2="94" class="g-line g-dash" stroke-width="1"/>
+<line x1="350.1" y1="40" x2="350.1" y2="94" class="g-line g-dash" stroke-width="1"/>
+<line x1="40" y1="144" x2="40" y2="198" class="g-line g-dash" stroke-width="1"/>
+<line x1="84.3" y1="144" x2="84.3" y2="198" class="g-line g-dash" stroke-width="1"/>
+<line x1="128.6" y1="144" x2="128.6" y2="198" class="g-line g-dash" stroke-width="1"/>
+<line x1="172.9" y1="144" x2="172.9" y2="198" class="g-line g-dash" stroke-width="1"/>
+<line x1="217.2" y1="144" x2="217.2" y2="198" class="g-line g-dash" stroke-width="1"/>
+<line x1="261.5" y1="144" x2="261.5" y2="198" class="g-line g-dash" stroke-width="1"/>
+<line x1="305.8" y1="144" x2="305.8" y2="198" class="g-line g-dash" stroke-width="1"/>
+<line x1="350.1" y1="144" x2="350.1" y2="198" class="g-line g-dash" stroke-width="1"/>
+<line x1="40" y1="248" x2="40" y2="302" class="g-line g-dash" stroke-width="1"/>
+<line x1="84.3" y1="248" x2="84.3" y2="302" class="g-line g-dash" stroke-width="1"/>
+<line x1="128.6" y1="248" x2="128.6" y2="302" class="g-line g-dash" stroke-width="1"/>
+<line x1="172.9" y1="248" x2="172.9" y2="302" class="g-line g-dash" stroke-width="1"/>
+<line x1="217.2" y1="248" x2="217.2" y2="302" class="g-line g-dash" stroke-width="1"/>
+<line x1="261.5" y1="248" x2="261.5" y2="302" class="g-line g-dash" stroke-width="1"/>
+<line x1="305.8" y1="248" x2="305.8" y2="302" class="g-line g-dash" stroke-width="1"/>
+<line x1="350.1" y1="248" x2="350.1" y2="302" class="g-line g-dash" stroke-width="1"/>
+<g class="k-1">
+<polyline points="40,84 84.3,69 128.6,54 172.9,84 217.2,84 261.5,69 305.8,54 350.1,84" class="g-line-r" stroke-width="1.6" fill="none"/>
+<circle cx="40" cy="84" r="6.5" class="g-fill-ri"/>
+<circle cx="84.3" cy="69" r="6.5" class="g-fill-ri"/>
+<circle cx="128.6" cy="54" r="6.5" class="g-fill-ri"/>
+<circle cx="172.9" cy="84" r="6.5" class="g-fill-ri"/>
+<circle cx="217.2" cy="84" r="6.5" class="g-fill-ri"/>
+<circle cx="261.5" cy="69" r="6.5" class="g-fill-ri"/>
+<circle cx="305.8" cy="54" r="6.5" class="g-fill-ri"/>
+<circle cx="350.1" cy="84" r="6.5" class="g-fill-ri"/>
+</g>
+<g class="k-4">
+<line x1="40" y1="157" x2="203.2" y2="157" class="g-line-r" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+<circle cx="40" cy="157" r="6.5" class="g-fill-ri"/>
+<line x1="40" y1="172" x2="203.2" y2="172" class="g-line-r" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+<circle cx="40" cy="172" r="6.5" class="g-fill-ri"/>
+<line x1="40" y1="187" x2="203.2" y2="187" class="g-line-r" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+<circle cx="40" cy="187" r="6.5" class="g-fill-ri"/>
+<line x1="217.2" y1="157" x2="378" y2="157" class="g-line-r" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+<circle cx="217.2" cy="157" r="6.5" class="g-fill-ri"/>
+<line x1="217.2" y1="172" x2="378" y2="172" class="g-line-r" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+<circle cx="217.2" cy="172" r="6.5" class="g-fill-ri"/>
+<line x1="217.2" y1="187" x2="378" y2="187" class="g-line-r" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+<circle cx="217.2" cy="187" r="6.5" class="g-fill-ri"/>
+</g>
+<g class="k-3">
+<line x1="40" y1="260" x2="40" y2="290" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="84.3" y1="265" x2="84.3" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="106.4" y1="265" x2="106.4" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="150.8" y1="265" x2="150.8" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="172.9" y1="265" x2="172.9" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="195" y1="265" x2="195" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="217.2" y1="260" x2="217.2" y2="290" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="261.5" y1="265" x2="261.5" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="283.6" y1="265" x2="283.6" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="327.9" y1="265" x2="327.9" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="350.1" y1="265" x2="350.1" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+<line x1="372.2" y1="265" x2="372.2" y2="285" class="g-line-r" stroke-width="4" stroke-linecap="round"/>
+</g>
+<line x1="30" y1="326" x2="377.2" y2="326" class="g-line-s" stroke-width="1.6"/>
+<polygon points="382,326 374.7,329.3 374.7,322.7" class="g-fill-muted"/>
+<text x="30" y="345" font-size="13" class="g-t-m">czas</text>
+<text x="382" y="345" font-size="13" class="g-t-m" text-anchor="end">wszystkie trzy warstwy brzmią naraz</text>
+</svg>

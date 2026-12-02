@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 330">
+<line x1="10" y1="36" x2="370" y2="36" class="g-staff"/>
+<line x1="10" y1="49" x2="370" y2="49" class="g-staff"/>
+<line x1="10" y1="62" x2="370" y2="62" class="g-staff"/>
+<line x1="10" y1="75" x2="370" y2="75" class="g-staff"/>
+<line x1="10" y1="88" x2="370" y2="88" class="g-staff"/>
+<text x="12" y="88" font-size="52" class="g-t g-t-music">𝄞</text>
+<g class="k-3"><line x1="10" y1="49" x2="370" y2="49" class="g-line-r" stroke-width="2.6"/><line x1="10" y1="62" x2="370" y2="62" class="g-line-r" stroke-width="2.6"/></g>
+<rect x="142.2" y="49" width="15.6" height="6.5" class="g-fill-ink"/>
+<rect x="282.2" y="55.5" width="15.6" height="6.5" class="g-fill-ink"/>
+<text x="150" y="118" font-size="15" class="g-t g-t-b" text-anchor="middle">całonutowa</text>
+<text x="150" y="137" font-size="13" class="g-t-m" text-anchor="middle">4 uderzenia</text>
+<g class="k-3"><text x="150" y="155" font-size="13" class="g-t-r g-t-b" text-anchor="middle">wisi pod 4. linią</text></g>
+<text x="290" y="118" font-size="15" class="g-t g-t-b" text-anchor="middle">półnutowa</text>
+<text x="290" y="137" font-size="13" class="g-t-m" text-anchor="middle">2 uderzenia</text>
+<g class="k-3"><text x="290" y="155" font-size="13" class="g-t-r g-t-b" text-anchor="middle">siedzi na 3. linii</text></g>
+<line x1="10" y1="192" x2="370" y2="192" class="g-staff"/>
+<line x1="10" y1="205" x2="370" y2="205" class="g-staff"/>
+<line x1="10" y1="218" x2="370" y2="218" class="g-staff"/>
+<line x1="10" y1="231" x2="370" y2="231" class="g-staff"/>
+<line x1="10" y1="244" x2="370" y2="244" class="g-staff"/>
+<text x="12" y="244" font-size="52" class="g-t g-t-music">𝄞</text>
+<text x="122.8" y="244" font-size="52" class="g-t g-t-music">𝄽</text>
+<text x="222.8" y="244" font-size="52" class="g-t g-t-music">𝄾</text>
+<text x="322.8" y="244" font-size="52" class="g-t g-t-music">𝄿</text>
+<text x="128" y="274" font-size="15" class="g-t g-t-b" text-anchor="middle">ćwierćnutowa</text>
+<text x="128" y="293" font-size="13" class="g-t-m" text-anchor="middle">1 uderzenie</text>
+<text x="228" y="274" font-size="15" class="g-t g-t-b" text-anchor="middle">ósemkowa</text>
+<text x="228" y="293" font-size="13" class="g-t-m" text-anchor="middle">½ uderzenia</text>
+<text x="328" y="274" font-size="15" class="g-t g-t-b" text-anchor="middle">szesnastkowa</text>
+<text x="328" y="293" font-size="13" class="g-t-m" text-anchor="middle">¼ uderzenia</text>
+<text x="190" y="322" font-size="13" class="g-t-m" text-anchor="middle">czas trwania w metrum 4/4</text>
+</svg>

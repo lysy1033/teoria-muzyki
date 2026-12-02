@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 646">
+<rect x="4" y="4" width="352" height="30" rx="6" class="g-box-2"/>
+<text x="14" y="24.5" font-size="15" class="g-t g-t-b">Melodia i hook</text>
+<text x="346" y="24.5" font-size="13" class="g-t-m" text-anchor="end">3 pytania</text>
+<rect x="14" y="47" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="60" font-size="14" class="g-t">refren da się zanucić po jednym razie</text>
+<rect x="14" y="73" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="86" font-size="14" class="g-t">refren wyżej lub szerzej niż zwrotka</text>
+<rect x="14" y="99" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="112" font-size="14" class="g-t">są pauzy na oddech</text>
+<rect x="4" y="128" width="352" height="30" rx="6" class="g-box-2"/>
+<text x="14" y="148.5" font-size="15" class="g-t g-t-b">Harmonia</text>
+<text x="346" y="148.5" font-size="13" class="g-t-m" text-anchor="end">4 pytania</text>
+<rect x="14" y="171" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="184" font-size="14" class="g-t">akordy wspierają nastrój tekstu</text>
+<rect x="14" y="197" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="210" font-size="14" class="g-t">zakończenie brzmi jak zakończenie</text>
+<rect x="14" y="223" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="236" font-size="14" class="g-t">każdy dziwny akord jest po coś</text>
+<rect x="14" y="249" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="262" font-size="14" class="g-t">długie dźwięki melodii nie są unikane</text>
+<rect x="4" y="278" width="352" height="30" rx="6" class="g-box-2"/>
+<text x="14" y="298.5" font-size="15" class="g-t g-t-b">Forma</text>
+<text x="346" y="298.5" font-size="13" class="g-t-m" text-anchor="end">3 pytania</text>
+<rect x="14" y="321" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="334" font-size="14" class="g-t">zwrotka i refren wyraźnie się różnią</text>
+<rect x="14" y="347" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="360" font-size="14" class="g-t">energia rośnie do ostatniego refrenu</text>
+<rect x="14" y="373" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="386" font-size="14" class="g-t">nic nie da się wyciąć</text>
+<rect x="4" y="402" width="352" height="30" rx="6" class="g-box-2"/>
+<text x="14" y="422.5" font-size="15" class="g-t g-t-b">Tekst</text>
+<text x="346" y="422.5" font-size="13" class="g-t-m" text-anchor="end">3 pytania</text>
+<rect x="14" y="445" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="458" font-size="14" class="g-t">temat da się ująć jednym zdaniem</text>
+<rect x="14" y="471" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="484" font-size="14" class="g-t">akcenty słów na mocnych częściach taktu</text>
+<rect x="14" y="497" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="510" font-size="14" class="g-t">tytuł pada w refrenie</text>
+<rect x="4" y="526" width="352" height="30" rx="6" class="g-box-2"/>
+<text x="14" y="546.5" font-size="15" class="g-t g-t-b">Wykonanie</text>
+<text x="346" y="546.5" font-size="13" class="g-t-m" text-anchor="end">3 pytania</text>
+<rect x="14" y="569" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="582" font-size="14" class="g-t">tonacja pasuje do głosu</text>
+<rect x="14" y="595" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="608" font-size="14" class="g-t">gram i śpiewam całość bez zatrzymania</text>
+<rect x="14" y="621" width="15" height="15" rx="2.5" class="g-line-s" stroke-width="1.6"/>
+<text x="38" y="634" font-size="14" class="g-t">test obcego ucha zaliczony</text>
+</svg>

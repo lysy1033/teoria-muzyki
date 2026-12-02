@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 474">
+<g class="k-7"><circle cx="200" cy="86" r="72" class="g-box-soft" stroke-width="2.2"/></g>
+<g class="k-7"><text x="200" y="48" font-size="22" class="g-t-r g-t-b" text-anchor="middle">T</text></g>
+<g class="k-7"><text x="200" y="71" font-size="15" class="g-t-r g-t-b" text-anchor="middle">tonika</text></g>
+<text x="200" y="95" font-size="17" class="g-t g-t-b" text-anchor="middle">I: C</text>
+<text x="200" y="117" font-size="13" class="g-t-m" text-anchor="middle">zastępcy:</text>
+<text x="200" y="134" font-size="13" class="g-t" text-anchor="middle">vi (Am), iii (Em)</text>
+<g class="k-2"><circle cx="84" cy="292" r="72" class="g-box-soft" stroke-width="2.2"/></g>
+<g class="k-2"><text x="84" y="254" font-size="22" class="g-t-r g-t-b" text-anchor="middle">S</text></g>
+<g class="k-2"><text x="84" y="277" font-size="15" class="g-t-r g-t-b" text-anchor="middle">subdominanta</text></g>
+<text x="84" y="301" font-size="17" class="g-t g-t-b" text-anchor="middle">IV: F</text>
+<text x="84" y="323" font-size="13" class="g-t-m" text-anchor="middle">zastępca:</text>
+<text x="84" y="340" font-size="13" class="g-t" text-anchor="middle">ii (Dm)</text>
+<g class="k-3"><circle cx="316" cy="292" r="72" class="g-box-soft" stroke-width="2.2"/></g>
+<g class="k-3"><text x="316" y="254" font-size="22" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<g class="k-3"><text x="316" y="277" font-size="15" class="g-t-r g-t-b" text-anchor="middle">dominanta</text></g>
+<text x="316" y="301" font-size="17" class="g-t g-t-b" text-anchor="middle">V, V7: G, G7</text>
+<text x="316" y="323" font-size="13" class="g-t-m" text-anchor="middle">zastępca:</text>
+<text x="316" y="340" font-size="13" class="g-t" text-anchor="middle">vii° (Bdim)</text>
+<line x1="154.9" y1="147.8" x2="118" y2="213.3" class="g-line-ink" stroke-width="1.8"/><polygon points="114.4,219.6 115.3,210.7 121.7,214.3" class="g-fill-ink"/>
+<line x1="129.1" y1="230.2" x2="166" y2="164.7" class="g-line-s g-dash" stroke-width="1.6"/><polygon points="169.6,158.4 168.7,167.3 162.3,163.7" class="g-fill-muted"/>
+<text x="118" y="196" font-size="14" class="g-t g-t-sb" text-anchor="end">wyjście</text>
+<text x="166" y="196" font-size="13" class="g-t-m g-t-i">spokojny</text>
+<text x="166" y="212" font-size="13" class="g-t-m g-t-i">powrót</text>
+<line x1="160" y1="292" x2="230.8" y2="292" class="g-line-ink" stroke-width="1.8"/><polygon points="238,292 229.8,295.7 229.8,288.3" class="g-fill-ink"/>
+<text x="200" y="260" font-size="14" class="g-t g-t-sb" text-anchor="middle">napięcie</text>
+<text x="200" y="276" font-size="14" class="g-t g-t-sb" text-anchor="middle">rośnie</text>
+<g class="k-3"><line x1="278.7" y1="225.8" x2="243.8" y2="163.7" class="g-line-r" stroke-width="4"/><polygon points="238.3,154 249.5,162.3 239.6,167.9" class="g-fill-ri"/></g>
+<g class="k-3"><text x="282" y="178" font-size="14" class="g-t-r g-t-b">rozwiązanie:</text></g>
+<g class="k-3"><text x="282" y="195" font-size="14" class="g-t-r g-t-b">7→1, 4→3</text></g>
+<text x="200" y="400" font-size="13" class="g-t-m" text-anchor="middle">sąsiedzi na kole kwintowym</text>
+<rect x="48" y="410" width="56" height="34" rx="6" class="g-box g-dash" stroke-width="1.2"/>
+<text x="76" y="433" font-size="16" class="g-t-m" text-anchor="middle">B♭</text>
+<g class="k-2"><rect x="110" y="410" width="56" height="34" rx="6" class="g-box-soft" stroke-width="1.8"/></g>
+<text x="138" y="433" font-size="17" class="g-t g-t-b" text-anchor="middle">F</text>
+<g class="k-2"><text x="138" y="464" font-size="16" class="g-t-r g-t-b" text-anchor="middle">S</text></g>
+<g class="k-7"><rect x="172" y="410" width="56" height="34" rx="6" class="g-box-soft" stroke-width="1.8"/></g>
+<text x="200" y="433" font-size="17" class="g-t g-t-b" text-anchor="middle">C</text>
+<g class="k-7"><text x="200" y="464" font-size="16" class="g-t-r g-t-b" text-anchor="middle">T</text></g>
+<g class="k-3"><rect x="234" y="410" width="56" height="34" rx="6" class="g-box-soft" stroke-width="1.8"/></g>
+<text x="262" y="433" font-size="17" class="g-t g-t-b" text-anchor="middle">G</text>
+<g class="k-3"><text x="262" y="464" font-size="16" class="g-t-r g-t-b" text-anchor="middle">D</text></g>
+<rect x="296" y="410" width="56" height="34" rx="6" class="g-box g-dash" stroke-width="1.2"/>
+<text x="324" y="433" font-size="16" class="g-t-m" text-anchor="middle">D</text>
+</svg>

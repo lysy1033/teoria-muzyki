@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 382">
+<text x="18" y="24" font-size="13" class="g-t g-t-b">spokój</text>
+<g class="k-7">
+<rect x="14" y="42" width="12" height="58" rx="3" class="g-box-r"/>
+</g>
+<text x="40" y="66" font-size="14.5" class="g-t g-t-b">konsonanse najpełniejsze</text>
+<text x="40" y="86" font-size="12.5" class="g-t-m">puste, bardzo stabilne</text>
+<g class="k-7"><rect x="349.9" y="53" width="42.1" height="24" rx="12" class="g-box-r"/><text x="370.9" y="70" font-size="14" class="g-t-on g-t-b" text-anchor="middle">5cz</text></g>
+<g class="k-7"><rect x="301.8" y="53" width="42.1" height="24" rx="12" class="g-box-r"/><text x="322.8" y="70" font-size="14" class="g-t-on g-t-b" text-anchor="middle">8cz</text></g>
+<g class="k-7"><rect x="259" y="53" width="36.8" height="24" rx="12" class="g-box-r"/><text x="277.4" y="70" font-size="14" class="g-t-on g-t-b" text-anchor="middle">1cz</text></g>
+<g class="k-7">
+<rect x="14" y="104" width="12" height="58" rx="3" class="g-box-soft" stroke-width="1.4"/>
+</g>
+<line x1="40" y1="102" x2="392" y2="102" class="g-line" stroke-width="1"/>
+<text x="40" y="128" font-size="14.5" class="g-t g-t-b">konsonanse „ciepłe”</text>
+<text x="40" y="148" font-size="12.5" class="g-t-m">pełne, barwne</text>
+<g class="k-7"><rect x="353.6" y="115" width="38.4" height="24" rx="12" class="g-box-soft" stroke-width="1.5"/><text x="372.8" y="132" font-size="14" class="g-t-r g-t-b" text-anchor="middle">6W</text></g>
+<g class="k-7"><rect x="309.2" y="115" width="38.4" height="24" rx="12" class="g-box-soft" stroke-width="1.5"/><text x="328.4" y="132" font-size="14" class="g-t-r g-t-b" text-anchor="middle">6m</text></g>
+<g class="k-7"><rect x="264.8" y="115" width="38.4" height="24" rx="12" class="g-box-soft" stroke-width="1.5"/><text x="284" y="132" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3W</text></g>
+<g class="k-7"><rect x="220.4" y="115" width="38.4" height="24" rx="12" class="g-box-soft" stroke-width="1.5"/><text x="239.6" y="132" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<g class="k-8">
+<rect x="14" y="166" width="12" height="58" rx="3" class="g-box-soft" stroke-width="1.4"/>
+</g>
+<line x1="40" y1="164" x2="392" y2="164" class="g-line" stroke-width="1"/>
+<text x="40" y="190" font-size="14.5" class="g-t g-t-b">przypadek szczególny</text>
+<text x="40" y="210" font-size="12.5" class="g-t-m">stabilna, w niektórych układach niespokojna</text>
+<g class="k-8"><rect x="349.9" y="177" width="42.1" height="24" rx="12" class="g-box-soft" stroke-width="1.5"/><text x="370.9" y="194" font-size="14" class="g-t-r g-t-b" text-anchor="middle">4cz</text></g>
+<g class="k-6">
+<rect x="14" y="228" width="12" height="58" rx="3" class="g-box-soft" stroke-width="1.4"/>
+</g>
+<line x1="40" y1="226" x2="392" y2="226" class="g-line" stroke-width="1"/>
+<text x="40" y="252" font-size="14.5" class="g-t g-t-b">dysonanse łagodniejsze</text>
+<text x="40" y="272" font-size="12.5" class="g-t-m">lekkie tarcie</text>
+<g class="k-6"><rect x="353.6" y="239" width="38.4" height="24" rx="12" class="g-box-soft" stroke-width="1.5"/><text x="372.8" y="256" font-size="14" class="g-t-r g-t-b" text-anchor="middle">7m</text></g>
+<g class="k-6"><rect x="309.2" y="239" width="38.4" height="24" rx="12" class="g-box-soft" stroke-width="1.5"/><text x="328.4" y="256" font-size="14" class="g-t-r g-t-b" text-anchor="middle">2W</text></g>
+<g class="k-6">
+<rect x="14" y="290" width="12" height="58" rx="3" class="g-box-r"/>
+</g>
+<line x1="40" y1="288" x2="392" y2="288" class="g-line" stroke-width="1"/>
+<text x="40" y="314" font-size="14.5" class="g-t g-t-b">dysonanse ostre</text>
+<text x="40" y="334" font-size="12.5" class="g-t-m">silne tarcie, wyraźny niepokój</text>
+<g class="k-6"><rect x="327" y="301" width="65" height="24" rx="12" class="g-box-r"/><text x="359.5" y="318" font-size="14" class="g-t-on g-t-b" text-anchor="middle">tryton</text></g>
+<g class="k-6"><rect x="282.6" y="301" width="38.4" height="24" rx="12" class="g-box-r"/><text x="301.8" y="318" font-size="14" class="g-t-on g-t-b" text-anchor="middle">7W</text></g>
+<g class="k-6"><rect x="238.2" y="301" width="38.4" height="24" rx="12" class="g-box-r"/><text x="257.4" y="318" font-size="14" class="g-t-on g-t-b" text-anchor="middle">2m</text></g>
+<line x1="20" y1="356" x2="20" y2="374" class="g-line-ink" stroke-width="1.6"/><polygon points="20,374 17.1,367.6 22.9,367.6" class="g-fill-ink"/>
+<text x="34" y="372" font-size="13" class="g-t g-t-b">napięcie</text>
+</svg>

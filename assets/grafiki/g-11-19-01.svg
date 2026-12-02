@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 492">
+<g class="k-3">
+<rect x="8" y="8" width="120" height="104" rx="8" class="g-box-soft"/>
+<text x="68" y="33" font-size="18" class="g-t-r g-t-b" text-anchor="middle">Bb7</text>
+</g>
+<text x="30.7" y="56" font-size="13.5" class="g-t g-t-b">Bb</text>
+<text x="55.1" y="56" font-size="13.5" class="g-t g-t-b">D</text>
+<g class="k-2">
+<text x="71.5" y="56" font-size="13.5" class="g-t-r g-t-b">F</text>
+</g>
+<text x="87.9" y="56" font-size="13.5" class="g-t g-t-b">Ab</text>
+<text x="68" y="80" font-size="12" class="g-t-m" text-anchor="middle">Bb lidyjska</text>
+<text x="68" y="96" font-size="12" class="g-t-m" text-anchor="middle">dominanta</text>
+<text x="68" y="136" font-size="13.5" class="g-t g-t-b" text-anchor="middle">drzwi tylne</text>
+<text x="68" y="154" font-size="12.5" class="g-t" text-anchor="middle">bas cały ton w górę</text>
+<g class="k-3">
+<rect x="140" y="8" width="120" height="104" rx="8" class="g-box-soft"/>
+<text x="200" y="33" font-size="18" class="g-t-r g-t-b" text-anchor="middle">G7</text>
+</g>
+<text x="170.6" y="56" font-size="13.5" class="g-t g-t-b">G</text>
+<text x="187.1" y="56" font-size="13.5" class="g-t g-t-b">B</text>
+<text x="203.5" y="56" font-size="13.5" class="g-t g-t-b">D</text>
+<g class="k-2">
+<text x="219.9" y="56" font-size="13.5" class="g-t-r g-t-b">F</text>
+</g>
+<text x="200" y="80" font-size="12" class="g-t-m" text-anchor="middle">G</text>
+<text x="200" y="96" font-size="12" class="g-t-m" text-anchor="middle">miksolidyjski</text>
+<text x="200" y="136" font-size="13.5" class="g-t g-t-b" text-anchor="middle">drzwi frontowe</text>
+<text x="200" y="154" font-size="12.5" class="g-t" text-anchor="middle">bas kwintę w dół</text>
+<g class="k-3">
+<rect x="272" y="8" width="120" height="104" rx="8" class="g-box-soft"/>
+<text x="332" y="33" font-size="18" class="g-t-r g-t-b" text-anchor="middle">Db7</text>
+</g>
+<text x="290.8" y="56" font-size="13.5" class="g-t g-t-b">Db</text>
+<g class="k-2">
+<text x="315.1" y="56" font-size="13.5" class="g-t-r g-t-b">F</text>
+</g>
+<text x="331.6" y="56" font-size="13.5" class="g-t g-t-b">Ab</text>
+<text x="355.9" y="56" font-size="13.5" class="g-t g-t-b">Cb</text>
+<text x="332" y="80" font-size="12" class="g-t-m" text-anchor="middle">Db lidyjska</text>
+<text x="332" y="96" font-size="12" class="g-t-m" text-anchor="middle">dominanta</text>
+<text x="332" y="136" font-size="13.5" class="g-t g-t-b" text-anchor="middle">drzwi boczne</text>
+<text x="332" y="154" font-size="12.5" class="g-t" text-anchor="middle">bas półton w dół</text>
+<line x1="68" y1="164" x2="122.5" y2="209.9" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="127.4,214 119.7,211.8 123.9,206.8" class="g-fill-ink"/>
+<line x1="200" y1="164" x2="200" y2="207.6" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="200,214 196.7,206.7 203.3,206.7" class="g-fill-ink"/>
+<line x1="332" y1="164" x2="277.5" y2="209.9" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="272.6,214 276.1,206.8 280.3,211.8" class="g-fill-ink"/>
+<g class="k-7">
+<rect x="100" y="218" width="200" height="70" rx="10" class="g-box-soft"/>
+<text x="200" y="246" font-size="20" class="g-t-r g-t-b" text-anchor="middle">Cmaj7</text>
+</g>
+<text x="200" y="270" font-size="13.5" class="g-t" text-anchor="middle">C E G B · dom</text>
+<text x="8" y="322" font-size="14" class="g-t g-t-b">wspólne dźwięki</text>
+<line x1="8" y1="332" x2="392" y2="332" class="g-line" stroke-width="1"/>
+<text x="14" y="353" font-size="13.5" class="g-t g-t-sb">G7 i Db7</text>
+<text x="118" y="353" font-size="13.5" class="g-t">B (Cb) i F: ten sam tryton</text>
+<line x1="8" y1="364" x2="392" y2="364" class="g-line" stroke-width="1"/>
+<text x="14" y="385" font-size="13.5" class="g-t g-t-sb">G7 i Bb7</text>
+<text x="118" y="385" font-size="13.5" class="g-t">D i F</text>
+<line x1="8" y1="396" x2="392" y2="396" class="g-line" stroke-width="1"/>
+<text x="14" y="417" font-size="13.5" class="g-t g-t-sb">Db7 i Bb7</text>
+<text x="118" y="417" font-size="13.5" class="g-t">F i Ab</text>
+<line x1="8" y1="428" x2="392" y2="428" class="g-line" stroke-width="1"/>
+<g class="k-3">
+<rect x="9" y="444.9" width="13" height="13" rx="3" class="g-box-soft"/>
+</g>
+<text x="28" y="456" font-size="13" class="g-t">D: trzy dominanty</text>
+<g class="k-7">
+<rect x="160.9" y="444.9" width="13" height="13" rx="3" class="g-box-soft"/>
+</g>
+<text x="179.9" y="456" font-size="13" class="g-t">T: tonika</text>
+<g class="k-2">
+<rect x="9" y="466.9" width="13" height="13" rx="3" class="g-box-r"/>
+</g>
+<text x="28" y="478" font-size="13" class="g-t">F: 4. stopień, schodzi do E</text>
+</svg>

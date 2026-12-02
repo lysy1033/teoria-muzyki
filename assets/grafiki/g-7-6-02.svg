@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 469">
+<rect x="146.9" y="6" width="205.1" height="24" rx="12" class="g-box-2"/>
+<text x="249.5" y="22.5" font-size="13" class="g-t g-t-b" text-anchor="middle">Tonacja: G-dur, centrum: G</text>
+<rect x="8" y="42" width="344" height="26" rx="0" class="g-box-2"/>
+<text x="15" y="59.5" font-size="12.5" class="g-t-m g-t-b">akord</text>
+<text x="73" y="59.5" font-size="12.5" class="g-t-m g-t-b">dźwięki</text>
+<text x="153" y="59.5" font-size="12.5" class="g-t-m g-t-b">cyfra, funkcja</text>
+<text x="259" y="59.5" font-size="12.5" class="g-t-m g-t-b">co grać</text>
+<rect x="8" y="68" width="344" height="50" rx="0" class="g-box"/>
+<g class="r-tonika"><text x="15" y="90" font-size="15.5" class="g-t-r g-t-b">G</text></g>
+<text x="73" y="90" font-size="14" class="g-t">G</text>
+<text x="88.2" y="90" font-size="14" class="g-t">B</text>
+<text x="103.5" y="90" font-size="14" class="g-t">D</text>
+<text x="153" y="90" font-size="14" class="g-t g-t-b">I, T</text>
+<text x="153" y="107" font-size="12.5" class="g-t-m">dom</text>
+<text x="259" y="90" font-size="13" class="g-t">G-dur</text>
+<rect x="8" y="118" width="344" height="84" rx="0" class="g-box"/>
+<text x="15" y="140" font-size="15.5" class="g-t g-t-b">B</text>
+<text x="73" y="140" font-size="14" class="g-t">B</text>
+<g class="r-charakterystyczny"><text x="88.2" y="140" font-size="14" class="g-t-r g-t-b">D♯</text></g>
+<text x="112.2" y="140" font-size="14" class="g-t">F♯</text>
+<g class="r-charakterystyczny"><text x="73" y="157" font-size="13" class="g-t-r g-t-b">D♯ → E</text></g>
+<text x="153" y="140" font-size="14" class="g-t g-t-b">V/vi, (D)</text>
+<text x="153" y="157" font-size="12.5" class="g-t-m">wtrącenie,</text>
+<text x="153" y="174" font-size="12.5" class="g-t-m">skręca</text>
+<text x="153" y="191" font-size="12.5" class="g-t-m">zwodniczo</text>
+<text x="259" y="140" font-size="13" class="g-t">e-moll</text>
+<text x="259" y="157" font-size="13" class="g-t">harmoniczna</text>
+<text x="259" y="174" font-size="13" class="g-t">od B</text>
+<rect x="8" y="202" width="344" height="50" rx="0" class="g-box"/>
+<text x="15" y="224" font-size="15.5" class="g-t g-t-b">C</text>
+<text x="73" y="224" font-size="14" class="g-t">C</text>
+<text x="88.2" y="224" font-size="14" class="g-t">E</text>
+<text x="103.5" y="224" font-size="14" class="g-t">G</text>
+<text x="153" y="224" font-size="14" class="g-t g-t-b">IV, S</text>
+<text x="153" y="241" font-size="12.5" class="g-t-m">diatoniczny</text>
+<text x="259" y="224" font-size="13" class="g-t">G-dur</text>
+<rect x="8" y="252" width="344" height="67" rx="0" class="g-box"/>
+<text x="15" y="274" font-size="15.5" class="g-t g-t-b">Cm</text>
+<text x="73" y="274" font-size="14" class="g-t">C</text>
+<g class="r-charakterystyczny"><text x="88.2" y="274" font-size="14" class="g-t-r g-t-b">E♭</text></g>
+<text x="112.2" y="274" font-size="14" class="g-t">G</text>
+<g class="r-charakterystyczny"><text x="73" y="291" font-size="13" class="g-t-r g-t-b">E♭ → D</text></g>
+<text x="153" y="274" font-size="14" class="g-t g-t-b">iv, s</text>
+<text x="153" y="291" font-size="12.5" class="g-t-m">pożyczka z</text>
+<text x="153" y="308" font-size="12.5" class="g-t-m">g-moll</text>
+<text x="259" y="274" font-size="13" class="g-t">g-moll</text>
+<text x="259" y="291" font-size="13" class="g-t">naturalna od</text>
+<text x="259" y="308" font-size="13" class="g-t">C</text>
+<line x1="66" y1="42" x2="66" y2="319" class="g-line" stroke-width="1"/>
+<line x1="146" y1="42" x2="146" y2="319" class="g-line" stroke-width="1"/>
+<line x1="252" y1="42" x2="252" y2="319" class="g-line" stroke-width="1"/>
+<text x="8" y="345" font-size="13.5" class="g-t g-t-b">Jeden głos, trzy kroki o półton:</text>
+<g class="r-charakterystyczny"><circle cx="60" cy="375" r="13" class="g-dot"/><text x="60" y="379.3" font-size="12" class="g-dot-t" text-anchor="middle">D♯</text></g>
+<text x="60" y="405" font-size="13" class="g-t-m" text-anchor="middle">B</text>
+<g class="r-neutral"><circle cx="140" cy="375" r="13" class="g-dot"/><text x="140" y="379.7" font-size="13" class="g-t g-t-b" text-anchor="middle">E</text></g>
+<text x="140" y="405" font-size="13" class="g-t-m" text-anchor="middle">C</text>
+<g class="r-charakterystyczny"><circle cx="220" cy="375" r="13" class="g-dot"/><text x="220" y="379.3" font-size="12" class="g-dot-t" text-anchor="middle">E♭</text></g>
+<text x="220" y="405" font-size="13" class="g-t-m" text-anchor="middle">Cm</text>
+<g class="r-neutral"><circle cx="300" cy="375" r="13" class="g-dot"/><text x="300" y="379.7" font-size="13" class="g-t g-t-b" text-anchor="middle">D</text></g>
+<text x="300" y="405" font-size="13" class="g-t-m" text-anchor="middle">G</text>
+<line x1="76" y1="375" x2="120" y2="375" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="124,375 117.6,377.9 117.6,372.1" class="g-fill-ink"/>
+<text x="100" y="368" font-size="12.5" class="g-t g-t-b" text-anchor="middle">+½</text>
+<line x1="156" y1="375" x2="200" y2="375" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="204,375 197.6,377.9 197.6,372.1" class="g-fill-ink"/>
+<text x="180" y="368" font-size="12.5" class="g-t g-t-b" text-anchor="middle">−½</text>
+<line x1="236" y1="375" x2="280" y2="375" class="g-line-ink" stroke-width="1.8"/>
+<polygon points="284,375 277.6,377.9 277.6,372.1" class="g-fill-ink"/>
+<text x="260" y="368" font-size="12.5" class="g-t g-t-b" text-anchor="middle">−½</text>
+<text x="8" y="433" font-size="14" class="g-t g-t-b">Wniosek: zapowiedz jedno, zrób drugie.</text>
+<g class="r-charakterystyczny"><circle cx="72.2" cy="454.5" r="6" class="g-dot"/></g>
+<text x="84.2" y="459" font-size="13" class="g-t">dźwięk spoza tonacji</text>
+<g class="r-tonika"><circle cx="242.1" cy="454.5" r="6" class="g-dot"/></g>
+<text x="254.1" y="459" font-size="13" class="g-t">tonika</text>
+</svg>

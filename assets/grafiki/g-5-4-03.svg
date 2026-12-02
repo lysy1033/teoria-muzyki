@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 430">
+<g class="k-7"><rect x="12" y="34" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="19" y="49" font-size="12" class="g-t-m">1</text>
+<text x="55" y="70" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-7"><text x="55" y="89" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">I7</text></g>
+<g class="k-7"><rect x="102" y="34" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="109" y="49" font-size="12" class="g-t-m">2</text>
+<text x="145" y="70" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<text x="145" y="89" font-size="13" class="g-t-m g-t-i" text-anchor="middle">albo D7</text>
+<g class="k-7"><rect x="192" y="34" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="199" y="49" font-size="12" class="g-t-m">3</text>
+<text x="235" y="70" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-7"><text x="235" y="89" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">I7</text></g>
+<g class="k-7"><rect x="282" y="34" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="289" y="49" font-size="12" class="g-t-m">4</text>
+<text x="325" y="70" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-7"><text x="325" y="89" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">I7</text></g>
+<g class="k-2"><rect x="12" y="102" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="19" y="117" font-size="12" class="g-t-m">5</text>
+<text x="55" y="138" font-size="18" class="g-t g-t-b" text-anchor="middle">D7</text>
+<g class="k-2"><text x="55" y="157" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">IV7</text></g>
+<g class="k-2"><rect x="102" y="102" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="109" y="117" font-size="12" class="g-t-m">6</text>
+<text x="145" y="138" font-size="18" class="g-t g-t-b" text-anchor="middle">D7</text>
+<g class="k-2"><text x="145" y="157" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">IV7</text></g>
+<g class="k-7"><rect x="192" y="102" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="199" y="117" font-size="12" class="g-t-m">7</text>
+<text x="235" y="138" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-7"><text x="235" y="157" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">I7</text></g>
+<g class="k-7"><rect x="282" y="102" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="289" y="117" font-size="12" class="g-t-m">8</text>
+<text x="325" y="138" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-7"><text x="325" y="157" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">I7</text></g>
+<g class="k-3"><rect x="12" y="170" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="19" y="185" font-size="12" class="g-t-m">9</text>
+<text x="55" y="206" font-size="18" class="g-t g-t-b" text-anchor="middle">E7</text>
+<g class="k-3"><text x="55" y="225" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">V7</text></g>
+<g class="k-2"><rect x="102" y="170" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="109" y="185" font-size="12" class="g-t-m">10</text>
+<text x="145" y="206" font-size="18" class="g-t g-t-b" text-anchor="middle">D7</text>
+<g class="k-2"><text x="145" y="225" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">IV7</text></g>
+<g class="k-7"><rect x="192" y="170" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="199" y="185" font-size="12" class="g-t-m">11</text>
+<text x="235" y="206" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<g class="k-7"><text x="235" y="225" font-size="13" class="g-t-r g-t-sb" text-anchor="middle">I7</text></g>
+<g class="k-7"><rect x="282" y="170" width="86" height="64" rx="6" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="289" y="185" font-size="12" class="g-t-m">12</text>
+<text x="325" y="206" font-size="18" class="g-t g-t-b" text-anchor="middle">A7</text>
+<text x="325" y="225" font-size="13" class="g-t-m g-t-i" text-anchor="middle">albo E7</text>
+<path d="M370 202.0 H380 V20 H55.0  V28" class="g-line-ink g-none" stroke-width="1.6"/>
+<polygon points="55,33 51.7,25.7 58.3,25.7" class="g-fill-ink"/>
+<text x="67" y="15" font-size="13" class="g-t-m">i od nowa</text>
+<g class="k-7"><rect x="12" y="243" width="18" height="16" rx="4" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="36" y="256" font-size="14" class="g-t">I7 = A7</text>
+<g class="k-2"><rect x="128" y="243" width="18" height="16" rx="4" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="152" y="256" font-size="14" class="g-t">IV7 = D7</text>
+<g class="k-3"><rect x="244" y="243" width="18" height="16" rx="4" class="g-box-soft" stroke-width="1.5"/></g>
+<text x="268" y="256" font-size="14" class="g-t">V7 = E7</text>
+<text x="12" y="278" font-size="13" class="g-t-m">albo: popularne warianty w taktach 2 i 12</text>
+<text x="12" y="308" font-size="14" class="g-t g-t-sb">dźwięki akordów</text>
+<text x="12" y="339" font-size="16" class="g-t g-t-b">A7</text>
+<rect x="58" y="320" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="75" y="339.5" font-size="15" class="g-t" text-anchor="middle">A</text>
+<rect x="98" y="320" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="115" y="339.5" font-size="15" class="g-t" text-anchor="middle">C♯</text>
+<rect x="138" y="320" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="155" y="339.5" font-size="15" class="g-t" text-anchor="middle">E</text>
+<g class="k-1"><rect x="178" y="320" width="34" height="28" rx="5" class="g-box-r"/></g>
+<g class="k-1"><text x="195" y="339.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">G</text></g>
+<g class="k-1"><text x="224" y="339" font-size="14" class="g-t-r g-t-sb">G spoza A-dur</text></g>
+<text x="12" y="375" font-size="16" class="g-t g-t-b">D7</text>
+<rect x="58" y="356" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="75" y="375.5" font-size="15" class="g-t" text-anchor="middle">D</text>
+<rect x="98" y="356" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="115" y="375.5" font-size="15" class="g-t" text-anchor="middle">F♯</text>
+<rect x="138" y="356" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="155" y="375.5" font-size="15" class="g-t" text-anchor="middle">A</text>
+<g class="k-1"><rect x="178" y="356" width="34" height="28" rx="5" class="g-box-r"/></g>
+<g class="k-1"><text x="195" y="375.5" font-size="15" class="g-t-on g-t-b" text-anchor="middle">C</text></g>
+<g class="k-1"><text x="224" y="375" font-size="14" class="g-t-r g-t-sb">C spoza A-dur</text></g>
+<text x="12" y="411" font-size="16" class="g-t g-t-b">E7</text>
+<rect x="58" y="392" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="75" y="411.5" font-size="15" class="g-t" text-anchor="middle">E</text>
+<rect x="98" y="392" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="115" y="411.5" font-size="15" class="g-t" text-anchor="middle">G♯</text>
+<rect x="138" y="392" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="155" y="411.5" font-size="15" class="g-t" text-anchor="middle">B</text>
+<rect x="178" y="392" width="34" height="28" rx="5" class="g-box-2"/>
+<text x="195" y="411.5" font-size="15" class="g-t" text-anchor="middle">D</text>
+</svg>
