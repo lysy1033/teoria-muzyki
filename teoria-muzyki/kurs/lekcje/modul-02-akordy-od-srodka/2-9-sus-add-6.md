@@ -189,7 +189,7 @@ Zauważ, że G6 to otwarte G, w którym na strunie e zamiast G (zdublowana pryma
 ```grafika
 id: g-2-9-01
 typ: diagram-akordu
-tytul: "Rodzina D: D, Dsus2, Dsus4, Dadd9 i D6"
+tytul: "Sus, add9 i 6 na znanych chwytach"
 opis: >
   Pięć pionowych diagramów, struny od lewej E(6) do e(1), w kropkach składnik
   w kolorze roli: pryma czerwona, tercja niebieska, kwinta zielona, dźwięk dodany
@@ -198,10 +198,11 @@ opis: >
   "tercja wychodzi: sus": Dsus2 (x x 0 2 3 0, E(2) na pustej e) i Dsus4 (x x 0 2 3 3,
   G(4) na e3); w obu przerywane kółko "3" na e2 tam, gdzie było F#; podpisy
   "E (2) zamiast F#", "G (4) zamiast F#". Rząd z nagłówkiem "tercja zostaje,
-  coś dochodzi: add9 i 6": Dadd9 (x 5 4 2 3 0: D(1), F#(3), A(5), D(1), E(9))
-  i D6 (x x 0 2 0 2: D(1), A(5), B(6), F#(3)); podpisy "dochodzi E (9)",
-  "dochodzi B (6)". Pod diagramami nazwy dźwięków. Legenda ról i przerywanego kółka.
-alt: "Akord D i jego warianty: w Dsus2 i Dsus4 tercja F# znika i zastępuje ją E albo G, a w Dadd9 i D6 tercja zostaje i dochodzi nowy dźwięk, E albo B."
+  coś dochodzi: add9 i 6", chwyty z tekstu lekcji: Cadd9 (x 3 2 0 3 0: C(1),
+  E(3), G(5), D(9), E(3)) i G6 (3 2 0 0 0 0: G(1), B(3), D(5), G(1), B(3), E(6));
+  podpisy "do C dochodzi D (9)", "do G dochodzi E (6)". Pod diagramami nazwy
+  dźwięków. Legenda ról i przerywanego kółka.
+alt: "Akord D i jego warianty sus: w Dsus2 i Dsus4 tercja F# znika i zastępuje ją E albo G. W Cadd9 i G6 tercja zostaje i dochodzi nowy dźwięk: do C nona D, do G seksta E."
 ```
 
 ```grafika

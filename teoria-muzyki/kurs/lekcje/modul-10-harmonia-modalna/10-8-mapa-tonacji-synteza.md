@@ -47,7 +47,7 @@ Oto cała mapa C-dur w jednej tabeli. Nic w niej nie jest nowe. Nowe jest to, ż
 | St. | Dźwięk | Funkcja dźwięku | Trójdźwięk | Czterodźwięk | Funkcja akordu | Tryb od prymy | Dźwięki akordu | Napięcia | Dźwięki unikane |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | C | stabilny, „dom” | C | Cmaj7 | T | C joński | C E G B | 9 (D), 13 (A) | 11 (F), półton nad tercją E |
-| 2 | D | niestabilny, ciąży do 1 (lub 3) | Dm | Dm7 | S | D dorycki | D F A C | 9 (E), 11 (G) | 13 (B): formalnie dostępna, ale z F tworzy tryton i brzmi dominantowo; używaj świadomie (to dźwięk charakterystyczny doryckiego) |
+| 2 | D | niestabilny, ciąży do 1 (lub 3) | Dm | Dm7 | S (zastępcza) | D dorycki | D F A C | 9 (E), 11 (G) | 13 (B): formalnie dostępna, ale z F tworzy tryton i brzmi dominantowo; używaj świadomie (to dźwięk charakterystyczny doryckiego) |
 | 3 | E | stabilny (tercja toniki) | Em | Em7 | T (zastępcza, słabsza) | E frygijski | E G B D | 11 (A) | b9 (F), b13 (C) |
 | 4 | F | ciąży półtonem w dół do 3 (E) | F | Fmaj7 | S | F lidyjski | F A C E | 9 (G), #11 (B), 13 (D) | brak |
 | 5 | G | stabilny (kwinta toniki) | G | G7 | D | G miksolidyjski | G B D F | 9 (A), 13 (E) | 11 (C), półton nad tercją B (wyjątek: sus4) |
@@ -235,7 +235,7 @@ opis: >
   w kółku: 1, 3, 5 w kolorze T k-7, 4 w kolorze S k-2, 7 w kolorze D k-3, 2
   i 6 szare; nazwa dźwięku i jego funkcja: stabilny / ciąży do …), akord
   (cyfra rzymska i czterodźwięk), funkcja (kółko T k-7, S k-2, D k-3;
-  zastępcze iii, vi, vii° jako jasne kółko z podpisem „zastępcza”), tryb nad
+  zastępcze ii, iii, vi, vii° jako jasne kółko z podpisem „zastępcza”), tryb nad
   akordem (nazwa trybu i dźwięk charakterystyczny jako szara kropka z
   pomarańczową obwódką roli „charakterystyczny”, jak w g-10-8-01, nie
   wypełnione kółko, żeby nie mylił się z kółkiem funkcji D; z

@@ -29,8 +29,9 @@
 <text x="342" y="207" font-size="13" class="g-t g-t-b" text-anchor="end">→ C, E</text>
 <rect x="8" y="218" width="344" height="64" rx="6" class="g-box"/>
 <text x="16" y="240" font-size="16" class="g-t g-t-b">ii</text>
-<g class="k-2"><circle cx="42.2" cy="234" r="10" class="g-fill-r"/><text x="42.2" y="238.5" font-size="12.5" class="g-t-on g-t-b" text-anchor="middle">S</text></g>
+<g class="k-2"><circle cx="42.2" cy="234" r="10" class="g-box-soft" stroke-width="1.5"/><text x="42.2" y="238.5" font-size="12.5" class="g-t-r g-t-b" text-anchor="middle">S</text></g>
 <text x="16" y="258" font-size="13" class="g-t">Dm7 (Dm)</text>
+<g class="k-2"><text x="16" y="274" font-size="12" class="g-t-r g-t-sb">zastępcza</text></g>
 <text x="124" y="240" font-size="13" class="g-t g-t-sb">D dorycki</text>
 <g class="r-tonika"><text x="232" y="238" font-size="14" class="g-t-r g-t-b">D</text></g>
 <g class="r-tercja"><text x="249.8" y="238" font-size="14" class="g-t-r g-t-b">F</text></g>

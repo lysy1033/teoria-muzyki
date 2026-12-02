@@ -42,6 +42,7 @@ python3 tools/build_course_data.py                        # przebudowa js/course
   | Rodziny trybów | durowe (lidyjski, joński, miksolidyjski) `k-3`, molowe (dorycki, eolski, frygijski) `k-5`, lokrycki `k-8` (stoi osobno, poza podziałem na durowe i molowe: na jego tonice akord zmniejszony; lekcje 9.4 i 9.9; etykieta np. „lokrycki”, „osobno”, „zmniejszony”) |
   | Pozycje gamy 1–5 | pozycja 1 `k-6`, 2 `k-2`, 3 `k-3`, 4 `k-7`, 5 `k-1` |
   | Akcent rytmiczny | `k-6` |
+  | Jakość interwałów | czyste (1cz, 4cz, 5cz, 8cz) `k-7` pełny, wielkie (2W, 3W, 6W, 7W) `k-1` pełny (`g-box-r`, `g-fill-r`, `g-dot`), małe (2m, 3m, 6m, 7m) `k-1` jasny (`g-box-soft` z obwódką, łącznik `g-dash`), tryton (4zw, 5zmn) `k-3`. Wzór: `g-2-3-01`, `g-2-4-01`, `g-11-16-03`. Konsonans i dysonans to osobna dziedzina (`g-2-7-03`, `g-2-10-02`) |
 - **Język.** Polski z pełnymi znakami, notacja międzynarodowa (B, Bb, C#), w grafikach dozwolone ♯ ♭. Bez półpauz i pauz (–, —): używaj „-”, „:” albo przecinka.
 - **Specyfikacji nie przepisujesz**: `opis`, `tytul` i `alt` zostają, chyba że są merytorycznie błędne (wtedy popraw minimalnie i zgłoś).
 

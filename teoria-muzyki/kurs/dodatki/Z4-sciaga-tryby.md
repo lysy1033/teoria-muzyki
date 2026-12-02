@@ -107,7 +107,7 @@ tytul: "Tryb nad każdym akordem C-dur: cele, napięcia, dźwięki unikane"
 opis: >
   Siedem kart jedna pod drugą, nad nimi nagłówki kolumn „cele”, „napięcia ✓”,
   „unikane ✗”. Na karcie: kółko funkcji (T limonkowe, S fuksjowe, D bursztynowe;
-  zastępcze iii, vi, vii° jako jaśniejsze kółko z obwódką), cyfra i akord,
+  zastępcze ii, iii, vi, vii° jako jaśniejsze kółko z obwódką), cyfra i akord,
   po prawej tryb; w drugiej linii dźwięki akordu w kolorach ról (pryma
   czerwona, tercja niebieska, kwinta zielona, septyma fioletowa), napięcia
   i dźwięki unikane. I Cmaj7, C joński: C E G B | D, A | F. ii Dm7, D dorycki:

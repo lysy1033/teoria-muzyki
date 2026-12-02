@@ -49,7 +49,7 @@ Oto pełna tabela dla C-dur. Zapamiętaj kolumnę cyfr i kolumnę trybów, bo id
 | Stopień | Akord | Funkcja | Tryb akordu | Dźwięki trybu od prymy | Dźwięki akordu (1-3-5-7) | Dźwięki „pomiędzy” |
 |---|---|---|---|---|---|---|
 | I | Cmaj7 | T | C joński | C D E F G A B | C E G B | D F A |
-| ii | Dm7 | S | D dorycki | D E F G A B C | D F A C | E G B |
+| ii | Dm7 | S (zastępcza) | D dorycki | D E F G A B C | D F A C | E G B |
 | iii | Em7 | T (zastępcza) | E frygijski | E F G A B C D | E G B D | F A C |
 | IV | Fmaj7 | S | F lidyjski | F G A B C D E | F A C E | G B D |
 | V | G7 | D | G miksolidyjski | G A B C D E F | G B D F | A C E |

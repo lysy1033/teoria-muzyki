@@ -3452,9 +3452,9 @@ window.GRYF_COURSE = {
       "Po refrenie: przedłuż szczyt",
       "Forma bez schematu",
       "Budowanie i zrzut",
+      "Wszystkie patenty na jednej krzywej",
       "Ćwiczenia",
-      "Podsumowanie",
-      "Sprawdź się"
+      "Podsumowanie"
     ],
     "file": "js/lekcje/lekcja-11.14.js"
   },

@@ -30,7 +30,7 @@ powiazane: ["3.6", "3.8", "5.1", "5.2", "5.5", "7.1", "7.2", "7.5", "7.6", "9.2"
 | St. | Dźwięk | Funkcja dźwięku | Akord | Cyfra | Funkcja | Tryb | Cele | ✓ Napięcia | ✗ Unikane |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | C | stabilny, „dom” | Cmaj7 (C) | I | T | C joński | C E G B | 9 (D), 13 (A) | 11 (F) |
-| 2 | D | ciąży do 1 (lub 3) | Dm7 (Dm) | ii | S | D dorycki | D F A C | 9 (E), 11 (G) | ! 13 (B): z F tworzy tryton, brzmi dominantowo; świadomie |
+| 2 | D | ciąży do 1 (lub 3) | Dm7 (Dm) | ii | S (zastępcza) | D dorycki | D F A C | 9 (E), 11 (G) | ! 13 (B): z F tworzy tryton, brzmi dominantowo; świadomie |
 | 3 | E | stabilny (tercja toniki) | Em7 (Em) | iii | T (zastępcza, słabsza) | E frygijski | E G B D | 11 (A) | b9 (F), b13 (C) |
 | 4 | F | ciąży półtonem w dół do 3 | Fmaj7 (F) | IV | S | F lidyjski | F A C E | 9 (G), #11 (B), 13 (D) | brak |
 | 5 | G | stabilny (kwinta toniki) | G7 (G) | V | D | G miksolidyjski | G B D F | 9 (A), 13 (E) | 11 (C), wyjątek: sus4 |
@@ -60,7 +60,7 @@ Cyfry w zapisie z bemolami, w nawiasie od skali molowej (lekcja [7.1](../lekcje/
 | St. | Dźwięk | Akord | Cyfra | Funkcja | Tryb | Cele | ✓ Napięcia | ✗ Unikane |
 |---|---|---|---|---|---|---|---|---|
 | 1 | G | Gmaj7 | I | T | G joński | G B D F# | 9 (A), 13 (E) | 11 (C) |
-| 2 | A | Am7 | ii | S | A dorycki | A C E G | 9 (B), 11 (D) | ! 13 (F#): z C tworzy tryton; świadomie |
+| 2 | A | Am7 | ii | S (zastępcza) | A dorycki | A C E G | 9 (B), 11 (D) | ! 13 (F#): z C tworzy tryton; świadomie |
 | 3 | B | Bm7 | iii | T (zastępcza, słabsza) | B frygijski | B D F# A | 11 (E) | b9 (C), b13 (G) |
 | 4 | C | Cmaj7 | IV | S | C lidyjski | C E G B | 9 (D), #11 (F#), 13 (A) | brak |
 | 5 | D | D7 | V | D | D miksolidyjski | D F# A C | 9 (E), 13 (B) | 11 (G), wyjątek: sus4 |
@@ -152,7 +152,7 @@ opis: >
 dane:
   c_dur:
     - {st: 1, dzwiek: "C", funkcja_dzwieku: "stabilny, dom", ciazy_do: null, akord: "Cmaj7 (C)", cyfra: "I", funkcja: "T", tryb: "C joński", cele: "C E G B", napiecia: "9 D, 13 A", unikane: "11 F"}
-    - {st: 2, dzwiek: "D", funkcja_dzwieku: "ciąży do 1 lub 3", ciazy_do: ["C", "E"], akord: "Dm7 (Dm)", cyfra: "ii", funkcja: "S", tryb: "D dorycki", cele: "D F A C", napiecia: "9 E, 11 G", unikane: "! 13 B (tryton z F)"}
+    - {st: 2, dzwiek: "D", funkcja_dzwieku: "ciąży do 1 lub 3", ciazy_do: ["C", "E"], akord: "Dm7 (Dm)", cyfra: "ii", funkcja: "S (zastępcza)", tryb: "D dorycki", cele: "D F A C", napiecia: "9 E, 11 G", unikane: "! 13 B (tryton z F)"}
     - {st: 3, dzwiek: "E", funkcja_dzwieku: "stabilny, tercja", ciazy_do: null, akord: "Em7 (Em)", cyfra: "iii", funkcja: "T (zastępcza, słabsza)", tryb: "E frygijski", cele: "E G B D", napiecia: "11 A", unikane: "b9 F, b13 C"}
     - {st: 4, dzwiek: "F", funkcja_dzwieku: "ciąży półtonem do 3", ciazy_do: ["E"], akord: "Fmaj7 (F)", cyfra: "IV", funkcja: "S", tryb: "F lidyjski", cele: "F A C E", napiecia: "9 G, #11 B, 13 D", unikane: "brak"}
     - {st: 5, dzwiek: "G", funkcja_dzwieku: "stabilny, kwinta", ciazy_do: null, akord: "G7 (G)", cyfra: "V", funkcja: "D", tryb: "G miksolidyjski", cele: "G B D F", napiecia: "9 A, 13 E", unikane: "11 C (sus4: OK)"}

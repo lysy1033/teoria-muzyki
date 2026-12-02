@@ -9,21 +9,21 @@
 <text x="408.6" y="20" font-size="13" class="g-t-m g-t-b" text-anchor="middle">7</text>
 <text x="8" y="50" font-size="13.5" class="g-t g-t-b">Jaka to</text>
 <text x="8" y="66" font-size="12.5" class="g-t-m">tercja</text>
-<g class="k-7"><rect x="106" y="30" width="42.9" height="44" rx="5" class="g-box-r"/></g>
-<g class="k-7"><text x="127.4" y="49" font-size="14" class="g-t-on g-t-b" text-anchor="middle">3m</text></g>
-<g class="k-7"><text x="127.4" y="65" font-size="12" class="g-t-on" text-anchor="middle">3 progi</text></g>
-<g class="k-7"><rect x="152.9" y="30" width="42.9" height="44" rx="5" class="g-box-r"/></g>
-<g class="k-7"><text x="174.3" y="49" font-size="14" class="g-t-on g-t-b" text-anchor="middle">3m</text></g>
-<g class="k-7"><text x="174.3" y="65" font-size="12" class="g-t-on" text-anchor="middle">3 progi</text></g>
+<g class="k-1"><rect x="106" y="30" width="42.9" height="44" rx="5" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-1"><text x="127.4" y="49" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<g class="k-1"><text x="127.4" y="65" font-size="12" class="g-t-r" text-anchor="middle">3 progi</text></g>
+<g class="k-1"><rect x="152.9" y="30" width="42.9" height="44" rx="5" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-1"><text x="174.3" y="49" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<g class="k-1"><text x="174.3" y="65" font-size="12" class="g-t-r" text-anchor="middle">3 progi</text></g>
 <g class="k-1"><rect x="199.7" y="30" width="42.9" height="44" rx="5" class="g-box-r"/></g>
 <g class="k-1"><text x="221.1" y="49" font-size="14" class="g-t-on g-t-b" text-anchor="middle">3W</text></g>
 <g class="k-1"><text x="221.1" y="65" font-size="12" class="g-t-on" text-anchor="middle">4 progi</text></g>
-<g class="k-7"><rect x="246.6" y="30" width="42.9" height="44" rx="5" class="g-box-r"/></g>
-<g class="k-7"><text x="268" y="49" font-size="14" class="g-t-on g-t-b" text-anchor="middle">3m</text></g>
-<g class="k-7"><text x="268" y="65" font-size="12" class="g-t-on" text-anchor="middle">3 progi</text></g>
-<g class="k-7"><rect x="293.4" y="30" width="42.9" height="44" rx="5" class="g-box-r"/></g>
-<g class="k-7"><text x="314.9" y="49" font-size="14" class="g-t-on g-t-b" text-anchor="middle">3m</text></g>
-<g class="k-7"><text x="314.9" y="65" font-size="12" class="g-t-on" text-anchor="middle">3 progi</text></g>
+<g class="k-1"><rect x="246.6" y="30" width="42.9" height="44" rx="5" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-1"><text x="268" y="49" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<g class="k-1"><text x="268" y="65" font-size="12" class="g-t-r" text-anchor="middle">3 progi</text></g>
+<g class="k-1"><rect x="293.4" y="30" width="42.9" height="44" rx="5" class="g-box-soft" stroke-width="1.6"/></g>
+<g class="k-1"><text x="314.9" y="49" font-size="14" class="g-t-r g-t-b" text-anchor="middle">3m</text></g>
+<g class="k-1"><text x="314.9" y="65" font-size="12" class="g-t-r" text-anchor="middle">3 progi</text></g>
 <g class="k-1"><rect x="340.3" y="30" width="42.9" height="44" rx="5" class="g-box-r"/></g>
 <g class="k-1"><text x="361.7" y="49" font-size="14" class="g-t-on g-t-b" text-anchor="middle">3W</text></g>
 <g class="k-1"><text x="361.7" y="65" font-size="12" class="g-t-on" text-anchor="middle">4 progi</text></g>
@@ -90,7 +90,7 @@
 <g class="k-6"><text x="432" y="276" font-size="13" class="g-t-r g-t-b" text-anchor="end">czerwone: G#, A#, C#, D# spoza e-moll</text></g>
 <g class="k-1"><rect x="8" y="295.7" width="12" height="12" rx="2" class="g-box-r"/></g>
 <text x="24" y="306" font-size="13" class="g-t">tercja wielka (4 progi)</text>
-<g class="k-7"><rect x="184.5" y="295.7" width="12" height="12" rx="2" class="g-box-r"/></g>
+<g class="k-1"><rect x="184.5" y="295.7" width="12" height="12" rx="2" class="g-box-soft" stroke-width="1.6"/></g>
 <text x="200.5" y="306" font-size="13" class="g-t">tercja mała (3 progi)</text>
 <g class="k-6"><rect x="8" y="317.7" width="12" height="12" rx="2" class="g-box-r"/></g>
 <text x="24" y="328" font-size="13" class="g-t">dźwięk spoza tonacji</text>

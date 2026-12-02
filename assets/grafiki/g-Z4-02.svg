@@ -14,7 +14,7 @@
 <text x="176" y="73" font-size="14" class="g-t g-t-sb">D, A</text>
 <text x="272" y="73" font-size="14" class="g-t g-t-b">F</text>
 <rect x="8" y="90" width="344" height="58" rx="8" class="g-box"/>
-<g class="k-2"><circle cx="30" cy="110" r="12" class="g-fill-r"/><text x="30" y="115" font-size="13.5" class="g-t-on g-t-b" text-anchor="middle">S</text></g>
+<g class="k-2"><circle cx="30" cy="110" r="12" class="g-box-soft" stroke-width="1.6"/><text x="30" y="115" font-size="13.5" class="g-t-r g-t-b" text-anchor="middle">S</text></g>
 <text x="54" y="115" font-size="16" class="g-t g-t-b">ii</text>
 <text x="72.2" y="115" font-size="15" class="g-t g-t-b">Dm7</text>
 <text x="342" y="115" font-size="14" class="g-t" text-anchor="end">D dorycki</text>

@@ -298,15 +298,15 @@ opis: >
   Rząd środkowy, etykieta „Gitara 2 (tercja diatoniczna wyżej)”:
   G, A, B, C, D, E, F#.
   Rząd górny, etykieta „Jaka to tercja”: 3m, 3m, 3W, 3m, 3m, 3W, 3W;
-  kratki „3W” niebieskie z dopiskiem „4 progi”, kratki „3m” zielone
-  z dopiskiem „3 progi” (te same kolory co w dwudźwiękach z lekcji 11.16:
-  niebieski = interwał wielki, zielony = interwał mały).
+  kratki „3W” pełne niebieskie (k-1) z dopiskiem „4 progi”, kratki „3m” jasne
+  niebieskie z obwódką z dopiskiem „3 progi” (stały układ jakości interwałów
+  jak w lekcjach 2.3, 2.4 i 11.16: pełny = wielki, jasny = mały).
   Między rzędem dolnym a środkowym w każdej kolumnie pionowa strzałka
   w górę.
   Pod tabelą osobny, przekreślony czerwoną linią rząd z etykietą
   „Błąd: zawsze 4 progi wyżej”: G#, A#, B, C#, D#, E, F#; dźwięki G#, A#,
   C# i D# na czerwono z podpisem „spoza e-moll”.
-  Legenda: niebieski = tercja wielka, zielony = tercja mała, czerwony =
+  Legenda: pełny niebieski = tercja wielka, jasny niebieski = tercja mała, czerwony =
   dźwięk spoza tonacji.
 alt: "Tabela pokazująca dla każdego stopnia e-moll dźwięk o tercję diatoniczną wyżej i rodzaj tej tercji, a pod spodem błędny wariant z samymi tercjami wielkimi, który wychodzi poza tonację."
 ```

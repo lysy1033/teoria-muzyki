@@ -83,7 +83,7 @@ Najważniejsza myśl tej lekcji brzmi tak: **akord gra taką rolę, jakie stopni
 | Akord | Dźwięki | Stopnie | Co ma w środku | Funkcja |
 |---|---|---|---|---|
 | C (I) | C E G | 1 3 5 | same stabilne | T |
-| Dm (ii) | D F A | 2 4 6 | 4 bez 7, same ciążące | S |
+| Dm (ii) | D F A | 2 4 6 | 4 bez 7, same ciążące | S (zastępcza) |
 | Em (iii) | E G B | 3 5 7 | dwa stabilne, ale też 7 | T (słabsza, z cieniem D) |
 | F (IV) | F A C | 4 6 1 | 4 bez 7 | S |
 | G (V) | G B D | 5 7 2 | 7 | D |

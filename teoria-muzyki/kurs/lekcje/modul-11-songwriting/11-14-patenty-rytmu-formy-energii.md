@@ -34,28 +34,6 @@ W lekcji 5.8 poznałeś części piosenki, kontrast i krzywą energii, a w lekcj
 > Wagonik powoli wjeżdża pod górę: klik, klik, klik. Na szczycie zatrzymuje się na pół sekundy i nikt nie oddycha. Potem jest zjazd, dla którego wszyscy przyszli. Piosenka działa tak samo: budowanie to wjazd, pauza to zawieszenie na szczycie, refren to zjazd.
 > *Gdzie analogia się psuje:* kolejka ma jeden szczyt, a dobra piosenka kilka, coraz wyższych (lekcja 5.8).
 
-```grafika
-id: g-11-14-01
-typ: schemat
-tytul: "Mapa patentów na krzywej energii"
-opis: >
-  Układ pionowy pod telefon: czas biegnie w dół, każda część to wiersz
-  (wysokość rośnie z liczbą taktów), energia 0-10 to długość paska w prawo.
-  Kolumny: „część (takty)” (nazwa w kolorze części), „energia”, „patent”.
-  Wiersze i energia: Refren (4) 6, patent „start od refrenu”; Zwrotka 1 (8) 3
-  → 4; Przedrefren (4) 4 → 7, „przyspieszenie”; przerywana linia „stop”;
-  Refren 1 (8) 8; Post-chorus (4) 8, jasny pasek, „post-chorus”; Zwrotka 2 (8)
-  5, „budowanie” ze strzałką w dół do Refrenu 2; Przedrefren (4) 5 → 8,
-  „przyspieszenie”; „stop”; Refren 2 (8) 9; Post-chorus (4) 9; Bridge (8) „w
-  half-time” 6, „half-time” i „▸ takt 2/4” z trójkącikiem na końcu paska;
-  Breakdown (4) 3, „breakdown”; Refren 3 (8) 10, „podwójny refren”; Refren 3
-  bis (8) 10, „+ półton w górę”; Tag (4) 7 → 2, „tag”. Oś 0, 5, 10. Kolory
-  części według systemu: zwrotka k-1, przedrefren k-7, refren k-6, post-chorus
-  jasny k-6, bridge k-3, breakdown k-8, tag k-2. Legenda kolorów i przerywanej
-  linii „stop (cisza)”.
-alt: "Krzywa energii piosenki z naniesionymi patentami: start od refrenu, przyspieszenie i stop przed refrenami, post-chorus, budowanie, half-time i takt 2/4 w bridge'u, breakdown, podwójny refren o półton wyżej i tag na końcu."
-```
-
 ## Przed refrenem: zawieś, przyspiesz, zmień czucie
 
 Najwięcej energii daje dobrze przygotowane wejście refrenu. Trzy pierwsze patenty działają w ostatnich taktach przed nim.
@@ -313,6 +291,32 @@ opis: "Demo całej piosenki w skrócie (każda część po 4 takty), 100 BPM, C-
 
 > [!gitara] Na gryfie: jedna gitara, wiele warstw
 > Grasz sam? Warstwy zrobisz jedną gitarą. Zwrotka: arpeggio albo tłumione struny przy mostku (lekcja 11.6). Przedrefren: bicie ósemkami na czterech górnych strunach. Refren: pełne bicie na wszystkich strunach, akordy otwarte albo barré niżej na gryfie. Zrzut: same górne trzy struny, cicho, małe trójdźwięki (lekcja 6.1). Ostatni refren: najmocniejsze bicie i ten sam chwyt, ale z kapodastrem o próg wyżej, jeśli robisz modulację.
+
+## Wszystkie patenty na jednej krzywej
+
+Na koniec zobacz całą piosenkę naraz. Każdy patent z tej lekcji ma swoje miejsce na krzywej energii z lekcji 5.8: przed refrenem, po refrenie, w formie i przy budowaniu warstw.
+
+```grafika
+id: g-11-14-01
+typ: schemat
+tytul: "Mapa patentów na krzywej energii"
+opis: >
+  Układ pionowy pod telefon: czas biegnie w dół, każda część to wiersz
+  (wysokość rośnie z liczbą taktów), energia 0-10 to długość paska w prawo.
+  Kolumny: „część (takty)” (nazwa w kolorze części), „energia”, „patent”.
+  Wiersze i energia: Refren (4) 6, patent „start od refrenu”; Zwrotka 1 (8) 3
+  → 4; Przedrefren (4) 4 → 7, „przyspieszenie”; przerywana linia „stop”;
+  Refren 1 (8) 8; Post-chorus (4) 8, jasny pasek, „post-chorus”; Zwrotka 2 (8)
+  5, „budowanie” ze strzałką w dół do Refrenu 2; Przedrefren (4) 5 → 8,
+  „przyspieszenie”; „stop”; Refren 2 (8) 9; Post-chorus (4) 9; Bridge (8) „w
+  half-time” 6, „half-time” i „▸ takt 2/4” z trójkącikiem na końcu paska;
+  Breakdown (4) 3, „breakdown”; Refren 3 (8) 10, „podwójny refren”; Refren 3
+  bis (8) 10, „+ półton w górę”; Tag (4) 7 → 2, „tag”. Oś 0, 5, 10. Kolory
+  części według systemu: zwrotka k-1, przedrefren k-7, refren k-6, post-chorus
+  jasny k-6, bridge k-3, breakdown k-8, tag k-2. Legenda kolorów i przerywanej
+  linii „stop (cisza)”.
+alt: "Krzywa energii piosenki z naniesionymi patentami: start od refrenu, przyspieszenie i stop przed refrenami, post-chorus, budowanie, half-time i takt 2/4 w bridge'u, breakdown, podwójny refren o półton wyżej i tag na końcu."
+```
 
 ## Ćwiczenia
 

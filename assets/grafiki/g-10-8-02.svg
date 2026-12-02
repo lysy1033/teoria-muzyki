@@ -25,7 +25,8 @@
 <text x="12" y="164" font-size="12" class="g-t-m">do 1 lub 3</text>
 <text x="96" y="131" font-size="15" class="g-t g-t-b">ii</text>
 <text x="96" y="149" font-size="13.5" class="g-t">Dm7</text>
-<g class="k-2"><circle cx="180" cy="126" r="11" class="g-fill-r"/><text x="180" y="130.8" font-size="13" class="g-t-on g-t-b" text-anchor="middle">S</text></g>
+<g class="k-2"><circle cx="180" cy="126" r="11" class="g-box-soft" stroke-width="1.6"/><text x="180" y="130.8" font-size="13" class="g-t-r g-t-b" text-anchor="middle">S</text></g>
+<text x="180" y="149" font-size="12" class="g-t-m" text-anchor="middle">zastępcza</text>
 <text x="214" y="131" font-size="13.5" class="g-t g-t-sb">D dorycki</text>
 <circle cx="226" cy="147" r="8.3" class="g-box-2"/><text x="226" y="151.2" font-size="12" class="g-t g-t-b" text-anchor="middle">B</text><g class="r-charakterystyczny"><circle cx="226" cy="147" r="11.6" class="g-dot-ring" stroke-width="2.4"/></g>
 <text x="244" y="151.5" font-size="13" class="g-t">6</text>

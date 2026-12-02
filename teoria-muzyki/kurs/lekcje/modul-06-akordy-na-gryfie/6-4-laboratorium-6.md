@@ -387,7 +387,7 @@ alt: "Schemat nazywania akordu z dźwięków: koło liter co tercję, pięć kro
 | Akord | Chwyt | Kształt | Cyfra | Funkcja |
 |---|---|---|---|---|
 | G | `3 5 5 4 3 3` | E | I | T |
-| Am | `5 3 2 2 5 5` | Gm | ii | S |
+| Am | `5 3 2 2 5 5` | Gm | ii | S (zastępcza) |
 | Bm | `x 2 4 4 3 2` | Am | iii | T (zastępcza, słabsza) |
 | C | `x 3 5 5 5 3` | A | IV | S |
 | D | `x 5 4 2 3 2` | C | V | D |
