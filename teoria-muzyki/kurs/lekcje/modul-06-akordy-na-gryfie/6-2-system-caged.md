@@ -90,7 +90,7 @@ opis: >
   prawa), „kształt G” (5–8, lewa), „kształt E” (8–10, prawa), „kształt D”
   (10–13, lewa), „kształt C / oktawę wyżej” (12–15, prawa).
   Legenda: kolory ról, „klamra = progi, na których leży dany kształt”.
-alt: "Pionowy gryf ze wszystkimi dźwiękami C-dur do 15. progu i klamrami pięciu zazębiających się kształtów CAGED: C, A, G, E, D i znowu C oktawę wyżej."
+alt: "Pionowy gryf ze wszystkimi dźwiękami akordu C-dur (C, E, G) do 15. progu i klamrami pięciu zazębiających się kształtów CAGED: C, A, G, E, D i znowu C oktawę wyżej."
 ```
 
 ## Kształty się zazębiają
